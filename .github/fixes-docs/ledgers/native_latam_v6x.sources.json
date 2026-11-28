@@ -1,44 +1,53 @@
 {
-  "title": "native_fix_1b",
+  "title": "native_fix_1c",
   "base_commit": "36dd8a090f6e60fc52c90d50e3c3060481fb695f",
   "counts": {
     "total": 678,
+    "ledger_entries": 707,
     "fixed": {
-      "MX": 491,
-      "AR": 40,
-      "CO": 43
+      "MX": 474,
+      "AR": 37,
+      "CO": 42
     },
-    "held": 100,
+    "package_rows": 553,
+    "followup_restorations": 21,
+    "held": 121,
     "legitimate": 4,
+    "name_proposals": 29,
     "classes": {
       "machine translation": 120,
       "cut-off or misspelt form": 530,
       "unclear": 12,
       "legitimate local or English pair": 4,
-      "prefix form": 12
+      "municipal descriptor form": 12
     },
-    "reasons": {
-      "Official name and own item Spanish label disagree": 37,
-      "No official record bound by an own code or unique exact name, state and point within 1 km": 49,
-      "Official code belongs to another state": 4,
-      "No own item": 8,
-      "Own item has no Spanish label": 1,
-      "Official binding is not unique": 1
+    "fixed_classes": {
+      "cut-off or misspelt form": 471,
+      "machine translation": 73,
+      "municipal descriptor form": 9
     },
-    "live_required": true,
-    "name_proposals": 29,
-    "missing_native_out_of_scope": 75
+    "municipal_descriptor_subforms": {
+      "literal Municipio de X": 10,
+      "leading Municipio adjective": 1,
+      "trailing municipio": 1
+    }
   },
   "audit_root": "csc-data-audit/runs/specs/native_fix/work1",
-  "ledger_sha256": "7e1774bf1eff07a6d645f72f607e4f9afa7df3ec1dbdc31adb4a36437aa4c5bd",
-  "source_method": "INEGI current AGEEML; IGN/INDEC BAHRA; DANE DIVIPOLA. Own-code binding or a unique exact normalized name, state and point within 1 km. The only normalized characters are case, accents and whitespace. INEGI municipio labels may carry the explicitly recorded structural type prefix Municipio de; no toponym or parenthetical qualifier is discarded. Own item redirects are held. Names use the places written case, not register uppercase. Accent differences are decided from the official record and own Spanish label; retain an accent unless both omit it.",
+  "ledger_sha256": "3d71dc530f7237eeb63fb6489cdac797678714bd05c64b284366abdc45e361ce",
+  "source_method": "Every binding route requires the stored point inside the exact official unit territory or within 1 km of its official locality point. Code and same-item Spanish-label gates remain required. Failed native edits are restored to the master before-value. Proposal entries change no data.",
   "official_source_files": [
     "AR_localidad.geojson",
+    "CC_BY_4_legalcode.web.txt",
     "CO_mun.json",
+    "CO_territories.geojson",
+    "DANE_terms.web.txt",
+    "IGN_terms.html",
+    "INEGI_terms.html",
     "MX_dates_loc_proxy_current.json",
     "MX_dates_mun_proxy_current.json",
     "MX_loc.csv",
-    "MX_mun.csv"
+    "MX_mun.csv",
+    "geometry"
   ],
   "sources": [
     {
@@ -59,6 +68,16 @@
         "status": 200,
         "size": 423676,
         "sha256": "a743c9cfc78ab83115045324fea68f2a764ed306d4fc7556b5fe12a8b0a11b06"
+      }
+    },
+    {
+      "path": "sources/CC_BY_4_legalcode.web.txt",
+      "receipt": {
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+        "retrieved_at": "2026-11-28T14:02:56.998513+00:00",
+        "status": "web-fetch-success; HTTP status not exposed",
+        "size": 21709,
+        "sha256": "5cd8cf16b50762dfa0a24d345cb267cfb0111255d4b0452cb952d459ba1903b0"
       }
     },
     {
@@ -89,6 +108,46 @@
         "status": 200,
         "size": 432928,
         "sha256": "ff2564de756f0460a4c3364c953450c2662957ba99c761a503d299d4eef98fd3"
+      }
+    },
+    {
+      "path": "sources/CO_territories.geojson",
+      "receipt": {
+        "url": "https://services.arcgis.com/ioNRSZMYYlx0PUaB/arcgis/rest/services/MGN2025_MPIO_GRAFICO/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-10-09T13:16:54.165758+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 229603967,
+        "sha256": "6d0df77b92212119724caa19114e40bae23c975497fab25e7e4a11c7dd48f672"
+      }
+    },
+    {
+      "path": "sources/DANE_terms.web.txt",
+      "receipt": {
+        "url": "https://geoportal.dane.gov.co/acerca-del-geoportal/licencia-y-condiciones-de-uso/",
+        "retrieved_at": "2026-11-28T13:59:30.958524+00:00",
+        "status": "web-fetch-success; HTTP status not exposed",
+        "size": 3469,
+        "sha256": "844f2546c0bed73d5fcdc34c1dba8a14df1f0b9314804d717e4dc00cd01be208"
+      }
+    },
+    {
+      "path": "sources/IGN_terms.html",
+      "receipt": {
+        "url": "https://www.ign.gob.ar/descargas/tyc1.html",
+        "retrieved_at": "2026-11-28T13:45:44.317896+00:00",
+        "status": 200,
+        "size": 6422,
+        "sha256": "702e96596719d95c773d67112f43f8e19c304e5036a8d3941b357393436fde31"
+      }
+    },
+    {
+      "path": "sources/INEGI_terms.html",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/inegi/terminos.html",
+        "retrieved_at": "2026-10-11T09:51:14.689354+00:00",
+        "status": 200,
+        "size": 10442,
+        "sha256": "97e97599169f75f455877e85edffcf941d512f56c5c00197ebfec783d802c67a"
       }
     },
     {
@@ -570,6 +629,981 @@
         "size": 7710,
         "sha256": "9c8eda917504babd7052ec2d0a01676530cc382ebcdfdb34973b750326073335"
       }
+    },
+    {
+      "path": "sources/geometry/04mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/04_campeche.zip",
+        "retrieved_at": "2026-10-09T01:56:34.651929+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/04mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/04mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/04_campeche.zip",
+        "retrieved_at": "2026-10-09T01:56:34.651929+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1344,
+        "sha256": "61841795636cc15c2b72a87708a4857c80e906846caa7e17a4a83924ca547b51"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/04mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/04mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/04_campeche.zip",
+        "retrieved_at": "2026-10-09T01:56:34.651929+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/04mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/04mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/04_campeche.zip",
+        "retrieved_at": "2026-10-09T01:56:34.651929+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 978136,
+        "sha256": "41f052d7c52df47777efd2067693a9606805e1713b6050e077e7e9932edf9a88"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/04mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/04mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/04_campeche.zip",
+        "retrieved_at": "2026-10-09T01:56:34.651929+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 204,
+        "sha256": "1da63d3081bf6862368d43b381a5cb39235f2b2a40a6ae8c282752c52342949f"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/04mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/07mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/07_chiapas.zip",
+        "retrieved_at": "2026-10-09T01:57:28.541751+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/07mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/07mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/07_chiapas.zip",
+        "retrieved_at": "2026-10-09T01:57:28.541751+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 11445,
+        "sha256": "45cba083c4495e6a60f40fdef2e3edb473ae9e76bc059b6d2f79f496b02ecffa"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/07mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/07mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/07_chiapas.zip",
+        "retrieved_at": "2026-10-09T01:57:28.541751+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/07mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/07mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/07_chiapas.zip",
+        "retrieved_at": "2026-10-09T01:57:28.541751+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 2472280,
+        "sha256": "409b69d700240730e93b809129794ed87aa5a424b8cd39c20d9371210a109453"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/07mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/07mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/07_chiapas.zip",
+        "retrieved_at": "2026-10-09T01:57:28.541751+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1092,
+        "sha256": "c67c9e3d37143035c868815798cd4e1a7870efd096778aad915cf862305bd5f7"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/07mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/08mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/08_chihuahua.zip",
+        "retrieved_at": "2026-10-09T01:57:21.094983+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/08mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/08mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/08_chihuahua.zip",
+        "retrieved_at": "2026-10-09T01:57:21.094983+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 6258,
+        "sha256": "21e393188e911eee6995d5d292e0ce5af220d89a4a75321fda3bf4957688da4c"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/08mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/08mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/08_chihuahua.zip",
+        "retrieved_at": "2026-10-09T01:57:21.094983+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/08mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/08mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/08_chihuahua.zip",
+        "retrieved_at": "2026-10-09T01:57:21.094983+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 2593052,
+        "sha256": "359eb71af654ab3fe9353d23148566efdaa1d450cad25adc8146ada5e2837349"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/08mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/08mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/08_chihuahua.zip",
+        "retrieved_at": "2026-10-09T01:57:21.094983+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 636,
+        "sha256": "9655929f8db496d8be154e858f10474a4ce3c7f03eb2d20926587bf5c2201883"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/08mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/11mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/11_guanajuato.zip",
+        "retrieved_at": "2026-10-09T01:57:54.531702+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/11mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/11mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/11_guanajuato.zip",
+        "retrieved_at": "2026-10-09T01:57:54.531702+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 4347,
+        "sha256": "41e01f4c74acfbf2c7c7eed63fc610e9a312661fea38eefedf3bd6f9192d65d7"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/11mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/11mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/11_guanajuato.zip",
+        "retrieved_at": "2026-10-09T01:57:54.531702+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/11mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/11mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/11_guanajuato.zip",
+        "retrieved_at": "2026-10-09T01:57:54.531702+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1480804,
+        "sha256": "500041928fe17c2f1fda3ffd6ec14a6c106dc5275b65c48628fac43ec48c56e8"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/11mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/11mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/11_guanajuato.zip",
+        "retrieved_at": "2026-10-09T01:57:54.531702+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 468,
+        "sha256": "fadf5a5376bea13d2a471429ac40926b8e0878ae778a1e24ab06288c197b430d"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/11mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/12mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/12_guerrero.zip",
+        "retrieved_at": "2026-10-09T01:58:12.998739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/12mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/12mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/12_guerrero.zip",
+        "retrieved_at": "2026-10-09T01:58:12.998739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 7896,
+        "sha256": "2433ad93b139f409a631ad5bc5b9c910d6b1d3ff9fa438156f7a1c74b3f5189a"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/12mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/12mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/12_guerrero.zip",
+        "retrieved_at": "2026-10-09T01:58:12.998739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/12mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/12mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/12_guerrero.zip",
+        "retrieved_at": "2026-10-09T01:58:12.998739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 2462372,
+        "sha256": "799e8a7070ce5f314a186e774aa9ab33f3c02b6d241c8078afc1cf22f2b0e220"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/12mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/12mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/12_guerrero.zip",
+        "retrieved_at": "2026-10-09T01:58:12.998739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 780,
+        "sha256": "826e24887155609bd5eaf620c6f7bc4aeb390ff0cec3242b31abf7c4e9e4a7cb"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/12mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/13mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/13_hidalgo.zip",
+        "retrieved_at": "2026-10-09T01:58:29.267043+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/13mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/13mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/13_hidalgo.zip",
+        "retrieved_at": "2026-10-09T01:58:29.267043+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 7805,
+        "sha256": "79816035b13d2a36420e7e6277562cc603f94aa4c2456cd996bbfc5c50711801"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/13mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/13mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/13_hidalgo.zip",
+        "retrieved_at": "2026-10-09T01:58:29.267043+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/13mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/13mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/13_hidalgo.zip",
+        "retrieved_at": "2026-10-09T01:58:29.267043+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 2691448,
+        "sha256": "2f1820bec2a59863f4bdcf9e9e23f6dd64b3637a3b9ad80e3716fc9e0fe1d53a"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/13mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/13mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/13_hidalgo.zip",
+        "retrieved_at": "2026-10-09T01:58:29.267043+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 772,
+        "sha256": "173d6e8b89081b4f531186df838b497d35a517904a159e6be7f6aa50b6472e3d"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/13mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/14mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/14mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/14mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 11536,
+        "sha256": "49d1a02d4e43c42365986596efc65286a9fcec491d47b12a7c3d0c4269c8fe8a"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/14mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/14mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/14mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/14mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 5111644,
+        "sha256": "18e34b6e0545d604ed081c494ed6ee77509c3788e4a0e17b3b321334dd0ffba0"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/14mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/14mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1100,
+        "sha256": "d84198fbb5ad793d87b5c6f62d2a75392f3ec7aeb2e5f64dede85a1edb3828d2"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/14mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/15mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/15_mexico.zip",
+        "retrieved_at": "2026-10-09T01:58:59.829031+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/15mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/15mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/15_mexico.zip",
+        "retrieved_at": "2026-10-09T01:58:59.829031+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 11536,
+        "sha256": "af967448b85fed26064d1f615474e1207c643b47816acb85e2b901b0b485bc62"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/15mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/15mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/15_mexico.zip",
+        "retrieved_at": "2026-10-09T01:58:59.829031+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/15mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/15mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/15_mexico.zip",
+        "retrieved_at": "2026-10-09T01:58:59.829031+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 2757344,
+        "sha256": "3a6316a46e9a5f28f9be55c3bdfab8f957688a45ad3d0a657e01b24eb7d0fc81"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/15mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/15mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/15_mexico.zip",
+        "retrieved_at": "2026-10-09T01:58:59.829031+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1100,
+        "sha256": "2e639b9182acffcb78b265cb499d8772941a256c0e610eec6d7656212e6d5cdf"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/15mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/16mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/16mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/16mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 10444,
+        "sha256": "8bc7c97ef32fa0030b0f3959c3cb8854178e2058ecc6a10543228d72480d5382"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/16mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/16mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/16mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/16mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 3372564,
+        "sha256": "7568307188238e3dd3bd474166e5c97d44b2c73d09bf6f2232e130d709c5de56"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/16mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/16mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1004,
+        "sha256": "180ae9906631dc821cc9f7d51b4d9c1cc02c283fe954fc5d3708a9776edd3412"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/16mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/20mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/20_oaxaca.zip",
+        "retrieved_at": "2026-10-09T01:59:51.047739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/20mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/20mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/20_oaxaca.zip",
+        "retrieved_at": "2026-10-09T01:59:51.047739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 52031,
+        "sha256": "6b27b744659e7c91f29e499bf1d8fd9bfc35101384914117060af58e009e41a8"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/20mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/20mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/20_oaxaca.zip",
+        "retrieved_at": "2026-10-09T01:59:51.047739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/20mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/20mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/20_oaxaca.zip",
+        "retrieved_at": "2026-10-09T01:59:51.047739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 4704088,
+        "sha256": "19258dfe3679720d90377742dafbc7ca762a47faaf77efd59929c82aa1da4239"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/20mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/20mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/20_oaxaca.zip",
+        "retrieved_at": "2026-10-09T01:59:51.047739+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 4660,
+        "sha256": "95bf645442c6b119d724a4fc42bd4518eea565a0f98f9eba6905ccb1a6de1fba"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/20mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/21mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/21_puebla.zip",
+        "retrieved_at": "2026-10-09T02:00:11.901731+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/21mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/21mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/21_puebla.zip",
+        "retrieved_at": "2026-10-09T02:00:11.901731+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 19908,
+        "sha256": "4cc17ffcaa91e34685c5fc4926e7378e0e9d7a8664519d48f92106116ff22be4"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/21mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/21mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/21_puebla.zip",
+        "retrieved_at": "2026-10-09T02:00:11.901731+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/21mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/21mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/21_puebla.zip",
+        "retrieved_at": "2026-10-09T02:00:11.901731+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 5732160,
+        "sha256": "0b754037b408bb162dec6e67c24094ee72b0f7cdf059ebf9ffa00c4e3985b4f8"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/21mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/21mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/21_puebla.zip",
+        "retrieved_at": "2026-10-09T02:00:11.901731+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1836,
+        "sha256": "d7d6b5634aac5942c96ad5d1181ba8e269e02fd921d89eb046a20ac7931eecb5"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/21mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/26mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/26_sonora.zip",
+        "retrieved_at": "2026-10-09T02:00:58.826847+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/26mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/26mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/26_sonora.zip",
+        "retrieved_at": "2026-10-09T02:00:58.826847+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 6713,
+        "sha256": "d94ce30d0ed9ac7b5ba30fddb736182ebd8b7e7990988af132d3a0323c98fbd0"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/26mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/26mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/26_sonora.zip",
+        "retrieved_at": "2026-10-09T02:00:58.826847+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/26mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/26mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/26_sonora.zip",
+        "retrieved_at": "2026-10-09T02:00:58.826847+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1555400,
+        "sha256": "1ce0d507f89d453a553b2d746eb8bb610dfbfb34819b49ab8730fde473f50ed7"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/26mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/26mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/26_sonora.zip",
+        "retrieved_at": "2026-10-09T02:00:58.826847+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 676,
+        "sha256": "a64eda89684986fe84fbc9908942954fe0f3ecb5f5055e4b4988b3e10d90fcd1"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/26mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/28mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/28_tamaulipas.zip",
+        "retrieved_at": "2026-10-09T02:01:01.428091+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/28mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/28mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/28_tamaulipas.zip",
+        "retrieved_at": "2026-10-09T02:01:01.428091+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 4074,
+        "sha256": "a8f402e6c79535922db2e6e3b6d2a46dc6339e4df0bf58d7ccb951c7368fa367"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/28mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/28mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/28_tamaulipas.zip",
+        "retrieved_at": "2026-10-09T02:01:01.428091+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/28mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/28mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/28_tamaulipas.zip",
+        "retrieved_at": "2026-10-09T02:01:01.428091+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1050444,
+        "sha256": "b64bbfd8e369d9d3cdbd4fc5896b31399c1748a11ebc4afa9e857c055693a6d9"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/28mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/28mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/28_tamaulipas.zip",
+        "retrieved_at": "2026-10-09T02:01:01.428091+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 444,
+        "sha256": "a5974c148c439b8fa8ceba9ab271cf2fdc15c0ac427d86e1d91a7304c1be9f1f"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/28mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/30mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/30_veracruzignaciodelallave.zip",
+        "retrieved_at": "2026-10-09T02:01:45.963609+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/30mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/30mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/30_veracruzignaciodelallave.zip",
+        "retrieved_at": "2026-10-09T02:01:45.963609+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 19453,
+        "sha256": "feae79422166f2f5600b06cb469f56a1a33416bfe542a7322ce423765b4b6e43"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/30mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/30mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/30_veracruzignaciodelallave.zip",
+        "retrieved_at": "2026-10-09T02:01:45.963609+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/30mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/30mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/30_veracruzignaciodelallave.zip",
+        "retrieved_at": "2026-10-09T02:01:45.963609+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 6024468,
+        "sha256": "89aa8d1490f1c36310f6ebd6949602276c21d8522c91729fbc1b090547fbebac"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/30mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/30mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/30_veracruzignaciodelallave.zip",
+        "retrieved_at": "2026-10-09T02:01:45.963609+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1796,
+        "sha256": "c0e5dccb02b39873519517dd4ba8419d45c7e54d6efd18a6b44167107fb396e8"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/30mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/31mun.cpg",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+        "retrieved_at": "2026-10-09T02:01:41.184875+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 12,
+        "sha256": "6338217cd6532629ecd86cfedf3231cae1a20b7bc0421f5297e4ab9416789462"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/31mun.cpg",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/31mun.dbf",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+        "retrieved_at": "2026-10-09T02:01:41.184875+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 9807,
+        "sha256": "dd7a4b9e7b403ecd62708a49024b543653a1946631b103a7edb3cec0f4a8e3a3"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/31mun.dbf",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/31mun.prj",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+        "retrieved_at": "2026-10-09T02:01:41.184875+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/31mun.prj",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/31mun.shp",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+        "retrieved_at": "2026-10-09T02:01:41.184875+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 1068428,
+        "sha256": "ac882fff6db2643050d7ec5efda1dc1c4055677eae1505d77eeb94175ddb0527"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/31mun.shp",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
+    },
+    {
+      "path": "sources/geometry/31mun.shx",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+        "retrieved_at": "2026-10-09T02:01:41.184875+00:00",
+        "status": "retained artifact; HTTP status not recorded",
+        "size": 948,
+        "sha256": "cffb2d9cd55201c4c2a5f9b06c49439c5bf30cff5a922671da4fb22b697bec93"
+      },
+      "artifact_kind": "extracted archive member; receipt hashes member bytes, URL identifies its source archive",
+      "archive_member": "conjunto_de_datos/31mun.shx",
+      "edition": "Marco Geoestadístico, Encuesta Intercensal 2025; edición 2026, published 2026-09-22"
     },
     {
       "path": "sources/live/Q1007232.json",
@@ -6871,5 +7905,6 @@
         "sha256": "a44483fe9120c7bb04e94304fabe4528dc6ed5423086b4b737a558faeb6c4451"
       }
     }
-  ]
+  ],
+  "followup_base_commit": "a514bf69eeef7898e05c8d8e1a91cd6e4158f48d"
 }

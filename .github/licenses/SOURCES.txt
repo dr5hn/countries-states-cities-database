@@ -2167,14 +2167,35 @@ https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Cens
 https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Distrito_csv/Agregados_por_distritos_basico_BR_20260520.zip
 
 Native LATAM v6.x: native_latam_v6x (#1643)
-Publisher: INEGI (Mexico), IGN / INDEC BAHRA (Argentina), DANE DIVIPOLA (Colombia).
-Edition: INEGI current municipio cutoff 01/06/2026 and localidad cutoff 01/10/2026; BAHRA and DIVIPOLA live service snapshots.
-Sources:
-https://www.inegi.org.mx/app/api/cateml/catuniAPI/EXPMUNAGEM/?nquery=1&entidad=00&busqueda=cve_ent%3D00&fecha=01%2F06%2F2026&forNom=3&ri=0&rf=600000&orden=0+asc&union=1&type_=2&encodingType=1
+Publisher: Instituto Nacional de Estadística y Geografía (INEGI), Mexico.
+Dataset: Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades (AGEEML). Municipio cutoff 01/06/2026; localidad cutoff 01/10/2026. Retrieved 2026-11-28T12:50:54.454005+00:00.
+Dataset URLs: https://www.inegi.org.mx/app/api/cateml/catuniAPI/EXPMUNAGEM/?nquery=1&entidad=00&busqueda=cve_ent%3D00&fecha=01%2F06%2F2026&forNom=3&ri=0&rf=600000&orden=0+asc&union=1&type_=2&encodingType=1
 https://data.europa.eu/proxy?uri=https%3A%2F%2Fwww.inegi.org.mx%2Fapp%2Fapi%2Fcateml%2FcatuniAPI%2FEXPLOCAGEML%2F%3Fnquery%3D1%26entidad%3D01%26busqueda%3Dcve_ent%253D01%26fecha%3D01%252F10%252F2026%26forNom%3D3%26ri%3D0%26rf%3D600000%26orden%3D0%2Basc%26union%3D1%26type_%3D2%26encodingType%3D1
-https://wms.ign.gob.ar/geoserver/ign/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign%3Alocalidad_bahra&outputFormat=application%2Fjson&srsName=EPSG%3A4326
-https://services.arcgis.com/ioNRSZMYYlx0PUaB/arcgis/rest/services/MUNICIPIOS/FeatureServer/0/query?where=1%3D1&outFields=*&f=json
-Credit: Official place names from INEGI, IGN / INDEC and DANE. Wikidata own-item checks are CC0.
-Changes by CSC: I corrected native values only, using official record bindings and the same item Spanish label.
-Reuse: Retain the existing INEGI, IGN, DANE and Wikidata credits, notices and publisher terms in this source notice.
+Territory checks: Marco Geoestadístico, Encuesta Intercensal 2025, edición 2026 (published 2026-09-22); retained October 2026 geometry receipts are in the source manifest.
+Terms: INEGI Términos de Libre Uso de la Información, https://www.inegi.org.mx/inegi/terminos.html (terms retrieved 2026-10-11T09:51:14.689354+00:00).
+Attribution: Fuente: INEGI, Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades (AGEEML), municipio 01/06/2026, localidad 01/10/2026; Marco Geoestadístico, Encuesta Intercensal 2025, edición 2026.
+Reuse: Copying, redistribution, extraction, adaptation and commercial products are permitted. Preserve source metadata and credit. Disclose transformations to recipients. Do not imply INEGI performed or endorsed CSC transformations. INEGI is not responsible for downstream interpretation or use.
+Changes by CSC: I selected native names and reformatted names to their written form. I retained accents after the recorded official-name and own-item checks. I used territory geometry only to check stored points.
+
+Publishers: Instituto Geográfico Nacional de la República Argentina (IGN) and Instituto Nacional de Estadística y Censos (INDEC).
+Dataset: Base de Asentamientos Humanos de la República Argentina (BAHRA), localidad and sublocalidad service snapshots, retrieved 2026-11-28T12:47:08.827724+00:00 and 2026-11-28T12:47:08.827782+00:00. No original edition or update date was supplied in these feature responses; these are retrieval dates, not invented publication dates. Retain any original update metadata with the data.
+Dataset URLs: https://wms.ign.gob.ar/geoserver/ign/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign%3Alocalidad_bahra&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+https://wms.ign.gob.ar/geoserver/ign/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ign%3Asublocalidad_entidad_bahra&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+Terms: IGN Argentina Términos y Condiciones de uso, https://www.ign.gob.ar/descargas/tyc1.html (retrieved 2026-11-28T13:45:44.317896+00:00).
+Attribution: FUENTE: Instituto Geográfico Nacional de la República Argentina.
+Additional dataset credit: INDEC, BAHRA. Original data used: the BAHRA snapshots retrieved on 2026-11-28 at the times above; original update dates are not declared in the retained responses.
+Reuse: Preserve update-date metadata and applicable reuse conditions. State the original-data date in derivatives when supplied. Share downloaded data freely and without charge. Commercial use is permitted only in derivative products using the information as input. Do not imply IGN participation, sponsorship or endorsement. Use is at the recipient's risk; IGN disclaims responsibility for downstream damage, errors, omissions and availability. The IGN terms provide for federal courts in Buenos Aires for disputes.
+Changes by CSC: I selected native names and reformatted names to their written form. I retained the source responses, retrieval dates and reuse conditions.
+
+Publisher: Departamento Administrativo Nacional de Estadística (DANE), Colombia.
+Datasets: DIVIPOLA municipal names, service snapshot retrieved 2026-11-28T12:47:08.827636+00:00; Marco Geoestadístico Nacional (MGN) 2025 municipio territory snapshot retrieved 2026-10-09T13:16:54.165758+00:00.
+Dataset URLs: https://services.arcgis.com/ioNRSZMYYlx0PUaB/arcgis/rest/services/MUNICIPIOS/FeatureServer/0/query?where=1%3D1&outFields=*&f=json
+https://services.arcgis.com/ioNRSZMYYlx0PUaB/arcgis/rest/services/MGN2025_MPIO_GRAFICO/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=geojson
+Licence and conditions: Creative Commons Attribution 4.0 International (CC BY 4.0), identified by DANE at https://geoportal.dane.gov.co/acerca-del-geoportal/licencia-y-condiciones-de-uso/ (retrieved 2026-11-28T13:59:30.958524+00:00).
+Licence legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en (read from the saved response retrieved 2026-11-28T14:02:56.998513+00:00).
+Attribution: Departamento Administrativo Nacional de Estadística - DANE: www.dane.gov.co.
+Reuse: Credit DANE, retain supplied source, copyright, licence and warranty notices and indicate modifications, including previous modifications. Copying, adaptation and commercial reuse are permitted under CC BY 4.0. Do not imply endorsement or impose restrictions that prevent exercise of the licensed rights. The material is supplied without warranties under the licence.
+Changes by CSC: I selected native names and reformatted names to their written form, preserving DANE letters and accents while converting register capitals to written case. I used MGN geometry only to check stored points.
+
+Wikidata own-item checks: CC0 structured data; individual saved response URLs, revisions and receipts are retained in the ledger and source manifest.
 Evidence: .github/fixes-docs/ledgers/native_latam_v6x.jsonl and native_latam_v6x.sources.json.
