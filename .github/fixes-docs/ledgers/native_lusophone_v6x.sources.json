@@ -1,26 +1,30 @@
 {
   "schema_version": 1,
-  "title": "native_fix_2",
+  "title": "native_fix_2b",
   "audit_root": "csc-data-audit/runs/specs/native_fix/work2",
-  "base_commit": "29538bcd131c12450b67249ff08e8f6de8e3c4e4",
+  "base_commit": "1744a2c36ddecec397fb591b10ac8746f23327af",
   "counts": {
     "candidates": 309,
     "substantive": 215,
     "fixed": {
       "BR": 245,
-      "PT": 49
+      "PT": 42
     },
-    "held": 14,
+    "held": 21,
     "legitimate": 1,
     "name_proposals": 4,
     "held_reasons": {
-      "No exact official name/district or own-code binding with an independent passing point check": 14
-    }
+      "No exact official name/district or own-code binding with an independent passing point check": 14,
+      "No unique same-name own INE 2021 locality contains the stored point; no retained official locality point establishes the alternative 1 km gate. A containing freguesia is not settlement identity evidence; restore to master.": 7
+    },
+    "parish_bindings_restored": 7,
+    "parish_bindings_kept_with_own_locality": 7,
+    "label_less_changed_rows": 13
   },
   "ledger": {
     "path": ".github/fixes-docs/ledgers/native_lusophone_v6x.jsonl",
-    "sha256": "62e38645c1cadf5ebf0af602b6380a1143f89dc587f64ec172474eef1771b24c",
-    "size": 470798,
+    "sha256": "45fbf7c117e14603456826e31d7e5afee64f6bef3a9a641b807a758d84a42275",
+    "size": 542253,
     "decision_entries": 309,
     "proposal_entries": 4
   },
@@ -3412,12 +3416,15 @@
     "Point gate: preserved point inside valid original official unit polygon, or at most 1 km from an official locality point.",
     "Keep local written case and accents. Dropped accents require official and own Portuguese-label agreement.",
     "Read full publisher terms from retained bytes; preserve all previous notices.",
-    "Archive response status is null when the original capture did not record an HTTP status; no status is inferred."
+    "Archive response status is null when the original capture did not record an HTTP status; no status is inferred.",
+    "Every previously fixed PT parish binding is replaced by the same-name own INE 2021 locality with a passing polygon or official-point gate, or restored to master and held.",
+    "The own_wikidata_label_check field records possible/performed and the official-only exception per decision. No universal own-label claim is made."
   ],
   "limits": [
     "Some live DGT/INE services failed; explicitly dated, hash-verified archived sources are used.",
     "IBGE MMD is an approximate operational statistical representation; it is not legal boundary demarcation.",
     "Names, row IDs, classifications, coordinates, translations, row order and all other fields remain unchanged.",
     "One name proposal concerns a held row and is explicitly tentative; it is not an accepted native binding."
-  ]
+  ],
+  "ledger_sha256": "45fbf7c117e14603456826e31d7e5afee64f6bef3a9a641b807a758d84a42275"
 }
