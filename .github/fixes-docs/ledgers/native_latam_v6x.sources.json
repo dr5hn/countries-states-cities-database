@@ -1,17 +1,16 @@
 {
-  "title": "native_fix_1c",
+  "title": "native_fix_1d",
   "base_commit": "36dd8a090f6e60fc52c90d50e3c3060481fb695f",
   "counts": {
     "total": 678,
     "ledger_entries": 707,
     "fixed": {
       "MX": 474,
-      "AR": 37,
       "CO": 42
     },
-    "package_rows": 553,
-    "followup_restorations": 21,
-    "held": 121,
+    "package_rows": 516,
+    "followup_restorations": 37,
+    "held": 158,
     "legitimate": 4,
     "name_proposals": 29,
     "classes": {
@@ -22,18 +21,19 @@
       "municipal descriptor form": 12
     },
     "fixed_classes": {
-      "cut-off or misspelt form": 471,
-      "machine translation": 73,
+      "cut-off or misspelt form": 443,
+      "machine translation": 64,
       "municipal descriptor form": 9
     },
     "municipal_descriptor_subforms": {
       "literal Municipio de X": 10,
       "leading Municipio adjective": 1,
       "trailing municipio": 1
-    }
+    },
+    "argentina_terms_held": 37
   },
   "audit_root": "csc-data-audit/runs/specs/native_fix/work1",
-  "ledger_sha256": "3d71dc530f7237eeb63fb6489cdac797678714bd05c64b284366abdc45e361ce",
+  "ledger_sha256": "1bbe3d66990ae7bcbbec8c77f0e9fe91ef3f65c392c41de92e8e7ff0a99f1505",
   "source_method": "Every binding route requires the stored point inside the exact official unit territory or within 1 km of its official locality point. Code and same-item Spanish-label gates remain required. Failed native edits are restored to the master before-value. Proposal entries change no data.",
   "official_source_files": [
     "AR_localidad.geojson",
@@ -7906,5 +7906,10 @@
       }
     }
   ],
-  "followup_base_commit": "a514bf69eeef7898e05c8d8e1a91cd6e4158f48d"
+  "followup_base_commit": "09f7278b8c6c353075e2883ba2e4e27c43eb17c6",
+  "argentina_hold": {
+    "rows": 37,
+    "reason": "IGN Argentina terms restrict reuse; held by owner decision 28 Nov 2026",
+    "retained_sources": "Argentina source records document held decisions only; no Argentine native edits are included."
+  }
 }
