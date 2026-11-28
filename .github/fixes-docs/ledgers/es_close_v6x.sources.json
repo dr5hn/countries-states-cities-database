@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "base_commit": "36dd8a090f6e60fc52c90d50e3c3060481fb695f",
+  "base_commit": "50e048ba0206a0e5ca3df57181f9ccf1cd66c986",
   "ledger": ".github/fixes-docs/ledgers/es_close_v6x.jsonl",
-  "ledger_sha256": "f264a12fb85544ee7293110ec1cb7a571a01e1bd1d0776deb1d061288a0653c5",
+  "ledger_sha256": "051fff445f1e305e75dc023623c218e7fb446362ecb8ac12406e798038d0cc95",
   "method": "Independent own INE code/name/province/class/territory; own Padrón or Nomenclátor counts. Current Madrid district counts from municipal publication, 1 January 2026. Original identities remain in place; item-scope conflicts held. No new item identifiers. See close_certificate.md.",
   "source_files": {
     "sources/aragon_law.html": {
@@ -5930,8 +5930,36 @@
       "size": 9211
     },
     "workbook_name_decisions.json": {
-      "sha256": "84ab30eb561b87e7a1147058f827a3cc0189bbb1c85f8c23e9389980a4476da1",
-      "size": 615506
+      "sha256": "8ab6556d5a1e97e51a21cfff72c3e04e5936fd2b3d39c1cfb46582db95772050",
+      "size": 6078274
+    },
+    "municipio_name_changes.json": {
+      "sha256": "403bbbab5f81869a66d33f9080194a8e6a64c3df92c133c468fcd480b52fab89",
+      "size": 519594
+    },
+    "review_findings_resolution.json": {
+      "sha256": "9866e086a65e1ee212838c09134f459da9929d7050efc7e2f0c61163d53c2298",
+      "size": 13995
+    },
+    "english_name_proposals.json": {
+      "sha256": "02f54b4ec7742eb9a80b1c3ffddb557d46a10523aeae3c02ebdc97d326eb53ed",
+      "size": 231
+    },
+    "village_research.json": {
+      "sha256": "a59a690890cfb6ee5261d6a88d926afa0b92951c03629972356df4b0671353f8",
+      "size": 515233
+    },
+    "village_name_decisions.json": {
+      "sha256": "11b2ebe7cb95bcbf926b50fc2aa65df07adb3ac303113cb012f5b1c32997ed88",
+      "size": 1505208
+    },
+    "village_name_changes.json": {
+      "sha256": "32acba3593c92f89af8482a70c82bd6070f5dfd81cf717b2eeb4872aebe9730d",
+      "size": 104191
+    },
+    "village_name_holds.json": {
+      "sha256": "8ff4f19309a96bd2b562071af929cf054a32e8d5e1983287934d29b224005904",
+      "size": 106153
     }
   },
   "licences": {
@@ -5943,7 +5971,19 @@
   },
   "current_municipio_names": {
     "source": "sources/codmun26.xlsx",
-    "rule": "Only workbook cell D across all 52 sheets; move articles verbatim; preserve bilingual order/slash; keep reviewed English names in name only.",
-    "supersedes": "Historical HTML/current_name and 1e fallback decisions in retained repair evidence."
+    "rule": "The rule, for every ES row whose type_local is municipio (at the pin, plus any row the package makes a municipio):\n- `native` is INE's 2026 workbook name (sources/codmun26.xlsx, parsed directly) in display form: a trailing article moved\n  to the front with INE's spelling and case, no space after an apostrophe, bilingual names in INE's order and slash.\n- `name` is the same string with only its first letter capitalised.\n- One exception: 34729 keeps `name` \"Ibiza\" with native \"Eivissa\". I add no other exception; I list any established English name differing from every official form as a proposal only, with evidence.\n- Translations follow each name change by the existing renamed-row rule.\n",
+    "scope": 8122,
+    "exception_ids": [
+      34729
+    ],
+    "supersedes": "All prior English-label and limited naming-scope decisions for municipios"
+  },
+  "current_village_names": {
+    "source": "sources/nomenclator2025.zip",
+    "rule": "For every ES entidad singular de población and núcleo de población, I check native against its own INE Nomenclátor 2025 entity name in display form, by its code or exact name inside its municipio. Where native is that proved name, I set name to it with only its first letter capitalised. Where native is not proved, I set native to the proved Nomenclátor name and name the same way. Where no Nomenclátor entity is proved, I keep the pinned master name and native and record the row as held with the reason. Translations follow each name change by the existing renamed-row rule. I preserve every village row that already follows the name/native capitalisation rule under step 2; any official-name discrepancy on those protected rows stays unchanged and is listed as held. I change no municipio from the applied 1g tree and no other field.",
+    "scope": 756,
+    "changed": 19,
+    "held": 63,
+    "name_exception_ids": []
   }
 }
