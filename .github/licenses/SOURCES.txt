@@ -2213,6 +2213,48 @@ Changes by CSC: I selected native names and reformatted names to their written f
 Wikidata own-item checks: CC0 structured data; individual saved response URLs, revisions and receipts are retained in the ledger and source manifest.
 Evidence: .github/fixes-docs/ledgers/native_latam_v6x.jsonl and native_latam_v6x.sources.json.
 
+native_fix_2 — native spelling evidence (retrieved 28 November 2026; historical notices above retained)
+
+Instituto Brasileiro de Geografia e Estatística (IBGE)
+Dataset: Divisão Territorial Brasileira 2025, data base 31/12/2025; Localidades do Brasil, Censo Demográfico 2022; Malha Municipal Digital 2025
+Fonte: IBGE — Divisão Territorial Brasileira 2025; Localidades do Brasil, Censo Demográfico 2022; Malha Municipal Digital 2025.
+Reuse: DTB/Localidades: credited federal open-data reuse under Decreto 8.777/2016, as amended by Decreto 9.903/2019; MMD: attribution licence compatible with CC BY 4.0
+Terms: https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html (retrieved 2026-11-28T14:58:40.592323+00:00)
+Terms: https://legis.senado.gov.br/norma/414686/publicacao/15632056 (retrieved 2026-11-28T14:58:41.366475+00:00)
+Terms: https://legis.senado.gov.br/norma/31172938/publicacao/31172949 (retrieved 2026-11-28T14:58:43.357146+00:00)
+Terms: https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf (retrieved 2026-11-16T07:44:43.284663+00:00)
+Changes: Selected local names represented as UTF-8 JSON native strings; written case and accents retained or reconciled with the own Portuguese label. Geometry used only for identity checks; no cartographic generalisation or boundary alteration.
+Dataset source: https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip (retrieved 2026-11-28T14:58:40.590943+00:00)
+Dataset source: https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_Brasil_shp.zip (retrieved 2026-11-28T14:58:40.592065+00:00)
+Dataset source: https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip (retrieved 2026-11-28T14:58:40.592273+00:00)
+MMD © IBGE 2026. Supplied as-is; approximate statistical boundaries do not establish legal demarcation, jurisdiction, property or royalties. IBGE disclaims responsibility for other uses and derived effects. No official endorsement is implied.
+
+Direção-Geral do Território (DGT)
+Dataset: Carta Administrativa Oficial de Portugal (CAOP) 2025
+Informação proveniente da Direção-Geral do Território (DGT), Carta Administrativa Oficial de Portugal (CAOP) 2025.
+Reuse: CC BY 4.0
+Terms: https://www.dgterritorio.gov.pt/dados-abertos (read on 2026-11-28 through the r.jina.ai reader; receipt in the ledger sources file)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected names represented as UTF-8 JSON native strings. Original geometry used for point checks; no geometry modified or distributed in the contribution.
+CAOP 2025 attributes/geometries used from dated October 2026 captures. Licensed material is provided as-is, without warranties. No DGT endorsement is implied.
+
+Instituto Nacional de Estatística – Portugal (Statistics Portugal)
+Dataset: Censos 2021 — Lugares por freguesia, C21_LUGF_PT
+Source: Instituto Nacional de Estatística – Portugal (Statistics Portugal), Censos 2021 — Lugares por freguesia, reference period 2021.
+Reuse: CC BY 4.0
+Terms: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_cont_inst&INST=3585857 (retrieved 2026-10-09T11:00:39.463742+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected official locality/parish names represented as UTF-8 JSON native strings; unmodified original locality/parish-part polygons used only for identity checks. The database is an adapted selection, not an official INE product.
+Dataset source: https://mapas.ine.pt/download/filesGPG/2021localitiesFregs/C21_LUGF_PT.zip (retrieved 2026-10-11T19:02:06.845261+00:00)
+The original data selection and JSON representation were modified. INE retains copyright; material is provided as-is without warranties. No INE endorsement is implied.
+
+Wikidata contributors
+Dataset: Literal own-item Portuguese labels and identifiers, retrieved 2026-11-28; QLever bulk comparison
+Wikidata contributors; structured data under CC0.
+Reuse: CC0 structured data
+Terms: https://www.wikidata.org/wiki/Wikidata:Copyright (retrieved 2026-10-10T10:56:51.489900+00:00)
+Changes: Selected labels, identifiers and revisions cited as corroborating evidence; no text from non-structured namespaces copied into place names.
+
 Spain close-out audit (es_close_v6x, #1643)
 Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Padrón municipal and Nomenclátor, 1 January 2025, published 11 December 2025 / 28 January 2026. CC BY4.0.
 https://www.ine.es/pob_xls/pobmun.zip
