@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_commit": "50e048ba0206a0e5ca3df57181f9ccf1cd66c986",
   "ledger": ".github/fixes-docs/ledgers/es_close_v6x.jsonl",
-  "ledger_sha256": "e54ce79589a50f2aa00cc39e717d747f94f09bfaeabdace5d3d8b190a31b4f16",
+  "ledger_sha256": "6b52850f5e7087b38d84e0094bbb0dfaa2ba515954d67a9e54442d75e2ea07a8",
   "method": "Independent own INE code/name/province/class/territory; own Padrón or Nomenclátor counts. Current Madrid district counts from municipal publication, 1 January 2026. Original identities remain in place; item-scope conflicts held. No new item identifiers. See close_certificate.md.",
   "source_files": {
     "sources/aragon_law.html": {
@@ -5950,16 +5950,20 @@
       "size": 515233
     },
     "village_name_decisions.json": {
-      "sha256": "adc16d0218515b55f1c929a8ad71dfb7af09e19d9cf3a67a292c0ea3d571d390",
-      "size": 1597702
+      "sha256": "ce464f58e5a2046103f610a3e51f3838597cfbb79f62cdcf6f877a6b680f0b1d",
+      "size": 1565196
     },
     "village_name_changes.json": {
-      "sha256": "0113a33c3deae4387caaaba11bab575041a1223ef562bdca809515a6e6a3500a",
-      "size": 247666
+      "sha256": "3498e8e29fc0698e52a5d8de96aacc8e7f4df9014412d131bc32984bfe2a2782",
+      "size": 10925
     },
     "village_name_holds.json": {
-      "sha256": "efeb8bc441572c7fd0c6ff045ebe7290937979cf488b5e46eedeb123fd3d3c90",
-      "size": 18440
+      "sha256": "bd5dea5933719b63717003d6d83e618071736d4da28e810bca535f77c512cb65",
+      "size": 23799
+    },
+    "followup_1k/accent_comparisons.json": {
+      "sha256": "3d5822355862759073d198dc40dd87f1e542d4776550ab92d608c4903dfaa013",
+      "size": 690975
     }
   },
   "licences": {
@@ -5980,14 +5984,15 @@
   },
   "current_village_names": {
     "source": "sources/nomenclator2025.zip",
-    "rule": "For every ES entidad singular de población and núcleo de población, native is its proved own INE Nomenclátor name in display form; name is the same string with only its first letter capitalised. Existing exact-spelling display case is retained; all-uppercase source names use ordinary proper-name case, without changing letters, accents, punctuation, bilingual order or components. Where no unique own entity is proved, keep the pinned PR-head values and list the row and reason as held. Translations follow the existing renamed-row rule. Already-capitalised pairs receive no spelling exemption.",
+    "rule": "Hold entidad.núcleo dotted names at master name/native/translations because the separator does not prove the saved row identity. Otherwise use each proved own Nomenclátor spelling; when it differs from its own municipio workbook spelling only by accents or diaeresis, use the 2026 workbook spelling in name/native. Keep municipio rows unchanged and retain all unresolved naming holds. Ibiza is the sole municipio exception.",
     "scope": 756,
-    "changed": 46,
-    "proved": 739,
-    "held": 17,
+    "changed": 2,
+    "proved": 738,
+    "held": 18,
     "held_ids": [
       32101,
       32918,
+      33090,
       33277,
       34168,
       34783,
@@ -6004,20 +6009,27 @@
       153082,
       153162
     ],
+    "dotted_held_ids": [
+      33090
+    ],
+    "accent_fix_ids": [
+      37252
+    ],
+    "accent_comparison": "followup_1k/accent_comparisons.json",
     "name_exception_ids": []
   },
   "comparison_master_commit": "29538bcd131c12450b67249ff08e8f6de8e3c4e4",
-  "compacted_head_commit": "13442eb305d89b8fbb6f7d13d7cb9818f8179f5f",
+  "compacted_head_commit": "d51f99a5e59de48b827842c538214aa94da68287",
   "full_ledger": {
     "path": "csc-data-audit/runs/specs/top15_es_close/work/full_ledger/es_close_v6x.full.jsonl",
-    "sha256": "27ff324a375e3af8ec4b50b21c651dc82ca4a4540690f664f285f01798fe0a1c",
-    "size_bytes": 82419261,
-    "description": "Full cumulative ledger with the 46 follow-up naming decisions; the previous byte-exact full ledger is preserved in full_ledger_v8."
+    "sha256": "576fcbb653f4c4f78e2d9508c668a09eb6187d35fab694c31ec781f2b710d5b4",
+    "size_bytes": 82419738,
+    "description": "Full cumulative ledger with dotted identity hold and own-municipio workbook accent rule; preceding full ledger preserved as full_ledger_v9."
   },
   "records": 1457,
-  "changed_rows": 1455,
+  "changed_rows": 1454,
   "held_rows": 2765,
-  "held_fields": 4538,
+  "held_fields": 4539,
   "texts": [
     "Use the independently bound own-unit official population and its reference year; no parent total is substituted.",
     "INE code hierarchy + independently bound own parent row; ADMINISTRATIVE_STRUCTURE rule 4 and Spain model",
@@ -6030,11 +6042,13 @@
     "The rule, for every ES row whose type_local is municipio (at the pin, plus any row the package makes a municipio):\n- `native` is INE's 2026 workbook name (sources/codmun26.xlsx, parsed directly) in display form: a trailing article moved\n  to the front with INE's spelling and case, no space after an apostrophe, bilingual names in INE's order and slash.\n- `name` is the same string with only its first letter capitalised.\n- One exception: 34729 keeps `name` \"Ibiza\" with native \"Eivissa\". I add no other exception; I list any established English name differing from every official form as a proposal only, with evidence.\n- Translations follow each name change by the existing renamed-row rule.\n",
     "INE official.json; inputs/TYPE_FIELD.md Spain; pinned scope ledger section_model",
     "Ayuntamiento de Madrid CC BY4.0/general municipal reuse conditions, sources/madrid_terms.html; own district population at 1 January 2026",
+    "Own Nomenclátor name differs from its own municipio 2026 workbook name only by accents or diaeresis; use workbook spelling in name/native.",
     "Own INE written name and independent local-language written form agree; INE article spelling and bilingual order retained.",
     "Exact own name and municipio code; named feature within 1km of independently bound INE entity point; no item or population copied",
     "CC BY4.0",
     "Use the own item live CC0 P625 at the recorded revision, with the independently bound own territory.",
     "No unique own Nomenclátor entity is proved by own code or exact name inside the municipio; pinned name/native retained.",
+    "Nomenclátor dot separates entidad and núcleo; binding master Cabezón to Barrio Viejo would change the saved row identity. Restore master name/native/translations and hold naming until own identity is proved.",
     "Required own-value proof or applicable county link remains incomplete; no exception is taken."
   ],
   "sources": [
@@ -6179,5 +6193,5 @@
     "prior_evidence_commit": "50e048ba0206a0e5ca3df57181f9ccf1cd66c986",
     "prior_evidence_ledger_sha256": "f264a12fb85544ee7293110ec1cb7a571a01e1bd1d0776deb1d061288a0653c5"
   },
-  "followup_base_commit": "13442eb305d89b8fbb6f7d13d7cb9818f8179f5f"
+  "followup_base_commit": "d51f99a5e59de48b827842c538214aa94da68287"
 }
