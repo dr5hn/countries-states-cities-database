@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_commit": "58f6ff8e63af22a79b923b3601b14cb0b2d3a0c4",
   "ledger": ".github/fixes-docs/ledgers/es_close_v6x.jsonl",
-  "ledger_sha256": "0b0d9ccfd18e752efabef9128e75a503779fed5c985a4966b8360c7fc3492f53",
+  "ledger_sha256": "cbddf5aa462c8d650b0d5212769d4c544ac309357f3cecf7d00607416c296fb3",
   "method": "Independent own INE code/name/province/class/territory; own Padrón or Nomenclátor counts. Current Madrid district counts from municipal publication, 1 January 2026. Original identities remain in place; item-scope conflicts held. No new item identifiers. See close_certificate.md.",
   "source_files": {
     "sources/aragon_law.html": {
@@ -9716,6 +9716,54 @@
     "followup_1l/live/Q27949267.meta.json": {
       "sha256": "30c41609801512da657d02e00286ac534441ec63ff57ed22f78f0f17f7590644",
       "size": 247
+    },
+    "followup_1o/scope.json": {
+      "sha256": "847f95282312f6618a69eb55616b815a6b3f3d24fa34b7c85f648d34f44d9e4e",
+      "size": 13755
+    },
+    "followup_1o/item_index.json": {
+      "sha256": "10233ea158c5f968ba677d18ec46a955bf3a5bb020c49d7779beeb6e03d95045",
+      "size": 616039
+    },
+    "followup_1o/translations.json": {
+      "sha256": "7d47ccbb9d07af4fb78410419ff740b3008e56b071216dace43fa0690a92f04f",
+      "size": 22248323
+    },
+    "followup_1o/translation_changes.json": {
+      "sha256": "a6646413adae347d7b16c716babb5565032d46f191b7fe5116f59fcda0c1cb5a",
+      "size": 5015719
+    },
+    "followup_1o/name_collision_fixes.json": {
+      "sha256": "44da1db7002b4d652fcebc52553c587e1b1d093ff71e26deb920fd4e7ed7be10",
+      "size": 533
+    },
+    "followup_1o/name_decisions.json": {
+      "sha256": "2aa5c4c02857c77053ca9c55a77d1a5399e10f9488eb3efae3efa63670933d53",
+      "size": 1023607
+    },
+    "followup_1o/build.py": {
+      "sha256": "7b2970fba12cac44bf049eccd767441a6702d014133836debf30e81a1f16a6f2",
+      "size": 17697
+    },
+    "followup_1o/policy.py": {
+      "sha256": "0abb696d9eec5c7eaf6947f8e90af89d968863d209c746a7e54ed840c15b9d6b",
+      "size": 8123
+    },
+    "followup_1o/reviews.json": {
+      "sha256": "06f50e3082987b259a348722575263b41251b1cd1cdcdf16f108fb5f3584aaff",
+      "size": 61687
+    },
+    "followup_1o/reviews.receipt.json": {
+      "sha256": "bc688816db5e5c7f4a8455c5a8e4a0f5d7f9d90d8dbe39ddc24e5fdede013907",
+      "size": 270
+    },
+    "followup_1o/contributions_README.md": {
+      "sha256": "2142a05dc62b28be5e2a242c063aa5cb3c8111255afd829822fdd1f3a5d0a6d2",
+      "size": 8997
+    },
+    "followup_1o/DISPUTED_AND_SPECIAL_TERRITORIES.md": {
+      "sha256": "458098a17dcff7161bffe36d6c106c935a61a244559216b6757803bdfab8d752",
+      "size": 12865
     }
   },
   "licences": {
@@ -9737,9 +9785,9 @@
   },
   "current_village_names": {
     "source": "sources/nomenclator2025.zip",
-    "rule": "1. `native` stays the official local name in display form (INE 2026 workbook for municipios, Nomenclátor for villages, with the accent rule of round 1k). No change to that part.\n2. `name` uses the row's exact own-item English Wikipedia title only when it is a single name for that place. If the title joins official forms with an en dash, a hyphen with spaces, or a slash, or equals a former official name superseded by the INE 2026 workbook name, use the official native with only its first letter capitalised. Preserve parentheses that belong to any current or former official name; remove only geographic/place disambiguators. Otherwise retain rule 1l's own-item, display-form and native-fallback safeguards. Record the title, revision, official history and fallback reason for every naming row.\n3. Translations: preserve attested own-item labels and independent existing values under rule 1l. Replace only unlabelled Latin-script copies of the old master name, its defective form, or the previous dash title; never replace an attested label. Restore and list attested values overwritten by the PR head.\n4. Hold 151082 at its master values and record the pair [35850, 151082] as a duplicate for v7 (no removals in v6.x).",
+    "rule": "1. `native` stays the official local name in display form (INE 2026 workbook for municipios, Nomenclátor for villages, with the accent rule of round 1k). No change to that part.\n2. `name` uses the row's exact own-item English Wikipedia title only when it is a single name for that place. If the title joins official forms with an en dash, a hyphen with spaces, or a slash, or equals a former official name superseded by the INE 2026 workbook name, use the official native with only its first letter capitalised. Preserve parentheses that belong to any current or former official name; remove only geographic/place disambiguators. Otherwise retain rule 1l's own-item, display-form and native-fallback safeguards. Record the title, revision, official history and fallback reason for every naming row. Remove a geographic English Wikipedia disambiguator only if the resulting name does not equal another level-3 name in the same state; otherwise use the official native with only its first letter capitalised. Retain the prior naming rules and the Valencia hand edit.\n3. For every existing master translation key of every cumulatively changed row: (1) keep an exact own-item label or alias at the recorded revision, rejecting Latin/English-only text in non-Latin keys; (2) otherwise use an attested own-language label; (3) otherwise remove only a value with specific proof of a word-for-word translation, fixed defect, old defective-name copy or lost apostrophe; (4) otherwise hold the master value unchanged as unresolved. Never add a key or copy name to fill missing evidence. Equality with name alone is never a reason to remove a value. zh-CN checks zh-hans, zh-cn and zh; other keys use the exact lowercase language code. Rules apply in this order, including attested aliases.\n4. Hold 151082 at its master values and record the pair [35850, 151082] as a duplicate for v7 (no removals in v6.x).",
     "scope": 756,
-    "changed": 79,
+    "changed": 120,
     "proved": 738,
     "held": 18,
     "held_ids": [
@@ -9769,15 +9817,16 @@
       37252
     ],
     "accent_comparison": "followup_1k/accent_comparisons.json",
-    "name_exception_ids": []
+    "name_exception_ids": [],
+    "changed_scope": "Rows in this village scope whose final name or native differs from comparison_master_commit."
   },
   "comparison_master_commit": "58f6ff8e63af22a79b923b3601b14cb0b2d3a0c4",
-  "compacted_head_commit": "af8be9377debb72543709bdf57623e0aaafea396",
+  "compacted_head_commit": "42a29d30f69d0321218d2deaa761cbae623ca0a2",
   "full_ledger": {
     "path": "csc-data-audit/runs/specs/top15_es_close/work/full_ledger/es_close_v6x.full.jsonl",
-    "sha256": "4045619ee031acf8cf487989aaaaada0e15d6b986ebf49397b93072bb24f6ae2",
-    "size_bytes": 88394726,
-    "description": "Full cumulative English-contract audit; predecessor preserved in full_ledger_v11."
+    "sha256": "f944ff8ad74521cca526666731594d00c8162b88650e8ffd5a1748a1e8a48f27",
+    "size_bytes": 105638549,
+    "description": "Full cumulative audit with every changed-row translation decision; predecessor preserved in full_ledger_v13."
   },
   "records": 1456,
   "changed_rows": 1452,
@@ -9789,10 +9838,10 @@
     "Explicit own code or prior reviewed code, exact official name (native accepted for an independently proved kept own English name), class, province and strict municipal containment; duplicate official scopes held",
     "INE CC BY4.0, publisher refresh_ine_terms.html; latest verified edition 2025; municipal totals never used for smaller places",
     "Own proved INE Nomenclátor entity controls spelling; remove the earlier already-capitalised-pair exemption.",
-    "Existing renamed-row rule: replace old-name translations with the new name; retain independent transliterations. Only changed language keys are listed.",
+    "For every existing master translation key of every cumulatively changed row: (1) keep an exact own-item label or alias at the recorded revision, rejecting Latin/English-only text in non-Latin keys; (2) otherwise use an attested own-language label; (3) otherwise remove only a value with specific proof of a word-for-word translation, fixed defect, old defective-name copy or lost apostrophe; (4) otherwise hold the master value unchanged as unresolved. Never add a key or copy name to fill missing evidence. Equality with name alone is never a reason to remove a value. zh-CN checks zh-hans, zh-cn and zh; other keys use the exact lowercase language code. Rules apply in this order, including attested aliases.",
     "Own Nomenclátor spelling controls; existing display case is retained where it spells that name. Corrected display case changes no letters, accents, apostrophes, components or bilingual order from the uppercase source.",
     "Continuing own P772 municipio and current official name; any new point is literal live CC0 P625 inside its own IGN territory",
-    "1. `native` stays the official local name in display form (INE 2026 workbook for municipios, Nomenclátor for villages, with the accent rule of round 1k). No change to that part.\n2. `name` uses the row's exact own-item English Wikipedia title only when it is a single name for that place. If the title joins official forms with an en dash, a hyphen with spaces, or a slash, or equals a former official name superseded by the INE 2026 workbook name, use the official native with only its first letter capitalised. Preserve parentheses that belong to any current or former official name; remove only geographic/place disambiguators. Otherwise retain rule 1l's own-item, display-form and native-fallback safeguards. Record the title, revision, official history and fallback reason for every naming row.\n3. Translations: preserve attested own-item labels and independent existing values under rule 1l. Replace only unlabelled Latin-script copies of the old master name, its defective form, or the previous dash title; never replace an attested label. Restore and list attested values overwritten by the PR head.\n4. Hold 151082 at its master values and record the pair [35850, 151082] as a duplicate for v7 (no removals in v6.x).",
+    "1. `native` stays the official local name in display form (INE 2026 workbook for municipios, Nomenclátor for villages, with the accent rule of round 1k). No change to that part.\n2. `name` uses the row's exact own-item English Wikipedia title only when it is a single name for that place. If the title joins official forms with an en dash, a hyphen with spaces, or a slash, or equals a former official name superseded by the INE 2026 workbook name, use the official native with only its first letter capitalised. Preserve parentheses that belong to any current or former official name; remove only geographic/place disambiguators. Otherwise retain rule 1l's own-item, display-form and native-fallback safeguards. Record the title, revision, official history and fallback reason for every naming row. Remove a geographic English Wikipedia disambiguator only if the resulting name does not equal another level-3 name in the same state; otherwise use the official native with only its first letter capitalised. Retain the prior naming rules and the Valencia hand edit.\n3. For every existing master translation key of every cumulatively changed row: (1) keep an exact own-item label or alias at the recorded revision, rejecting Latin/English-only text in non-Latin keys; (2) otherwise use an attested own-language label; (3) otherwise remove only a value with specific proof of a word-for-word translation, fixed defect, old defective-name copy or lost apostrophe; (4) otherwise hold the master value unchanged as unresolved. Never add a key or copy name to fill missing evidence. Equality with name alone is never a reason to remove a value. zh-CN checks zh-hans, zh-cn and zh; other keys use the exact lowercase language code. Rules apply in this order, including attested aliases.\n4. Hold 151082 at its master values and record the pair [35850, 151082] as a duplicate for v7 (no removals in v6.x).",
     "INE official.json; inputs/TYPE_FIELD.md Spain; pinned scope ledger section_model",
     "Ayuntamiento de Madrid CC BY4.0/general municipal reuse conditions, sources/madrid_terms.html; own district population at 1 January 2026",
     "Own INE written name and independent local-language written form agree; INE article spelling and bilingual order retained.",
@@ -9804,12 +9853,14 @@
     "Nomenclátor dot separates entidad and núcleo; binding master Cabezón to Barrio Viejo would change the saved row identity. Restore master name/native/translations and hold naming until own identity is proved.",
     "Required own-value proof or applicable county link remains incomplete; no exception is taken.",
     "Own item has no enwiki sitelink; capitalised native fallback",
-    "Preserve own-item attested labels and independent existing values; replace only unlabelled Latin old-master-name copies. Full per-language review: followup_1m/translations.json.",
+    "For every existing master translation key of every cumulatively changed row: (1) keep an exact own-item label or alias at the recorded revision, rejecting Latin/English-only text in non-Latin keys; (2) otherwise use an attested own-language label; (3) otherwise remove only a value with specific proof of a word-for-word translation, fixed defect, old defective-name copy or lost apostrophe; (4) otherwise hold the master value unchanged as unresolved. Never add a key or copy name to fill missing evidence. Equality with name alone is never a reason to remove a value. zh-CN checks zh-hans, zh-cn and zh; other keys use the exact lowercase language code. Rules apply in this order, including attested aliases.",
     "Single current exact own-item enwiki title with disambiguators removed",
     "Joined official forms in own enwiki title; capitalised official native fallback",
     "EntityData redirects to a different item; no title borrowed",
     "Own enwiki title is a superseded pre-2026 official name; capitalised official native fallback",
-    "No own item; capitalised native fallback"
+    "No own item; capitalised native fallback",
+    "Preserve the authorized Valencia hand edit on the fetched head; native remains València.",
+    "Remove a geographic English Wikipedia disambiguator only if the resulting name does not equal another level-3 name in the same state; otherwise use the official native with only its first letter capitalised. Retain the prior naming rules and the Valencia hand edit."
   ],
   "sources": [
     "sources/official.json",
@@ -11603,7 +11654,98 @@
     "sources/english_live/Q1640155.json",
     "sources/english_live/Q1640155.meta.json",
     "sources/english_live/Q976798.json",
-    "sources/english_live/Q976798.meta.json"
+    "sources/english_live/Q976798.meta.json",
+    "followup_1o/translations.json",
+    "sources/live/Q389434.meta.json",
+    "sources/live/Q1623954.meta.json",
+    "sources/live/Q1646865.meta.json",
+    "sources/live/Q1917880.meta.json",
+    "sources/live/Q425775.meta.json",
+    "sources/live/Q1645760.meta.json",
+    "sources/live/Q1917869.meta.json",
+    "sources/live/Q1919227.meta.json",
+    "sources/live/Q1645776.meta.json",
+    "sources/live/Q1650854.meta.json",
+    "sources/live/Q1770932.meta.json",
+    "sources/live/Q2047561.meta.json",
+    "sources/live/Q2045916.meta.json",
+    "sources/live/Q1826684.meta.json",
+    "sources/live/Q2264681.meta.json",
+    "sources/live/Q1447648.meta.json",
+    "sources/live/Q745282.meta.json",
+    "sources/live/Q55839.meta.json",
+    "sources/live/Q794954.json",
+    "sources/live/Q794954.meta.json",
+    "sources/live/Q24015094.meta.json",
+    "sources/live/Q1446416.meta.json",
+    "sources/live/Q1993019.meta.json",
+    "sources/live/Q34254.meta.json",
+    "sources/live/Q1639349.meta.json",
+    "sources/live/Q595283.meta.json",
+    "sources/live/Q1445352.meta.json",
+    "sources/live/Q2041882.meta.json",
+    "sources/live/Q1552685.meta.json",
+    "sources/live/Q1993437.meta.json",
+    "sources/live/Q1641344.meta.json",
+    "sources/live/Q1647926.meta.json",
+    "sources/live/Q1641316.meta.json",
+    "sources/live/Q102862.meta.json",
+    "sources/live/Q1531605.meta.json",
+    "sources/live/Q1629497.meta.json",
+    "sources/live/Q1109227.meta.json",
+    "sources/live/Q1635642.meta.json",
+    "sources/live/Q1646187.meta.json",
+    "sources/live/Q643191.meta.json",
+    "sources/live/Q1368972.meta.json",
+    "sources/live/Q1605449.meta.json",
+    "sources/live/Q13782.meta.json",
+    "sources/live/Q13803.meta.json",
+    "sources/live/Q15522.meta.json",
+    "sources/live/Q1228441.meta.json",
+    "sources/live/Q12595.meta.json",
+    "sources/live/Q15537.meta.json",
+    "sources/live/Q16736.meta.json",
+    "sources/live/Q13818.json",
+    "sources/live/Q13818.meta.json",
+    "sources/live/Q15452.meta.json",
+    "sources/live/Q15973.meta.json",
+    "sources/live/Q13946.meta.json",
+    "sources/live/Q13641.json",
+    "sources/live/Q13641.meta.json",
+    "sources/live/Q2302200.json",
+    "sources/live/Q2302200.meta.json",
+    "sources/live/Q1233504.json",
+    "sources/live/Q1233504.meta.json",
+    "sources/live/Q533769.json",
+    "sources/live/Q533769.meta.json",
+    "sources/live/Q1606095.json",
+    "sources/live/Q1606095.meta.json",
+    "sources/live/Q575812.json",
+    "sources/live/Q575812.meta.json",
+    "sources/live/Q255845.meta.json",
+    "sources/live/Q1651558.json",
+    "sources/live/Q1651558.meta.json",
+    "sources/live/Q657738.meta.json",
+    "sources/live/Q176624.meta.json",
+    "sources/live/Q1650630.meta.json",
+    "sources/live/Q1640774.meta.json",
+    "sources/live/Q736022.meta.json",
+    "sources/live/Q1650473.meta.json",
+    "sources/live/Q964867.meta.json",
+    "sources/live/Q985048.meta.json",
+    "sources/live/Q1753006.meta.json",
+    "sources/live/Q120173542.meta.json",
+    "sources/live/Q963830.meta.json",
+    "sources/live/Q1765924.meta.json",
+    "sources/live/Q281257.meta.json",
+    "sources/live/Q12596.json",
+    "sources/live/Q12596.meta.json",
+    "sources/live/Q11257.json",
+    "sources/live/Q11257.meta.json",
+    "sources/live/Q1641651.json",
+    "sources/live/Q1641651.meta.json",
+    "sources/live/Q1321888.json",
+    "sources/live/Q1321888.meta.json"
   ],
   "compact_format": {
     "row_hash": "SHA-256 of UTF-8 JSON with ensure_ascii=False, sort_keys=True, separators=(comma,colon), no newline.",
@@ -11615,9 +11757,9 @@
     "prior_evidence_commit": "50e048ba0206a0e5ca3df57181f9ccf1cd66c986",
     "prior_evidence_ledger_sha256": "f264a12fb85544ee7293110ec1cb7a571a01e1bd1d0776deb1d061288a0653c5"
   },
-  "followup_base_commit": "af8be9377debb72543709bdf57623e0aaafea396",
+  "followup_base_commit": "42a29d30f69d0321218d2deaa761cbae623ca0a2",
   "english_name_contract": {
-    "rule": "1. `native` stays the official local name in display form (INE 2026 workbook for municipios, Nomenclátor for villages, with the accent rule of round 1k). No change to that part.\n2. `name` uses the row's exact own-item English Wikipedia title only when it is a single name for that place. If the title joins official forms with an en dash, a hyphen with spaces, or a slash, or equals a former official name superseded by the INE 2026 workbook name, use the official native with only its first letter capitalised. Preserve parentheses that belong to any current or former official name; remove only geographic/place disambiguators. Otherwise retain rule 1l's own-item, display-form and native-fallback safeguards. Record the title, revision, official history and fallback reason for every naming row.\n3. Translations: preserve attested own-item labels and independent existing values under rule 1l. Replace only unlabelled Latin-script copies of the old master name, its defective form, or the previous dash title; never replace an attested label. Restore and list attested values overwritten by the PR head.\n4. Hold 151082 at its master values and record the pair [35850, 151082] as a duplicate for v7 (no removals in v6.x).",
+    "rule": "1. `native` stays the official local name in display form (INE 2026 workbook for municipios, Nomenclátor for villages, with the accent rule of round 1k). No change to that part.\n2. `name` uses the row's exact own-item English Wikipedia title only when it is a single name for that place. If the title joins official forms with an en dash, a hyphen with spaces, or a slash, or equals a former official name superseded by the INE 2026 workbook name, use the official native with only its first letter capitalised. Preserve parentheses that belong to any current or former official name; remove only geographic/place disambiguators. Otherwise retain rule 1l's own-item, display-form and native-fallback safeguards. Record the title, revision, official history and fallback reason for every naming row. Remove a geographic English Wikipedia disambiguator only if the resulting name does not equal another level-3 name in the same state; otherwise use the official native with only its first letter capitalised. Retain the prior naming rules and the Valencia hand edit.\n3. For every existing master translation key of every cumulatively changed row: (1) keep an exact own-item label or alias at the recorded revision, rejecting Latin/English-only text in non-Latin keys; (2) otherwise use an attested own-language label; (3) otherwise remove only a value with specific proof of a word-for-word translation, fixed defect, old defective-name copy or lost apostrophe; (4) otherwise hold the master value unchanged as unresolved. Never add a key or copy name to fill missing evidence. Equality with name alone is never a reason to remove a value. zh-CN checks zh-hans, zh-cn and zh; other keys use the exact lowercase language code. Rules apply in this order, including attested aliases.\n4. Hold 151082 at its master values and record the pair [35850, 151082] as a duplicate for v7 (no removals in v6.x).",
     "named_scope": [
       31941,
       31943,
@@ -12472,13 +12614,22 @@
       203734,
       203751
     ],
-    "scope_description": "Every row with cumulative name/native/translation changes against master; includes five unclassified naming repairs. All other rows retain pinned values.",
-    "decisions": "followup_1m/name_decisions.json",
-    "attested_restored": "followup_1m/attested_restored.json",
+    "scope_description": "Prior cumulative naming scope, preserving all names on the fetched head except the collision fallback for 203427. The translation_attestation section covers every cumulatively changed row.",
+    "decisions": "followup_1o/name_decisions.json",
+    "attested_restored": "followup_1o/translations.json",
     "duplicate": "followup_1m/duplicates_v7.json",
-    "supersedes": "Prior official-local-name rule for name, and prior renamed-row translation rule; native source bindings and 1k accent rule remain."
+    "supersedes": "Prior official-local-name rule for name, and prior renamed-row translation rule; native source bindings and 1k accent rule remain.",
+    "translation_rule": "For every existing master translation key of every cumulatively changed row: (1) keep an exact own-item label or alias at the recorded revision, rejecting Latin/English-only text in non-Latin keys; (2) otherwise use an attested own-language label; (3) otherwise remove only a value with specific proof of a word-for-word translation, fixed defect, old defective-name copy or lost apostrophe; (4) otherwise hold the master value unchanged as unresolved. Never add a key or copy name to fill missing evidence. Equality with name alone is never a reason to remove a value. zh-CN checks zh-hans, zh-cn and zh; other keys use the exact lowercase language code. Rules apply in this order, including attested aliases.",
+    "geographic_disambiguation_rule": "Remove a geographic English Wikipedia disambiguator only if the resulting name does not equal another level-3 name in the same state; otherwise use the official native with only its first letter capitalised. Retain the prior naming rules and the Valencia hand edit."
   },
   "prior_naming_base_commit": "50e048ba0206a0e5ca3df57181f9ccf1cd66c986",
   "target_kind": "Applied guarded snapshot; no follow-up commit exists",
-  "data_sha256": "166c299d1b2fbf0bf15e9cd789bf445bb4d42662aa70729d86e89beaf406b0b2"
+  "data_sha256": "f6c5b3d349fbdb6b07c98cf04c9602dba1c298b3c887e94f07ace7d7b858c28a",
+  "translation_attestation": {
+    "rule": "For every existing master translation key of every cumulatively changed row: (1) keep an exact own-item label or alias at the recorded revision, rejecting Latin/English-only text in non-Latin keys; (2) otherwise use an attested own-language label; (3) otherwise remove only a value with specific proof of a word-for-word translation, fixed defect, old defective-name copy or lost apostrophe; (4) otherwise hold the master value unchanged as unresolved. Never add a key or copy name to fill missing evidence. Equality with name alone is never a reason to remove a value. zh-CN checks zh-hans, zh-cn and zh; other keys use the exact lowercase language code. Rules apply in this order, including attested aliases.",
+    "scope": "Every key of every row changed cumulatively from the pinned master",
+    "scope_ids": "followup_1o/scope.json",
+    "decisions": "followup_1o/translations.json",
+    "index": "followup_1o/item_index.json"
+  }
 }
