@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "base_commit": "b4847143c16fd69fcc35e1406efabcaa014d01e5",
+  "ledger_sha256": "a351d12d6a5921bc074a2bc1802103af10a6e05d6f55a2409609523865b52255",
+  "county_ledger_sha256": "16fb7402cf94674e8ede78c55cd851d56acd6869c8e125e0e4d342508151b9fc",
+  "evidence": {
+    "A_level_changes_current.json": {
+      "sha256": "1ae6e1b5a2b8e3625615f97cdfe472b56ebc1137b19d513a1f322141d0b0440a",
+      "size": 532848
+    },
+    "additional_candidates.json": {
+      "sha256": "b6b3bcfaf5c7b990cd4118b08efe7c99c6f9b3e480f47855f78e89030c3c8742",
+      "size": 40011
+    },
+    "national_audit.json": {
+      "sha256": "d0a09812facf8dae9f48d0b1212af7e8227f71eac09b5eb1f5c9e8f9632c8e74",
+      "size": 63194168
+    },
+    "official.json": {
+      "sha256": "c0ed8945213144d4a95ce47a8d084302ed5042ef33d54167a2738a0c5732b06d",
+      "size": 21573507
+    },
+    "section_containment.json": {
+      "sha256": "00c535e6093aa1094cbf6ccc1e050501acd4faa18df6ff8fe5c51bb83bff9e51",
+      "size": 1987
+    },
+    "decision_report.md": {
+      "sha256": "58de770913789a006aafe108bf4338ccf3febf90527a7617255ee07d8b354f45",
+      "size": 18321
+    },
+    "icgc_capitals.csv": {
+      "sha256": "5b2533d078c7c0612eee83674c1742ef2b2fcf9384e33bb9ea955d0595ac2088",
+      "size": 129291
+    },
+    "araba_municipios.zip": {
+      "sha256": "bdd0b2dd5e30b485d5a36dbf6c123f8ea07ecd9a1cebe5adefaef856c1817500",
+      "size": 873544
+    },
+    "jcyl_members.json": {
+      "sha256": "e771c4b66ee968c016d432088da9e6859c03e614ef9687b25203930768c6e412",
+      "size": 970553
+    },
+    "ine_island_members.xlsx": {
+      "sha256": "83eb6f17ce88d4de93fed0f05542e8e585cfcfc59a93e329638f5e7e16cac619",
+      "size": 18298
+    },
+    "nomenclator2025.zip": {
+      "sha256": "960f268774cfb0c61d6b587d7822c0a943b004f6f01c130300b9be296b31c979",
+      "size": 20973924
+    }
+  },
+  "receipts": [
+    {
+      "url": "https://datacloud.icgc.cat/datacloud/divisions-administratives/csv_unzip/divisions-administratives-v2r2-caps-municipi-20260120.csv",
+      "retrieved_at": "2026-11-30T15:22:27.441448+00:00",
+      "status": 200,
+      "size": 129291,
+      "sha256": "5b2533d078c7c0612eee83674c1742ef2b2fcf9384e33bb9ea955d0595ac2088"
+    },
+    {
+      "url": "https://geo.araba.eus/deskargak/Cartografia_Base/DivisionesAdministrativas/Informaci%C3%B3n_vectorial/DivisionesAdministrativas_SHP_Municipios_20261109.zip",
+      "retrieved_at": "2026-11-30T15:26:32.952341+00:00",
+      "status": 200,
+      "size": 873544,
+      "sha256": "bdd0b2dd5e30b485d5a36dbf6c123f8ea07ecd9a1cebe5adefaef856c1817500"
+    },
+    {
+      "url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/registro-de-municipios-de-castilla-y-leon/exports/json",
+      "retrieved_at": "2026-11-30T15:24:34.695370+00:00",
+      "status": 200,
+      "size": 970553,
+      "sha256": "e771c4b66ee968c016d432088da9e6859c03e614ef9687b25203930768c6e412"
+    },
+    {
+      "url": "https://www.ine.es/daco/daco42/codmun/26codislas.xlsx",
+      "retrieved_at": "2026-11-30T15:23:59.220037+00:00",
+      "status": 200,
+      "size": 18298,
+      "sha256": "83eb6f17ce88d4de93fed0f05542e8e585cfcfc59a93e329638f5e7e16cac619"
+    },
+    {
+      "url": "https://www.ine.es/nomen_files/nacional/es/Nacional_2025.zip",
+      "retrieved_at": "2026-10-20T08:17:27.987798+00:00",
+      "status": 200,
+      "size": 20973924,
+      "sha256": "960f268774cfb0c61d6b587d7822c0a943b004f6f01c130300b9be296b31c979"
+    }
+  ],
+  "scope": "Option A only; level expresses real regional depth. Retained evidence was hash-verified, not freshly downloaded."
+}
