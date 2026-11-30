@@ -2398,3 +2398,37 @@ Retrieved 2026-11-30T15:24:34.695370+00:00. Adapted for regional county names, p
 Mexico 2020 dated population fills (mx_pop5_v6x)
 Fuente: INEGI, Censo de Población y Vivienda 2020, Principales resultados por localidad (ITER), POBTOT; referencia 15 de marzo de 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos . INEGI Marco Geoestadístico, Encuesta Intercensal 2025, edición 2026, municipio and locality polygons used for the point checks. INEGI Términos de Libre Uso: https://www.inegi.org.mx/inegi/terminos.html . Wikidata own-item codes, labels and aliases, CC0 1.0: https://www.wikidata.org/wiki/Wikidata:Licensing .
 Modifications: population and population_year only; each row receives its own municipio or locality total; the stored point is checked inside the unit or within 1 km of a point-only rural locality. No source endorsement is implied. Evidence: .github/fixes-docs/ledgers/mx_pop5_v6x.jsonl and mx_pop5_v6x.sources.json.
+
+Brazil distrito additions and child links (br_close3_v6x)
+Instituto Brasileiro de Geografia e Estatística (IBGE): DTB2025 distrito identities and município membership; original Censo 2022 district polygons for strict point containment; Localidades do Brasil 2022 official seat points; Censo 2022 Agregados por Distrito v0001 (Total de pessoas), population_year 2022; dictionary and historical Campinas district names. Reuse follows existing federal open-data notices (Decreto 8.777/2016 arts 3 IV and 4, amended Decreto 9.903/2019), IBGE PDA and retained technical terms. Coordinates come from official Localidades, never geometry-derived. District totals belong only to their district rows. Wikidata contributors: CC0 own labels, district classes, municipality links and contained point witnesses; seven unused own items attached. Wikimedia Wikipedia API used only for item discovery. Existing publishers only; no endorsement. The ledger and .sources.json retain before-values, row hashes, source hashes and five-fact receipts.
+https://api.github.com/repos/dr5hn/countries-states-cities-database/issues/1643
+https://biblioteca.ibge.gov.br/visualizacao/dtb/saopaulo/campinas.pdf
+https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf
+https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Distrito_csv/Agregados_por_distritos_basico_BR_20260520.zip
+https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_Brasil_shp.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/AL_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/BA_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/MA_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/MG_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/PA_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/RN_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/SC_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/SP_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip
+https://legis.senado.gov.br/norma/31172938/publicacao/31172949
+https://legis.senado.gov.br/norma/414686/publicacao/15632056
+https://pt.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Sobrado%20%28Casa%20Nova%29%7CAlter%20do%20Ch%C3%A3o%20%28Santar%C3%A9m%29%7CSousas%7CJoaquim%20Eg%C3%ADdio%7CArcadas%7CJardim%20Presidente%20Dutra%7CQuem-Quem%7CCastelo%20dos%20Sonhos
+https://www.wikidata.org/wiki/Special:EntityData/Q10305982.json
+https://www.wikidata.org/wiki/Special:EntityData/Q10307140.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1751337.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1802783.json
+https://www.wikidata.org/wiki/Special:EntityData/Q18482128.json
+https://www.wikidata.org/wiki/Special:EntityData/Q18484762.json
+https://www.wikidata.org/wiki/Special:EntityData/Q225060.json
+https://www.wikidata.org/wiki/Special:EntityData/Q48872021.json
+https://www.wikidata.org/wiki/Special:EntityData/Q7565242.json
