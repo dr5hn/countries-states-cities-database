@@ -2267,3 +2267,108 @@ Ayuntamiento de Madrid, Estadística, Padrón Municipal de Habitantes, revisión
 https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Avance/Primeros_resultados_2026.pdf
 https://datos.madrid.es/pages/condiciones-de-uso
 Changes: CSC selected and joined own INE/Madrid population observations, corrected verified parent/depth and current municipio names, and replaced unproved/outside points only with literal own live CC0 P625 inside their own territory. No endorsement by the publishers. Per-record before/after evidence and all holds: .github/fixes-docs/ledgers/es_close_v6x.jsonl and .sources.json.
+
+native_fix_3 - native spelling evidence, researched 30 November 2026; earlier notices retained
+
+Statistisches Bundesamt (Destatis)
+Dataset: Gemeindeverzeichnis GV-ISys, territorial date 30 September 2026
+Source: Statistisches Bundesamt (Destatis), Gemeindeverzeichnis GV-ISys, 30 September 2026.
+Reuse: Datenlizenz Deutschland - Namensnennung - Version 2.0
+Source: https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugQ/AuszugGV3QAktuell.xlsx?__blob=publicationFile (retrieved 2026-10-20T09:20:57.267030+00:00)
+Terms: https://www.destatis.de/DE/Service/OpenData/_inhalt.html (retrieved 2026-11-30T13:38:46.787968+00:00)
+Terms: https://www.govdata.de/dl-de/by-2-0 (retrieved 2026-11-30T13:39:40.884452+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Bundesamt für Kartographie und Geodäsie (BKG)
+Dataset: VG250 administrative units, 1 January 2026, original GeoPackage
+© BKG (2026) dl-de/by-2-0. BKG: https://www.bkg.bund.de. Data sources: https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf
+Reuse: dl-de/by-2-0
+Source: https://daten.gdz.bkg.bund.de/produkte/vg/vg250_ebenen_0101/aktuell/vg250_01-01.utm32s.gpkg.ebenen.zip (retrieved 2026-10-09T03:46:34.542521+00:00)
+Terms: https://www.govdata.de/dl-de/by-2-0 (retrieved 2026-11-30T13:39:40.884452+00:00)
+Additional terms in the source archive: dokumentation/nutzungsbedingungen_vg250.pdf
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Centraal Bureau voor de Statistiek (CBS)
+Dataset: Wijken en buurten 2026, retrieved 9 October 2026
+Source: Statistics Netherlands (CBS), Wijken en buurten 2026.
+Reuse: CC BY 4.0
+Source: https://api.pdok.nl/cbs/wijken-en-buurten-2026/ogc/v1/collections/buurten/items?f=json&limit=1000 (retrieved 2026-10-11T20:57:19.809216+00:00)
+Source: https://api.pdok.nl/cbs/wijken-en-buurten-2026/ogc/v1/collections/wijken/items?f=json&limit=1000 (retrieved 2026-10-11T20:57:36.038496+00:00)
+Terms: https://www.cbs.nl/nl-nl/over-ons/website/copyright (retrieved 2026-11-30T13:38:46.786714+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Kadaster via PDOK
+Dataset: Basisregistratie Adressen en Gebouwen (BAG), woonplaatsen snapshot 8 October 2026
+Source: Kadaster / PDOK, BAG woonplaatsen, snapshot 8 October 2026.
+Reuse: Public Domain Mark 1.0
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections?f=json (retrieved 2026-10-09T06:31:04.735070+00:00)
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items?f=json&limit=1000 (retrieved 2026-10-09T06:31:38.665593+00:00)
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items?cursor=A-k%7CIpfKxA&f=json&limit=1000 (retrieved 2026-10-09T06:34:19.007825+00:00)
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items?cursor=B9E%7CIpfKxA&f=json&limit=1000 (retrieved 2026-10-09T06:34:39.828890+00:00)
+Terms: https://api.pdok.nl/kadaster/bag/ogc/v2/collections?f=json (retrieved 2026-10-09T06:31:04.735070+00:00)
+Terms: https://creativecommons.org/publicdomain/mark/1.0/deed.nl (retrieved 2026-11-30T13:45:47.002876+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Statistics Poland (GUS)
+Dataset: TERYT TERC and SIMC, archive filenames dated 30 June 2026; record STAN_NA 1 January 2026
+Source: Główny Urząd Statystyczny (Statistics Poland), TERYT TERC/SIMC, record date 1 January 2026; capture dates in the source registry.
+Reuse: Plain attribution reuse: GUS copyright and public-sector reuse terms
+Source: https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx (retrieved 2026-10-20T07:58:58.011467+00:00)
+Source: https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx (retrieved 2026-10-20T07:58:56.328885+00:00)
+Terms: https://stat.gov.pl/copyright?contrast=default (retrieved 2026-11-30T13:38:46.788039+00:00)
+Terms: https://bip.stat.gov.pl/kontakt/ponowne-wykorzystywanie-informacji-sektora-publicznego/ (retrieved 2026-11-21T06:51:31.379513+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Główny Urząd Geodezji i Kartografii (GUGiK)
+Dataset: Państwowy Rejestr Granic (PRG), archive 30 July 2026, A03_Granice_gmin original extracted members
+Wykorzystano/opracowano na podstawie materiałów państwowego zasobu geodezyjnego i kartograficznego.
+Reuse: Unrestricted reuse with the prescribed PZGiK attribution; original extracted members retained, HTTP status unknown
+Source: https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip (retrieved 2026-10-09T05:11:21.399889+00:00)
+Terms: https://api.dane.gov.pl/datasets/726 (retrieved 2026-11-21T06:53:04.197533+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Istituto Nazionale di Statistica (ISTAT)
+Dataset: Confini amministrativi, 1 January 2026; Località puntuali, Census 2021
+Source: Istituto Nazionale di Statistica (ISTAT), Confini amministrativi 1 January 2026; Località puntuali Census 2021.
+Reuse: CC BY 4.0
+Source: https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip (retrieved 2026-10-08 archived, SHA-256 reverified 2026-10-23)
+Source: https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip (retrieved 2026-10-23T09:19:16.419657+00:00)
+Terms: https://www.istat.it/note-legali/ (retrieved 2026-11-30T13:38:48.407292+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Institutul Național de Statistică (INS)
+Dataset: SIRUTA S1 2026, original official CSV
+Source: Institutul Național de Statistică (INS), SIRUTA S1 2026.
+Reuse: CC BY 4.0 per the official dataset metadata
+Source: https://data.gov.ro/dataset/721c9059-5f87-4c79-9854-a1d5c18f58d5/resource/dac903f0-32b5-489a-89e7-2c80d96cf68d/download/siruta_s1_2026.csv (retrieved 2026-10-08T20:02:57.190781+00:00)
+Terms: https://data.gov.ro/api/3/action/package_show?id=721c9059-5f87-4c79-9854-a1d5c18f58d5 (retrieved 2026-10-08T20:02:56.188427+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+geo-spatial.org / ANCPI-derived administrative boundary contributors
+Dataset: Romanian UAT boundaries, dated 5 May 2025
+Source: geo-spatial.org, ANCPI-derived Romanian UAT administrative boundaries, 5 May 2025.
+Reuse: CC BY 4.0 per the dataset legal constraints
+Source: https://services.geo-spatial.org/data/administrative_boundaries/lau/ro_admin_lau_polygon.geojson (retrieved 2026-10-08T19:58:29.078378+00:00)
+Terms: https://services.geo-spatial.org/geonetwork/srv/api/records/5d90a442-0659-4ad9-9af1-9b890b2ff0c8/formatters/xml (retrieved 2026-10-08T19:58:09.663058+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Wikidata contributors
+Dataset: QLever bulk candidate discovery and paced literal own-item local labels, revisions, identifiers and English sitelinks, 30 November 2026
+Wikidata contributors; structured data under CC0 1.0.
+Reuse: CC0 1.0 structured data
+Terms: https://www.wikidata.org/wiki/Wikidata:Copyright (retrieved 2026-10-10T10:56:51.489900+00:00)
+Terms: https://creativecommons.org/publicdomain/zero/1.0/legalcode.en (retrieved 2026-11-30T13:46:33.000816+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+native_fix_3c - own-scope correction to native_fix_3
+Statistics Poland (GUS): own TERYT SIMC settlement records, 1 January 2026; five unproved point bindings held.
+Centraal Bureau voor de Statistiek (CBS): Bevolkingskernen 2021, Putte BK01717; CC BY 4.0.
+Source: https://service.pdok.nl/cbs/bevolkingskernen/2021/wfs/v1_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bevolkingskernen%3Abevolkingskernen&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=10&FILTER=%3CFilter+xmlns%3D%22http%3A%2F%2Fwww.opengis.net%2Fogc%22%3E%3CPropertyIsEqualTo%3E%3CPropertyName%3Ekernnummer%3C%2FPropertyName%3E%3CLiteral%3EBK01717%3C%2FLiteral%3E%3C%2FPropertyIsEqualTo%3E%3C%2FFilter%3E
+Kadaster / PDOK: own BAG woonplaats 1003 Putte; Public Domain Mark 1.0.
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items/3afaa988-7b48-54b8-9023-a9fb6116243d?f=json
+Wikidata contributors: current literal EntityData country, own-scope and point checks; CC0 1.0.
+Changes: selected names represented as UTF-8 JSON; prior notices retained; no publisher endorsement or warranties.
