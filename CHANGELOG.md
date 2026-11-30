@@ -1,6 +1,22 @@
 # Changelog
 
 ## 2026-11
+- **2026-11-29** - PR [#2306](https://github.com/dr5hn/countries-states-cities-database/pull/2306): Updated cities (ES) (by @dr5hn)
+- **2026-11-28** - PR [#2307](https://github.com/dr5hn/countries-states-cities-database/pull/2307): Updated cities (BR, PT) (by @dr5hn)
+- **2026-11-28** - PR [#2305](https://github.com/dr5hn/countries-states-cities-database/pull/2305): Updated cities (CO, MX) (by @dr5hn)
+- **2026-11-28** - PR [#2304](https://github.com/dr5hn/countries-states-cities-database/pull/2304): Updated cities (US) (by @dr5hn)
+- **2026-11-28** - PR [#2303](https://github.com/dr5hn/countries-states-cities-database/pull/2303): Updated cities (BR) (by @dr5hn)
+- **2026-11-28** - PR [#2301](https://github.com/dr5hn/countries-states-cities-database/pull/2301): Updated countries (by @Charles-Chrismann)
+- **2026-11-28** - PR [#2302](https://github.com/dr5hn/countries-states-cities-database/pull/2302): Updated countries (by @dr5hn)
+- **2026-11-25** - PR [#2300](https://github.com/dr5hn/countries-states-cities-database/pull/2300): Updated cities (BR, ES) (by @github-actions[bot])
+- **2026-11-24** - PR [#2297](https://github.com/dr5hn/countries-states-cities-database/pull/2297): Updated cities (ES) (by @dr5hn)
+- **2026-11-24** - PR [#2298](https://github.com/dr5hn/countries-states-cities-database/pull/2298): Updated cities (BR) (by @dr5hn)
+- **2026-11-24** - PR [#2296](https://github.com/dr5hn/countries-states-cities-database/pull/2296): Updated cities (BR) (by @dr5hn)
+- **2026-11-24** - PR [#2255](https://github.com/dr5hn/countries-states-cities-database/pull/2255): Updated cities (CN) (by @sunshang-hl)
+- **2026-11-24** - PR [#2294](https://github.com/dr5hn/countries-states-cities-database/pull/2294): Updated cities (BR) (by @dr5hn)
+- **2026-11-24** - PR [#2292](https://github.com/dr5hn/countries-states-cities-database/pull/2292): Updated cities (HK) (by @takashikj)
+- **2026-11-24** - PR [#2295](https://github.com/dr5hn/countries-states-cities-database/pull/2295): Updated cities (BR, PR, UY) (by @github-actions[bot])
+- **2026-11-23** - PR [#2291](https://github.com/dr5hn/countries-states-cities-database/pull/2291): Updated cities (BR) (by @dr5hn)
 - **2026-11-21** - PR [#2289](https://github.com/dr5hn/countries-states-cities-database/pull/2289): Updated cities (MX) (by @dr5hn)
 - **2026-11-21** - PR [#2288](https://github.com/dr5hn/countries-states-cities-database/pull/2288): Updated cities (PL) (by @dr5hn)
 - **2026-11-21** - PR [#2287](https://github.com/dr5hn/countries-states-cities-database/pull/2287): Updated cities (IT) (by @dr5hn)
