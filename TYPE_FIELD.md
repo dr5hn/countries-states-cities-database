@@ -278,6 +278,12 @@ municipio. The Centro district retains row 33695 and item Q1763376. See the
 [Spain scope ledger](.github/fixes-docs/ledgers/es_scope_v6x.jsonl) for per-row class, hierarchy,
 official city source, identity and population decisions.
 
+Catalonia (including Aran), Aragón, Álava, El Bierzo, the Canary Islands and the Balearic Islands have statutory regional
+units: comarcas, Aran's `entitat territorial singular`, Álava's cuadrillas, and the island councils (`cabildo insular`,
+`consell insular`). Each recorded unit is a level 3 county record in `contributions/counties/ES.json`, and municipios and the places
+inside them link to it through `county_id`. Municipios keep level 3 in every region, so a municipio's depth is the same
+across Spain; the county link, not the level, records the regional tier. Regions without statutory regional units have no county records.
+
 The reviewed Spain package has 8,962 rows: 661 new municipios and 104 reused existing municipio rows; eight unmerged duplicate additions were discarded. All 20 proposed population clears were rechecked: 9 master values restored and held, 9 exact other-unit totals cleared, La Vall d'Alcalà's 348,901 cleared, and Galera replaced with its own 2025 municipio count. Spain L/D is 99.43% and dated population is 96.54%.
 
 ### Uruguay
