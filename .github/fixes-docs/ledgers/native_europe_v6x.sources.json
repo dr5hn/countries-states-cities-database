@@ -4,16 +4,15 @@
   "base_commit": "9e6776895b9f4cedfa42c744fb2288b115cc5e1e",
   "counts": {
     "fixed": {
-      "DE": 201,
+      "DE": 200,
       "NL": 25,
       "PL": 18,
       "IT": 47,
       "RO": 1
     },
-    "held": 326,
+    "held": 327,
     "legitimate": 14,
-    "name_proposals": 103,
-    "native_equal_name_mismatches": 525
+    "name_proposals": 103
   },
   "coverage": {
     "DE": {
@@ -22,10 +21,9 @@
       "equal_rows": 6822,
       "equal_rows_officially_point_bound": 5699,
       "equal_rows_without_item": 134,
-      "fixed": 201,
-      "held": 83,
-      "legitimate": 1,
-      "equal_mismatches": 266
+      "fixed": 200,
+      "held": 84,
+      "legitimate": 1
     },
     "NL": {
       "total_rows": 1665,
@@ -35,8 +33,7 @@
       "equal_rows_without_item": 212,
       "fixed": 25,
       "held": 92,
-      "legitimate": 5,
-      "equal_mismatches": 9
+      "legitimate": 5
     },
     "PL": {
       "total_rows": 4637,
@@ -46,8 +43,7 @@
       "equal_rows_without_item": 50,
       "fixed": 18,
       "held": 82,
-      "legitimate": 2,
-      "equal_mismatches": 10
+      "legitimate": 2
     },
     "IT": {
       "total_rows": 10219,
@@ -57,8 +53,7 @@
       "equal_rows_without_item": 313,
       "fixed": 47,
       "held": 19,
-      "legitimate": 6,
-      "equal_mismatches": 122
+      "legitimate": 6
     },
     "RO": {
       "total_rows": 8250,
@@ -68,17 +63,15 @@
       "equal_rows_without_item": 41,
       "fixed": 1,
       "held": 50,
-      "legitimate": 0,
-      "equal_mismatches": 118
+      "legitimate": 0
     }
   },
   "ledger": {
     "path": ".github/fixes-docs/ledgers/native_europe_v6x.jsonl",
-    "size": 1215534,
-    "sha256": "aad5edb320863bdcbdde793bcd9d3104b7814b52e349e64ce5854110d99fe494",
+    "size": 674991,
+    "sha256": "8d9ab28b4e6c66b3146e8414f163179e527cffec199dfd19a832d81a18825152",
     "decision_entries": 632,
-    "proposal_entries": 103,
-    "equal_mismatch_entries": 525
+    "proposal_entries": 103
   },
   "publishers": [
     {
@@ -7888,7 +7881,7 @@
   ],
   "limits": [
     "Held rows are not certified as correct. No parent municipality name proves a village or district name.",
-    "The native=name mismatch counts are confirmed point-bound discrepancies, not an exhaustive certification of all equality rows; full coverage counts and unresolved candidates are reported separately.",
+    "Rows where native equals name were scanned; candidate differences among them are kept outside this ledger for a later round, and none is applied here.",
     "No configured Brave browser exists in this headless run; saved publisher responses were used.",
     "Archived HTTP statuses absent at original capture remain null. PRG member receipts hash original extracted members, not a newly downloaded archive.",
     "No source-repository checkout/edit/commit/push or GitHub write is performed."
