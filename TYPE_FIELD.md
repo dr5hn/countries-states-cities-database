@@ -264,25 +264,38 @@ The [US item and former-CDP ledger](.github/fixes-docs/ledgers/us_fix3_v6x.jsonl
 
 ### Spain
 
-Spanish municipios are `municipality / municipio / 3`; INE singular population entities are
-`locality / entidad singular de población / 4`, and núcleos are `locality / núcleo de población / 5`.
-These are separate scopes: a settlement keeps its own item and population when a municipio is added.
-Official municipal districts use `section / distrito / 4` (`districte` in Barcelona), under their
-municipio. Neighbourhoods use `section / barrio` (`barri` in Barcelona, `barriada` in Palma), at level 5
-under a verified district row. Barcelona, Pamplona, Burgos, Palma and Zaragoza document rule 6's
-urban-containment model for the reviewed neighbourhoods whose district row is absent: level 4 under
-their municipio. Madrid uses district ancestry for Costillares (the Pinar de Chamartín row) and the
-urban-containment model for Las Tablas, a municipally recognised functional barrio rather than an
-administrative barrio. A missing verified parent remains null; no settlement row substitutes for a
-municipio. The Centro district retains row 33695 and item Q1763376. See the
-[Spain scope ledger](.github/fixes-docs/ledgers/es_scope_v6x.jsonl) for per-row class, hierarchy,
-official city source, identity and population decisions.
+Spanish municipios are `municipality / municipio`. They are level 3, or level 4 where a
+statutory county tier sits between the province and the municipio. Provinces are level 2;
+the statutory counties are level 3. Select municipios by `type_local = 'municipio'`, not by
+level: `level = 3` no longer selects every Spanish municipio.
 
-Catalonia (including Aran), Aragón, Álava, El Bierzo, the Canary Islands and the Balearic Islands have statutory regional
-units: comarcas, Aran's `entitat territorial singular`, Álava's cuadrillas, and the island councils (`cabildo insular`,
-`consell insular`). Each recorded unit is a level 3 county record in `contributions/counties/ES.json`, and municipios and the places
-inside them link to it through `county_id`. Municipios keep level 3 in every region, so a municipio's depth is the same
-across Spain; the county link, not the level, records the regional tier. Regions without statutory regional units have no county records.
+INE singular population entities are `locality / entidad singular de población`, one level
+below their municipio. Núcleos are `locality / núcleo de población`, two levels below their
+municipio. Thus they are levels 4 and 5 without the county tier, or 5 and 6 with it. A known
+intervening tier still counts when it has no row. These are separate scopes: a settlement
+keeps its own item and population when a municipio is added.
+
+Official municipal districts use `section / distrito` (`districte` in Barcelona), one level
+below their municipio. Neighbourhoods use `section / barrio` (`barri` in Barcelona,
+`barriada` in Palma), one level below their verified district. Barcelona, Pamplona, Burgos,
+Palma and Zaragoza document rule 6's urban-containment model for reviewed neighbourhoods
+whose district row is absent: one level below their municipio. The reviewed direct
+neighbourhoods in Barcelona and Palma are therefore level 5; those under a level-3
+municipio are level 4. Madrid uses district ancestry for Costillares (the Pinar de
+Chamartín row) and the urban-containment model for Las Tablas, a municipally recognised
+functional barrio rather than an administrative barrio. A missing verified parent remains
+null; no settlement row substitutes for a municipio. The Centro district retains row 33695
+and item Q1763376. See the [Spain scope ledger](.github/fixes-docs/ledgers/es_scope_v6x.jsonl)
+and [county level ledger](.github/fixes-docs/ledgers/es_county_levels_v6x.jsonl) for the
+reviewed per-row decisions. Unproved identity or depth remains held.
+
+Catalonia (including Aran), Aragón, Álava, El Bierzo, the Canary Islands and the Balearic
+Islands have statutory regional units: comarcas, Aran's `entitat territorial singular`,
+Álava's cuadrillas, and the island councils (`cabildo insular`, `consell insular`). Each
+recorded unit is a level-3 county in `contributions/counties/ES.json`. Municipios and
+proved places inside them link to it through `county_id`. Aragón's memberships remain
+held pending source evidence. Regions without a statutory tier keep municipios at level 3
+and do not gain artificial county records or reserved blank levels.
 
 The reviewed Spain package has 8,962 rows: 661 new municipios and 104 reused existing municipio rows; eight unmerged duplicate additions were discarded. All 20 proposed population clears were rechecked: 9 master values restored and held, 9 exact other-unit totals cleared, La Vall d'Alcalà's 348,901 cleared, and Galera replaced with its own 2025 municipio count. Spain L/D is 99.43% and dated population is 96.54%.
 
