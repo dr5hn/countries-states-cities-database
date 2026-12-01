@@ -7,8 +7,8 @@
     "groups": 311,
     "rows": 696,
     "held": 663,
-    "cleared": 12,
-    "replaced": 21,
+    "cleared": 13,
+    "replaced": 20,
     "retained_source_rows": 53,
     "by_country": {
       "AR": {
@@ -45,7 +45,7 @@
       },
       "IN": {
         "held": 49,
-        "replaced": 1
+        "cleared": 1
       },
       "IR": {
         "held": 12
@@ -86,7 +86,8 @@
         "held": 2
       }
     },
-    "held_definition": "All unchanged candidate rows, including separately marked verified source rows; not all are asserted wrong."
+    "held_definition": "All unchanged candidate rows, including separately marked verified source rows; not all are asserted wrong.",
+    "groups_note": "311 review cases: 310 same-name groups (695 rows) plus Brazil row 142980."
   },
   "normalization": "NFKD + casefold + alphanumeric only; identical names remain included",
   "row_hash": "SHA-256 of UTF-8 canonical JSON with sorted keys, no spaces, ensure_ascii=False",
@@ -3528,7 +3529,7 @@
       "official_units": [
         {
           "geoid": "4911440",
-          "official_name": "A",
+          "official_name": "Cedar Hills city",
           "scope": "2020 Census place",
           "population": 10019,
           "population_year": 2020,
@@ -3704,7 +3705,7 @@
       "official_units": [
         {
           "geoid": "5523300",
-          "official_name": "A",
+          "official_name": "Elkhorn city",
           "scope": "2020 Census place",
           "population": 10247,
           "population_year": 2020,
@@ -4720,7 +4721,7 @@
       "official_units": [
         {
           "geoid": "1365296",
-          "official_name": "A",
+          "official_name": "Rincon city",
           "scope": "2020 Census place",
           "population": 10934,
           "population_year": 2020,
@@ -4832,7 +4833,7 @@
       "official_units": [
         {
           "geoid": "4865516",
-          "official_name": "A",
+          "official_name": "San Juan city",
           "scope": "2020 Census place",
           "population": 35294,
           "population_year": 2020,
@@ -5318,7 +5319,7 @@
       "official_units": [
         {
           "geoid": "0683542",
-          "official_name": "A",
+          "official_name": "Wasco city",
           "scope": "2020 Census place",
           "population": 27047,
           "population_year": 2020,
