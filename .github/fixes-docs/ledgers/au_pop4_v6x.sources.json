@@ -3724,5 +3724,11 @@
     "ABS": "Australian Bureau of Statistics, 2021 Census General Community Profile G01 Tot_P_P usual residents, SAL/UCL/SUA/LGA 2021 GDA2020 boundaries. CC BY 4.0. Modified by selecting records and transforming unchanged WGS84 points for checks.",
     "Geoscape": "Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence. Original publisher capture dates retained.",
     "Wikidata": "CC0 1.0; one Special:EntityData item per request, starts at least 1.05 seconds apart."
+  },
+  "errata": {
+    "path": ".github/fixes-docs/ledgers/au_pop4_v6x.errata.jsonl",
+    "sha256": "5d45af9885c47dd08d66e9abea2d5034ec20ceb515fe49e453210098d4bb06ab",
+    "records": 21,
+    "note": "Corrected after blocks for 21 rows changed by review commits; the ledger itself stays byte-identical because the merged classification events pin its SHA-256."
   }
 }
