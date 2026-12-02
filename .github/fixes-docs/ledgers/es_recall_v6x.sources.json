@@ -5599,6 +5599,6 @@
     "repurposes": 0,
     "new_identity_events": 0,
     "addition_migration": "Pure new IDs are automatically emitted in added_ids.jsonl; no removal, restoration or retained-key identity decision requires an event.",
-    "nucleus_parent": "The task explicitly requests municipio parent_id for additions. Nuclei retain depth two below that municipio. Existing rows and the general parent policy are unchanged."
+    "nucleus_parent": "New singular entities link to their municipio. New núcleos have parent_id null, because their immediate parent is a singular entity with no row, as for the 72 núcleos already in Spain; their level stays two below the municipio, and the municipio is recorded in parent_proof."
   }
 }
