@@ -2449,3 +2449,10 @@ US city-published neighborhood follow-up (us_ld3_v6x, #1643):
 - City and County of San Francisco, DataSF; PDDL 1.0: https://data.sf.gov/api/views/j2bu-swwd.json
 - Cleveland: Contains information from City of Cleveland Open Data, Neighborhood Characteristics, made available under the Open Data Commons Open Database License (ODbL) 1.0. The two derived classification bindings and source references in us_ld3_v6x are available under ODbL 1.0. No geometry is redistributed.
 - Reference checks only. No source geometry or coordinates copied. San Francisco analysis neighborhoods are approximate census-tract groupings, not statutory boundaries. Attribution, source disclaimers and licence notices travel with exports, API and packages under policy rule 8. Existing notices are preserved.
+
+Spain recall additions (es_recall_v6x, #1643)
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Nomenclátor, 1 January 2025. CC BY4.0. Own singular and núcleo counts, never municipio totals substituted for their parts.
+https://www.ine.es/nomen_files/nacional/es/Nacional_2025.zip
+Obra derivada de NGBE, Instituto Geográfico Nacional (ign.es), CC BY4.0. Selected official written geographical names and literal own-place points rounded to eight decimal places.
+https://www.ign.es/wfs-inspire/ngbe?SERVICE=WFS&REQUEST=GetCapabilities
+Wikidata contributors, CC0 structured data. Selected unused own items and their English article titles. GeoNames, CC BY4.0, frozen recall comparison and discovery only. Timezone polygons retained under ODbL for comparison only. Existing publishers; no endorsement. Evidence and every hold: .github/fixes-docs/ledgers/es_recall_v6x.jsonl and .sources.json.
