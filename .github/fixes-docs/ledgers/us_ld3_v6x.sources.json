@@ -1,0 +1,4653 @@
+{
+  "schema_version": 1,
+  "base_commit": "0e77c4eebe0373045fa25a77dc0e8cb4784abb75",
+  "ledger": ".github/fixes-docs/ledgers/us_ld3_v6x.jsonl",
+  "ledger_sha256": "c27833c5903d2833fc0e1aaca5d279ee7b1226593f4f33053791c3e2595cdf97",
+  "counts": {
+    "total": 31536,
+    "reviewed": 363,
+    "primary_group": 131,
+    "fixed": 7,
+    "cities": 5,
+    "held": 356,
+    "fields": {
+      "level": 7,
+      "parent_id": 7,
+      "type": 4,
+      "type_local": 7
+    },
+    "before": {
+      "LD": 31173,
+      "LD_pct": 98.84893455098934
+    },
+    "after": {
+      "LD": 31180,
+      "LD_pct": 98.87113140537798
+    },
+    "needed_for_99_after": 41
+  },
+  "cities_used": [
+    {
+      "city": "Baltimore",
+      "publisher": "City of Baltimore Department of Planning",
+      "licence": "Baltimore City Code Article 1 section 9-8(b), unrestricted open licence",
+      "rows": [
+        113105
+      ],
+      "terms_receipt": {
+        "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8",
+        "retrieved_at": "2026-12-02T01:39:07.472089+00:00",
+        "status": 200,
+        "size": 11022,
+        "sha256": "8a049bbe79b3d243d308b6cca7bf67397214dc8c5b5291f4c3c9533cdd51688b"
+      }
+    },
+    {
+      "city": "Cleveland",
+      "publisher": "City of Cleveland Open Data",
+      "licence": "ODbL 1.0",
+      "rows": [
+        141353,
+        141402
+      ],
+      "terms_receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/f86ca66820b04bbfb616df2ee75c617b?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:32.283393+00:00",
+        "status": 200,
+        "size": 4333,
+        "sha256": "8518b9aada66800070931ec72b160f0767e1d9d236938828c5e09aa963f69d7b"
+      }
+    },
+    {
+      "city": "Miami",
+      "publisher": "City of Miami Department of Innovation and Technology, GIS Team",
+      "licence": "CC BY 4.0",
+      "rows": [
+        111177
+      ],
+      "terms_receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/8ef18f46840e44a2ad330b126a9edfe0?f=pjson",
+        "retrieved_at": "2026-12-02T01:36:28.872585+00:00",
+        "status": 200,
+        "size": 2462,
+        "sha256": "ec83e23928bfc06c24ce0a9a9d19c3f9432c5b182abd5843545e8c5ea09a4c18"
+      }
+    },
+    {
+      "city": "San Diego",
+      "publisher": "City of San Diego",
+      "licence": "CC BY 4.0",
+      "rows": [
+        125843,
+        126606
+      ],
+      "terms_receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/2bb5016a0ca6467d97ed9a36f9f62044?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.703315+00:00",
+        "status": 200,
+        "size": 2309,
+        "sha256": "2e285fa28bc2470d92874648aabf44a2ac87c9e8c80b33910cb06659bae0ebdc"
+      }
+    },
+    {
+      "city": "San Francisco",
+      "publisher": "City and County of San Francisco, DataSF",
+      "licence": "PDDL 1.0",
+      "rows": [
+        128294
+      ],
+      "terms_receipt": {
+        "url": "https://data.sf.gov/api/views/j2bu-swwd.json",
+        "retrieved_at": "2026-12-02T01:31:37.669910+00:00",
+        "status": 200,
+        "size": 7621,
+        "sha256": "e5ffe4f175d3059dfbf958240313ea359a3aaac035fe265c027cb37b189a785f"
+      }
+    }
+  ],
+  "policy": "Unchanged ADMINISTRATIVE_STRUCTURE.md rule 6 and TYPE_FIELD.md United States. Municipal publication of an exact named part, stored-point distance at most 1 km, unique independently identified immediate incorporated city parent, parent level plus one, and explicit reuse permission are all required. Class and containment alone never prove a neighborhood.",
+  "assets": [
+    {
+      "path": "sources/2020_Gaz_place_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_place_national.zip",
+        "retrieved_at": "2026-10-27T10:06:06.843072+00:00",
+        "status": 200,
+        "size": 1206088,
+        "sha256": "6e5745b3e1adf7a1e024a988301d484697e2a0f25b3cf10114eef676f09d5c18"
+      }
+    },
+    {
+      "path": "sources/2025_Gaz_place_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+        "retrieved_at": "2026-11-28T11:37:59.371954+00:00",
+        "status": 200,
+        "size": 1214053,
+        "sha256": "49644173a453469d9bd77fb7a493b027f87567e209edaf2078aac7543ac2ee29"
+      }
+    },
+    {
+      "path": "sources/Q1001134.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1001134.json",
+        "retrieved_at": "2026-12-02T01:34:58.706190+00:00",
+        "status": 200,
+        "size": 69513,
+        "sha256": "61e5eb2918685cf04749d69b0d77dd74a8c9519ab41bf3733bbcc0668910b2b1"
+      }
+    },
+    {
+      "path": "sources/Q1015021.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1015021.json",
+        "retrieved_at": "2026-12-02T01:34:59.497107+00:00",
+        "status": 200,
+        "size": 30025,
+        "sha256": "08ea872d9f881ddd9db978c960d780dace86d496567967c1e6490c484ebd0c90"
+      }
+    },
+    {
+      "path": "sources/Q1018633.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1018633.json",
+        "retrieved_at": "2026-12-02T01:35:01.142878+00:00",
+        "status": 200,
+        "size": 41162,
+        "sha256": "42718900e5c59e3dc4cf5a522ba3f7bd591d894ba70ca807724040d16ddbe9af"
+      }
+    },
+    {
+      "path": "sources/Q1070763.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1070763.json",
+        "retrieved_at": "2026-12-02T01:35:01.617886+00:00",
+        "status": 200,
+        "size": 77208,
+        "sha256": "a52f563ad23ce3ffbf4304c1d15dae3466e7804dd22788b8f88f8dea2c8debd7"
+      }
+    },
+    {
+      "path": "sources/Q11299.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11299.json",
+        "retrieved_at": "2026-12-02T01:35:02.963841+00:00",
+        "status": 200,
+        "size": 255128,
+        "sha256": "0df0afd94ff8c5cae3be2ce1d64a4c3263f9f9aef8fc7306d30ed67d53b2a950"
+      }
+    },
+    {
+      "path": "sources/Q1185940.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1185940.json",
+        "retrieved_at": "2026-12-02T01:35:03.697586+00:00",
+        "status": 200,
+        "size": 11269,
+        "sha256": "fc6d62ed116f88dde8b9e46f096f872f847fe94d925b78d0d2623dee81446bc0"
+      }
+    },
+    {
+      "path": "sources/Q1186666.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1186666.json",
+        "retrieved_at": "2026-12-02T01:35:04.759959+00:00",
+        "status": 200,
+        "size": 43915,
+        "sha256": "fb5fbb32ce9328365f69ac5adaf83e08eed10ffb70f18af555b501c5ee5ba785"
+      }
+    },
+    {
+      "path": "sources/Q1345.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1345.json",
+        "retrieved_at": "2026-12-02T01:35:06.092776+00:00",
+        "status": 200,
+        "size": 291514,
+        "sha256": "bae7177f90003b1abb27c50ba98cab39ed2b50093960a21d755e4bf81773b2d8"
+      }
+    },
+    {
+      "path": "sources/Q1508424.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1508424.json",
+        "retrieved_at": "2026-12-02T01:35:06.900482+00:00",
+        "status": 200,
+        "size": 16913,
+        "sha256": "a7ab1d9afda534070af3996b60c309d9be94c760380c0c8d5e00d78c65db8add"
+      }
+    },
+    {
+      "path": "sources/Q1515580.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1515580.json",
+        "retrieved_at": "2026-12-02T01:35:08.123197+00:00",
+        "status": 200,
+        "size": 23186,
+        "sha256": "6407ec9a7cc0ba9ecaddbef256e57c6442450091fe018a53665a4b4a2077a702"
+      }
+    },
+    {
+      "path": "sources/Q154515.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q154515.json",
+        "retrieved_at": "2026-12-02T01:35:09.031812+00:00",
+        "status": 200,
+        "size": 15520,
+        "sha256": "9e7f9493a2f239561f954361953ca29d3b816595c2aaf1e91faae82febd364d7"
+      }
+    },
+    {
+      "path": "sources/Q1551029.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1551029.json",
+        "retrieved_at": "2026-12-02T01:35:10.489386+00:00",
+        "status": 200,
+        "size": 9149,
+        "sha256": "9356645c99a36f513994598c6945363d47d7f60075f7366ad367eaa88e2b4cb1"
+      }
+    },
+    {
+      "path": "sources/Q1564837.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1564837.json",
+        "retrieved_at": "2026-12-02T01:35:11.122362+00:00",
+        "status": 200,
+        "size": 48920,
+        "sha256": "29f6cb5fd3351e7180d4960598b69905cb3b4931db8fb7a0247ea6a1736ba291"
+      }
+    },
+    {
+      "path": "sources/Q1569671.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1569671.json",
+        "retrieved_at": "2026-12-02T01:35:12.418220+00:00",
+        "status": 200,
+        "size": 18775,
+        "sha256": "6a5acbfa513e7678675a3b82fc0b105a62ad67fba7cde276070a05d6fd453dbf"
+      }
+    },
+    {
+      "path": "sources/Q1570134.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1570134.json",
+        "retrieved_at": "2026-12-02T01:35:13.226455+00:00",
+        "status": 200,
+        "size": 15965,
+        "sha256": "28516e78c94af4caf32141955591c2c78b650d296fdcc50fddca6f602b040e6b"
+      }
+    },
+    {
+      "path": "sources/Q1570870.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1570870.json",
+        "retrieved_at": "2026-12-02T01:35:14.300004+00:00",
+        "status": 200,
+        "size": 17598,
+        "sha256": "0ced2eba8f2586cc514260f03e85dce8c22a3a7510c2ce91f1aa153bb57ed2a7"
+      }
+    },
+    {
+      "path": "sources/Q16552.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16552.json",
+        "retrieved_at": "2026-12-02T01:35:16.322266+00:00",
+        "status": 200,
+        "size": 237541,
+        "sha256": "fe58b34f5448134d6658c70a0dd09f3696ded229299e9e5ede836ec06219629c"
+      }
+    },
+    {
+      "path": "sources/Q16553.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16553.json",
+        "retrieved_at": "2026-12-02T01:35:16.866360+00:00",
+        "status": 200,
+        "size": 205850,
+        "sha256": "5acf9920e0bc67eede43e13e65f101082881133b11a4146a9e7b5365913c332a"
+      }
+    },
+    {
+      "path": "sources/Q1660549.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1660549.json",
+        "retrieved_at": "2026-12-02T01:35:17.846819+00:00",
+        "status": 200,
+        "size": 12308,
+        "sha256": "959a5e5afc2f1fb608ae44a3f936b864683a7040aab42fdb37bd04782e61ccb1"
+      }
+    },
+    {
+      "path": "sources/Q1672897.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1672897.json",
+        "retrieved_at": "2026-12-02T01:35:18.881880+00:00",
+        "status": 200,
+        "size": 26878,
+        "sha256": "2d26b89b0f01fe68a98072af889ad3271d2cffff8c4e567ef0fbdf8e9ae8bfbc"
+      }
+    },
+    {
+      "path": "sources/Q1807922.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1807922.json",
+        "retrieved_at": "2026-12-02T01:35:20.720226+00:00",
+        "status": 200,
+        "size": 45100,
+        "sha256": "257f5a8f8cade18c11029c1d7fe9a90d96f917a25a73c1cb2652d8022a4a3728"
+      }
+    },
+    {
+      "path": "sources/Q182666.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q182666.json",
+        "retrieved_at": "2026-12-02T01:35:21.145360+00:00",
+        "status": 200,
+        "size": 11408,
+        "sha256": "4038c35ef8b6076bc2d56f747000164a14cf71244833816ec5e5bc1dd58ea922"
+      }
+    },
+    {
+      "path": "sources/Q18419.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18419.json",
+        "retrieved_at": "2026-12-02T01:35:23.357908+00:00",
+        "status": 200,
+        "size": 179026,
+        "sha256": "19ff88e168d52f7f0d6762da230d93a8e5740f981aadea7a21978db2cec80b95"
+      }
+    },
+    {
+      "path": "sources/Q18424.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18424.json",
+        "retrieved_at": "2026-12-02T01:35:24.119003+00:00",
+        "status": 200,
+        "size": 112760,
+        "sha256": "41f9e191fe578a4507a41d39bf3163a28cb0896451cdc5857889bb13a1747eac"
+      }
+    },
+    {
+      "path": "sources/Q18432.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18432.json",
+        "retrieved_at": "2026-12-02T01:35:25.486140+00:00",
+        "status": 200,
+        "size": 120222,
+        "sha256": "d7dc0c0f747849ce1ecf16cfe60dcc78d35fc574bc298f5cfc1683ce16f7493f"
+      }
+    },
+    {
+      "path": "sources/Q1876560.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1876560.json",
+        "retrieved_at": "2026-12-02T01:35:26.036634+00:00",
+        "status": 200,
+        "size": 50412,
+        "sha256": "9e5100e4b79f706a3def97d0f3f8faf7b44850aabc4d9fe4ac2612bf633cb65b"
+      }
+    },
+    {
+      "path": "sources/Q1898844.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1898844.json",
+        "retrieved_at": "2026-12-02T01:35:27.114131+00:00",
+        "status": 200,
+        "size": 12975,
+        "sha256": "1fcf277daad9ebe1ee43f6fdf966ea961e08d687391f7e7ce49f1d5f0995c564"
+      }
+    },
+    {
+      "path": "sources/Q1926579.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1926579.json",
+        "retrieved_at": "2026-12-02T01:35:28.318030+00:00",
+        "status": 200,
+        "size": 24353,
+        "sha256": "d74b42e85fb2e7ac7327e6028c8c517ee04ef3d686d3d1f8c0089c3872d3e458"
+      }
+    },
+    {
+      "path": "sources/Q1928372.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1928372.json",
+        "retrieved_at": "2026-12-02T01:35:29.363742+00:00",
+        "status": 200,
+        "size": 31342,
+        "sha256": "aab6cac5f3e1e3f76ffb0f69683df4ae4546f5267909c15d7a487305666f7cd7"
+      }
+    },
+    {
+      "path": "sources/Q1976316.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1976316.json",
+        "retrieved_at": "2026-12-02T01:35:30.186131+00:00",
+        "status": 200,
+        "size": 12414,
+        "sha256": "08a91433f6730202a802f1162ef7035d93a369e196c7834a6ef178996099a8b6"
+      }
+    },
+    {
+      "path": "sources/Q2001259.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2001259.json",
+        "retrieved_at": "2026-12-02T01:35:31.255577+00:00",
+        "status": 200,
+        "size": 13867,
+        "sha256": "22a88b17419f3ee5e5cc400397846d468d57e1ac61c966255df7a0ce8941d787"
+      }
+    },
+    {
+      "path": "sources/Q2025710.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2025710.json",
+        "retrieved_at": "2026-12-02T01:35:32.321927+00:00",
+        "status": 200,
+        "size": 42446,
+        "sha256": "1fb2bbd98a9795bec3ea8a50ea84602a2ab67e5d32622b02ad76a839ebf033e9"
+      }
+    },
+    {
+      "path": "sources/Q2104941.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2104941.json",
+        "retrieved_at": "2026-12-02T01:35:33.653863+00:00",
+        "status": 200,
+        "size": 29672,
+        "sha256": "a1cf699e45ef64aeb6d47dae3b08f77d664aa0e71ee6eaed2c6f4795c9ca9de4"
+      }
+    },
+    {
+      "path": "sources/Q2149128.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2149128.json",
+        "retrieved_at": "2026-12-02T01:35:34.410383+00:00",
+        "status": 200,
+        "size": 14288,
+        "sha256": "61480b1ea9876d38141947df82b8f276c5db3ab8d3767ede674f64cdf105fc6f"
+      }
+    },
+    {
+      "path": "sources/Q2152253.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2152253.json",
+        "retrieved_at": "2026-12-02T01:35:35.434523+00:00",
+        "status": 200,
+        "size": 38785,
+        "sha256": "5fdf2d0cf26b75e8d286ff65e3281722090fb184ae68729507d03a17a3c4f1c6"
+      }
+    },
+    {
+      "path": "sources/Q2168889.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2168889.json",
+        "retrieved_at": "2026-12-02T01:35:36.532482+00:00",
+        "status": 200,
+        "size": 10788,
+        "sha256": "c27e892cac984d128bb6b9f4a3c4eebf7a68b31e9f1dec52fbb700ee5a4a1335"
+      }
+    },
+    {
+      "path": "sources/Q2190620.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2190620.json",
+        "retrieved_at": "2026-12-02T01:35:37.656714+00:00",
+        "status": 200,
+        "size": 26347,
+        "sha256": "d2e3fbdc2c9f6af314ddf773b51345c20bd5afc7fc6bc566e1d51a48748ccf09"
+      }
+    },
+    {
+      "path": "sources/Q2192263.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2192263.json",
+        "retrieved_at": "2026-12-02T01:35:38.660519+00:00",
+        "status": 200,
+        "size": 10522,
+        "sha256": "6ebb037af38ac316855a656f3a666693de0b003e59c6e33be8f50a629d587eb7"
+      }
+    },
+    {
+      "path": "sources/Q219656.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q219656.json",
+        "retrieved_at": "2026-12-02T01:35:39.930892+00:00",
+        "status": 200,
+        "size": 92394,
+        "sha256": "75a385fd598883030b38b3d09e02741a9a80e9ab6b46949fac663e4a85d72055"
+      }
+    },
+    {
+      "path": "sources/Q2222003.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2222003.json",
+        "retrieved_at": "2026-12-02T01:35:40.944950+00:00",
+        "status": 200,
+        "size": 30000,
+        "sha256": "1dda43fc79cc666425f373291acbfc3d92855e81a0cdac608a24370a4d49b6a7"
+      }
+    },
+    {
+      "path": "sources/Q2233828.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2233828.json",
+        "retrieved_at": "2026-12-02T01:35:41.820730+00:00",
+        "status": 200,
+        "size": 11179,
+        "sha256": "ac288448e407e97c493c09d11bb65436558fd620be1363f5acbbb1558f2f8c98"
+      }
+    },
+    {
+      "path": "sources/Q2251937.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2251937.json",
+        "retrieved_at": "2026-12-02T01:35:42.995540+00:00",
+        "status": 200,
+        "size": 10852,
+        "sha256": "3da3c65a14dcda755a3697684f32d5e8596b083ff434fa956991298a826bdc5d"
+      }
+    },
+    {
+      "path": "sources/Q23197.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23197.json",
+        "retrieved_at": "2026-12-02T01:35:44.629136+00:00",
+        "status": 200,
+        "size": 162321,
+        "sha256": "3a5e3a658d113529023df22708ca8068f0c6d832f29c0df895432c466b292525"
+      }
+    },
+    {
+      "path": "sources/Q2347618.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2347618.json",
+        "retrieved_at": "2026-12-02T01:35:45.093549+00:00",
+        "status": 200,
+        "size": 11426,
+        "sha256": "71f6fd7b7a21cb6d78be13b915ef234d22e703e64fea277689a5591828ee4157"
+      }
+    },
+    {
+      "path": "sources/Q2377992.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2377992.json",
+        "retrieved_at": "2026-12-02T01:35:46.138975+00:00",
+        "status": 200,
+        "size": 10240,
+        "sha256": "c5ea9609f5780331673737f5c88c663cfdb32d75f08e263475b9a2b32e7b433e"
+      }
+    },
+    {
+      "path": "sources/Q2393691.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2393691.json",
+        "retrieved_at": "2026-12-02T01:35:47.190170+00:00",
+        "status": 200,
+        "size": 14142,
+        "sha256": "89fe017ae2953479b8a6211d5e63522eb50e675284421cfb73d9f061c1228994"
+      }
+    },
+    {
+      "path": "sources/Q2415663.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2415663.json",
+        "retrieved_at": "2026-12-02T01:35:48.664402+00:00",
+        "status": 200,
+        "size": 52553,
+        "sha256": "75c803e07f2857a7800fba317cd2c784049d0e328feab99660024f4fd23b7867"
+      }
+    },
+    {
+      "path": "sources/Q2437070.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2437070.json",
+        "retrieved_at": "2026-12-02T01:35:49.539650+00:00",
+        "status": 200,
+        "size": 13497,
+        "sha256": "5955f5caff65c047559ded9c7596ea52eb612ca49ac86e9362dc44038ed68286"
+      }
+    },
+    {
+      "path": "sources/Q2476457.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2476457.json",
+        "retrieved_at": "2026-12-02T01:35:50.972928+00:00",
+        "status": 200,
+        "size": 22249,
+        "sha256": "a9d385c4b52da440e3866bc3eb18e605805dbd65610fa86b33b2f142d55da060"
+      }
+    },
+    {
+      "path": "sources/Q2517335.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2517335.json",
+        "retrieved_at": "2026-12-02T01:35:51.434002+00:00",
+        "status": 200,
+        "size": 37224,
+        "sha256": "e300a64406e6414bc96ffff60053b411fc416d33b02bbf2b43bddaa61d7cb001"
+      }
+    },
+    {
+      "path": "sources/Q2535784.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2535784.json",
+        "retrieved_at": "2026-12-02T01:35:52.467548+00:00",
+        "status": 200,
+        "size": 11764,
+        "sha256": "a06bdcad617bed4e3f3b5f478ef92aad01bf297a8a8fc14bf107e857a14c313e"
+      }
+    },
+    {
+      "path": "sources/Q2587882.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2587882.json",
+        "retrieved_at": "2026-12-02T01:35:53.709010+00:00",
+        "status": 200,
+        "size": 16734,
+        "sha256": "b6101ab60fb1280604460f7c8dfd4fdad63e31f3897503652418fb7204134b66"
+      }
+    },
+    {
+      "path": "sources/Q268873.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q268873.json",
+        "retrieved_at": "2026-12-02T01:35:55.393464+00:00",
+        "status": 200,
+        "size": 94131,
+        "sha256": "7d9f78919002fc6aadb5a0c56cba554642946cd7911ec0bf7d02fa72534b322e"
+      }
+    },
+    {
+      "path": "sources/Q2694753.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2694753.json",
+        "retrieved_at": "2026-12-02T01:35:56.511352+00:00",
+        "status": 200,
+        "size": 15084,
+        "sha256": "e2aac1984d808ae0ad1aa4d227927e00c9bc2cb386681da40eec056b42bf48d2"
+      }
+    },
+    {
+      "path": "sources/Q3055477.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3055477.json",
+        "retrieved_at": "2026-12-02T01:35:57.008151+00:00",
+        "status": 200,
+        "size": 15186,
+        "sha256": "fc326b1c612becbd5513ffb7f8bd4aba3f938b7bee7edaafc7966bae595227a3"
+      }
+    },
+    {
+      "path": "sources/Q3116378.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3116378.json",
+        "retrieved_at": "2026-12-02T01:35:58.277831+00:00",
+        "status": 200,
+        "size": 24358,
+        "sha256": "f9c468c4f0a2c79516b7f72578380b4a5b5294a16d9f836f386a54bc2dd04ed0"
+      }
+    },
+    {
+      "path": "sources/Q3241032.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3241032.json",
+        "retrieved_at": "2026-12-02T01:35:59.077212+00:00",
+        "status": 200,
+        "size": 12468,
+        "sha256": "6870dfcc4e623f90b4203c31f4ee1f4939b5a01f851a6425a8c3f7d277c3f941"
+      }
+    },
+    {
+      "path": "sources/Q331104.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q331104.json",
+        "retrieved_at": "2026-12-02T01:36:00.309835+00:00",
+        "status": 200,
+        "size": 83710,
+        "sha256": "0c4f00053f34fe5bb7feaf86cb4a90a7fb9d89dd74910038905b0ddb3e5695a1"
+      }
+    },
+    {
+      "path": "sources/Q3323003.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3323003.json",
+        "retrieved_at": "2026-12-02T01:36:01.358724+00:00",
+        "status": 200,
+        "size": 10118,
+        "sha256": "19faeb21b23d8b82c07ff5a6bdbf405543bbc68794c2fe4c48d3b6da2ff28375"
+      }
+    },
+    {
+      "path": "sources/Q3345863.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3345863.json",
+        "retrieved_at": "2026-12-02T01:36:02.528790+00:00",
+        "status": 200,
+        "size": 36862,
+        "sha256": "da4d7a86f19897bde0f76d7888328111908ab1e12814fb2bd33cbbea4ae59357"
+      }
+    },
+    {
+      "path": "sources/Q33555.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q33555.json",
+        "retrieved_at": "2026-12-02T01:36:03.531969+00:00",
+        "status": 200,
+        "size": 70120,
+        "sha256": "9fd2c90b92205312e6fa8d835833f2d4ed469f1a33402c0f8417b00071ceb01b"
+      }
+    },
+    {
+      "path": "sources/Q3458328.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3458328.json",
+        "retrieved_at": "2026-12-02T01:36:04.491923+00:00",
+        "status": 200,
+        "size": 31270,
+        "sha256": "7a95bad87a6a6c3d8a468ba78a407c516452aa2879a552a4b8e6033fa4413d03"
+      }
+    },
+    {
+      "path": "sources/Q3458917.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3458917.json",
+        "retrieved_at": "2026-12-02T01:36:05.655119+00:00",
+        "status": 200,
+        "size": 34831,
+        "sha256": "d2cce3da50276dc3e6c8fba9418f057e91370b502ac3b6165ab860fdee549e25"
+      }
+    },
+    {
+      "path": "sources/Q3460480.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3460480.json",
+        "retrieved_at": "2026-12-02T01:36:06.791860+00:00",
+        "status": 200,
+        "size": 15880,
+        "sha256": "5bb5988390585d31649406740b93271f811087937b6b81913fb5c5876abc8dba"
+      }
+    },
+    {
+      "path": "sources/Q34705620.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q34705620.json",
+        "retrieved_at": "2026-12-02T01:36:07.635778+00:00",
+        "status": 200,
+        "size": 10527,
+        "sha256": "a3af57b72b355acb5a9203eb4210630fa9d5586c7738696e3d70ccb1bade853d"
+      }
+    },
+    {
+      "path": "sources/Q3472130.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3472130.json",
+        "retrieved_at": "2026-12-02T01:36:08.812261+00:00",
+        "status": 200,
+        "size": 30457,
+        "sha256": "ea001af63bd2c83e43bd689a9d3039ce582e4d0e909b9e02a60e757a76543eee"
+      }
+    },
+    {
+      "path": "sources/Q3503914.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3503914.json",
+        "retrieved_at": "2026-12-02T01:36:09.629911+00:00",
+        "status": 200,
+        "size": 13626,
+        "sha256": "276aaa408e783e6a9aba410d0fd5d5b336e79aa9fd45ea6bf248f7df2172f23e"
+      }
+    },
+    {
+      "path": "sources/Q37320.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q37320.json",
+        "retrieved_at": "2026-12-02T01:36:10.867714+00:00",
+        "status": 200,
+        "size": 197253,
+        "sha256": "265f6848eac31934c40a8d166726605fd5ae1efc640440155baaf568d4ac89af"
+      }
+    },
+    {
+      "path": "sources/Q3826294.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3826294.json",
+        "retrieved_at": "2026-12-02T01:36:11.738809+00:00",
+        "status": 200,
+        "size": 19279,
+        "sha256": "981d074a4471855d5809cfd0187b782aba73472581b9355cee0451514ba45dad"
+      }
+    },
+    {
+      "path": "sources/Q3826315.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3826315.json",
+        "retrieved_at": "2026-12-02T01:36:12.777218+00:00",
+        "status": 200,
+        "size": 10442,
+        "sha256": "8d16ec7c3837980fa5870a77ec60bd49eab5f461f21acd8f63fe99f463c3a694"
+      }
+    },
+    {
+      "path": "sources/Q385395.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q385395.json",
+        "retrieved_at": "2026-12-02T01:36:14.516442+00:00",
+        "status": 200,
+        "size": 29376,
+        "sha256": "2a2e57d47aabd8fb031ec8832fa608ddf9ae2b738b2ae5dd7c76f7d0723877f2"
+      }
+    },
+    {
+      "path": "sources/Q39450.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q39450.json",
+        "retrieved_at": "2026-12-02T01:36:15.632135+00:00",
+        "status": 200,
+        "size": 160658,
+        "sha256": "3d2a68d15ca50a381e30d148d356e32ca6527d3fa8a70e6fa847ebbecd778607"
+      }
+    },
+    {
+      "path": "sources/Q443852.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q443852.json",
+        "retrieved_at": "2026-12-02T01:36:16.549562+00:00",
+        "status": 200,
+        "size": 61587,
+        "sha256": "149c0813c007fd0fef0a97636675b5cabdcf765c5557daafc4ec89fed54f7d75"
+      }
+    },
+    {
+      "path": "sources/Q467664.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q467664.json",
+        "retrieved_at": "2026-12-02T01:36:17.600374+00:00",
+        "status": 200,
+        "size": 72007,
+        "sha256": "f9ac12abab48bec978b99aca91e329a215975389ac3925be112e994730d3bfc7"
+      }
+    },
+    {
+      "path": "sources/Q4746019.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4746019.json",
+        "retrieved_at": "2026-12-02T01:36:18.363871+00:00",
+        "status": 200,
+        "size": 22779,
+        "sha256": "1e72cf4f718155e497b0e8d98d33323579b8ad49ed373ff1b814303ce2b361f4"
+      }
+    },
+    {
+      "path": "sources/Q49164.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q49164.json",
+        "retrieved_at": "2026-12-02T01:36:19.696160+00:00",
+        "status": 200,
+        "size": 76568,
+        "sha256": "a930dbd2f07329b1bb3a92fc077947262b7de6efaaca7f76c23da2900a0b6662"
+      }
+    },
+    {
+      "path": "sources/Q49169.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q49169.json",
+        "retrieved_at": "2026-12-02T01:36:20.742935+00:00",
+        "status": 200,
+        "size": 108128,
+        "sha256": "15e97bee727a8a6f7d6863fbea36873e88b62bdabd5f7ed2814e5490d30da519"
+      }
+    },
+    {
+      "path": "sources/Q49179.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q49179.json",
+        "retrieved_at": "2026-12-02T01:36:22.012838+00:00",
+        "status": 200,
+        "size": 123548,
+        "sha256": "b7609d452df970cfc15805eb0389f014ed82235580d1af04ae726035632384e3"
+      }
+    },
+    {
+      "path": "sources/Q49368559.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q49368559.json",
+        "retrieved_at": "2026-12-02T01:36:22.495386+00:00",
+        "status": 200,
+        "size": 8061,
+        "sha256": "79c6443608b67535107900886959be4777f1441fe6f7f3efd041af279f82a149"
+      }
+    },
+    {
+      "path": "sources/Q4941448.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4941448.json",
+        "retrieved_at": "2026-12-02T01:36:23.503728+00:00",
+        "status": 200,
+        "size": 14212,
+        "sha256": "f3cfdf08c2c1b50d179c2376d79c4664bc327db055c1ab2bc750cc36b95143b9"
+      }
+    },
+    {
+      "path": "sources/Q4966829.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4966829.json",
+        "retrieved_at": "2026-12-02T01:36:24.792369+00:00",
+        "status": 200,
+        "size": 23461,
+        "sha256": "8ff4fa4949ff4b81ab95d32ba5b4073cb7eab8d16227df93ffbf468b0d03d425"
+      }
+    },
+    {
+      "path": "sources/Q5092.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5092.json",
+        "retrieved_at": "2026-12-02T01:36:26.092433+00:00",
+        "status": 200,
+        "size": 378030,
+        "sha256": "99893b6948aac3b30b6f84a145d30969b5945e4c7902373d70d3c4fec0398ef4"
+      }
+    },
+    {
+      "path": "sources/Q509251.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q509251.json",
+        "retrieved_at": "2026-12-02T01:36:26.932814+00:00",
+        "status": 200,
+        "size": 25646,
+        "sha256": "e5591df17b178e3314ded182b1eb18867696ef3b946217ac1c72bf77004e2450"
+      }
+    },
+    {
+      "path": "sources/Q5147468.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5147468.json",
+        "retrieved_at": "2026-12-02T01:36:27.749308+00:00",
+        "status": 200,
+        "size": 12166,
+        "sha256": "5ec4b9480b7d381d3e3f3901878efcb8c860ede1f057d0a46b4325b9048e3325"
+      }
+    },
+    {
+      "path": "sources/Q5325228.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5325228.json",
+        "retrieved_at": "2026-12-02T01:36:28.995611+00:00",
+        "status": 200,
+        "size": 17655,
+        "sha256": "9997620710eac1eba5f9bbd335b7becf1ffbc11653d0d7f73d9dfd42f4c08ad1"
+      }
+    },
+    {
+      "path": "sources/Q60.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q60.json",
+        "retrieved_at": "2026-12-02T01:36:30.356186+00:00",
+        "status": 200,
+        "size": 459466,
+        "sha256": "06c9603b71595ddd5259679d340ef9af23db72da481fb087a9791b71bd973c01"
+      }
+    },
+    {
+      "path": "sources/Q6106.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6106.json",
+        "retrieved_at": "2026-12-02T01:36:31.044377+00:00",
+        "status": 200,
+        "size": 180885,
+        "sha256": "deaa2d4385669c3e492aa7d46908702efc2ccf37cb1e048fbb1433ef4ac89587"
+      }
+    },
+    {
+      "path": "sources/Q62.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q62.json",
+        "retrieved_at": "2026-12-02T01:36:32.999851+00:00",
+        "status": 200,
+        "size": 404612,
+        "sha256": "8ba77b3a3480dd35327615a00993d78bd21b0cc784071a28733ad63acecd63f0"
+      }
+    },
+    {
+      "path": "sources/Q629088.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q629088.json",
+        "retrieved_at": "2026-12-02T01:36:33.648036+00:00",
+        "status": 200,
+        "size": 68033,
+        "sha256": "7e71b91265bd00d739ad1948b52c165fd45f5d77394d7f9fdcda4d642bb5f727"
+      }
+    },
+    {
+      "path": "sources/Q65.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q65.json",
+        "retrieved_at": "2026-12-02T01:36:35.045356+00:00",
+        "status": 200,
+        "size": 398182,
+        "sha256": "7f0d72ba2063c4799de0d44153d6c38bfe1fe95c7acca46965aecda52c037276"
+      }
+    },
+    {
+      "path": "sources/Q6683265.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6683265.json",
+        "retrieved_at": "2026-12-02T01:36:35.556915+00:00",
+        "status": 200,
+        "size": 10009,
+        "sha256": "35fbad8eff049ff8e917c8bf8106c7bb82fa0de88d7b098bc3cf070930c93bb0"
+      }
+    },
+    {
+      "path": "sources/Q671314.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q671314.json",
+        "retrieved_at": "2026-12-02T01:36:36.667037+00:00",
+        "status": 200,
+        "size": 64348,
+        "sha256": "228b105b07301dc7958541e929f1d4d88721a033e3e7160d03d43172c9e2e9ab"
+      }
+    },
+    {
+      "path": "sources/Q7054008.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7054008.json",
+        "retrieved_at": "2026-12-02T01:36:37.679987+00:00",
+        "status": 200,
+        "size": 11724,
+        "sha256": "98863b28dc2723a90eb412f326f38e18fd5ed83b532eff4c2bf7f4a2313f168e"
+      }
+    },
+    {
+      "path": "sources/Q7056821.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7056821.json",
+        "retrieved_at": "2026-12-02T01:36:38.725180+00:00",
+        "status": 200,
+        "size": 6733,
+        "sha256": "e9a2a8d099a7c7c0528b16a7ed5b43762fb85cc58f0ef7e9c1f59c65bc987607"
+      }
+    },
+    {
+      "path": "sources/Q7128206.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7128206.json",
+        "retrieved_at": "2026-12-02T01:36:39.776330+00:00",
+        "status": 200,
+        "size": 15826,
+        "sha256": "c61c4f11533629314b954a86deacb48a571689c23ec683441d2c1be99b1e3132"
+      }
+    },
+    {
+      "path": "sources/Q721455.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q721455.json",
+        "retrieved_at": "2026-12-02T01:36:40.842228+00:00",
+        "status": 200,
+        "size": 82023,
+        "sha256": "ee805bd620b3066433fbe6d938569882a7d3121e40b8b64a6adeaec2a8e6f2fe"
+      }
+    },
+    {
+      "path": "sources/Q739211.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q739211.json",
+        "retrieved_at": "2026-12-02T01:36:42.245364+00:00",
+        "status": 200,
+        "size": 20606,
+        "sha256": "911c443e892cce85179e56d8e2a983f874e13a0dabf23e4d58cb9c285fb5ff82"
+      }
+    },
+    {
+      "path": "sources/Q752671.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752671.json",
+        "retrieved_at": "2026-12-02T01:36:43.378323+00:00",
+        "status": 200,
+        "size": 62871,
+        "sha256": "261f865ddff4f452a25944aaa830098ebf4258be78967512a986863a15d609b6"
+      }
+    },
+    {
+      "path": "sources/Q754478.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q754478.json",
+        "retrieved_at": "2026-12-02T01:36:44.055670+00:00",
+        "status": 200,
+        "size": 61525,
+        "sha256": "e5595944bd985b569c46272cbd67e828df4ca59e5b3901dcedc4d28c862443fa"
+      }
+    },
+    {
+      "path": "sources/Q755798.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q755798.json",
+        "retrieved_at": "2026-12-02T01:36:45.459416+00:00",
+        "status": 200,
+        "size": 69282,
+        "sha256": "a1c72561fe8aa36683163a0e37d3d851e0feebaf615a2d908ba296d10475fda1"
+      }
+    },
+    {
+      "path": "sources/Q7565985.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7565985.json",
+        "retrieved_at": "2026-12-02T01:36:46.247695+00:00",
+        "status": 200,
+        "size": 24509,
+        "sha256": "846ceeee26796d1470b3266fa67be54c310a55319f09a02a0707b5738498255a"
+      }
+    },
+    {
+      "path": "sources/Q7797717.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7797717.json",
+        "retrieved_at": "2026-12-02T01:36:47.281884+00:00",
+        "status": 200,
+        "size": 13456,
+        "sha256": "8a0d931afa07e5be2e2cad38a922735350e5f2ed1ca23c218a563b035d876e62"
+      }
+    },
+    {
+      "path": "sources/Q79688.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q79688.json",
+        "retrieved_at": "2026-12-02T01:36:48.591187+00:00",
+        "status": 200,
+        "size": 52167,
+        "sha256": "e96a8918050ed7c10dc4abccd2144500ae8745a4b726d73df33f7d0de2bffc15"
+      }
+    },
+    {
+      "path": "sources/Q808535.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q808535.json",
+        "retrieved_at": "2026-12-02T01:36:49.426554+00:00",
+        "status": 200,
+        "size": 70403,
+        "sha256": "dc8c4d2d99e558f7a91c2056368cd46cacd51e25ea14822572c6b02b8fa4e7cb"
+      }
+    },
+    {
+      "path": "sources/Q844008.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q844008.json",
+        "retrieved_at": "2026-12-02T01:36:50.453558+00:00",
+        "status": 200,
+        "size": 70040,
+        "sha256": "9a3f67bea63c33ad265abfc89a270c22f6610158bb414b63eee88edff4aec2ab"
+      }
+    },
+    {
+      "path": "sources/Q852721.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q852721.json",
+        "retrieved_at": "2026-12-02T01:36:51.939738+00:00",
+        "status": 200,
+        "size": 59823,
+        "sha256": "d9b649d7805c2be576c93bba1132c5bb1d3e2ec4fe0b1a93772bd732550e40f9"
+      }
+    },
+    {
+      "path": "sources/Q8652.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8652.json",
+        "retrieved_at": "2026-12-02T01:36:52.965047+00:00",
+        "status": 200,
+        "size": 307288,
+        "sha256": "21e5840eec603e4b8d0f532a986f9c84c94d9eb51d590b5424cc55185350bb40"
+      }
+    },
+    {
+      "path": "sources/Q9050690.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9050690.json",
+        "retrieved_at": "2026-12-02T01:36:53.642856+00:00",
+        "status": 200,
+        "size": 27513,
+        "sha256": "8c5d73f6854b3cb67f8d6a4dc1a41bd53ef1653972244066c9420927025cabf8"
+      }
+    },
+    {
+      "path": "sources/Q913209.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q913209.json",
+        "retrieved_at": "2026-12-02T01:36:55.139764+00:00",
+        "status": 200,
+        "size": 57925,
+        "sha256": "e0d1f6b527b2d91ff03f7dd7330962be38bf675d54b1e8bfecc882aabe5b2997"
+      }
+    },
+    {
+      "path": "sources/Q93340.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q93340.json",
+        "retrieved_at": "2026-12-02T01:36:56.177538+00:00",
+        "status": 200,
+        "size": 67710,
+        "sha256": "868a29539c90a7cb1b67233e0457b6ce3f27ca248761d99044fc5c2b951c2f5e"
+      }
+    },
+    {
+      "path": "sources/Q936768.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q936768.json",
+        "retrieved_at": "2026-12-02T01:36:57.218644+00:00",
+        "status": 200,
+        "size": 61227,
+        "sha256": "6b4f8e9373f0175f5e902499d16e42cb67649994d9ab388a5e168cae88a00a9e"
+      }
+    },
+    {
+      "path": "sources/Q937586.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q937586.json",
+        "retrieved_at": "2026-12-02T01:36:58.509101+00:00",
+        "status": 200,
+        "size": 36327,
+        "sha256": "1bf3aa0ca44907a0b5ff0c6bb55fb5313c67b24e961213e0d3771cd524dd98d8"
+      }
+    },
+    {
+      "path": "sources/Q951376.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q951376.json",
+        "retrieved_at": "2026-12-02T01:36:58.924231+00:00",
+        "status": 200,
+        "size": 22375,
+        "sha256": "aecb45a8d0d9347eb0aa9d36aa47c2868349840f6e7a824a86d4c3f1effe456b"
+      }
+    },
+    {
+      "path": "sources/Q969235.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q969235.json",
+        "retrieved_at": "2026-12-02T01:37:00.178427+00:00",
+        "status": 200,
+        "size": 22902,
+        "sha256": "12473da0bafc2f3dd6b5e0da164d9112840d0517d6f4f268d84a659fe867fd7c"
+      }
+    },
+    {
+      "path": "sources/Q979806.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q979806.json",
+        "retrieved_at": "2026-12-02T01:37:01.116488+00:00",
+        "status": 200,
+        "size": 25555,
+        "sha256": "2187e904e3cb349d45ecf25bd0b8ce639ca282957a01e87d636cab29da180485"
+      }
+    },
+    {
+      "path": "sources/Q986523.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q986523.json",
+        "retrieved_at": "2026-12-02T01:37:02.891868+00:00",
+        "status": 200,
+        "size": 49021,
+        "sha256": "2f6942388f43db19701c15e0f7ea8bb20822073c35512c6eb23b877be5266783"
+      }
+    },
+    {
+      "path": "sources/Q991277.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q991277.json",
+        "retrieved_at": "2026-12-02T01:37:03.763095+00:00",
+        "status": 200,
+        "size": 45143,
+        "sha256": "2f93b1b47de566497f4802aa690c7147e12e0b0246e8cd51aa8f7cfcb928e81f"
+      }
+    },
+    {
+      "path": "sources/anchorage.geojson",
+      "receipt": {
+        "url": "https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/CommunityCouncil_Links/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:35:38.339141+00:00",
+        "status": 200,
+        "size": 1262696,
+        "sha256": "9b4de828e6e5ca8b64e7c4f633e9eecb68a5b9c54dc691608c2bfeb50d2d9d05"
+      }
+    },
+    {
+      "path": "sources/anchorage_gis.html",
+      "receipt": {
+        "url": "https://www.muni.org/departments/public_works_infrastructure/geographic_data_and_information_center/index.php",
+        "retrieved_at": "2026-12-02T01:40:11.158853+00:00",
+        "status": 200,
+        "size": 226433,
+        "sha256": "fa873403463fb178992cb78a31094029fa35a16d75575577bafe16ea82f58405"
+      }
+    },
+    {
+      "path": "sources/anchorage_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/934783d347ee4df5a0c12bd2d0339045?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:03.408094+00:00",
+        "status": 200,
+        "size": 2202,
+        "sha256": "71747c266ce2f31f360ff05fa1be463ec9bdf399b7f0bfce7907c148fbc063b1"
+      }
+    },
+    {
+      "path": "sources/anchorage_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/Ce3DhLRthdwbHlfF?f=pjson",
+        "retrieved_at": "2026-12-02T01:39:07.006187+00:00",
+        "status": 200,
+        "size": 15523,
+        "sha256": "1d91bad017fd49ee2b04a5f0486fb4eca6dbbf97a9a6a4b5c47f6217e33e1dd7"
+      }
+    },
+    {
+      "path": "sources/anchorage_policy.html",
+      "receipt": {
+        "url": "https://www.muni.org/Departments/Mayor/pages/opendatapolicy.aspx",
+        "retrieved_at": "2026-12-02T01:38:38.974214+00:00",
+        "status": 404,
+        "size": 41647,
+        "sha256": "fcb40af779f12f6d10ba7187239af83f1714e0476da5baa59c776150955dd082"
+      }
+    },
+    {
+      "path": "sources/anchorage_policy_caps.html",
+      "receipt": {
+        "url": "https://www.muni.org/Departments/Mayor/Pages/OpenDataPolicy.aspx",
+        "retrieved_at": "2026-12-02T01:39:44.452087+00:00",
+        "status": 404,
+        "size": 41903,
+        "sha256": "faee7d4cf0afa9caeec25a72a8e9ef9f66dceb4fbe478b407a7efe0f6561ed3d"
+      }
+    },
+    {
+      "path": "sources/anchorage_policy_muni_new.html",
+      "receipt": {
+        "url": "https://www.muni.org/departments/mayor/opendatapolicy.php",
+        "retrieved_at": "2026-12-02T01:39:45.125739+00:00",
+        "status": 404,
+        "size": 41783,
+        "sha256": "a3804516f5eb83f76892c6c17d26849c89898c6dee5439af07cb82a1ad0faf51"
+      }
+    },
+    {
+      "path": "sources/anchorage_portal.html",
+      "receipt": {
+        "url": "https://data.muni.org/",
+        "retrieved_at": "2026-12-02T01:39:26.248750+00:00",
+        "status": 522,
+        "size": 7248,
+        "sha256": "7e695b8915400e4d61b96bac96f4896790e00fb34787821d858743a3323e1333"
+      }
+    },
+    {
+      "path": "sources/anchorage_records_open.html",
+      "receipt": {
+        "url": "https://www.muni.org/departments/records_management/opendata.php",
+        "retrieved_at": "2026-12-02T01:40:11.022796+00:00",
+        "status": 200,
+        "size": 227446,
+        "sha256": "0082855ae7f3b14a47abe40e0eae58ba50f28f7aded33aa67d845ee7f0ae6883"
+      }
+    },
+    {
+      "path": "sources/anchorage_service.json",
+      "receipt": {
+        "url": "https://services2.arcgis.com/Ce3DhLRthdwbHlfF/arcgis/rest/services/CommunityCouncil_Links/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:03.674375+00:00",
+        "status": 200,
+        "size": 4465,
+        "sha256": "d9ff36d43cbc169e04b65072e0cddf5a1ccf245f22b77c6341623b9959000582"
+      }
+    },
+    {
+      "path": "sources/apex0_0.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/Neighborhoods/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:02.157796+00:00",
+        "status": 200,
+        "size": 1633891,
+        "sha256": "022a7e23d8adbb60bf976acbc15e4dc1fcbf395d46fe4946ef999cb8fbe3bec6"
+      }
+    },
+    {
+      "path": "sources/apex0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/c9f4b36b6c56477fb891064a5ca4fda4?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.997557+00:00",
+        "status": 200,
+        "size": 2766,
+        "sha256": "bcc4be7a3b0aeaf4aa5a62d6d4223879576708e09d292a89a77036d0a0f04a61"
+      }
+    },
+    {
+      "path": "sources/apex0_service.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/nry3yyvaEfskMEXA/arcgis/rest/services/Neighborhoods/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:28.371867+00:00",
+        "status": 200,
+        "size": 5439,
+        "sha256": "86b1fa0123abaeea208e68a1a19da5eb800c863811c127a2d9483d3f38ffadc3"
+      }
+    },
+    {
+      "path": "sources/baltimore_current.geojson",
+      "receipt": {
+        "url": "https://baltegis.baltimorecity.gov/server/rest/services/CityView/Neighborhoods/FeatureServer/0/query?where=1%3D1&outFields=Name&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:35:40.433389+00:00",
+        "status": 200,
+        "size": 5358877,
+        "sha256": "9b6b99601f71d684b91daa35a569d2e53ba9e3f24e86af1edda991b38a1a5443"
+      }
+    },
+    {
+      "path": "sources/baltimore_current_layer.json",
+      "receipt": {
+        "url": "https://baltegis.baltimorecity.gov/server/rest/services/CityView/Neighborhoods/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:36.539124+00:00",
+        "status": 200,
+        "size": 22755,
+        "sha256": "172e6da516db3a303a0c6914bfe9d2a3f97cf01fcc949ce06f7fe08a0877fa75"
+      }
+    },
+    {
+      "path": "sources/baltimore_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/8112521d3e284518b9fa497a188bfb45?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:35.938383+00:00",
+        "status": 200,
+        "size": 61517,
+        "sha256": "97d8b9ad8893edadf1468f9e3e83ad95d179629f5fb9dad05f2c43cd5e498aff"
+      }
+    },
+    {
+      "path": "sources/baltimore_layer.json",
+      "receipt": {
+        "url": "https://gis.baltimorecity.gov/egis/rest/services/Misc/Boundaries/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:50.546604+00:00",
+        "status": 200,
+        "size": 68,
+        "sha256": "d3bff46fb9baf687de8593b4fd51e2e8acf23548b9a0a68295e8bf5c1fc710ba"
+      }
+    },
+    {
+      "path": "sources/baltimore_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/UWYHeuuJISiGmgXx?f=pjson",
+        "retrieved_at": "2026-12-02T01:39:07.001152+00:00",
+        "status": 200,
+        "size": 39823,
+        "sha256": "db71d693c625e4ec61779a95ae8a70b669e12a954e1ec3abf4bff7400a022ed3"
+      }
+    },
+    {
+      "path": "sources/baltimore_policy.html",
+      "receipt": {
+        "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8",
+        "retrieved_at": "2026-12-02T01:39:07.472089+00:00",
+        "status": 200,
+        "size": 11022,
+        "sha256": "8a049bbe79b3d243d308b6cca7bf67397214dc8c5b5291f4c3c9533cdd51688b"
+      }
+    },
+    {
+      "path": "sources/baltimore_portal.html",
+      "receipt": {
+        "url": "https://data.baltimorecity.gov/",
+        "retrieved_at": "2026-12-02T01:32:50.201582+00:00",
+        "status": 200,
+        "size": 54107,
+        "sha256": "53a23654029c255d07ff5de6fa35eac4300b36288ec25462a3609c6b29fe4a6b"
+      }
+    },
+    {
+      "path": "sources/baltimore_portal_dataset.html",
+      "receipt": {
+        "url": "https://data.baltimorecity.gov/datasets/8112521d3e284518b9fa497a188bfb45_0/about",
+        "retrieved_at": "2026-12-02T01:39:07.471838+00:00",
+        "status": 200,
+        "size": 54633,
+        "sha256": "3cbae2c85339b8c9192056969d6095a1fbe70fd690724fea653844c281c7862d"
+      }
+    },
+    {
+      "path": "sources/centennial0_7.geojson",
+      "receipt": {
+        "url": "https://services2.arcgis.com/qzGaVFGfQxn25AYB/arcgis/rest/services/HOAs_Civic_Associations_Neighborhoods/FeatureServer/7/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:01.797282+00:00",
+        "status": 200,
+        "size": 857979,
+        "sha256": "5c57a0737124fdc2af7bab7ee514d05d4067d4dd977d98abe9eb4f1ddc1f09e5"
+      }
+    },
+    {
+      "path": "sources/centennial0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/ed13d5153c18400f8bfc4f8ced1c21f0?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.739842+00:00",
+        "status": 200,
+        "size": 2052,
+        "sha256": "31c0349b5fcef1ac14f8756fc2d1b132bc28a1a3997702281f64800e3f380665"
+      }
+    },
+    {
+      "path": "sources/centennial0_layer7.json",
+      "receipt": {
+        "url": "https://services2.arcgis.com/qzGaVFGfQxn25AYB/arcgis/rest/services/HOAs_Civic_Associations_Neighborhoods/FeatureServer/7?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.699463+00:00",
+        "status": 200,
+        "size": 148321,
+        "sha256": "93d64159cb6631923c7d26931911382f3ac9cae8de92eef278626a83d476e5c9"
+      }
+    },
+    {
+      "path": "sources/centennial0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/qzGaVFGfQxn25AYB?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.627405+00:00",
+        "status": 200,
+        "size": 19553,
+        "sha256": "8bee4390475a2ac20cea887b946c774d6778dfbcf939da726c400d454f70cae6"
+      }
+    },
+    {
+      "path": "sources/centennial0_service.json",
+      "receipt": {
+        "url": "https://services2.arcgis.com/qzGaVFGfQxn25AYB/arcgis/rest/services/HOAs_Civic_Associations_Neighborhoods/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:32.055339+00:00",
+        "status": 200,
+        "size": 4707,
+        "sha256": "460a383b5630b4e11221a4b0a773e4798332e65ab17b08142398aeeae698e80a"
+      }
+    },
+    {
+      "path": "sources/city_chino_housing.pdf",
+      "receipt": {
+        "url": "https://chinohills.org/DocumentCenter/View/24794/ADOPTED---6th-Cycle-Housing-Element---February-8-2022",
+        "retrieved_at": "2026-12-02T01:31:40.247988+00:00",
+        "status": 200,
+        "size": 6157516,
+        "sha256": "89f9ab1b2eef14d3b862e37980aaa7720fc4b1301d9ecdab0ff0e65ad6962c26"
+      }
+    },
+    {
+      "path": "sources/city_cleveland_official.geojson",
+      "receipt": {
+        "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Neighborhood_Characteristics/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:31:35.190130+00:00",
+        "status": 200,
+        "size": 1133221,
+        "sha256": "0285eef0f602d5a8e3d77bfbce61b85eddea61fdffe53fdaa637117ccad9c068"
+      }
+    },
+    {
+      "path": "sources/city_cleveland_official_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/f86ca66820b04bbfb616df2ee75c617b?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:32.283393+00:00",
+        "status": 200,
+        "size": 4333,
+        "sha256": "8518b9aada66800070931ec72b160f0767e1d9d236938828c5e09aa963f69d7b"
+      }
+    },
+    {
+      "path": "sources/city_cleveland_official_layer0.json",
+      "receipt": {
+        "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Neighborhood_Characteristics/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:33.315736+00:00",
+        "status": 200,
+        "size": 44994,
+        "sha256": "0b437aeabf4f39966ef5dbca7e6ad8700d5a17b77318d3e2d11a1353b7cc434e"
+      }
+    },
+    {
+      "path": "sources/city_la_9c8639.geojson",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services/Boundaries/MapServer/18/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:31:36.575981+00:00",
+        "status": 200,
+        "size": 2607291,
+        "sha256": "362c1e4509a3e19a95a9e1f4bf39affc129dbe7e754d60c5f882ac122f357513"
+      }
+    },
+    {
+      "path": "sources/city_la_9c8639_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/9c8639737e3a457a8c0f6a93f9c36974?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:32.278068+00:00",
+        "status": 200,
+        "size": 1742,
+        "sha256": "7c224b763ebf9ffa3bf86a48263e625b82648b358fd024cd3b145ce8185df301"
+      }
+    },
+    {
+      "path": "sources/city_la_9c8639_layer.json",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services/Boundaries/MapServer/18?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:33.166993+00:00",
+        "status": 200,
+        "size": 71161,
+        "sha256": "a631dc4a0f1e8091b2418472793cd5566c7ddff920550e35d95a20e7ca778ef6"
+      }
+    },
+    {
+      "path": "sources/city_miami_e30345.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/NET%20Areas%20join/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:31:35.602097+00:00",
+        "status": 200,
+        "size": 146968,
+        "sha256": "5a5ba6077c197be93defb3123e5b97793be34fd2055de2673e13c243aa0ff92c"
+      }
+    },
+    {
+      "path": "sources/city_miami_e30345_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/e3034520ed8342439fa3490cf4a6570a?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:34.704641+00:00",
+        "status": 200,
+        "size": 1846,
+        "sha256": "c74542de1ee56d835c24d0c030a68bad91bb54820df032efdf68b508814ca0dd"
+      }
+    },
+    {
+      "path": "sources/city_nyc_nta_meta.json",
+      "receipt": {
+        "url": "https://data.cityofnewyork.us/api/views/9nt8-h7nd.json",
+        "retrieved_at": "2026-12-02T01:31:34.803570+00:00",
+        "status": 200,
+        "size": 21826,
+        "sha256": "31e7481e0d8810d62ea9441f9cf2e444b5672f054b3e4ebf086f754c40785b76"
+      }
+    },
+    {
+      "path": "sources/city_stamford_official.geojson",
+      "receipt": {
+        "url": "https://services3.arcgis.com/V28nrLFIbcYZbnPl/arcgis/rest/services/NSAs_10302019/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:31:35.241185+00:00",
+        "status": 200,
+        "size": 1388466,
+        "sha256": "a505c28dc8d2f2cf8a43eae7d47aea23f7097903a67c11317956a4834ffc8a6e"
+      }
+    },
+    {
+      "path": "sources/city_stamford_official_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/b8a373ed1b234507ab1c11527e8f5466?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:33.245198+00:00",
+        "status": 200,
+        "size": 3692,
+        "sha256": "960682df8f435603f17a4e6b58c726313adee7011c77a29f2239cf6da6e63118"
+      }
+    },
+    {
+      "path": "sources/city_stamford_official_layer0.json",
+      "receipt": {
+        "url": "https://services3.arcgis.com/V28nrLFIbcYZbnPl/arcgis/rest/services/NSAs_10302019/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:33.640367+00:00",
+        "status": 200,
+        "size": 19121,
+        "sha256": "2009b7385007983715b67182f1e58e79d7cd7eb08e80c7fbb1d66d2798d27895"
+      }
+    },
+    {
+      "path": "sources/citysearch_00.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Anchorage%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:31.450547+00:00",
+        "status": 200,
+        "size": 271709,
+        "sha256": "f4b2afafd1931b90282513ccc3a75682bd1b40ca7bd7e0bb5df3d67ea770e9c2"
+      }
+    },
+    {
+      "path": "sources/citysearch_01.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Jacksonville%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:31.637820+00:00",
+        "status": 200,
+        "size": 441712,
+        "sha256": "33bbc4e4748c5d99e7ee73739db66c8abaa8a1db7f1961b84c8dbe6c10b97796"
+      }
+    },
+    {
+      "path": "sources/citysearch_02.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Oro+Valley%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:31.354072+00:00",
+        "status": 200,
+        "size": 150143,
+        "sha256": "dae7cf09ae313e1fca8f804a40095c5558371396f924c99f6209f4fc9f5bff00"
+      }
+    },
+    {
+      "path": "sources/citysearch_03.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Star+Valley%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:31.166163+00:00",
+        "status": 200,
+        "size": 11406,
+        "sha256": "0b7d6d7959e994c85335babd94476a60eaca4d37a318dff07454c91c76995179"
+      }
+    },
+    {
+      "path": "sources/citysearch_04.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Los+Angeles%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:31.394058+00:00",
+        "status": 200,
+        "size": 487982,
+        "sha256": "9f49cd4234702d29e6e8267e107a6b9c7e9a0c77be1f25c9500d5bad363bc20e"
+      }
+    },
+    {
+      "path": "sources/citysearch_05.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Chino+Hills%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:31.452745+00:00",
+        "status": 200,
+        "size": 104754,
+        "sha256": "37f059aa46249bae345455029ca3433274e1e107bde4acd29df03fbc125bc624"
+      }
+    },
+    {
+      "path": "sources/citysearch_06.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Elk+Grove%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.066018+00:00",
+        "status": 200,
+        "size": 306604,
+        "sha256": "e4658d551236dbc83b0f65e9be5ecb4613141c016d762eb94143b30cf58a0c9e"
+      }
+    },
+    {
+      "path": "sources/citysearch_07.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Jurupa+Valley%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.291275+00:00",
+        "status": 200,
+        "size": 122095,
+        "sha256": "52c038bc2d280dbf086062de86ed7f93935ecb68ffaa252476be42f7a16ce665"
+      }
+    },
+    {
+      "path": "sources/citysearch_08.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Lake+Forest%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.383534+00:00",
+        "status": 200,
+        "size": 294930,
+        "sha256": "9a6b00c04404cdbd02ee7075b54e842a7a63b23bc76ea080c0dc48dac19a4267"
+      }
+    },
+    {
+      "path": "sources/citysearch_09.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Newport+Beach%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:31.741208+00:00",
+        "status": 200,
+        "size": 170046,
+        "sha256": "fb65f7c4e7b22f89feafe78ef5ddf866732fd78da5b21e6335ea25c28e9aaf0a"
+      }
+    },
+    {
+      "path": "sources/citysearch_10.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22San+Diego%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.913174+00:00",
+        "status": 200,
+        "size": 767977,
+        "sha256": "bf846efeb8958a8bc68b7b050cd086d522218dc743ab440248512afe708ca17f"
+      }
+    },
+    {
+      "path": "sources/citysearch_11.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22San+Francisco%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.384140+00:00",
+        "status": 200,
+        "size": 410746,
+        "sha256": "0e07dc6f7e6eb2ca7611c08eba2e342a914fae67cdbce5b616e3576be8051231"
+      }
+    },
+    {
+      "path": "sources/citysearch_12.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22San+Jose%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.770988+00:00",
+        "status": 200,
+        "size": 360265,
+        "sha256": "455801650f8c311e227860049e1705423a39a2e3266a313647814f4ebcb4abe0"
+      }
+    },
+    {
+      "path": "sources/citysearch_13.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Castle+Pines+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.657918+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_14.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Centennial%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.047769+00:00",
+        "status": 200,
+        "size": 290627,
+        "sha256": "19ec5b1a5d161b2675d3ed9f6d9fd68d9bbf41881a1bfc2426ec35d683d40392"
+      }
+    },
+    {
+      "path": "sources/citysearch_15.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Centennial+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:32.910502+00:00",
+        "status": 200,
+        "size": 15678,
+        "sha256": "eec4786172ee80036d299918837b1494d0d542b87f8fd1f97955ebf5137b0855"
+      }
+    },
+    {
+      "path": "sources/citysearch_16.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Milford%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.159856+00:00",
+        "status": 200,
+        "size": 689026,
+        "sha256": "cc627d368a06925757703e19e54deeb565fe19619f0cd016bee1e2d73381fc7e"
+      }
+    },
+    {
+      "path": "sources/citysearch_17.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Stamford%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.539210+00:00",
+        "status": 200,
+        "size": 651268,
+        "sha256": "7ea95180ad8551cc1845623fb62f10d642ce5831c4cea5904a1977321d137252"
+      }
+    },
+    {
+      "path": "sources/citysearch_18.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Miami%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.640841+00:00",
+        "status": 200,
+        "size": 456218,
+        "sha256": "5f44c164653a222135996a475b4181c49987968e1fc20074483d09401bd9bd34"
+      }
+    },
+    {
+      "path": "sources/citysearch_19.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Miami+Gardens%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.257683+00:00",
+        "status": 200,
+        "size": 104911,
+        "sha256": "4a8e059cced2d7f841d3e276203b72ef966747ce63f4e7c729a5765c21c78a57"
+      }
+    },
+    {
+      "path": "sources/citysearch_20.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Palmetto+Bay%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.330644+00:00",
+        "status": 200,
+        "size": 40997,
+        "sha256": "3da02379295f85b793a13c0b2fa9a95c444dd8d5f8bec52bccecee7bc8e23093"
+      }
+    },
+    {
+      "path": "sources/citysearch_21.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Echols+County+consolidated+government%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.460658+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_22.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Macon-Bibb+County%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.587551+00:00",
+        "status": 200,
+        "size": 429264,
+        "sha256": "5affd50334fb3725a77f2664000bdbeb8673526f09038c69ba174186e38c4219"
+      }
+    },
+    {
+      "path": "sources/citysearch_23.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Warrenton%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.732210+00:00",
+        "status": 200,
+        "size": 306233,
+        "sha256": "836aaef2c1f85e289475d786bb9e11c4e16ebd3efd268af8b561c48038e0b562"
+      }
+    },
+    {
+      "path": "sources/citysearch_24.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Webster+County+unified+government%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.053140+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_25.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Alton%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.024146+00:00",
+        "status": 200,
+        "size": 246486,
+        "sha256": "225af1a7592f8c22ade862c6db70662f29faa1e39792838b3395a0cf31b40fc3"
+      }
+    },
+    {
+      "path": "sources/citysearch_26.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Brownsburg%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:33.857737+00:00",
+        "status": 200,
+        "size": 23271,
+        "sha256": "adb26a319e87db8f6cd428b8d4f0f1b6489b3ad77b0129cc3c0c5856fbd404ad"
+      }
+    },
+    {
+      "path": "sources/citysearch_27.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Indianapolis%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.352657+00:00",
+        "status": 200,
+        "size": 528729,
+        "sha256": "5336b118d34b99d13cea9c6b3a539d9de453cdae995f48c8f33c5b1e603ad11e"
+      }
+    },
+    {
+      "path": "sources/citysearch_28.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Kokomo%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.026646+00:00",
+        "status": 200,
+        "size": 136226,
+        "sha256": "bbe9d1ba298f9b62a62855da1e514ead5cece76d0436868ce2525ee225b44238"
+      }
+    },
+    {
+      "path": "sources/citysearch_29.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Louisville%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.854031+00:00",
+        "status": 200,
+        "size": 984768,
+        "sha256": "1623fab2412ea5a3a88bd9ff0ed7b2a1521ca1ac51980ea3a6fbe81dfb4ea4e6"
+      }
+    },
+    {
+      "path": "sources/citysearch_30.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Louisville%2FJefferson+County+metro+government+%28balance%29%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.342440+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_31.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Amherst%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.559425+00:00",
+        "status": 200,
+        "size": 527028,
+        "sha256": "999fd6e8733949d35e9c9bf4122958ee95c461ccc01a4b857cd84608602dd49e"
+      }
+    },
+    {
+      "path": "sources/citysearch_32.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Barnstable%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.541501+00:00",
+        "status": 200,
+        "size": 386058,
+        "sha256": "719700f872c918ec17044f0c7566bfe64ee493d1f3a83ca5c47de0d8305bef54"
+      }
+    },
+    {
+      "path": "sources/citysearch_33.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Bridgewater+Town+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.640684+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_34.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22North+Attleborough+Town+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.634825+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_35.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Palmer%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.892348+00:00",
+        "status": 200,
+        "size": 1967000,
+        "sha256": "b87e3afb27d00e3b73d44f23f67b176362d156a46e92f15b136c59068e2a0020"
+      }
+    },
+    {
+      "path": "sources/citysearch_36.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Palmer+Town+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:34.840456+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_37.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Worcester%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.337755+00:00",
+        "status": 200,
+        "size": 410209,
+        "sha256": "057c5530925f3845ec81ac33b64c490e52352f5981a7c1e3a76cc32a541dc258"
+      }
+    },
+    {
+      "path": "sources/citysearch_38.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Baltimore%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.568945+00:00",
+        "status": 200,
+        "size": 643289,
+        "sha256": "1245b537fc43c10f3aee7e5f76f0412e333a50fd6cf79546eaf74cae45161286"
+      }
+    },
+    {
+      "path": "sources/citysearch_39.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22North+Chevy+Chase+village%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.119821+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_40.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Iron+River%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.158009+00:00",
+        "status": 200,
+        "size": 3658,
+        "sha256": "f8a5bfd9510c1002bdc4c99a735f1319a1a46d66f3c4881d7dce3336e96d9bda"
+      }
+    },
+    {
+      "path": "sources/citysearch_41.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Petoskey%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.399751+00:00",
+        "status": 200,
+        "size": 7983,
+        "sha256": "5c09ebdaa3fe8c7d8195519250c18f8173ce4935f61eba015c535f104dbad375"
+      }
+    },
+    {
+      "path": "sources/citysearch_42.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Rice+Lake+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.526855+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_43.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Butte-Silver+Bow+%28balance%29%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.612582+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_44.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Apex%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.057804+00:00",
+        "status": 200,
+        "size": 308076,
+        "sha256": "3b225a4df99aad41b73e34e729d4b7783f886e67d324ba2bb027e7ba4ed9ade8"
+      }
+    },
+    {
+      "path": "sources/citysearch_45.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Fayetteville%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.206243+00:00",
+        "status": 200,
+        "size": 274525,
+        "sha256": "98c8d84ce4542be9fb33b7de739424d3b121e89fbd941bf44b145918773344f1"
+      }
+    },
+    {
+      "path": "sources/citysearch_46.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Oak+Island%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.868005+00:00",
+        "status": 200,
+        "size": 58915,
+        "sha256": "2919b865fe9f4aa55e087d5ceb0f45b616a56882e777b25001070ef51a05745d"
+      }
+    },
+    {
+      "path": "sources/citysearch_47.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Greeley+Center+village%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:35.885015+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_48.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Peapack+and+Gladstone+borough%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.142824+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_49.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Rio+Rancho%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.216186+00:00",
+        "status": 200,
+        "size": 169211,
+        "sha256": "2f4c6394980b4722b275ffc7f66bbbafe44e16a0ffbd0a4259ef50534dae71ec"
+      }
+    },
+    {
+      "path": "sources/citysearch_50.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Bloomfield+village%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.187815+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_51.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22New+York+City%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.389540+00:00",
+        "status": 200,
+        "size": 434237,
+        "sha256": "52382bf1d2172e57d7a5482f55870a5f6c670c131ca7471fe4ed5b651eecdb5f"
+      }
+    },
+    {
+      "path": "sources/citysearch_52.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Woodbury%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.445595+00:00",
+        "status": 200,
+        "size": 239296,
+        "sha256": "34c83a7419e1622a7c7bb36b8bedc8623d02d67f33551c214cffb417d7a18ac8"
+      }
+    },
+    {
+      "path": "sources/citysearch_53.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Cleveland%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.933591+00:00",
+        "status": 200,
+        "size": 316418,
+        "sha256": "fd68bfb623c53954affbfe55df6897d974548320f6c04a34931b890ca3ed94d9"
+      }
+    },
+    {
+      "path": "sources/citysearch_54.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Sugarcreek+village%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.479252+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_55.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22New+Cordell+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.480569+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_56.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Portland%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.945211+00:00",
+        "status": 200,
+        "size": 388426,
+        "sha256": "20e299cee219aaf0c15179cc15f9b95f84a16f03bfa12ece148e6e97d84f5d99"
+      }
+    },
+    {
+      "path": "sources/citysearch_57.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Johnstown%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.105349+00:00",
+        "status": 200,
+        "size": 931378,
+        "sha256": "c0878064bee9c605eab8bab8a481a6ea083fae7064c09cfa419162d1f7796acf"
+      }
+    },
+    {
+      "path": "sources/citysearch_58.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Philadelphia%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.097429+00:00",
+        "status": 200,
+        "size": 402760,
+        "sha256": "c07632dec5560b41dd5ad90768c6d9a5a838c1b7ac359b0dfc500b78fc25cdd2"
+      }
+    },
+    {
+      "path": "sources/citysearch_59.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Susquehanna+Depot+borough%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:36.855072+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_60.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Wyomissing%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.219385+00:00",
+        "status": 200,
+        "size": 2676,
+        "sha256": "001a6ded77dabf0a35963d22904ebfd3b930ed6458c0632edf9c6427032880ae"
+      }
+    },
+    {
+      "path": "sources/citysearch_61.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Hilton+Head+Island%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.289892+00:00",
+        "status": 200,
+        "size": 90266,
+        "sha256": "b0d371cf2eefdfdc96bc1181294eaecf0777575a4be88c192809dad566e3a48c"
+      }
+    },
+    {
+      "path": "sources/citysearch_62.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Hartsville%2FTrousdale+County%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.322928+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_63.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Nashville-Davidson+metropolitan+government+%28balance%29%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.409122+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_64.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Sugar+Land%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.626983+00:00",
+        "status": 200,
+        "size": 198600,
+        "sha256": "0a74e53b7c7750fde76a18ced287571c9c376799e3767fb9969d8477923fa29d"
+      }
+    },
+    {
+      "path": "sources/citysearch_65.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Kent%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.888477+00:00",
+        "status": 200,
+        "size": 394050,
+        "sha256": "b22db9c833c8da57246a3f937fd0260e9cda32d2f0ed4140776bb55ab9d52a37"
+      }
+    },
+    {
+      "path": "sources/citysearch_66.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Kirkland%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.635013+00:00",
+        "status": 200,
+        "size": 212798,
+        "sha256": "27e5d2591dc9eb65015871289ccd902cf6062a32c9f891c7ab79ef742bd9c2b4"
+      }
+    },
+    {
+      "path": "sources/citysearch_67.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Bloomfield+village%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.626222+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/citysearch_68.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Caledonia%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.757662+00:00",
+        "status": 200,
+        "size": 251213,
+        "sha256": "aebe3468e2b776398d59db011122cd38fc568ad9075c949f805ce8c2f6b87b1d"
+      }
+    },
+    {
+      "path": "sources/citysearch_69.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Hobart%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.951687+00:00",
+        "status": 200,
+        "size": 185511,
+        "sha256": "25ebdf5cac4aa4081a25aa7118d707b902a17458e629f9cfadb4a8023259d31b"
+      }
+    },
+    {
+      "path": "sources/citysearch_70.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Kronenwetter%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.915369+00:00",
+        "status": 200,
+        "size": 2549,
+        "sha256": "86dc86854a864115f02bcf3060359c466b59efea44932ec49d189fdb8299d1f2"
+      }
+    },
+    {
+      "path": "sources/citysearch_71.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Salem+Lakes+village%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:37.936716+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/elk_grove0_0.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Neighborhood_Association_Boundaries/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:01.083859+00:00",
+        "status": 200,
+        "size": 68707,
+        "sha256": "0ccde29350bc4d14fa3296f4fa9b135fcea6d4a793cc9ee46e145f7e924607d4"
+      }
+    },
+    {
+      "path": "sources/elk_grove0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/d6c1916704b64c4fae7e65f3dc4ef3c8?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.332052+00:00",
+        "status": 200,
+        "size": 2934,
+        "sha256": "6da5b646215f89f96e7387498256321f5fd6f82dd1eee06b1d8810d651077eaf"
+      }
+    },
+    {
+      "path": "sources/elk_grove0_layer0.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Neighborhood_Association_Boundaries/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.409574+00:00",
+        "status": 200,
+        "size": 17051,
+        "sha256": "8e815e41276772dfbe4518a6b8dc9c6def13ae6b746911c243cb2d0b286dc9f2"
+      }
+    },
+    {
+      "path": "sources/elk_grove0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/r6QlyAADl0kfhp1m?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.254712+00:00",
+        "status": 200,
+        "size": 16096,
+        "sha256": "3503a74917346847aaec31db53dbc3b95901176fd3cc35b6fcae7e627824dda0"
+      }
+    },
+    {
+      "path": "sources/elk_grove0_service.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Neighborhood_Association_Boundaries/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.527031+00:00",
+        "status": 200,
+        "size": 4673,
+        "sha256": "6e0d6157f189f3062ad3062a7ed73cc0379857a84847c701a40ce31ebc054de7"
+      }
+    },
+    {
+      "path": "sources/hilton_head_island0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/70bbe4982bb94140b046544b4efb2e56?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:30.387559+00:00",
+        "status": 200,
+        "size": 2343,
+        "sha256": "406d9d9482b30e6a148f1457307a029592bff23478c350190e601350638a9264"
+      }
+    },
+    {
+      "path": "sources/hilton_head_island0_layer.json",
+      "receipt": {
+        "url": "https://maps.hiltonheadislandsc.gov/server/rest/services/Planning/Historical_Neighborhoods/MapServer/48?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:57.382082+00:00",
+        "status": 200,
+        "size": 17473,
+        "sha256": "8cb7c2d56b4ffb547e3ef1e78451db62d44a02bee2b97fb49835ea493b56d611"
+      }
+    },
+    {
+      "path": "sources/hilton_head_island0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/t1pOARESVtLutuqb?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:37.314271+00:00",
+        "status": 200,
+        "size": 15761,
+        "sha256": "088afe3f60ab90d9686f25167ebb7d45d93335fc3f2a8a853c88c2fd6cc447d5"
+      }
+    },
+    {
+      "path": "sources/hilton_head_island0_service.json",
+      "receipt": {
+        "url": "https://maps.hiltonheadislandsc.gov/server/rest/services/Planning/Historical_Neighborhoods/MapServer/48?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:31.627680+00:00",
+        "status": 200,
+        "size": 17473,
+        "sha256": "8cb7c2d56b4ffb547e3ef1e78451db62d44a02bee2b97fb49835ea493b56d611"
+      }
+    },
+    {
+      "path": "sources/hilton_head_island0_single.geojson",
+      "receipt": {
+        "url": "https://maps.hiltonheadislandsc.gov/server/rest/services/Planning/Historical_Neighborhoods/MapServer/48/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:04.200353+00:00",
+        "status": 200,
+        "size": 281713,
+        "sha256": "a7516a9079267f96f93ecd5bb28740b52e4eb093a23df255e37d81d0d6430f0c"
+      }
+    },
+    {
+      "path": "sources/indianapolis0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/d5b4734bed3f49f9b2109ca9a0401886?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.780901+00:00",
+        "status": 200,
+        "size": 3638,
+        "sha256": "bb3314961d1658ea9958b921d55e66548b29e953193007d06fedcc20ceea27bb"
+      }
+    },
+    {
+      "path": "sources/indianapolis0_layer.json",
+      "receipt": {
+        "url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_Boundaries/MapServer/10?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:37.985547+00:00",
+        "status": 200,
+        "size": 5163,
+        "sha256": "367c9c735e5f080017e5ff9ef8280bcf4806fd959875babbe0f9c57f3933bea5"
+      }
+    },
+    {
+      "path": "sources/indianapolis0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/xBsPUWYKO89lShIO?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:37.168676+00:00",
+        "status": 200,
+        "size": 17602,
+        "sha256": "969a715a8ef64d9362d7e2bdbcb793d6fba9b4b5da171251932e573ec460f8c7"
+      }
+    },
+    {
+      "path": "sources/indianapolis0_service.json",
+      "receipt": {
+        "url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_Boundaries/MapServer/10?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:31.103214+00:00",
+        "status": 200,
+        "size": 5163,
+        "sha256": "367c9c735e5f080017e5ff9ef8280bcf4806fd959875babbe0f9c57f3933bea5"
+      }
+    },
+    {
+      "path": "sources/indianapolis0_single.geojson",
+      "receipt": {
+        "url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_Boundaries/MapServer/10/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:06.816859+00:00",
+        "status": 200,
+        "size": 1564648,
+        "sha256": "78048adc0d1bd2cfc58697736cd5f0e95a297ae001380f46b1187bb68628e3b9"
+      }
+    },
+    {
+      "path": "sources/johnstown0_0.geojson",
+      "receipt": {
+        "url": "https://services5.arcgis.com/dLSpoSuiU8QkkRAK/arcgis/rest/services/Neighborhood/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:02.114699+00:00",
+        "status": 200,
+        "size": 146271,
+        "sha256": "086e3152601f8cd447ebab247c4e1d83aa2de447fc693889add503113107d11f"
+      }
+    },
+    {
+      "path": "sources/johnstown0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/3403c3715b8042b2a19ca85b44d3cc02?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:28.348678+00:00",
+        "status": 200,
+        "size": 2473,
+        "sha256": "1b1b0cd8e391bfabf09af41ab712bf20e9916da9f8866f86416e7f4410328708"
+      }
+    },
+    {
+      "path": "sources/johnstown0_layer0.json",
+      "receipt": {
+        "url": "https://services5.arcgis.com/dLSpoSuiU8QkkRAK/arcgis/rest/services/Neighborhood/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:37.485130+00:00",
+        "status": 200,
+        "size": 20603,
+        "sha256": "fd8fcd6097a1edcaa017cacfe6d25ca0aef6ddc3e260cd066bbab0dbd98570e0"
+      }
+    },
+    {
+      "path": "sources/johnstown0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/dLSpoSuiU8QkkRAK?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.715476+00:00",
+        "status": 200,
+        "size": 139417,
+        "sha256": "7c682326d2ead63a906ec9fcb73248d50982b05530a6640495e97d88faa3f292"
+      }
+    },
+    {
+      "path": "sources/johnstown0_service.json",
+      "receipt": {
+        "url": "https://services5.arcgis.com/dLSpoSuiU8QkkRAK/arcgis/rest/services/Neighborhood/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.206709+00:00",
+        "status": 200,
+        "size": 4438,
+        "sha256": "1eff668dbbf3628b2ee03b670d25a925b29f3b8e5099e8813e33164816d1fcf0"
+      }
+    },
+    {
+      "path": "sources/jurupa_gis.html",
+      "receipt": {
+        "url": "https://www.jurupavalley.org/253/Geographic-Information-System-GIS-Maps",
+        "retrieved_at": "2026-12-02T01:40:11.832003+00:00",
+        "status": 200,
+        "size": 101499,
+        "sha256": "ca0b8199c1c68287fad2950789d124ae4bcb4790fe09be8890f30f8a5118e3eb"
+      }
+    },
+    {
+      "path": "sources/jurupa_planning.html",
+      "receipt": {
+        "url": "https://www.jurupavalley.org/337/Long-Range-Planning",
+        "retrieved_at": "2026-12-02T01:38:39.280455+00:00",
+        "status": 200,
+        "size": 108086,
+        "sha256": "0216f1675f086f6acdf29dfdef8309bfc8a409acbf942a4df149da7c00166cec"
+      }
+    },
+    {
+      "path": "sources/kent0_0.geojson",
+      "receipt": {
+        "url": "https://services3.arcgis.com/AME2ELqJ7UG0JjrU/arcgis/rest/services/PUB_ADMIN_NeighborhoodCouncils/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:02.476538+00:00",
+        "status": 200,
+        "size": 198874,
+        "sha256": "f6ad00d0c5e63fff6c8e81b6aa7df716204a99bfe2b85fc9c02704453821d0f7"
+      }
+    },
+    {
+      "path": "sources/kent0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/78e5cac27dc04fd0bc48e2fa5faa833c?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.311358+00:00",
+        "status": 200,
+        "size": 3015,
+        "sha256": "29c576bfe36ecb7be57fb2c62d32dadddb082d267c1ba8cb9c329cb9ee171373"
+      }
+    },
+    {
+      "path": "sources/kent0_layer0.json",
+      "receipt": {
+        "url": "https://services3.arcgis.com/AME2ELqJ7UG0JjrU/arcgis/rest/services/PUB_ADMIN_NeighborhoodCouncils/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:37.042962+00:00",
+        "status": 200,
+        "size": 21299,
+        "sha256": "ddb431f0a09ca2c1c0c2c06811ddab448cb653db262f1da6fd998ec5cfb016d1"
+      }
+    },
+    {
+      "path": "sources/kent0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/AME2ELqJ7UG0JjrU?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.935080+00:00",
+        "status": 200,
+        "size": 15158,
+        "sha256": "05995269a5495c452d719a6ce100393fe4179f9aca6d8e2298c8fe47d04c50d8"
+      }
+    },
+    {
+      "path": "sources/kent0_service.json",
+      "receipt": {
+        "url": "https://services3.arcgis.com/AME2ELqJ7UG0JjrU/arcgis/rest/services/PUB_ADMIN_NeighborhoodCouncils/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.527409+00:00",
+        "status": 200,
+        "size": 4980,
+        "sha256": "013b857de4adabe95e427a888fbef0171f3d319d8452d83bc1c310b376b80834"
+      }
+    },
+    {
+      "path": "sources/kirkland0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/3882d79792474018ad1fa613c8d91926?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.527324+00:00",
+        "status": 200,
+        "size": 1660,
+        "sha256": "aea62734ce77e36b685e8ae09db20b0b64df4592d864d1070610bc25335f3962"
+      }
+    },
+    {
+      "path": "sources/kirkland0_service.json",
+      "receipt": {
+        "url": "https://maps.kirklandwa.gov/host/rest/services/Hosted/Neighborhoods_and_City_Limits/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.402153+00:00",
+        "status": 403,
+        "size": 2180,
+        "sha256": "e1e5f00c149cd448835e4c7423788f7b0fa35845270b79837b33e245094a9bcf"
+      }
+    },
+    {
+      "path": "sources/la_City_Planning_Department.json",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services/City_Planning_Department/MapServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:36.789319+00:00",
+        "status": 200,
+        "size": 9260,
+        "sha256": "33da7f02326da7be7acf19f16161b1aa15124af457c221f2077250e9c68b3f0e"
+      }
+    },
+    {
+      "path": "sources/la_Landbase_Information.json",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services/Landbase_Information/MapServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:36.777785+00:00",
+        "status": 200,
+        "size": 5620,
+        "sha256": "4075b2f47e4e1c9849b1e824b598902895ae82f5a0184d31020625b3e6c79155"
+      }
+    },
+    {
+      "path": "sources/la_Maps_and_Indices.json",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services/Maps_and_Indices/MapServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:36.767919+00:00",
+        "status": 200,
+        "size": 9812,
+        "sha256": "9dc6effe59f68a78c0f3ab66c2f02b3c692077e3f4e9f732315e496db22f14aa"
+      }
+    },
+    {
+      "path": "sources/la_Special_Areas.json",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services/Special_Areas/MapServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:36.937527+00:00",
+        "status": 200,
+        "size": 5841,
+        "sha256": "e8021b86290c4183b6737114ca691bbcf63012311cca2edbe1e73d4e0b2e495f"
+      }
+    },
+    {
+      "path": "sources/la_boundaries_service.json",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services/Boundaries/MapServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:36.289234+00:00",
+        "status": 200,
+        "size": 11173,
+        "sha256": "f9f3deda3d836f8dc5b0f3901246c032ca33223678147dba54440db34c2215f9"
+      }
+    },
+    {
+      "path": "sources/la_service_directory.json",
+      "receipt": {
+        "url": "https://maps.lacity.org/lahub/rest/services?f=pjson",
+        "retrieved_at": "2026-12-02T01:35:03.149399+00:00",
+        "status": 200,
+        "size": 2416,
+        "sha256": "ab843f4e9503c27333f19a4820e549c4b1c131dc93af3fc2436969c4b1a32989"
+      }
+    },
+    {
+      "path": "sources/lakeforest_maps.html",
+      "receipt": {
+        "url": "https://city-lakeforest.com/214/City-Maps.html",
+        "retrieved_at": "2026-12-02T01:38:38.681978+00:00",
+        "status": 403,
+        "size": 1769,
+        "sha256": "a83bd172f8686fa152ada39ca8e03e03fafc091403544a2595074c488c73ec73"
+      }
+    },
+    {
+      "path": "sources/louisville0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/6e3dea8bd9cf49e6a764f7baa9141a95?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.739230+00:00",
+        "status": 200,
+        "size": 3065,
+        "sha256": "24ba320de431f87d1ab81aee547d7a0cb62e03f20c539e39de109fc95e6f4d86"
+      }
+    },
+    {
+      "path": "sources/louisville0_layer.json",
+      "receipt": {
+        "url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataSociety/MapServer/15?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:37.525712+00:00",
+        "status": 200,
+        "size": 5796,
+        "sha256": "ac2e17b0fb0f7cdcaa1e6b0bf95e0457f3a9f8b863e54b6c46b51c4800ed5e90"
+      }
+    },
+    {
+      "path": "sources/louisville0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/79kfd2K6fskCAkyg?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:37.091186+00:00",
+        "status": 200,
+        "size": 19311,
+        "sha256": "fa826f8f47f92d4c994cff24247d251005567638a7d1feda647d07bbaa39648b"
+      }
+    },
+    {
+      "path": "sources/louisville0_service.json",
+      "receipt": {
+        "url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataSociety/MapServer/15?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:30.339663+00:00",
+        "status": 200,
+        "size": 5796,
+        "sha256": "ac2e17b0fb0f7cdcaa1e6b0bf95e0457f3a9f8b863e54b6c46b51c4800ed5e90"
+      }
+    },
+    {
+      "path": "sources/louisville0_single.geojson",
+      "receipt": {
+        "url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataSociety/MapServer/15/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:04.957083+00:00",
+        "status": 200,
+        "size": 1781874,
+        "sha256": "0d828ff45074ffcb9895d23535969b1c708997eafd8fa62051c29d7591a1ee82"
+      }
+    },
+    {
+      "path": "sources/miami0_0.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Miami_Neighborhoods_Shapefile/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:01.192378+00:00",
+        "status": 200,
+        "size": 256203,
+        "sha256": "0744428832c021be6679323332300422649294b2e4ab4082f79c87bb73d51b5c"
+      }
+    },
+    {
+      "path": "sources/miami0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/2f54a0cbd67046f2bd100fb735176e6c?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.957997+00:00",
+        "status": 200,
+        "size": 2342,
+        "sha256": "bf83497b7e909f73f70677e96ab03efcc9e843f857ad70a90a6602b5a8469546"
+      }
+    },
+    {
+      "path": "sources/miami0_layer0.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Miami_Neighborhoods_Shapefile/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.758419+00:00",
+        "status": 200,
+        "size": 12894,
+        "sha256": "72003dc2e5367c54323ca6e3d7cdd36dbc07055f777f239aec7e4f6a40fc599a"
+      }
+    },
+    {
+      "path": "sources/miami0_service.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Miami_Neighborhoods_Shapefile/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:28.092886+00:00",
+        "status": 200,
+        "size": 4428,
+        "sha256": "18c4ab6d1156007e6f22a1666908ff9eabff4f8e95f5645ba191df3a7c832cbf"
+      }
+    },
+    {
+      "path": "sources/miami_police.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Police_Neighborhoods/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:36:29.443224+00:00",
+        "status": 200,
+        "size": 128936,
+        "sha256": "4cf197d96e40b83c4932a4fc4a364a2e4aac057e236ea1d17deaf59085884563"
+      }
+    },
+    {
+      "path": "sources/miami_police_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/8ef18f46840e44a2ad330b126a9edfe0?f=pjson",
+        "retrieved_at": "2026-12-02T01:36:28.872585+00:00",
+        "status": 200,
+        "size": 2462,
+        "sha256": "ec83e23928bfc06c24ce0a9a9d19c3f9432c5b182abd5843545e8c5ea09a4c18"
+      }
+    },
+    {
+      "path": "sources/miami_police_service.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/CvuPhqcTQpZPT9qY/arcgis/rest/services/Police_Neighborhoods/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:36:28.667156+00:00",
+        "status": 200,
+        "size": 4422,
+        "sha256": "9e4c8fcc5fb36c74914b7b4cb9cb374e0ad1819349e5588e5297ae738b56ae9a"
+      }
+    },
+    {
+      "path": "sources/new_portland_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/1e95d9b9076742ed9a71de0535ac255c?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:32.973347+00:00",
+        "status": 200,
+        "size": 2162,
+        "sha256": "beebb2b3bbf21bb9b348f8d28d60d3f1873d51f65170aa1cd7713bb375572e5a"
+      }
+    },
+    {
+      "path": "sources/nyc_names.geojson",
+      "receipt": {
+        "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/Neighborhood_Names/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-02T01:36:29.410978+00:00",
+        "status": 200,
+        "size": 93883,
+        "sha256": "b407d1fcf1a4caf2056fd5a6a3bc36ec717e5800c1349ae43600bdb64fbf8410"
+      }
+    },
+    {
+      "path": "sources/nyc_names_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/a0eaeedf7e574d2cbf42919e142e7ced?f=pjson",
+        "retrieved_at": "2026-12-02T01:36:28.762432+00:00",
+        "status": 200,
+        "size": 2689,
+        "sha256": "a82a21abd4248dcf2523836d00927ced491f9fea2566daad3adf87ca1d51d08c"
+      }
+    },
+    {
+      "path": "sources/nyc_names_service.json",
+      "receipt": {
+        "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/Neighborhood_Names/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:36:28.738198+00:00",
+        "status": 200,
+        "size": 4922,
+        "sha256": "1d9d2e7b09c1a02d2c742769bf4e9b4d33b86598d085288de69001ee178d6d3e"
+      }
+    },
+    {
+      "path": "sources/nyc_neighborhood_metadata.pdf",
+      "receipt": {
+        "url": "https://www.nyc.gov/assets/planning/download/pdf/data-maps/open-data/meta_nhood.pdf",
+        "retrieved_at": "2026-12-02T01:31:34.047628+00:00",
+        "status": 200,
+        "size": 47905,
+        "sha256": "e83b214f1201511597368cd325efcc58708cd8bd18f6f9f0772c5bd644d8869c"
+      }
+    },
+    {
+      "path": "sources/nyc_nhoodsnames201408.zip",
+      "receipt": {
+        "url": "https://www.nyc.gov/assets/planning/download/zip/data-maps/open-data/nyc_nhoodsnames201408.zip",
+        "retrieved_at": "2026-12-02T01:31:34.364995+00:00",
+        "status": 200,
+        "size": 184024,
+        "sha256": "513bdc96d7d9ab71dc9cc1013de97dec52232e12d9d35f2c5cd64e4c0efad98c"
+      }
+    },
+    {
+      "path": "sources/philly_datasets.html",
+      "receipt": {
+        "url": "https://opendataphilly.org/datasets/",
+        "retrieved_at": "2026-12-02T01:32:49.851046+00:00",
+        "status": 200,
+        "size": 284349,
+        "sha256": "5e6e6e7516ad7845530ee6b21e09ced5d87fd797f9c4ab229f4049581db0982a"
+      }
+    },
+    {
+      "path": "sources/portland_portal.html",
+      "receipt": {
+        "url": "https://gis-pdx.opendata.arcgis.com/",
+        "retrieved_at": "2026-12-02T01:31:36.056225+00:00",
+        "status": 200,
+        "size": 35669,
+        "sha256": "feff45c6f9401763693ff5d310b3bc6e69798bde0d0d0a36992b4255ede646e6"
+      }
+    },
+    {
+      "path": "sources/portland_public_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/a91249a0c97c441593de1fd0d0965775?f=pjson",
+        "retrieved_at": "2026-12-02T01:36:28.915820+00:00",
+        "status": 200,
+        "size": 1485,
+        "sha256": "a2c829c86da7bc0314068d06f929b984f5c808934b7fc6689a478a2e94bb3d71"
+      }
+    },
+    {
+      "path": "sources/rio_rancho0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/4eecbdec1ced44f0ba6b189deba3c6c7?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:28.223300+00:00",
+        "status": 200,
+        "size": 1555,
+        "sha256": "db94d8c51ea487c3bf85338e0d662dcd2b60b7d0df5ba21a0f2fdeda4c548c05"
+      }
+    },
+    {
+      "path": "sources/rio_rancho0_service.json",
+      "receipt": {
+        "url": "https://gis.rrnm.gov/arcgis/rest/services/GIS_Hub/Neighborhood_Associations/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:29.072243+00:00",
+        "status": 404,
+        "size": 1245,
+        "sha256": "dc1d54dab6ec8c00f70137927504e4f222c8395f10760b6beecfcfa94e08249f"
+      }
+    },
+    {
+      "path": "sources/rownames_00.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Eagle+River%22+OR+%22Elmendorf+Air+Force+Base%22+OR+%22Girdwood%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.018673+00:00",
+        "status": 200,
+        "size": 201889,
+        "sha256": "ba2bb4692cfeda050d41f3c0b42059eba57d6d4ae91b3d8447f861d7fdc4d31d"
+      }
+    },
+    {
+      "path": "sources/rownames_01.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Little+Rock+Air+Force+Base%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:05.789001+00:00",
+        "status": 200,
+        "size": 14879,
+        "sha256": "8604be4938168acd8793c5d285a20e52a7caec6311d5ebbedac710b8cf33f442"
+      }
+    },
+    {
+      "path": "sources/rownames_02.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Tortolita%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:05.800764+00:00",
+        "status": 200,
+        "size": 591287,
+        "sha256": "991b58d819f4a2d823dfe78c7a671c227bf1f3bf037a3658fdf816c2019fd01f"
+      }
+    },
+    {
+      "path": "sources/rownames_03.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Sun+Valley%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:05.963248+00:00",
+        "status": 200,
+        "size": 210032,
+        "sha256": "509b1870add8b5f43c2bcdb33d51c0d17c34642c48cdc7ac8746579de19386a0"
+      }
+    },
+    {
+      "path": "sources/rownames_04.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22North+Hills%22+OR+%22Shadow+Hills%22+OR+%22Sunland%22+OR+%22Valley+Glen%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.030743+00:00",
+        "status": 200,
+        "size": 233620,
+        "sha256": "3cb2ac629f51a651ce545b33cdbf2771ea10a439ebfaa8097c3725138beef386"
+      }
+    },
+    {
+      "path": "sources/rownames_05.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Los+Serranos%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:05.752780+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_06.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Laguna%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.423755+00:00",
+        "status": 200,
+        "size": 308977,
+        "sha256": "5323b8aa01bc99a939acf469bc668ac910e6b0e361be9323965cea917bced765"
+      }
+    },
+    {
+      "path": "sources/rownames_07.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Glen+Avon%22+OR+%22Pedley%22+OR+%22Rubidoux%22+OR+%22Sunnyslope%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.179478+00:00",
+        "status": 200,
+        "size": 220615,
+        "sha256": "15a41d89d509d528d7b2033b0a06c4c69c3c4343d8559bd5febcca0ea8d5021c"
+      }
+    },
+    {
+      "path": "sources/rownames_08.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Foothill+Ranch%22+OR+%22Portola+Hills%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.145816+00:00",
+        "status": 200,
+        "size": 13651,
+        "sha256": "325bb00463517a29840c2bca3d6ffea661e07d6faac5ffc15cdc9ce1e693599b"
+      }
+    },
+    {
+      "path": "sources/rownames_09.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22San+Joaquin+Hills%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.245273+00:00",
+        "status": 200,
+        "size": 119455,
+        "sha256": "e28bca62e238cf9bd5c3d3a7f5f43850c3fb5a7e8ed75ee0ae41866c8c52d9a2"
+      }
+    },
+    {
+      "path": "sources/rownames_10.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22San+Pasqual%22+OR+%22Sorrento+Valley%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.509982+00:00",
+        "status": 200,
+        "size": 228647,
+        "sha256": "8fc009211689e5395c3f5e43be5d83e5d925a0eabef90387590abb9eda3097f0"
+      }
+    },
+    {
+      "path": "sources/rownames_11.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Visitacion+Valley%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.612833+00:00",
+        "status": 200,
+        "size": 41012,
+        "sha256": "308297595bdb93dc0e3b650e5ab180b21b4c4ff8d7d10831a81c27fa4eaca7dc"
+      }
+    },
+    {
+      "path": "sources/rownames_12.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Seven+Trees%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.443381+00:00",
+        "status": 200,
+        "size": 34386,
+        "sha256": "64f03460258682a55f538d7ba9ec62f746d774e314034b60b5dba1f920fd19e5"
+      }
+    },
+    {
+      "path": "sources/rownames_13.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Castle+Pines+North%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.452865+00:00",
+        "status": 200,
+        "size": 9684,
+        "sha256": "3704412501fe6c55c2e0e8078ca22ab67f7b025b719ea12b054cf116fb83872c"
+      }
+    },
+    {
+      "path": "sources/rownames_14.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Castlewood%22+OR+%22Southglenn%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.067763+00:00",
+        "status": 200,
+        "size": 188775,
+        "sha256": "782c26dd335358ab2ad4b4b11b1cb897d8e1c102d18a398a630aa3d2a6dfb8e5"
+      }
+    },
+    {
+      "path": "sources/rownames_15.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Castlewood%22+OR+%22Southglenn%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.291391+00:00",
+        "status": 200,
+        "size": 188775,
+        "sha256": "782c26dd335358ab2ad4b4b11b1cb897d8e1c102d18a398a630aa3d2a6dfb8e5"
+      }
+    },
+    {
+      "path": "sources/rownames_16.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22City+of+Milford+%28balance%29%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.687153+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_17.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22North+Stamford%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.697611+00:00",
+        "status": 200,
+        "size": 8254,
+        "sha256": "c074bac96f62815234b6a2233af8ae97523842133ae6193b7f48c1df14ce7975"
+      }
+    },
+    {
+      "path": "sources/rownames_18.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Allapattah%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.952034+00:00",
+        "status": 200,
+        "size": 127883,
+        "sha256": "83964666dc991cc9a7907b40579682f40447bee06446d23ffc15002d1d2b8e7a"
+      }
+    },
+    {
+      "path": "sources/rownames_19.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Norland%22+OR+%22Scott+Lake%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.948230+00:00",
+        "status": 200,
+        "size": 47391,
+        "sha256": "5d8746760e63e51e6c553484e5275b6fc29ccbd99bea666d746878feaa8264ea"
+      }
+    },
+    {
+      "path": "sources/rownames_20.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22East+Perrine%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.952141+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_21.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Statenville%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:06.959872+00:00",
+        "status": 200,
+        "size": 12111,
+        "sha256": "bef1019b8db2307212d2e52e10147a87809e0e7b254fcb8f07374933e06e471b"
+      }
+    },
+    {
+      "path": "sources/rownames_22.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Macon%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.630116+00:00",
+        "status": 200,
+        "size": 426083,
+        "sha256": "ebfa1d324953626e5b27c3a871cf3fdd98638732dcc732b1d31513c478f486c7"
+      }
+    },
+    {
+      "path": "sources/rownames_23.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22West+Warrenton%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.205174+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_24.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Preston%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.239329+00:00",
+        "status": 200,
+        "size": 174779,
+        "sha256": "ea4dcf290b0bd2d02187f383b0bbc78ee0af569d545fc9f75fffe16121e83dc0"
+      }
+    },
+    {
+      "path": "sources/rownames_25.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Upper+Alton%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.223803+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_26.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Fairfield+Heights%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.320298+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_27.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Broad+Ripple%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.471718+00:00",
+        "status": 200,
+        "size": 27916,
+        "sha256": "76848b879c33305d261a8379f80ee0d4cbcfeed4f15985b8825221cbb2487a52"
+      }
+    },
+    {
+      "path": "sources/rownames_28.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Indian+Heights%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.864309+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_29.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Buechel%22+OR+%22Fern+Creek%22+OR+%22Okolona%22+OR+%22Saint+Dennis%22+OR+%22Valley+Station%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.756324+00:00",
+        "status": 200,
+        "size": 222895,
+        "sha256": "8cdaee964eeab6c3ec95853006f6e8b759becc43103621081511c85a1ec95c90"
+      }
+    },
+    {
+      "path": "sources/rownames_30.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Buechel%22+OR+%22Fairdale%22+OR+%22Fern+Creek%22+OR+%22Highview%22+OR+%22Newburg%22+OR+%22Okolona%22+OR+%22Pleasure+Ridge+Park%22+OR+%22Saint+Dennis%22+OR+%22Valley+Station%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.000179+00:00",
+        "status": 200,
+        "size": 252304,
+        "sha256": "8d1589ddb8a3b4d2d665091b2989a66340fe5bacd69af831fa02d13e0d6b7e94"
+      }
+    },
+    {
+      "path": "sources/rownames_31.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Amherst+Center%22+OR+%22North+Amherst%22+OR+%22South+Amherst%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.698635+00:00",
+        "status": 200,
+        "size": 36951,
+        "sha256": "40c8d7706c75a2ae4efc57007deabc5a19bf71cfaa7df39494c1f6cd82492c86"
+      }
+    },
+    {
+      "path": "sources/rownames_32.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Hyannis%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.043423+00:00",
+        "status": 200,
+        "size": 217683,
+        "sha256": "d3e9891d5942744a75c04aeb369cf869b0467594ee862871063a2943c8b28e90"
+      }
+    },
+    {
+      "path": "sources/rownames_33.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Bridgewater%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.258210+00:00",
+        "status": 200,
+        "size": 199153,
+        "sha256": "4db52419b658f7644262f5ca92bbda979d50d484c652664ebb5834514fbde7f7"
+      }
+    },
+    {
+      "path": "sources/rownames_34.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22North+Attleborough+Center%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:07.998437+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_35.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Bondsville%22+OR+%22Three+Rivers%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.067511+00:00",
+        "status": 200,
+        "size": 216585,
+        "sha256": "db593c60156516ce62209bd60f6b18ad933622ec804d52e9d89c49f882c6d32c"
+      }
+    },
+    {
+      "path": "sources/rownames_36.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Bondsville%22+OR+%22Palmer%22+OR+%22Three+Rivers%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.340048+00:00",
+        "status": 200,
+        "size": 281943,
+        "sha256": "75c5c89069f6dda451eff26c54e7ed46138df739646505e3117cb7576e1e159d"
+      }
+    },
+    {
+      "path": "sources/rownames_37.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Hamilton+Worcester%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.521793+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_38.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Butcher%27s+Hill%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.269887+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_39.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Chevy+Chase%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.522338+00:00",
+        "status": 200,
+        "size": 329392,
+        "sha256": "989a7840b988a8ffdea57456fa1a76ce48737c7314486924c9aed3b4edba62c2"
+      }
+    },
+    {
+      "path": "sources/rownames_40.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Stambaugh+Iron+River%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.314530+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_41.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Bay+Harbor%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.044934+00:00",
+        "status": 200,
+        "size": 539819,
+        "sha256": "d7ea8e392f7584720707bc6ebf13d97c0312c21a5b5247f0bc4241254df8257a"
+      }
+    },
+    {
+      "path": "sources/rownames_42.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Arnold%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.952335+00:00",
+        "status": 200,
+        "size": 561237,
+        "sha256": "8dde31bc0105020c3f3eaf8d04fdc4b7341919dfe732f778f4455bafabcadafd"
+      }
+    },
+    {
+      "path": "sources/rownames_43.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Butte%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.774299+00:00",
+        "status": 200,
+        "size": 329526,
+        "sha256": "c2b9f6db11eafeb5ee1202be6c86ef9f258f5c80e45cff41d660503961b6d767"
+      }
+    },
+    {
+      "path": "sources/rownames_44.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Scotts+Mill%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:08.621169+00:00",
+        "status": 200,
+        "size": 143595,
+        "sha256": "3cf7c4f848b1e766f62cfd4ef8ce3c79e024956b8a1e3cecbd0f1226fb8b4169"
+      }
+    },
+    {
+      "path": "sources/rownames_45.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Fort+Bragg%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.055618+00:00",
+        "status": 200,
+        "size": 478619,
+        "sha256": "06704e5e48dc1622c926a28229d3f9fbd33461f6ab93f9a210b4313cf4ac3c81"
+      }
+    },
+    {
+      "path": "sources/rownames_46.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Long+Beach%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.222199+00:00",
+        "status": 200,
+        "size": 329399,
+        "sha256": "2f79e69a03e540fd5e37fa312abb28f6809cb23e1fc079fdd6bebb9e950fc46f"
+      }
+    },
+    {
+      "path": "sources/rownames_47.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Greeley%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.466031+00:00",
+        "status": 200,
+        "size": 1374537,
+        "sha256": "2fd07a1b28f1f503d9c46e1680eb7f442465a724865c2762a8eafe65f0de96e3"
+      }
+    },
+    {
+      "path": "sources/rownames_48.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Peapack%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.054842+00:00",
+        "status": 200,
+        "size": 8968,
+        "sha256": "a6aaa937ddb5a1a8861b7ff23d519c12e78fa351a4ec7932957143c7d1a7c7aa"
+      }
+    },
+    {
+      "path": "sources/rownames_49.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Enchanted+Hills%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.299043+00:00",
+        "status": 200,
+        "size": 10692,
+        "sha256": "9532de6f4337e5e08877f81c3e0d4b2afcdc6138c486b2c8e7ab9a1ca419ebf1"
+      }
+    },
+    {
+      "path": "sources/rownames_50.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Holcomb%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.352556+00:00",
+        "status": 200,
+        "size": 304174,
+        "sha256": "51e5bfb563eb93c6ff9f260171473fd9fd76aeecfd06278a03daec9ebef9b70b"
+      }
+    },
+    {
+      "path": "sources/rownames_51.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Hillside%22+OR+%22Rockaway+Point%22+OR+%22Seaside%22+OR+%22Terrace+Heights%22+OR+%22Tremont%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.721322+00:00",
+        "status": 200,
+        "size": 277365,
+        "sha256": "503d36f2b68d729e70bf67a4615e76122f6e07830d1ab46720b93728ac42ece1"
+      }
+    },
+    {
+      "path": "sources/rownames_52.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Central+Valley%22+OR+%22Highland+Mills%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.571925+00:00",
+        "status": 200,
+        "size": 473252,
+        "sha256": "31f61ee94d265c494a8cf528e67180ff36cab858f5d46e78055ed8c6b85ce5e4"
+      }
+    },
+    {
+      "path": "sources/rownames_53.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Collinwood%22+OR+%22Glenville%22+OR+%22Hough%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.596737+00:00",
+        "status": 200,
+        "size": 145175,
+        "sha256": "feaab1aba0f10a945003c3377b71baba7418f06bfae4b9d79cc7c4083b2c5f75"
+      }
+    },
+    {
+      "path": "sources/rownames_54.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Sugarcreek+Police+Dept%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.570579+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_55.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Cordell%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.993507+00:00",
+        "status": 200,
+        "size": 570357,
+        "sha256": "8ec32af50eb4975512b34d14dda124f31c347fc055b4b1ea0cb69e083ccbba15"
+      }
+    },
+    {
+      "path": "sources/rownames_56.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Kenton%22+OR+%22Lents%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.830144+00:00",
+        "status": 200,
+        "size": 239902,
+        "sha256": "d77f58932c6d3054b89e2d68bc3ffc8ba552ecdd976057b020786f1ef532f11c"
+      }
+    },
+    {
+      "path": "sources/rownames_57.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Conemaugh%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.849135+00:00",
+        "status": 200,
+        "size": 93120,
+        "sha256": "f4bd761625e94e5305e810e940ecae3b87f5e3d6f80d38c42a46559d644a4993"
+      }
+    },
+    {
+      "path": "sources/rownames_58.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Center+City%22+OR+%22Tacony%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.882680+00:00",
+        "status": 200,
+        "size": 271326,
+        "sha256": "e82a5ad7a92a6dcee91680a69c98749b1daf9c42b5bacea227a7ee83c0b35f9f"
+      }
+    },
+    {
+      "path": "sources/rownames_59.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Susquehanna%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.094925+00:00",
+        "status": 200,
+        "size": 219758,
+        "sha256": "2f4d909809cb1dcaa954cd0329c9923d5855f66216acb81f6202c330f67615bc"
+      }
+    },
+    {
+      "path": "sources/rownames_60.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Wyomissing+Hills%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:09.975890+00:00",
+        "status": 200,
+        "size": 1151,
+        "sha256": "68e5c9f205d5b4f6802b237c5cc5c22cef29c9341ce21247d17bc8825962effd"
+      }
+    },
+    {
+      "path": "sources/rownames_61.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Hilton+Head%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.287328+00:00",
+        "status": 200,
+        "size": 135523,
+        "sha256": "dc6ffa5e4c4f84c5e8f5fdc74484deaa92386d0e173302ccc4bf1aa40a0e9a51"
+      }
+    },
+    {
+      "path": "sources/rownames_62.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Hartsville%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.118404+00:00",
+        "status": 200,
+        "size": 136240,
+        "sha256": "7a7482cab09982fe74c0ba5fb1cb75c95ce165e47ad758c1af0bed859927e566"
+      }
+    },
+    {
+      "path": "sources/rownames_63.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Lakewood%22+OR+%22Nashville%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.621144+00:00",
+        "status": 200,
+        "size": 425756,
+        "sha256": "c67c3ccea359795176547bbe966e92c4170946702eea79cdb256329e9a496d79"
+      }
+    },
+    {
+      "path": "sources/rownames_64.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Greatwood%22+OR+%22New+Territory%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:12.454397+00:00",
+        "status": 200,
+        "size": 408303,
+        "sha256": "7808a3830cb2dde015e5a29df7390f3789f606540fbbfd05357bb68cb54ba495"
+      }
+    },
+    {
+      "path": "sources/rownames_65.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22East+Hill-Meridian%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.343080+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_66.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Inglewood-Finn+Hill%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.362088+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_67.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Pell+Lake%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.501885+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_68.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Franksville%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.619356+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/rownames_69.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Oneida%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.796293+00:00",
+        "status": 200,
+        "size": 251639,
+        "sha256": "8deed1a19f85fa2a4517e6cc8bc96d260e16b354659224bd27541b6ebe74d723"
+      }
+    },
+    {
+      "path": "sources/rownames_70.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Evergreen%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.655448+00:00",
+        "status": 200,
+        "size": 286466,
+        "sha256": "3890e4695edb7b7211cd071ec366297244c04acfa03b0b4cf801e725340c9b3f"
+      }
+    },
+    {
+      "path": "sources/rownames_71.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Camp+Lake%22%29&num=100",
+        "retrieved_at": "2026-12-02T01:39:10.853275+00:00",
+        "status": 200,
+        "size": 38620,
+        "sha256": "fde3652e333b85bfbd44b92fec230533c5f4d6ab1c2155aa94eab81816a106e2"
+      }
+    },
+    {
+      "path": "sources/san_diego0_0.geojson",
+      "receipt": {
+        "url": "https://services.arcgis.com/oxInpRhVIBxlo4pO/arcgis/rest/services/Neighborhoods/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=2000",
+        "retrieved_at": "2026-12-02T01:35:03.255479+00:00",
+        "status": 200,
+        "size": 6196663,
+        "sha256": "74b3be1e5915f3e815f9c93e15d036ac63694c45c7182dd07e626d5b36bd7a97"
+      }
+    },
+    {
+      "path": "sources/san_diego0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/2bb5016a0ca6467d97ed9a36f9f62044?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.703315+00:00",
+        "status": 200,
+        "size": 2309,
+        "sha256": "2e285fa28bc2470d92874648aabf44a2ac87c9e8c80b33910cb06659bae0ebdc"
+      }
+    },
+    {
+      "path": "sources/san_diego0_layer0.json",
+      "receipt": {
+        "url": "https://services.arcgis.com/oxInpRhVIBxlo4pO/arcgis/rest/services/Neighborhoods/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.808298+00:00",
+        "status": 200,
+        "size": 10432,
+        "sha256": "a75d0921b35d73a73a00697bd17e0bb3ea8868c81044cc1975c9535cafc496ec"
+      }
+    },
+    {
+      "path": "sources/san_diego0_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/oxInpRhVIBxlo4pO?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.621694+00:00",
+        "status": 200,
+        "size": 39103,
+        "sha256": "242e2c2c08263e21683f5ed00b7577987a67aec1b361f39b2ab70b32fb1ec02b"
+      }
+    },
+    {
+      "path": "sources/san_diego0_service.json",
+      "receipt": {
+        "url": "https://services.arcgis.com/oxInpRhVIBxlo4pO/arcgis/rest/services/Neighborhoods/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.965568+00:00",
+        "status": 200,
+        "size": 4548,
+        "sha256": "89efbff9423dd0a78921a4f90cbba53a032999c0268b1a0a9701ea3df700b144"
+      }
+    },
+    {
+      "path": "sources/san_diego1_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/93bac3ccd3ed4a70aa88862e62414d29?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.335882+00:00",
+        "status": 200,
+        "size": 3250,
+        "sha256": "bff2766865b389c827ecd43cf88435d827fbb28ad5ba098e4de5dc3fc205f2af"
+      }
+    },
+    {
+      "path": "sources/san_diego1_org.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/portals/oxInpRhVIBxlo4pO?f=pjson",
+        "retrieved_at": "2026-12-02T01:34:36.276197+00:00",
+        "status": 200,
+        "size": 39103,
+        "sha256": "242e2c2c08263e21683f5ed00b7577987a67aec1b361f39b2ab70b32fb1ec02b"
+      }
+    },
+    {
+      "path": "sources/san_diego1_service.json",
+      "receipt": {
+        "url": "https://services.arcgis.com/oxInpRhVIBxlo4pO/arcgis/rest/services/Neighborhoods_defined_by_police_dept/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.479398+00:00",
+        "status": 200,
+        "size": 5486,
+        "sha256": "f4de371c03a1951cfc43526616d951edf9e0802a234a083405607c8988c81654"
+      }
+    },
+    {
+      "path": "sources/san_jose0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/9c03b6eb70e14284b903460de164aba1?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:27.655641+00:00",
+        "status": 200,
+        "size": 3965,
+        "sha256": "5d4e4ef5a12d715e574b4a5dd5f8f78658c68609fc5e447d67f63833102b9db3"
+      }
+    },
+    {
+      "path": "sources/sanjose_open_data.html",
+      "receipt": {
+        "url": "https://www.sanjoseca.gov/your-government/departments-offices/information-technology/open-data",
+        "retrieved_at": "2026-12-02T01:39:07.267734+00:00",
+        "status": 403,
+        "size": 467,
+        "sha256": "323884e7851ba3d1c98f6e6200145cf426768bd8813e15065f7b06e09edd4ca0"
+      }
+    },
+    {
+      "path": "sources/search_00.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Jurupa+Valley%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:03.546999+00:00",
+        "status": 200,
+        "size": 122095,
+        "sha256": "260353aa2c2f856fb411e7dbd509b25e94a2844acc2aaa81fe173b72adec0b83"
+      }
+    },
+    {
+      "path": "sources/search_01.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Castle+Pines+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:03.315768+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_02.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Centennial%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:03.354369+00:00",
+        "status": 200,
+        "size": 290627,
+        "sha256": "19ec5b1a5d161b2675d3ed9f6d9fd68d9bbf41881a1bfc2426ec35d683d40392"
+      }
+    },
+    {
+      "path": "sources/search_03.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Centennial+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:03.307645+00:00",
+        "status": 200,
+        "size": 15678,
+        "sha256": "eec4786172ee80036d299918837b1494d0d542b87f8fd1f97955ebf5137b0855"
+      }
+    },
+    {
+      "path": "sources/search_04.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Macon-Bibb+County%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:03.569855+00:00",
+        "status": 200,
+        "size": 429264,
+        "sha256": "702e14b448faaed968cdccfd32a787ccf571b3e61e01013ae010195860e90749"
+      }
+    },
+    {
+      "path": "sources/search_05.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Webster+County+unified+government%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:03.583077+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_06.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Indianapolis%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.072768+00:00",
+        "status": 200,
+        "size": 528729,
+        "sha256": "ca1b5e2fab3f9d4a45a69244d14db2e3197bc5ccf080ae61720089ffab7705f4"
+      }
+    },
+    {
+      "path": "sources/search_07.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Louisville%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.597444+00:00",
+        "status": 200,
+        "size": 984768,
+        "sha256": "929be02335ccc0e995d1ccd3db967a5d49bacf66f038dbbb29a1fa757750e3a9"
+      }
+    },
+    {
+      "path": "sources/search_08.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Louisville%2FJefferson+County+metro+government+%28balance%29%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:03.828525+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_09.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Barnstable%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.072643+00:00",
+        "status": 200,
+        "size": 386058,
+        "sha256": "db992ab7ec3e26b290a7e2ff56c7a4ad17d617d03176704dbb42053202739d72"
+      }
+    },
+    {
+      "path": "sources/search_10.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Palmer%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.274129+00:00",
+        "status": 200,
+        "size": 1967000,
+        "sha256": "24e108603c6b960f69fc815bc016b920c32299fccdb260b84f2c99a645dc73e7"
+      }
+    },
+    {
+      "path": "sources/search_11.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Palmer+Town+city%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.100318+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_12.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Peapack+and+Gladstone+borough%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.358106+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_13.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Woodbury%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.597521+00:00",
+        "status": 200,
+        "size": 239296,
+        "sha256": "34c83a7419e1622a7c7bb36b8bedc8623d02d67f33551c214cffb417d7a18ac8"
+      }
+    },
+    {
+      "path": "sources/search_14.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Susquehanna+Depot+borough%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.382595+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_15.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Hartsville%2FTrousdale+County%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.595065+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_16.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Nashville-Davidson+metropolitan+government+%28balance%29%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.655073+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/search_17.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Caledonia%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:04.910451+00:00",
+        "status": 200,
+        "size": 251213,
+        "sha256": "64ea975e9cb57999708507d90f6549248b3afa46c4b439eba0fa04c0155bdbd9"
+      }
+    },
+    {
+      "path": "sources/search_18.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Hobart%22+%28neighborhood+OR+neighbourhood+OR+communities+OR+village%29&num=100",
+        "retrieved_at": "2026-12-02T01:31:05.121162+00:00",
+        "status": 200,
+        "size": 185511,
+        "sha256": "eed75393b2a75d9e8f1855c0ab648161e881775fb00dfa6810c766724f212222"
+      }
+    },
+    {
+      "path": "sources/sf_analysis.geojson",
+      "receipt": {
+        "url": "https://data.sf.gov/resource/j2bu-swwd.geojson",
+        "retrieved_at": "2026-12-02T01:31:38.677962+00:00",
+        "status": 200,
+        "size": 1713909,
+        "sha256": "376c25348e45a41c540d995c3557ef48232805a152953da75ced2e5b66c86621"
+      }
+    },
+    {
+      "path": "sources/sf_analysis_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/09801373234345c4a8722aac1c141e78?f=pjson",
+        "retrieved_at": "2026-12-02T01:31:36.830742+00:00",
+        "status": 200,
+        "size": 4115,
+        "sha256": "9ad98533b3af1db179ea8ada20c359441df9fbe005c1460fa56e016775328766"
+      }
+    },
+    {
+      "path": "sources/sf_analysis_metadata.json",
+      "receipt": {
+        "url": "https://data.sf.gov/api/views/j2bu-swwd.json",
+        "retrieved_at": "2026-12-02T01:31:37.669910+00:00",
+        "status": 200,
+        "size": 7621,
+        "sha256": "e5ffe4f175d3059dfbf958240313ea359a3aaac035fe265c027cb37b189a785f"
+      }
+    },
+    {
+      "path": "sources/stamford_portal.html",
+      "receipt": {
+        "url": "https://data-stamfordct.opendata.arcgis.com/",
+        "retrieved_at": "2026-12-02T01:32:50.147132+00:00",
+        "status": 200,
+        "size": 5419,
+        "sha256": "d4c437662c47ba35c538b49067da7fc823232c244c2b31be7cec1f0d0873f460"
+      }
+    },
+    {
+      "path": "sources/sugar_land0_item.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/3376730b78b340e98347dc891f61bc1e?f=pjson",
+        "retrieved_at": "2026-12-02T01:32:28.704790+00:00",
+        "status": 200,
+        "size": 1532,
+        "sha256": "d3551481153de2bfad621e2e04f1c63e0c5a3b530c913991ffa5268a9719fba8"
+      }
+    },
+    {
+      "path": "sources/target_anchorage.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=title%3A%22Community+Councils%22+AND+owner%3AMOA_HostedServices&num=100",
+        "retrieved_at": "2026-12-02T01:32:50.894298+00:00",
+        "status": 200,
+        "size": 1839,
+        "sha256": "56d9daca9ec79a22158edc3082a22c8acae07b2ed88ae6ab558cb89fd5c79760"
+      }
+    },
+    {
+      "path": "sources/target_baltimore.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=title%3ANeighborhood+AND+%28owner%3ABaltimoreCity+OR+owner%3ABCIT_OpenData%29&num=100",
+        "retrieved_at": "2026-12-02T01:32:50.211794+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/target_baltimore_all.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Neighborhood+Statistical+Area%22+AND+Baltimore&num=100",
+        "retrieved_at": "2026-12-02T01:35:03.234951+00:00",
+        "status": 200,
+        "size": 290636,
+        "sha256": "9f7919755c1b43fda82998237a8aae0d7b4d63b21345d3be00ceb8cec5f8b293"
+      }
+    },
+    {
+      "path": "sources/target_la_all.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=owner%3Aboegis_lahub+AND+%28title%3ACommunity+OR+title%3ANeighborhood%29&num=100",
+        "retrieved_at": "2026-12-02T01:35:02.748765+00:00",
+        "status": 200,
+        "size": 1455,
+        "sha256": "68e3534cfd8da61a5a6ace06d64504f0a873ebbc122c6bb99db96a264526892b"
+      }
+    },
+    {
+      "path": "sources/target_la_communities.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=title%3ACommunities+AND+orgid%3AdhqQdYYIHLw2LODl&num=100",
+        "retrieved_at": "2026-12-02T01:32:50.312105+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/target_la_names.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Community+Names%22+AND+owner%3AGeoHub_admin&num=100",
+        "retrieved_at": "2026-12-02T01:32:49.678356+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/target_miami_net.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=owner%3ACityMiamiFL+AND+%28NET+OR+Allapattah+OR+title%3ANeighborhood%29&num=100",
+        "retrieved_at": "2026-12-02T01:35:53.281422+00:00",
+        "status": 200,
+        "size": 15277,
+        "sha256": "794b23a5a13be1dcc1da2ed4233fa7ac431ca91402378a834269f75ce5cd730c"
+      }
+    },
+    {
+      "path": "sources/target_nyc_labels.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=title%3A%22Neighborhood+Names%22+AND+owner%3ADCP_GIS&num=100",
+        "retrieved_at": "2026-12-02T01:35:53.253900+00:00",
+        "status": 200,
+        "size": 2422,
+        "sha256": "f8242f46f677a91fc0d582be25888d7249b8e4663da3dd3c3af4478d6b747ddb"
+      }
+    },
+    {
+      "path": "sources/target_philadelphia.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Planning+Analysis+Sections%22&num=100",
+        "retrieved_at": "2026-12-02T01:32:50.503633+00:00",
+        "status": 200,
+        "size": 10593,
+        "sha256": "77e4f1566bfee9a244fc3bed411e1c9b268d674b4ec326de7305f7324e65e280"
+      }
+    },
+    {
+      "path": "sources/target_portland_hosted.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=owner%3Acgis.maps+AND+title%3ANeighborhood&num=100",
+        "retrieved_at": "2026-12-02T01:35:53.257597+00:00",
+        "status": 200,
+        "size": 34860,
+        "sha256": "c766c984b3e925921221e8648615b07dee362c944c8a7da07491c2d191e176e6"
+      }
+    },
+    {
+      "path": "sources/target_stamford_terms.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=owner%3AStamfordGIS+AND+title%3ANeighborhood&num=100",
+        "retrieved_at": "2026-12-02T01:35:53.229360+00:00",
+        "status": 200,
+        "size": 59,
+        "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+      }
+    },
+    {
+      "path": "sources/tl_2020_01_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_01_place.zip",
+        "retrieved_at": "2026-11-16T05:02:32.482805+00:00",
+        "status": 200,
+        "size": 4954870,
+        "sha256": "6441f037cf4740e070a1bf4734336ca5296da208c01c166c5a76b119fd6dfa36"
+      }
+    },
+    {
+      "path": "sources/tl_2020_02_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_02_place.zip",
+        "retrieved_at": "2026-11-16T05:02:34.411875+00:00",
+        "status": 200,
+        "size": 2791367,
+        "sha256": "dceaed22eaa54312428cb0b88b570bbda5e4cb9f52c31a46537c8c5910093e24"
+      }
+    },
+    {
+      "path": "sources/tl_2020_04_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_04_place.zip",
+        "retrieved_at": "2026-11-16T05:02:36.264572+00:00",
+        "status": 200,
+        "size": 2787297,
+        "sha256": "8c32c347e7c1a0b4b7a2d370a9f071936285c401875e206ca3bcdf582300f25e"
+      }
+    },
+    {
+      "path": "sources/tl_2020_05_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_05_place.zip",
+        "retrieved_at": "2026-11-16T05:02:37.629376+00:00",
+        "status": 200,
+        "size": 2326160,
+        "sha256": "7e0f8bb36805f1821fb505b862eaba8c0c36bd64298b59d6a561448740c7b653"
+      }
+    },
+    {
+      "path": "sources/tl_2020_06_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_06_place.zip",
+        "retrieved_at": "2026-11-16T05:02:39.755461+00:00",
+        "status": 200,
+        "size": 9587555,
+        "sha256": "ac6e5df9062d9768585e53cd93059b13e7377edf8e18a17b9ff56dad183e5fbd"
+      }
+    },
+    {
+      "path": "sources/tl_2020_08_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_08_place.zip",
+        "retrieved_at": "2026-11-16T05:02:40.922328+00:00",
+        "status": 200,
+        "size": 2687817,
+        "sha256": "3f5f0c917a4005c8c4fa081610db03f10ac3a83af98654849b7ea6936ae0694b"
+      }
+    },
+    {
+      "path": "sources/tl_2020_09_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_09_place.zip",
+        "retrieved_at": "2026-11-16T05:02:42.355917+00:00",
+        "status": 200,
+        "size": 867378,
+        "sha256": "f9b6012ea093c46c8e2af60c591eb9acadc571509e806182eefcd3d7752f72c9"
+      }
+    },
+    {
+      "path": "sources/tl_2020_11_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_11_place.zip",
+        "retrieved_at": "2026-11-16T06:29:47.115378+00:00",
+        "status": 200,
+        "size": 84312,
+        "sha256": "fdf452248609a770aa41447b4be5d7e9e498fda4335309d050c7f396d22f6479"
+      }
+    },
+    {
+      "path": "sources/tl_2020_12_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_12_place.zip",
+        "retrieved_at": "2026-11-16T05:02:44.404728+00:00",
+        "status": 200,
+        "size": 6427388,
+        "sha256": "ed71ffb09326a6ce28d2b7201b6fedc09ca202874638e7971f4ab877902cea54"
+      }
+    },
+    {
+      "path": "sources/tl_2020_13_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_13_place.zip",
+        "retrieved_at": "2026-11-16T05:02:46.337824+00:00",
+        "status": 200,
+        "size": 4662496,
+        "sha256": "dc5bade835855dcc531e2793820b4924fbec177388ee367a92e2fb63519cae43"
+      }
+    },
+    {
+      "path": "sources/tl_2020_15_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_15_place.zip",
+        "retrieved_at": "2026-11-16T05:02:47.662153+00:00",
+        "status": 200,
+        "size": 750984,
+        "sha256": "93fc21bf4fe2080ec587678fa9a8f3009cfb8d5fc293263a30256cbd1b0b3e68"
+      }
+    },
+    {
+      "path": "sources/tl_2020_16_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_16_place.zip",
+        "retrieved_at": "2026-11-16T06:29:55.386941+00:00",
+        "status": 200,
+        "size": 1003589,
+        "sha256": "30f84c0bddf591ac8383dca214a75d3756e16e975c402713fe2658d03b0a689c"
+      }
+    },
+    {
+      "path": "sources/tl_2020_17_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_17_place.zip",
+        "retrieved_at": "2026-11-16T05:02:49.653422+00:00",
+        "status": 200,
+        "size": 5887654,
+        "sha256": "2ebeb9eeb1800bd72dcd70c2f90a4b5af0114b0b250dbb96e429ff0108456db6"
+      }
+    },
+    {
+      "path": "sources/tl_2020_18_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_18_place.zip",
+        "retrieved_at": "2026-11-16T05:02:51.078517+00:00",
+        "status": 200,
+        "size": 1986012,
+        "sha256": "7300b8bcc2191d34b0c57a9514401e19cab0ef7da04aa007db1713b8765ee4f0"
+      }
+    },
+    {
+      "path": "sources/tl_2020_19_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_19_place.zip",
+        "retrieved_at": "2026-11-16T05:02:52.821359+00:00",
+        "status": 200,
+        "size": 1831263,
+        "sha256": "0e30a0b6572eb910993362f5fc58b63aa823332d0d2981782d7e20e116f53a80"
+      }
+    },
+    {
+      "path": "sources/tl_2020_20_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_20_place.zip",
+        "retrieved_at": "2026-11-30T15:59:15.945645+00:00",
+        "status": 200,
+        "size": 1603198,
+        "sha256": "abd5cb132f2303b5c01344f153b78c11dc10f62f0e8538611be772534c150991"
+      }
+    },
+    {
+      "path": "sources/tl_2020_21_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_21_place.zip",
+        "retrieved_at": "2026-11-16T05:02:53.553014+00:00",
+        "status": 200,
+        "size": 2528212,
+        "sha256": "0fd6590255c11067af0e4dd04718984cdd362655d0c71780d6b947c0bb59753e"
+      }
+    },
+    {
+      "path": "sources/tl_2020_22_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_22_place.zip",
+        "retrieved_at": "2026-11-16T05:02:55.415393+00:00",
+        "status": 200,
+        "size": 1851538,
+        "sha256": "dbab8859c6199ed24c9eff6f6df3e3262e2a1de6777e2b27a30ebcefbf522382"
+      }
+    },
+    {
+      "path": "sources/tl_2020_23_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_23_place.zip",
+        "retrieved_at": "2026-11-16T05:02:56.811150+00:00",
+        "status": 200,
+        "size": 668562,
+        "sha256": "5be61d58a011dacfdb0e5b7bd97d15880525a5fb7e6ab8ea3f19aa49a0003715"
+      }
+    },
+    {
+      "path": "sources/tl_2020_24_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_24_place.zip",
+        "retrieved_at": "2026-11-16T05:02:58.547361+00:00",
+        "status": 200,
+        "size": 2563783,
+        "sha256": "0b0dc8d1769136e0dd8c82a684a4948ff959c430b26db464c216a825a764ff90"
+      }
+    },
+    {
+      "path": "sources/tl_2020_25_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_25_place.zip",
+        "retrieved_at": "2026-11-16T05:03:00.120058+00:00",
+        "status": 200,
+        "size": 1158393,
+        "sha256": "e28199498c856c1478bf33605da6aa8b5f333bbfbb55e9be07e07ec2a904373e"
+      }
+    },
+    {
+      "path": "sources/tl_2020_26_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_26_place.zip",
+        "retrieved_at": "2026-11-16T05:03:00.868800+00:00",
+        "status": 200,
+        "size": 1428405,
+        "sha256": "1ebb5b9c7305ceefa98c8bd5a79169828d499d8e2941411f9ab945410d64c137"
+      }
+    },
+    {
+      "path": "sources/tl_2020_27_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_27_place.zip",
+        "retrieved_at": "2026-11-16T05:03:03.000992+00:00",
+        "status": 200,
+        "size": 2387526,
+        "sha256": "dbad8e105b2dd5667b8e474caaf9585f7c074b7ed939b64486620886d54976aa"
+      }
+    },
+    {
+      "path": "sources/tl_2020_28_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_28_place.zip",
+        "retrieved_at": "2026-11-16T05:03:04.521371+00:00",
+        "status": 200,
+        "size": 1448492,
+        "sha256": "5f54a5744358807ce644057bcaf3453dc2f7275c2eb9eb63f2a24e3416bdd08d"
+      }
+    },
+    {
+      "path": "sources/tl_2020_29_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_29_place.zip",
+        "retrieved_at": "2026-11-16T05:03:06.218572+00:00",
+        "status": 200,
+        "size": 2893269,
+        "sha256": "5079c97c20d72912b5ae32f017b0bf7e68404a9c29020f1d0bff707e361a9c08"
+      }
+    },
+    {
+      "path": "sources/tl_2020_30_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_30_place.zip",
+        "retrieved_at": "2026-11-16T06:29:49.078074+00:00",
+        "status": 200,
+        "size": 2214404,
+        "sha256": "ae43d819e49906df0816b5b70da07088a0e95ae5f76134e59959ea3807c5b538"
+      }
+    },
+    {
+      "path": "sources/tl_2020_31_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_31_place.zip",
+        "retrieved_at": "2026-11-16T06:29:53.791402+00:00",
+        "status": 200,
+        "size": 734471,
+        "sha256": "02c4377b6fdc6ea430ca7d02cda82e7837397e85cab4b1bef8947beaeafebe0b"
+      }
+    },
+    {
+      "path": "sources/tl_2020_33_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_33_place.zip",
+        "retrieved_at": "2026-11-16T06:29:52.312817+00:00",
+        "status": 200,
+        "size": 370568,
+        "sha256": "b526235abc0b22e4130b1216762b90bf7d99670cb9fda13d5d2144804eef1b54"
+      }
+    },
+    {
+      "path": "sources/tl_2020_34_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_34_place.zip",
+        "retrieved_at": "2026-11-16T05:03:07.859705+00:00",
+        "status": 200,
+        "size": 2855806,
+        "sha256": "ff1d6afa2f1e08361099847f991b8b5d5a3e7e368ae383db46683553cba0ce12"
+      }
+    },
+    {
+      "path": "sources/tl_2020_35_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_35_place.zip",
+        "retrieved_at": "2026-11-16T05:03:08.635798+00:00",
+        "status": 200,
+        "size": 2315012,
+        "sha256": "e8391b6b369f699a55de7e8763acbae9dd03cc7e6ff5dcc20343de0cadb40c2d"
+      }
+    },
+    {
+      "path": "sources/tl_2020_36_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_36_place.zip",
+        "retrieved_at": "2026-11-16T05:03:10.790419+00:00",
+        "status": 200,
+        "size": 3249998,
+        "sha256": "53e18de521985dbd69c2ad1c62aa5143dec0411ca122f4eaa395ff61f40b10b5"
+      }
+    },
+    {
+      "path": "sources/tl_2020_37_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_37_place.zip",
+        "retrieved_at": "2026-11-16T05:03:12.768973+00:00",
+        "status": 200,
+        "size": 7625398,
+        "sha256": "b50d3b529983dc29afbb8fb522b558ccbd86acd319d2d9a5ed5fd63eed1608a7"
+      }
+    },
+    {
+      "path": "sources/tl_2020_39_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_39_place.zip",
+        "retrieved_at": "2026-11-16T05:03:14.607367+00:00",
+        "status": 200,
+        "size": 3777800,
+        "sha256": "56033d7aaf4a6ce20ecbf860aab370101863475e9f21ad9c679a304c682edc79"
+      }
+    },
+    {
+      "path": "sources/tl_2020_40_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_40_place.zip",
+        "retrieved_at": "2026-11-16T05:03:15.363374+00:00",
+        "status": 200,
+        "size": 2870084,
+        "sha256": "3307921d51731463452c4a45291d8203d462eff2de5007c1b5625d6ebd85a014"
+      }
+    },
+    {
+      "path": "sources/tl_2020_41_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_41_place.zip",
+        "retrieved_at": "2026-11-16T05:03:17.414402+00:00",
+        "status": 200,
+        "size": 2242324,
+        "sha256": "679248a28caa2d73a58a79d14f8958121c341c868f5fac943fb0b90d552175dd"
+      }
+    },
+    {
+      "path": "sources/tl_2020_42_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_42_place.zip",
+        "retrieved_at": "2026-11-16T05:03:18.236653+00:00",
+        "status": 200,
+        "size": 4284751,
+        "sha256": "3a9b5e14ae96bb6201795b1c18bdec7cf8f2a797f7b34b322ccb4f0dd11efa1d"
+      }
+    },
+    {
+      "path": "sources/tl_2020_45_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_45_place.zip",
+        "retrieved_at": "2026-11-16T05:03:20.540729+00:00",
+        "status": 200,
+        "size": 4791165,
+        "sha256": "b2d9e5741ca711c2a3cc16c783f6cb282d196aa6e52cc83474227dad2e94e985"
+      }
+    },
+    {
+      "path": "sources/tl_2020_46_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_46_place.zip",
+        "retrieved_at": "2026-11-16T05:03:21.935151+00:00",
+        "status": 200,
+        "size": 775650,
+        "sha256": "7a3f8293c469a270360ced8881b642d492e79d67360d72081f14ffc791238af3"
+      }
+    },
+    {
+      "path": "sources/tl_2020_47_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_47_place.zip",
+        "retrieved_at": "2026-11-16T05:03:23.794822+00:00",
+        "status": 200,
+        "size": 4748901,
+        "sha256": "84968a1ad12294e536f6b958fbcbe36efbe0864d700b8b95d2a5d6cf550cd697"
+      }
+    },
+    {
+      "path": "sources/tl_2020_48_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_48_place.zip",
+        "retrieved_at": "2026-11-16T05:03:25.859305+00:00",
+        "status": 200,
+        "size": 8979278,
+        "sha256": "52dd19aef521cac977c3093d68267e4b1128448f002938a225550e84cd14ff6b"
+      }
+    },
+    {
+      "path": "sources/tl_2020_49_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_49_place.zip",
+        "retrieved_at": "2026-11-16T05:03:27.463094+00:00",
+        "status": 200,
+        "size": 1528554,
+        "sha256": "da3b69df46a4323c8c26a4fe8c56e12f579e0b8060afc121a9e07ae165be4858"
+      }
+    },
+    {
+      "path": "sources/tl_2020_50_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_50_place.zip",
+        "retrieved_at": "2026-11-16T06:29:56.780245+00:00",
+        "status": 200,
+        "size": 565031,
+        "sha256": "8cda6f7d6286e405e64c89cf642b3ea008609d211a840735ef6c1eff56131145"
+      }
+    },
+    {
+      "path": "sources/tl_2020_51_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_51_place.zip",
+        "retrieved_at": "2026-11-16T05:03:29.299212+00:00",
+        "status": 200,
+        "size": 3680928,
+        "sha256": "a20950e52e1136a1b3fe4d92dfa6b339b01b7098d0d25bfa4920c8cc940b9f41"
+      }
+    },
+    {
+      "path": "sources/tl_2020_53_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_53_place.zip",
+        "retrieved_at": "2026-11-16T05:03:30.043043+00:00",
+        "status": 200,
+        "size": 2826224,
+        "sha256": "f2000e0d5b7b38a0ff401b16a10d9c1084c1cabbf38dd852af1ec21cd7fa726e"
+      }
+    },
+    {
+      "path": "sources/tl_2020_54_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_54_place.zip",
+        "retrieved_at": "2026-11-16T05:03:31.835116+00:00",
+        "status": 200,
+        "size": 1545830,
+        "sha256": "63ff5ecee05ba229026c5fdfc851143261a6fb8e7d9b4430d3229aa9182b369b"
+      }
+    },
+    {
+      "path": "sources/tl_2020_55_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_55_place.zip",
+        "retrieved_at": "2026-11-16T06:29:51.034346+00:00",
+        "status": 200,
+        "size": 3313933,
+        "sha256": "741a6c89fe86d46a6ad8aee2d3b6bec3d19164222ae1fc1c72a85ec50c175065"
+      }
+    },
+    {
+      "path": "sources/tl_2020_56_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_56_place.zip",
+        "retrieved_at": "2026-11-16T05:03:32.890426+00:00",
+        "status": 200,
+        "size": 910635,
+        "sha256": "d8c2122ffe03409d75fb20a5af6924c9c91de23a1519c87f7c1839fd2b1edd21"
+      }
+    },
+    {
+      "path": "sources/tl_2020_72_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_72_place.zip",
+        "retrieved_at": "2026-11-28T11:38:00.764575+00:00",
+        "status": 200,
+        "size": 740003,
+        "sha256": "08883fd86c79a976bb03621bf342a8e06017cefea5984ce2b918daa0f7cd1e7d"
+      }
+    }
+  ],
+  "source_data_handling": "All geometry and source coordinates are reference inputs only. No source geometry or coordinates are copied into the contribution, ledger or event. Only source names, identifiers, distances, boolean tests, terms and five-field receipts are recorded.",
+  "Cleveland_notice": "Contains information from City of Cleveland Open Data, Neighborhood Characteristics, made available under the Open Data Commons Open Database License (ODbL) 1.0. The two derived classification bindings and their source references are available under ODbL 1.0; no source geometry is redistributed. Existing CSC identifiers, points and all other fields are unchanged."
+}
