@@ -128,8 +128,8 @@ In `PL.json`, `municipality` is a gmina (`gmina wiejska` or `gmina miejsko-wiejs
 not a town. An urban-rural gmina and its town can share a name (Krobia, Nowogrodziec), and the gmina's population
 includes the town's, so do not add the two. An urban gmina (`gmina miejska`) is the town itself and is typed `city`.
 Villages (`village` / `wieś`) and towns (`city` / `miasto`) are level 4, linked by `parent_id` to their gmina where
-the gmina has a reviewed row (474 are not yet linked). This describes reviewed rows. The 88 legacy `adm3` and 4 `adm2` rows are not yet
-reviewed: some are towns, such as Bielsko-Biała (85861) and Jastrzębie-Zdrój (86528), and others carry a gmina's
+the gmina has a reviewed row (477 are not yet linked). This describes reviewed rows. The 83 legacy `adm3` rows and 1 `adm2` row remain held:
+some are towns, such as Jastrzębie-Zdrój (86528), and others carry a gmina's
 Wikidata item, so keep them in a settlement list. Many gminy have no separate row for their seat yet, so leaving out
 `municipality` would drop that place too. The settlement filter below keeps Polish rows until v7 reviews them, so its
 results include gminy.
