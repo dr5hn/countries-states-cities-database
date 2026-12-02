@@ -297,7 +297,7 @@ proved places inside them link to it through `county_id`. Aragón's memberships 
 held pending source evidence. Regions without a statutory tier keep municipios at level 3
 and do not gain artificial county records or reserved blank levels.
 
-The reviewed Spain package has 8,962 rows: 661 new municipios and 104 reused existing municipio rows; eight unmerged duplicate additions were discarded. All 20 proposed population clears were rechecked: 9 master values restored and held, 9 exact other-unit totals cleared, La Vall d'Alcalà's 348,901 cleared, and Galera replaced with its own 2025 municipio count. Spain L/D is 99.43% and dated population is 96.54%.
+The reviewed Spain municipio package (#2297) brought Spain to 8,962 rows: 661 new municipios and 104 reused existing municipio rows; eight unmerged duplicate additions were discarded. All 20 proposed population clears were rechecked: 9 master values restored and held, 9 exact other-unit totals cleared, La Vall d'Alcalà's 348,901 cleared, and Galera replaced with its own 2025 municipio count. At that point Spain L/D was 99.43% and dated population 96.54%; later pull requests have since added rows.
 
 ### Uruguay
 
