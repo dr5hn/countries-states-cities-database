@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "base_commit": "ce89cd064fefa2078962b5397b3f3fec7a7be3bc",
+  "ledger_path": ".github/fixes-docs/ledgers/au_pop5_v6x.jsonl",
+  "ledger_sha256": "08ec6c71f76314dc531fc8f71d32eb4b0ab63afa9ea4e1a8417fc39cf14c3229",
+  "sources": {
+    "SAL_2021.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SAL_2021_AUST_GDA2020_SHP.zip",
+        "retrieved_at": "2026-10-09T06:32:08.595402+00:00",
+        "status": 200,
+        "sha256": "1284f6aa4a5eedbe6d0b8c71099494f634d59f1500532c1944b8227b4d1474ca",
+        "bytes": 104064114
+      },
+      "edition": "ASGS Edition 3 2021 GDA2020",
+      "terms": "CC BY 4.0",
+      "path": "sources/SAL_2021.zip"
+    },
+    "geoscape_tas_lga.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/02565094-6b52-4d51-8a35-2273c711d60d/resource/476e9fcf-0205-4c77-8b43-2815f2c89094/download/tas_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:31.583957+00:00",
+        "status": 200,
+        "sha256": "3340c3c7dc57f527b82d8025c485efd10e1b8b6864a9f4fbede1cf34a46cffac",
+        "bytes": 20954787
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_tas_lga.zip"
+    },
+    "geoscape_sa_localities.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/bcfcfc9a-7c8d-479a-9bdf-b95ca66ad29a/resource/cb118876-5e7a-497f-86f3-8fd820292016/download/sa_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:40.147858+00:00",
+        "status": 200,
+        "sha256": "0ea80b18d996fd4f473b55cd4ac159fc44bb3cc51a3b61c6ffb39166f4786f21",
+        "bytes": 12567382
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_sa_localities.zip"
+    },
+    "geoscape_qld_localities.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/6bedcb55-1b1f-457b-b092-58e88952e9f0/resource/f49bb1ab-13d1-4ba8-b759-5a99f433bfa3/download/qld_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:36.811942+00:00",
+        "status": 200,
+        "sha256": "2714a1cb64b472d2223700b207bc3bf382dfae89692c4e3c5bf9e911a8c84584",
+        "bytes": 16850674
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_qld_localities.zip"
+    },
+    "2021_GCP_LGA_for_AUS_short-header.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_LGA_for_AUS_short-header.zip",
+        "retrieved_at": "2026-11-16T11:50:44.168110+00:00",
+        "status": 200,
+        "sha256": "7d7f0132c73c42b23ebb28df85424f6483a5062f44f0233d2b60a499fbe71dd2",
+        "bytes": 13827380
+      },
+      "edition": "2021 Census G01 usual residents Tot_P_P",
+      "terms": "CC BY 4.0",
+      "path": "sources/2021_GCP_LGA_for_AUS_short-header.zip"
+    },
+    "LGA_2021.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/LGA_2021_AUST_GDA2020_SHP.zip",
+        "retrieved_at": "2026-11-18T08:08:33.386755+00:00",
+        "status": 200,
+        "sha256": "3b42e527d3fb946fec937ed6f76b8cad9882047b46188295988c3bcaab90b99a",
+        "bytes": 39858973
+      },
+      "edition": "ASGS Edition 3 2021 GDA2020",
+      "terms": "CC BY 4.0",
+      "path": "sources/LGA_2021.zip"
+    },
+    "SUA_2021.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SUA_2021_AUST_GDA2020.zip",
+        "retrieved_at": "2026-12-02T09:03:33.693888+00:00",
+        "status": 200,
+        "bytes": 25508365,
+        "sha256": "5e256109bb9dedbbcb3ad271bfeb4b820d2f0862811ebae0899b7e9102a82f41"
+      },
+      "edition": "ASGS Edition 3 2021 GDA2020",
+      "terms": "CC BY 4.0",
+      "path": "sources/SUA_2021.zip"
+    },
+    "geoscape_wa_localities.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/6a0ec945-c880-4882-8a81-4dbcb85e74e5/resource/d88e0e12-a74c-4085-b7e8-31bb2aee080a/download/wa_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:41.146212+00:00",
+        "status": 200,
+        "sha256": "f5200b312dcb03b5aa67756859f183d8d007844c54b802dabf5839c06ec045c6",
+        "bytes": 21059438
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_wa_localities.zip"
+    },
+    "geoscape_wa_lga.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/8a8e0037-e474-422f-8026-241c7c88551f/resource/4d2422e2-9b15-4932-89f8-f6e756fb5b82/download/wa_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:30.809998+00:00",
+        "status": 200,
+        "sha256": "c4e99470add80bdf2392e6a5ab7274fbefba0c2e1863a9ee519aa54b0e1cb2dd",
+        "bytes": 4057678
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_wa_lga.zip"
+    },
+    "UCL_2021.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/UCL_2021_AUST_GDA2020_SHP.zip",
+        "retrieved_at": "2026-10-19T15:47:01.991884+00:00",
+        "status": 200,
+        "sha256": "dd913e44591b947f0cd9796210cc7ad7095028ccab2494e68cdbc78056e8b26e",
+        "bytes": 30116599
+      },
+      "edition": "ASGS Edition 3 2021 GDA2020",
+      "terms": "CC BY 4.0",
+      "path": "sources/UCL_2021.zip"
+    },
+    "2021_GCP_UCL_for_AUS_short-header.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_UCL_for_AUS_short-header.zip",
+        "retrieved_at": "2026-10-19T15:46:35.529804+00:00",
+        "status": 200,
+        "sha256": "050da3ced884e0a94fb7d6938fce5000096f58954f90320cbd3b139486a63f8c",
+        "bytes": 21054536
+      },
+      "edition": "2021 Census G01 usual residents Tot_P_P",
+      "terms": "CC BY 4.0",
+      "path": "sources/2021_GCP_UCL_for_AUS_short-header.zip"
+    },
+    "geoscape_vic_lga.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/bdf92691-c6fe-42b9-a0e2-a4cd716fa811/resource/0d633f4a-6664-4ccc-ac41-1d2bf5c52231/download/vic_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:31.805931+00:00",
+        "status": 200,
+        "sha256": "713f7103cd0c8682cd5e8b0a7a9ae3f1365c3dc67288123ce3949037d0e40239",
+        "bytes": 7857631
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_vic_lga.zip"
+    },
+    "2021_GCP_SUA_for_AUS_short-header.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SUA_for_AUS_short-header.zip",
+        "retrieved_at": "2026-12-02T09:04:18.352523+00:00",
+        "status": 200,
+        "bytes": 6878429,
+        "sha256": "1c2f3c0b329f29c01c6f90f75f0c79d62391e2f450f51f49152314644c97c1bb"
+      },
+      "edition": "2021 Census G01 usual residents Tot_P_P",
+      "terms": "CC BY 4.0",
+      "path": "sources/2021_GCP_SUA_for_AUS_short-header.zip"
+    },
+    "2021_GCP_SAL_for_AUS_short-header.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SAL_for_AUS_short-header.zip",
+        "retrieved_at": "2026-10-19T15:47:37.630946+00:00",
+        "status": 200,
+        "sha256": "940c57082442cad68e7399ab7c5eab6fd690ec8e8b68ce9799b02d69b9b7bdba",
+        "bytes": 102626503
+      },
+      "edition": "2021 Census G01 usual residents Tot_P_P",
+      "terms": "CC BY 4.0",
+      "path": "sources/2021_GCP_SAL_for_AUS_short-header.zip"
+    },
+    "geoscape_tas_localities.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/8bd7b6c1-1258-4df5-a98f-b6706e87de1e/resource/27571a36-2afd-47c9-ac5a-1f87179b7b35/download/tas_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:43.750382+00:00",
+        "status": 200,
+        "sha256": "1eab4b0d180358d0159389f3b7b430f9b647b77b320a582a04097f10c3c85e94",
+        "bytes": 24727399
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_tas_localities.zip"
+    },
+    "geoscape_nsw_localities.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/91e70237-d9d1-4719-a82f-e71b811154c6/resource/28165339-450a-4863-959f-8ab683611331/download/nsw_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:39.714891+00:00",
+        "status": 200,
+        "sha256": "ea4b90cdea2895708cd4ddf22a91093f3b564271ba06c93dd610aa0fade98e98",
+        "bytes": 66587487
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_nsw_localities.zip"
+    },
+    "geoscape_qld_lga.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/16803f0b-6934-41ae-bf82-d16265784c7f/resource/5b2212a5-eefc-46b6-88ed-4daae5e6904e/download/qld_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:33.100252+00:00",
+        "status": 200,
+        "sha256": "6471b525192a91118aafc8049182e380f34a5465ac603b596a10951edd9febca",
+        "bytes": 3954943
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_qld_lga.zip"
+    },
+    "geoscape_sa_lga.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/b71223e0-2235-4973-90e9-d279687b7ef8/resource/730e2557-0b90-4068-83bc-0b95bbebe570/download/sa_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:33.701115+00:00",
+        "status": 200,
+        "sha256": "265eca49de8276c3fc6c5c22a10b4a1dc9cb0364d60ca2b227c97d77f652a601",
+        "bytes": 10390420
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_sa_lga.zip"
+    },
+    "geoscape_vic_localities.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/af33dd8c-0534-4e18-9245-fc64440f742e/resource/1266e841-89fb-4005-95cd-54113212378b/download/vic_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:37.309676+00:00",
+        "status": 200,
+        "sha256": "1ac91f520b2001feb3f2f052e016bca5a330fa439298171f2c26548038734341",
+        "bytes": 23132666
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_vic_localities.zip"
+    },
+    "geoscape_nsw_lga.zip": {
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/f6a00643-1842-48cd-9c2f-df23a3a1dc1e/resource/243eaaa7-83eb-4d55-9567-7849ce0298e3/download/nsw_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:35.282501+00:00",
+        "status": 200,
+        "sha256": "faeef580c7185c1630043a3df4f23abb340800117c0a5dae2b01fe0c0bccdf5c",
+        "bytes": 20053872
+      },
+      "edition": "Geoscape Administrative Boundaries; original capture retained",
+      "terms": "CC BY 4.0",
+      "path": "sources/geoscape_nsw_lga.zip"
+    },
+    "abs_copyright.html": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+        "retrieved_at": "2026-10-19T15:48:12.135521+00:00",
+        "status": 200,
+        "sha256": "753d54830d1262dea34692f99a8266700f55d54706a345fa9b7676380f899d36",
+        "bytes": 99485
+      },
+      "terms": "ABS CC BY 4.0",
+      "path": "sources/abs_copyright.html"
+    },
+    "abs_boundaries.html": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files",
+        "retrieved_at": "2026-12-02T09:02:41.490164+00:00",
+        "status": 200,
+        "bytes": 277464,
+        "sha256": "18ce0e204c32d35e8a3d497b14b72be7ba0972f181ae5d799a0ed3964d766a9b"
+      },
+      "terms": "ABS CC BY 4.0",
+      "path": "sources/abs_boundaries.html"
+    },
+    "abs_datapacks.html": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+        "retrieved_at": "2026-12-02T09:03:36.441143+00:00",
+        "status": 200,
+        "bytes": 3213959,
+        "sha256": "781f544bb96cd2505963bc86d82a37bc6902b6a6618db8b506009fe3df5f5abb"
+      },
+      "terms": "ABS CC BY 4.0",
+      "path": "sources/abs_datapacks.html"
+    },
+    "abs_urban_definition.html": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/significant-urban-areas-urban-centres-and-localities-section-state",
+        "retrieved_at": "2026-12-02T09:04:20.577133+00:00",
+        "status": 200,
+        "bytes": 99151,
+        "sha256": "12d0f8a60a534a155f78584dd16ff3f02ee9ac92abbd9be45107517077f06362"
+      },
+      "terms": "ABS CC BY 4.0",
+      "path": "sources/abs_urban_definition.html"
+    },
+    "abs_ucl_definition.html": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/significant-urban-areas-urban-centres-and-localities-section-state/urban-centres-and-localities",
+        "retrieved_at": "2026-12-02T09:04:20.803770+00:00",
+        "status": 200,
+        "bytes": 133548,
+        "sha256": "b6ad0df6b7bc918b692ee623c972c23c3019ef1539f7f25f260ca1edbc404ffd"
+      },
+      "terms": "ABS CC BY 4.0",
+      "path": "sources/abs_ucl_definition.html"
+    },
+    "abs_sua_definition.html": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/significant-urban-areas-urban-centres-and-localities-section-state/significant-urban-areas",
+        "retrieved_at": "2026-12-02T09:04:21.080034+00:00",
+        "status": 200,
+        "bytes": 121124,
+        "sha256": "a2b3025c0c48d0b9f041825a1104194dc8f369b3b0dc0af884f8ad7b1b03858e"
+      },
+      "terms": "ABS CC BY 4.0",
+      "path": "sources/abs_sua_definition.html"
+    },
+    "Q1057393": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1057393.json",
+        "retrieved_at": "2026-12-04T13:32:40.342613+00:00",
+        "status": 200,
+        "bytes": 21497,
+        "sha256": "c5886b7bec1265e0cf9eb6c65d4c7a7c5740169c810037edc1bf74e62250d5d4"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1057393.json"
+    },
+    "Q1854791": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1854791.json",
+        "retrieved_at": "2026-12-04T13:33:15.108491+00:00",
+        "status": 200,
+        "bytes": 20234,
+        "sha256": "4787939f3932fdbcc52f9784ffffbd3f8557f32a2737a89ab946aeed4159f661"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1854791.json"
+    },
+    "Q115534": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q115534.json",
+        "retrieved_at": "2026-12-04T13:32:47.715576+00:00",
+        "status": 200,
+        "bytes": 22601,
+        "sha256": "f897ef5be6f0b8f18d7615f9a4f293a66cc4eb70514980c65d77e3ed6a19306f"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q115534.json"
+    },
+    "Q182671": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q182671.json",
+        "retrieved_at": "2026-12-04T13:33:08.790410+00:00",
+        "status": 200,
+        "bytes": 19710,
+        "sha256": "18a190f77b0a325f90729304e80fb8142bec410e0a6c59d0a8fe01f63149b740"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q182671.json"
+    },
+    "Q1573179": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1573179.json",
+        "retrieved_at": "2026-12-04T13:32:57.198176+00:00",
+        "status": 200,
+        "bytes": 20502,
+        "sha256": "477abfae7230a9e69010e4db17a5fac83c9c70e80ed282131df75be46c36f044"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1573179.json"
+    },
+    "Q1721949": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1721949.json",
+        "retrieved_at": "2026-12-04T13:33:05.630576+00:00",
+        "status": 200,
+        "bytes": 22853,
+        "sha256": "52766b8203436fe911db7dd4e2973df0a354ea1283a399f323f0ce23452464e2"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1721949.json"
+    },
+    "Q1005343": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1005343.json",
+        "retrieved_at": "2026-12-04T13:32:38.233481+00:00",
+        "status": 200,
+        "bytes": 23871,
+        "sha256": "dfaa3eab41a4cb0bc6ecdb18fbd09401c47c6305ffee3bc1e6e66980379f8e3b"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1005343.json"
+    },
+    "Q753512": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753512.json",
+        "retrieved_at": "2026-12-04T13:33:33.034725+00:00",
+        "status": 200,
+        "bytes": 22248,
+        "sha256": "a24a889a65273b345b81925c566a6fb6dcbcd9170b8bad2e555b5d68d8eba2d1"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q753512.json"
+    },
+    "Q1261226": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1261226.json",
+        "retrieved_at": "2026-12-04T13:32:50.874380+00:00",
+        "status": 200,
+        "bytes": 24190,
+        "sha256": "65806370ba9fffbea8a38b80974b1c3bb280b56a0394a4ebe34d0b962fbb25a7"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1261226.json"
+    },
+    "Q820717": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820717.json",
+        "retrieved_at": "2026-12-04T13:33:37.247585+00:00",
+        "status": 200,
+        "bytes": 25579,
+        "sha256": "c621f3785a82248b111777a739a56fce94f5d0e772a9570d35658f87f0b3acdd"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q820717.json"
+    },
+    "Q593802": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q593802.json",
+        "retrieved_at": "2026-12-04T13:33:22.481186+00:00",
+        "status": 200,
+        "bytes": 20703,
+        "sha256": "d8cbe9d9a2f926b29020b5a4f620354d9983b6b2517ad8151bd34741211a3a9a"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q593802.json"
+    },
+    "Q1109652": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1109652.json",
+        "retrieved_at": "2026-12-04T13:32:45.607499+00:00",
+        "status": 200,
+        "bytes": 20553,
+        "sha256": "69ce98b94eb7ed47aa055a70b02e66e0e9c94c66d4e63f5a00cd203551361db8"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1109652.json"
+    },
+    "Q1537713": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1537713.json",
+        "retrieved_at": "2026-12-04T13:32:54.034190+00:00",
+        "status": 200,
+        "bytes": 21474,
+        "sha256": "c2f3f00e2d514894441b6ea390bdc89160be5418d9b0b63c97d94431cd5e8c6b"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1537713.json"
+    },
+    "Q339405": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q339405.json",
+        "retrieved_at": "2026-12-04T13:33:19.323417+00:00",
+        "status": 200,
+        "bytes": 21337,
+        "sha256": "1f541963a05e465a3a61bc09c023c11de454d6fb976bb74228b627123d62f2d9"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q339405.json"
+    },
+    "Q1034526": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1034526.json",
+        "retrieved_at": "2026-12-04T13:32:39.288492+00:00",
+        "status": 200,
+        "bytes": 21029,
+        "sha256": "79252a04db6a0629313108f2e416b75e510ee9b2bc8373c77df3f8f603bf5563"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1034526.json"
+    },
+    "Q1165763": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1165763.json",
+        "retrieved_at": "2026-12-04T13:32:48.766704+00:00",
+        "status": 200,
+        "bytes": 21396,
+        "sha256": "d7e7188a77a7c8f49eac53455de91d81f6a6e163476e66c6fea45967301b2dc8"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1165763.json"
+    },
+    "Q1573309": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1573309.json",
+        "retrieved_at": "2026-12-04T13:32:58.251788+00:00",
+        "status": 200,
+        "bytes": 21097,
+        "sha256": "674ce32c02e501dc6fdfd3af85e0a36498f538f8143454121bce21f9c7c9cb09"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1573309.json"
+    },
+    "Q769649": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q769649.json",
+        "retrieved_at": "2026-12-04T13:33:35.141824+00:00",
+        "status": 200,
+        "bytes": 26862,
+        "sha256": "ade25ce5eb919f54948f096f9f67911898cf13db3533df7aea508b3a05e99743"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q769649.json"
+    },
+    "Q30919": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q30919.json",
+        "retrieved_at": "2026-12-04T13:33:18.271122+00:00",
+        "status": 200,
+        "bytes": 26144,
+        "sha256": "f7e502ee5c46b3977eb9cece39c9fc5a3fcd32558dfa8452ecf4ea1eded7d673"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q30919.json"
+    },
+    "Q1847617": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1847617.json",
+        "retrieved_at": "2026-12-04T13:33:09.845083+00:00",
+        "status": 200,
+        "bytes": 21492,
+        "sha256": "ed9104c2ee9ea8ab3d73e1ee44ec46e2f1733cfc64d78e252cc08265704767e9"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1847617.json"
+    },
+    "Q1671784": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1671784.json",
+        "retrieved_at": "2026-12-04T13:33:02.469392+00:00",
+        "status": 200,
+        "bytes": 23186,
+        "sha256": "80dc94d437196582b80e4402a240e6ff46159b01f61e03632515e95af6db7d6d"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1671784.json"
+    },
+    "Q1341239": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1341239.json",
+        "retrieved_at": "2026-12-04T13:32:51.927908+00:00",
+        "status": 200,
+        "bytes": 20303,
+        "sha256": "bca0b949f0157ebadca1e97d5459b726b71974e0d65daca019c104e6354c9875"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1341239.json"
+    },
+    "Q1253062": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1253062.json",
+        "retrieved_at": "2026-12-04T13:32:49.821717+00:00",
+        "status": 200,
+        "bytes": 21406,
+        "sha256": "18da489940f97c097d0c39396f97986b6e4f0b7b7ef61e91c0aa6f8fc63564ad"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1253062.json"
+    },
+    "Q1143918": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1143918.json",
+        "retrieved_at": "2026-12-04T13:32:46.660512+00:00",
+        "status": 200,
+        "bytes": 19613,
+        "sha256": "0582a6b881f5b7db939a2d20476af78b04648a1276725a3469834f81d268b472"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1143918.json"
+    },
+    "Q175095": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q175095.json",
+        "retrieved_at": "2026-12-04T13:33:06.685590+00:00",
+        "status": 200,
+        "bytes": 25859,
+        "sha256": "08075a70eeeab6bb83fd6c4c1b7f98f3834b9577e59fc7f44a72f6ebca35ba35"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q175095.json"
+    },
+    "Q2094089": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2094089.json",
+        "retrieved_at": "2026-12-04T13:33:16.163528+00:00",
+        "status": 200,
+        "bytes": 23623,
+        "sha256": "aeedffd86cfd0018352f7c8e9c80a81ee88bd5027c93a16a275a81da598c2cc8"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q2094089.json"
+    },
+    "Q1687775": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1687775.json",
+        "retrieved_at": "2026-12-04T13:33:04.575551+00:00",
+        "status": 200,
+        "bytes": 21135,
+        "sha256": "2429495540101e66ea3293568806767637a39b7af0de95659c7f95b17b5cb506"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1687775.json"
+    },
+    "Q753594": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753594.json",
+        "retrieved_at": "2026-12-04T13:33:34.089737+00:00",
+        "status": 200,
+        "bytes": 22902,
+        "sha256": "0a58f0423df28ff58efa75301394c94d880e852a0974e7d0d06d378ed82febfb"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q753594.json"
+    },
+    "Q752517": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752517.json",
+        "retrieved_at": "2026-12-04T13:33:24.584415+00:00",
+        "status": 200,
+        "bytes": 20312,
+        "sha256": "2ce6af89101e603bdb7451a7f38fef4eec795fd2db1c05eda98d02980c188f2b"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q752517.json"
+    },
+    "Q11079799": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11079799.json",
+        "retrieved_at": "2026-12-04T13:32:44.557031+00:00",
+        "status": 200,
+        "bytes": 30041,
+        "sha256": "9a4f3cb160eb4efa6aef40648719c0f918b3b524754ff3b8a940668435f25dd6"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q11079799.json"
+    },
+    "Q968490": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q968490.json",
+        "retrieved_at": "2026-12-04T13:33:38.299676+00:00",
+        "status": 200,
+        "bytes": 19609,
+        "sha256": "90de7981d3b22ac6b67c4ac1c6cbc4e5b3b8ce0d2491357fa6fd9afd394cd7eb"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q968490.json"
+    },
+    "Q979106": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q979106.json",
+        "retrieved_at": "2026-12-04T13:33:39.349993+00:00",
+        "status": 200,
+        "bytes": 32588,
+        "sha256": "085d68a27b585752819023ae7e0779b73c757ee07c0340c81f2743bbe7c9c584"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q979106.json"
+    },
+    "Q1573346": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1573346.json",
+        "retrieved_at": "2026-12-04T13:32:59.305156+00:00",
+        "status": 200,
+        "bytes": 23740,
+        "sha256": "12dec0dd0f5c7b1b7483d3732e21a1cc2d988411105057aee1efe47535af1349"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1573346.json"
+    },
+    "Q753131": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753131.json",
+        "retrieved_at": "2026-12-04T13:33:28.819529+00:00",
+        "status": 200,
+        "bytes": 21143,
+        "sha256": "8d47e6024d7044f757c167f252969cfbbbd8c5b56f920fa3298b72d6ee76f8ae"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q753131.json"
+    },
+    "Q1479557": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1479557.json",
+        "retrieved_at": "2026-12-04T13:32:52.981681+00:00",
+        "status": 200,
+        "bytes": 31745,
+        "sha256": "364df315069fff2f45cc20ce4b024b21e7745aac850fe47e8cb7228666c900fa"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1479557.json"
+    },
+    "Q1571907": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1571907.json",
+        "retrieved_at": "2026-12-04T13:32:56.143550+00:00",
+        "status": 200,
+        "bytes": 23353,
+        "sha256": "b02b75aa09ac651700f850d580f94b04913b8a155d326382a019b2ab4d2299db"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1571907.json"
+    },
+    "Q979561": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q979561.json",
+        "retrieved_at": "2026-12-04T13:33:40.400447+00:00",
+        "status": 200,
+        "bytes": 31310,
+        "sha256": "2a3a7907546f927bc92854acc602026fe51ebc0d47d49aa4ab29a05e66ce082f"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q979561.json"
+    },
+    "Q1854235": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1854235.json",
+        "retrieved_at": "2026-12-04T13:33:10.897697+00:00",
+        "status": 200,
+        "bytes": 19809,
+        "sha256": "7ff1fb089c43b3fcfeb453a6bb85d908b1d137ccef6e29506321fb964fa81c47"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1854235.json"
+    },
+    "Q1067014": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1067014.json",
+        "retrieved_at": "2026-12-04T13:32:42.447313+00:00",
+        "status": 200,
+        "bytes": 22775,
+        "sha256": "dc232194d3810883a799ebf4ebad440da8d18d122b90869aa069823497091b69"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1067014.json"
+    },
+    "Q265390": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q265390.json",
+        "retrieved_at": "2026-12-04T13:33:17.216064+00:00",
+        "status": 200,
+        "bytes": 30951,
+        "sha256": "55519a0c19356d16d243a9c26548e0c81f428216e8f1072f1c23e8b8c99ef447"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q265390.json"
+    },
+    "Q549764": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q549764.json",
+        "retrieved_at": "2026-12-04T13:33:20.375825+00:00",
+        "status": 200,
+        "bytes": 23732,
+        "sha256": "822c2efa173d0b99eaa7da7649acf49c6820ac698a11ad992510ed97747ccf4c"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q549764.json"
+    },
+    "Q753463": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753463.json",
+        "retrieved_at": "2026-12-04T13:33:31.979711+00:00",
+        "status": 200,
+        "bytes": 26564,
+        "sha256": "ecf0b73785c4bf3916e58e006fee832ec294fcaa4c860114089be30552f360e9"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q753463.json"
+    },
+    "Q752634": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752634.json",
+        "retrieved_at": "2026-12-04T13:33:25.639014+00:00",
+        "status": 200,
+        "bytes": 21391,
+        "sha256": "98f9af2b5865035611c23b1c6e28b56732416e00fa658d6ce78c46570f913573"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q752634.json"
+    },
+    "Q753455": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753455.json",
+        "retrieved_at": "2026-12-04T13:33:30.927022+00:00",
+        "status": 200,
+        "bytes": 26852,
+        "sha256": "73cb5ea4912be4dacb8d675ee0d5aabbc9d25c92d01416ef3c100463f439f98b"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q753455.json"
+    },
+    "Q805266": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q805266.json",
+        "retrieved_at": "2026-12-04T13:33:36.192575+00:00",
+        "status": 200,
+        "bytes": 27877,
+        "sha256": "2b5e7d964b52219a08543aa49a86048b133afa771b6c3d8c948826a12658a664"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q805266.json"
+    },
+    "Q1066803": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1066803.json",
+        "retrieved_at": "2026-12-04T13:32:41.393319+00:00",
+        "status": 200,
+        "bytes": 24522,
+        "sha256": "b2d9ae2902e6726034ea87de36fb3981be047d583f9a97243dae5627eb741a12"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1066803.json"
+    },
+    "Q753101": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753101.json",
+        "retrieved_at": "2026-12-04T13:33:27.769214+00:00",
+        "status": 200,
+        "bytes": 18857,
+        "sha256": "f7d8db64eae2c6215eec186c12047971caa5c54933cb86725ac4bda201046c2f"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q753101.json"
+    },
+    "Q1778908": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1778908.json",
+        "retrieved_at": "2026-12-04T13:33:07.736899+00:00",
+        "status": 200,
+        "bytes": 22668,
+        "sha256": "839e71bddfa922fdfd0c157d84b6c9cfa2578007e88ec04fe72ca44dcfd7efc3"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1778908.json"
+    },
+    "Q1854731": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1854731.json",
+        "retrieved_at": "2026-12-04T13:33:14.053386+00:00",
+        "status": 200,
+        "bytes": 20280,
+        "sha256": "54957f7d55316599a3b429f6ed65f696d4193d9c493c5912a03b87044aa45558"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1854731.json"
+    },
+    "Q740644": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q740644.json",
+        "retrieved_at": "2026-12-04T13:33:23.534127+00:00",
+        "status": 200,
+        "bytes": 18253,
+        "sha256": "aca8c1cb63c924cf17a5ef9eec60d84c517395b36cdc4d70d75d7b2820e4b411"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q740644.json"
+    },
+    "Q1854273": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1854273.json",
+        "retrieved_at": "2026-12-04T13:33:11.949928+00:00",
+        "status": 200,
+        "bytes": 20942,
+        "sha256": "c17b076fd513b2bfff7ab503dba7b2cda185419c0b16944c59008a6798a0cd0d"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1854273.json"
+    },
+    "Q752639": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752639.json",
+        "retrieved_at": "2026-12-04T13:33:26.690972+00:00",
+        "status": 200,
+        "bytes": 39500,
+        "sha256": "b8b8e679f4701a45e9cbacb2f3792353b4fce3552e3a9546105dc2ffbb3a520d"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q752639.json"
+    },
+    "Q586012": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q586012.json",
+        "retrieved_at": "2026-12-04T13:33:21.427440+00:00",
+        "status": 200,
+        "bytes": 22382,
+        "sha256": "4db71b6c0694ac3c5016c068e823927d9ea15e1cf250b4a16035a215e8d800bc"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q586012.json"
+    },
+    "Q1538562": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1538562.json",
+        "retrieved_at": "2026-12-04T13:32:55.089209+00:00",
+        "status": 200,
+        "bytes": 19510,
+        "sha256": "4c4f0ee3da9785463378e6d8270be53a1f49febbe8ca22a54e8d01e9d70b162c"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1538562.json"
+    },
+    "Q1573547": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1573547.json",
+        "retrieved_at": "2026-12-04T13:33:00.359019+00:00",
+        "status": 200,
+        "bytes": 19613,
+        "sha256": "d4b333c29f00d176e5048ee84fe64fd89d8fca4408f59b990cc1ed51a0097944"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1573547.json"
+    },
+    "Q753435": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753435.json",
+        "retrieved_at": "2026-12-04T13:33:29.874579+00:00",
+        "status": 200,
+        "bytes": 18477,
+        "sha256": "9d01c749ddee95f304d7f306cfa8b0b8cc46adc42929286f878d9c269c30bfec"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q753435.json"
+    },
+    "Q1673314": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1673314.json",
+        "retrieved_at": "2026-12-04T13:33:03.522028+00:00",
+        "status": 200,
+        "bytes": 21133,
+        "sha256": "0f23606e1cddb47561872dbd06e135cd7ceab4e9d40d004b7e938e9b298c68a3"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1673314.json"
+    },
+    "Q162021": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q162021.json",
+        "retrieved_at": "2026-12-04T13:33:01.414336+00:00",
+        "status": 200,
+        "bytes": 20004,
+        "sha256": "df49a73cd262064e64f13874c2e6b656fed91824caaeaf9ca93dad560a9a746e"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q162021.json"
+    },
+    "Q1074976": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1074976.json",
+        "retrieved_at": "2026-12-04T13:32:43.502386+00:00",
+        "status": 200,
+        "bytes": 21236,
+        "sha256": "592a38f458bd552db458d9d6d6e0144e7ebf268e0723d1c5e8dad99f791eb3cd"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1074976.json"
+    },
+    "Q1854706": {
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1854706.json",
+        "retrieved_at": "2026-12-04T13:33:13.001143+00:00",
+        "status": 200,
+        "bytes": 20152,
+        "sha256": "ac4908d0b093b6c8230dacb81614d4abfb32f893fca447627220b8f4b3e8ae04"
+      },
+      "terms": "Wikidata CC0 1.0",
+      "path": "live/Q1854706.json"
+    }
+  },
+  "rules": [
+    "Scope is chosen before inspecting population or count fit. City items use unique exact same-name/state SUA when present; towns and other cities use UCL. Explicit suburb/locality items use SAL. LGA own items use LGA.",
+    "All own-code and exact-name bindings require unchanged stored point inside the original 2021 polygon. No point tolerance or repaired geometry.",
+    "Existing type, own literal live item, native gazetteer, parent and all children are recorded. Ambiguous city-centre, shared-item, historical and hierarchy conflicts remain holds.",
+    "A city/town is a populated place; its gazetted populated-place classification follows TYPE_FIELD.md Australia: locality at level 3. LGA legal status gives municipality at level 2. Statistical boundary names do not grant legal city status.",
+    "The 60-row cohort has no existing population on pinned master after the wrong-scope clears. The 1.5x fit check has no comparison value and does not apply. Existing undated values elsewhere retain the rule. No classification changes or new clears are allowed in this round.",
+    "Already dated rows are retained. No name, point, identifier, parent, county, row-id or row-count changes."
+  ],
+  "attribution": {
+    "ABS": "Australian Bureau of Statistics, 2021 Census General Community Profile G01 Tot_P_P usual residents, SAL/UCL/SUA/LGA 2021 GDA2020 boundaries. CC BY 4.0. Modified by selecting records and transforming unchanged WGS84 points for checks.",
+    "Geoscape": "Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence. Original publisher capture dates retained.",
+    "Wikidata": "CC0 1.0; one Special:EntityData item per request, starts at least 1.05 seconds apart."
+  }
+}
