@@ -7,10 +7,11 @@ const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 
 // Runs the workflow's "Update README.md" step on a copy of README.md with the given counts (plain digits, as MySQL
-// returns them) and returns the original and updated text.
-function runReadmeStep(counts) {
+// returns them) and returns the original and updated text. `edit` can change the copy first, to simulate a README
+// whose format has drifted.
+function runReadmeStep(counts, edit = (text) => text) {
   const root = path.resolve(__dirname, '../..');
-  const original = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
+  const original = edit(fs.readFileSync(path.join(root, 'README.md'), 'utf8'));
   const workflow = fs.readFileSync(path.join(root, '.github/workflows/export.yml'), 'utf8');
   const step = workflow.split('      - name: Update README.md\n')[1].split('\n      - name:')[0];
   const commands = step.split('        run: |\n')[1].replace(/^          /gm, '');
@@ -56,6 +57,25 @@ test('README totals block lists counties between states and cities', () => {
   const readme = fs.readFileSync(path.resolve(__dirname, '../..', 'README.md'), 'utf8');
   assert.match(readme, /Total States\/Regions\/Municipalities : [0-9,]+ <br>\nTotal Counties : [0-9,]+ <br>\n/);
   assert.match(readme, /Total Counties : [0-9,]+ <br>\nTotal Cities\/Towns\/Districts : [0-9,]+ <br>\n/);
+});
+
+test('export workflow fails when a README figure line no longer matches, instead of leaving it stale', () => {
+  const counts = {
+    region_count: '6', subregion_count: '22', country_count: '250', state_count: '5327', city_count: '172349',
+    county_count: '14120', postcode_count: '728556', postcode_country_count: '117', current_date: 'January 01, 2027',
+  };
+  // Each of these format drifts makes one sed miss its line; the step must stop rather than finish with a stale figure.
+  const drifts = [
+    (t) => t.replace(/Total Counties : ([0-9,]+) <br>/, 'Total Counties: $1 <br>'),
+    (t) => t.replace(/Total Cities\/Towns\/Districts : ([0-9,]+) <br>/, 'Total Cities/Towns/Districts : $1k <br>'),
+    (t) => t.replace(/\*\*([0-9,]+)\*\* cities/, '**$1+** cities'),
+    (t) => t.replace(/\*\*([0-9,]+)\*\* postcodes across/, '**$1** postcodes in'),
+  ];
+  for (const drift of drifts) {
+    assert.throws(() => runReadmeStep(counts, drift), undefined, `no failure for drift ${drift}`);
+  }
+  // And the unchanged README still passes with the same counts.
+  assert.doesNotThrow(() => runReadmeStep(counts));
 });
 
 test('export workflow stops instead of writing a blank count into the README', () => {
