@@ -584,6 +584,26 @@ jobs:
           sed -i "s/Total Cities\/Towns\/Districts : [0-9,]* <br>/Total Cities\/Towns\/Districts : $city_total <br>/" README.md
           sed -i "s/Total Postcodes : [0-9,]* ([0-9,]* countries) <br>/Total Postcodes : $postcode_total ($postcode_countries countries) <br>/" README.md
           sed -i "s/Last Updated On: .*$/Last Updated On: $current_date/" README.md
+          # sed changes nothing when its line has drifted out of format, which once left the states and cities figures
+          # stale for weeks; stop here instead, naming each figure that did not land.
+          missing=0
+          for want in \
+            "Total Regions : $region_total <br>" \
+            "Total Sub Regions : $subregion_total <br>" \
+            "Total Countries : $country_total <br>" \
+            "Total States/Regions/Municipalities : $state_total <br>" \
+            "Total Counties : $county_total <br>" \
+            "Total Cities/Towns/Districts : $city_total <br>" \
+            "Total Postcodes : $postcode_total ($postcode_countries countries) <br>" \
+            "**$country_total** countries ·" \
+            "**$state_total** states / regions" \
+            "**$county_total** counties" \
+            "**$city_total** cities" \
+            "**$postcode_total** postcodes across $postcode_countries countries" \
+            "Last Updated On: $current_date"; do
+            grep -qF -- "$want" README.md || { echo "::error file=README.md::no line with \"$want\"; update the sed pattern in this step to match the README"; missing=1; }
+          done
+          [ "$missing" = 0 ]
 
       - name: Check every file a release carries
         run: |
