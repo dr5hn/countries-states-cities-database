@@ -28,10 +28,12 @@ function runReadmeStep(counts) {
 
 test('export workflow refreshes every README figure, with thousands separators', () => {
   const { original, updated } = runReadmeStep({
-    region_count: '6', subregion_count: '22', country_count: '251', state_count: '5400', city_count: '180123',
+    region_count: '7', subregion_count: '23', country_count: '251', state_count: '5400', city_count: '180123',
     county_count: '3414', postcode_count: '800001', postcode_country_count: '120', current_date: 'January 01, 2027',
   });
   const expected = [
+    'Total Regions : 7 <br>',
+    'Total Sub Regions : 23 <br>',
     'Total Countries : 251 <br>',
     'Total States/Regions/Municipalities : 5,400 <br>',
     'Total Counties : 3,414 <br>',
