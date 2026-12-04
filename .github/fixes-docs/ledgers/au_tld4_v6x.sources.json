@@ -3,7 +3,7 @@
   "base_commit": "f12549d53c5520cac9b423d078b2e46faf0d6511",
   "v4_commit": "2c53ff6e6cb178051d725251412c5e02bf947f4e",
   "ledger_path": ".github/fixes-docs/ledgers/au_tld4_v6x.jsonl",
-  "ledger_sha256": "cfdb5a18c62e1f05e868a7d1b546276d095892aa44b6464ff626c8db66f6ec95",
+  "ledger_sha256": "5d04ea296996af0892244b008f5298d275e5d149341ba3aca64b1504f50f5e04",
   "target_count": 91,
   "sources": {
     "2021_GCP_SAL_for_AUS_short-header.zip": {
@@ -1382,17 +1382,28 @@
       "edition": "Literal single-item EntityData capture",
       "licence": "CC0 1.0",
       "revision_id": 2569466532
+    },
+    "LGA_2025.zip": {
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/LGA_2025_AUST_GDA2020.zip",
+        "retrieved_at": "2026-12-04T15:54:56.224300+00:00",
+        "status": 200,
+        "bytes": 40731005,
+        "sha256": "acc3015a0ac78ade978c41a2e4110269b5219b60d6a56cbb70393ae647f31b15"
+      },
+      "edition": "ASGS Edition 3 LGA 2025 GDA2020",
+      "licence": "CC BY 4.0"
     }
   },
   "rules": [
     "TYPE_FIELD.md Australia: LGA municipality at level 2 with native legal status; gazetted populated place locality at level 3 with native term.",
     "All own-code bindings require strict point containment. A copied point must come from the same literal place under CC0 or CC BY 4.0 and pass both original ABS and native polygon tests.",
     "Shared items and unresolved city-centre or whole-urban scope remain held. No new ids, removals, population, name or item edits.",
-    "DATA_VERSIONING.md: unchanged v4 item, original feature lineage, code and native scope prove the entity the key already denoted. Thirteen retained baseline keys carry reviewed classification events.",
+    "DATA_VERSIONING.md: unchanged v4 item, original feature lineage, code and native scope prove the entity the key already denoted. Eleven retained baseline keys carry reviewed classification events.",
     "Immediate parent links added only with own P131, an existing reviewed level-2 LGA and strict final point containment plus whole native locality coverage."
   ],
   "attribution": {
-    "ABS": "Australian Bureau of Statistics, ASGS Edition 3 SAL, LGA, UCL and SUA 2021 boundaries, CC BY 4.0. Modified classifications and points; no population changes.",
+    "ABS": "Australian Bureau of Statistics, ASGS Edition 3 SAL, LGA, UCL and SUA 2021 boundaries and LGA 2025 boundaries, CC BY 4.0. Modified classifications and points; no population changes.",
     "Geoscape": "Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence. AUG26 locality and local government boundaries.",
     "Queensland": "© State of Queensland (Department of Resources), current place names gazetteer, CC BY 4.0. SUB means suburb; LOCB means locality.",
     "GeoNames": "GeoNames geographical database, Australia country dump and format/licensing readme, CC BY 4.0. Three copied points retain exact AU.txt feature rows.",
