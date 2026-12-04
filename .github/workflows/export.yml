@@ -558,14 +558,31 @@ jobs:
 
       - name: Update README.md
         run: |
-          county_total=$(python3 -c 'import sys; print(f"{int(sys.argv[1]):,}")' "$county_count")
+          # MySQL returns plain digits; the README shows thousands separators, so every pattern accepts commas.
+          # int() fails on a blank or non-numeric count, which stops the step instead of writing it into the README.
+          fmt() { python3 -c 'import sys; print(f"{int(sys.argv[1]):,}")' "$1"; }
+          region_total=$(fmt "$region_count")
+          subregion_total=$(fmt "$subregion_count")
+          country_total=$(fmt "$country_count")
+          state_total=$(fmt "$state_count")
+          county_total=$(fmt "$county_count")
+          city_total=$(fmt "$city_count")
+          postcode_total=$(fmt "$postcode_count")
+          postcode_countries=$(fmt "$postcode_country_count")
+          # "What's in the data" summary line
+          sed -i "s/\*\*[0-9,]*\*\* countries ·/**$country_total** countries ·/" README.md
+          sed -i "s/\*\*[0-9,]*\*\* states \/ regions/**$state_total** states \/ regions/" README.md
           sed -i "s/\*\*[0-9,]*\*\* counties/**$county_total** counties/" README.md
-          sed -i "s/Total Regions : [0-9]* <br>/Total Regions : $region_count <br>/" README.md
-          sed -i "s/Total Sub Regions : [0-9]* <br>/Total Sub Regions : $subregion_count <br>/" README.md
-          sed -i "s/Total Countries : [0-9]* <br>/Total Countries : $country_count <br>/" README.md
-          sed -i "s/Total States\/Regions\/Municipalities : [0-9]* <br>/Total States\/Regions\/Municipalities : $state_count <br>/" README.md
-          sed -i "s/Total Cities\/Towns\/Districts : [0-9]* <br>/Total Cities\/Towns\/Districts : $city_count <br>/" README.md
-          sed -i "s/Total Postcodes : [0-9,]* ([0-9]* countries) <br>/Total Postcodes : $postcode_count ($postcode_country_count countries) <br>/" README.md
+          sed -i "s/\*\*[0-9,]*\*\* cities/**$city_total** cities/" README.md
+          sed -i "s/\*\*[0-9,]*\*\* postcodes across [0-9,]* countries/**$postcode_total** postcodes across $postcode_countries countries/" README.md
+          # Totals block
+          sed -i "s/Total Regions : [0-9,]* <br>/Total Regions : $region_total <br>/" README.md
+          sed -i "s/Total Sub Regions : [0-9,]* <br>/Total Sub Regions : $subregion_total <br>/" README.md
+          sed -i "s/Total Countries : [0-9,]* <br>/Total Countries : $country_total <br>/" README.md
+          sed -i "s/Total States\/Regions\/Municipalities : [0-9,]* <br>/Total States\/Regions\/Municipalities : $state_total <br>/" README.md
+          sed -i "s/Total Counties : [0-9,]* <br>/Total Counties : $county_total <br>/" README.md
+          sed -i "s/Total Cities\/Towns\/Districts : [0-9,]* <br>/Total Cities\/Towns\/Districts : $city_total <br>/" README.md
+          sed -i "s/Total Postcodes : [0-9,]* ([0-9,]* countries) <br>/Total Postcodes : $postcode_total ($postcode_countries countries) <br>/" README.md
           sed -i "s/Last Updated On: .*$/Last Updated On: $current_date/" README.md
 
       - name: Check every file a release carries

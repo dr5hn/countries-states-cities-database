@@ -6,33 +6,63 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 
-test('export workflow refreshes county total in the current README format', () => {
+// Runs the workflow's "Update README.md" step on a copy of README.md with the given counts (plain digits, as MySQL
+// returns them) and returns the original and updated text.
+function runReadmeStep(counts) {
   const root = path.resolve(__dirname, '../..');
   const original = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
   const workflow = fs.readFileSync(path.join(root, '.github/workflows/export.yml'), 'utf8');
   const step = workflow.split('      - name: Update README.md\n')[1].split('\n      - name:')[0];
   const commands = step.split('        run: |\n')[1].replace(/^          /gm, '');
-  const value = (label) => original.match(new RegExp(`${label} : (.*) <br>`))[1];
   const temp = fs.mkdtempSync(path.join(__dirname, '.readme-test-'));
   try {
     fs.writeFileSync(path.join(temp, 'README.md'), original);
     // BSD sed needs an explicit empty backup suffix; the workflow uses GNU sed.
     const script = commands.replaceAll('sed -i ', process.platform === 'darwin' ? "sed -i '' " : 'sed -i ');
-    execFileSync('sh', ['-c', script], { cwd: temp, env: {
-      ...process.env, county_count: '3414',
-      region_count: value('Total Regions'), subregion_count: value('Total Sub Regions'),
-      country_count: value('Total Countries'), state_count: value('Total States/Regions/Municipalities'),
-      city_count: value('Total Cities/Towns/Districts'),
-      postcode_count: value('Total Postcodes').split(' ')[0],
-      postcode_country_count: value('Total Postcodes').match(/\(([0-9]+) countries\)/)[1],
-      current_date: original.match(/Last Updated On: (.*)/)[1],
-    } });
-    const updated = fs.readFileSync(path.join(temp, 'README.md'), 'utf8');
-    assert.match(updated, /\*\*3,414\*\* counties/);
-    assert.equal(updated.replace('**3,414** counties', original.match(/\*\*[0-9,]+\*\* counties/)[0]), original);
+    execFileSync('bash', ['-e', '-c', script], { cwd: temp, env: { ...process.env, ...counts } });
+    return { original, updated: fs.readFileSync(path.join(temp, 'README.md'), 'utf8') };
   } finally {
     fs.rmSync(temp, { recursive: true });
   }
+}
+
+test('export workflow refreshes every README figure, with thousands separators', () => {
+  const { original, updated } = runReadmeStep({
+    region_count: '7', subregion_count: '23', country_count: '251', state_count: '5400', city_count: '180123',
+    county_count: '3414', postcode_count: '800001', postcode_country_count: '120', current_date: 'January 01, 2027',
+  });
+  const expected = [
+    'Total Regions : 7 <br>',
+    'Total Sub Regions : 23 <br>',
+    'Total Countries : 251 <br>',
+    'Total States/Regions/Municipalities : 5,400 <br>',
+    'Total Counties : 3,414 <br>',
+    'Total Cities/Towns/Districts : 180,123 <br>',
+    'Total Postcodes : 800,001 (120 countries) <br>',
+    'Last Updated On: January 01, 2027',
+    '- **251** countries · **5,400** states / regions · **3,414** counties · **180,123** cities · **800,001** postcodes ' +
+      'across 120 countries',
+  ];
+  const lines = updated.split('\n');
+  for (const line of expected) assert.ok(lines.includes(line), `README is missing the line: ${line}`);
+  // Only figure lines change: every other line stays exactly as it was.
+  const before = original.split('\n');
+  assert.equal(lines.length, before.length);
+  const changed = lines.filter((line, i) => line !== before[i]);
+  for (const line of changed) assert.ok(expected.includes(line), `an unexpected line changed: ${line}`);
+});
+
+test('README totals block lists counties between states and cities', () => {
+  const readme = fs.readFileSync(path.resolve(__dirname, '../..', 'README.md'), 'utf8');
+  assert.match(readme, /Total States\/Regions\/Municipalities : [0-9,]+ <br>\nTotal Counties : [0-9,]+ <br>\n/);
+  assert.match(readme, /Total Counties : [0-9,]+ <br>\nTotal Cities\/Towns\/Districts : [0-9,]+ <br>\n/);
+});
+
+test('export workflow stops instead of writing a blank count into the README', () => {
+  assert.throws(() => runReadmeStep({
+    region_count: '6', subregion_count: '22', country_count: '250', state_count: '', city_count: '172237',
+    county_count: '14058', postcode_count: '728556', postcode_country_count: '117', current_date: 'January 01, 2027',
+  }));
 });
 
 test('export workflow compresses, requires and checksums every county_states companion (v5)', () => {
