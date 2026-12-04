@@ -3,7 +3,7 @@
   "base_commit": "f12549d53c5520cac9b423d078b2e46faf0d6511",
   "v4_commit": "2c53ff6e6cb178051d725251412c5e02bf947f4e",
   "ledger_path": ".github/fixes-docs/ledgers/au_tld4_v6x.jsonl",
-  "ledger_sha256": "5d04ea296996af0892244b008f5298d275e5d149341ba3aca64b1504f50f5e04",
+  "ledger_sha256": "d4b248d37fdb51da5f63131a5eef7494d28323d6c419c182235e9ca13d14214d",
   "target_count": 91,
   "sources": {
     "2021_GCP_SAL_for_AUS_short-header.zip": {
@@ -1392,7 +1392,8 @@
         "sha256": "acc3015a0ac78ade978c41a2e4110269b5219b60d6a56cbb70393ae647f31b15"
       },
       "edition": "ASGS Edition 3 LGA 2025 GDA2020",
-      "licence": "CC BY 4.0"
+      "licence": "CC BY 4.0",
+      "polygon_hash_method": "SHA-256 of each original LGA_CODE25 shapefile feature decoded with PyShp 3.1.11 Shape.__geo_interface__ and Shapely 2.2.0 shape(), serialized as 2D little-endian OGC WKB without SRID (to_wkb byte_order=1, output_dimension=2, include_srid=False, flavor=iso). Preserve source polygon, ring, vertex and multipart order. No unary_union, repair, reprojection, coordinate rounding or geometry normalization. All twelve bindings use this same direct-feature serialization; eight single-part hashes are unchanged."
     }
   },
   "rules": [
