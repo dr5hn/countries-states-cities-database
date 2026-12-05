@@ -7,14 +7,14 @@
 # (and on a manual run): GitHub blocks pull_request_target on public repositories by default (enforced 2 December
 # 2026), which stopped the scan of every fork pull request, and this workflow does not need that trigger.
 #
-# Because pull requests are read only every 15 minutes, each scan also reads every earlier title and description that
-# GitHub's edit history holds for a pull request changed since the last good scan, so text added and then edited away
-# between scans is still caught. A version deleted from that history is flagged too, and pull requests closed since the
-# last scan are read as well. Every current title and description is checked before any history is read. A pull
-# request that already has the label is alerted again only for text added after the last good scan. A scan that cannot
-# finish (a failed alert, label or history read) is marked failed, so the next one reads everything since the last good
-# scan again. Text still stands for up to one scan interval before anyone is alerted; only a trigger on the pull
-# request event itself would close that.
+# Because pull requests are read only every 15 minutes, each scan also reads, from GitHub's edit history, every title
+# and description a pull request has shown since the last good scan, so text added and then edited away between scans
+# is still caught. Each version is read once, by the first good scan after it appeared, for labelled and unlabelled
+# pull requests alike. A version deleted from that history is flagged too, and pull requests closed since the last scan
+# are read as well. Every current title and description of an unlabelled pull request is checked first. A scan that
+# cannot finish (a failed alert, label or history read) is marked failed, so the next one reads everything since the
+# last good scan again. Text still stands for up to one scan interval before anyone is alerted; only a trigger on the
+# pull request event itself would close that.
 #
 # Safety rules for this file (it reads attacker-controlled text):
 # - Event and pull request text is read only as a JavaScript value inside github-script. Never put event fields inside
@@ -141,11 +141,11 @@ jobs:
                 return latest;
               };
 
-              // Reads the nodes of one paged connection of a pull request, up to maxNodes. With fromEnd it reads from
-              // the newest end (timeline events come oldest first; the edit history already comes newest first), so a
-              // list cut at maxNodes loses its oldest entries, never its newest. The query is built only from the fixed
-              // strings passed in this script, never from pull request text.
-              const readAll = async (number, field, args, selection, fromEnd = false) => {
+              // Reads, newest first, the nodes of one paged connection of a pull request that `isNew` accepts, and stops
+              // at the first one it does not: the edit history lists the newest first, and the timeline is read from
+              // its newest end. Returns them, and whether more than maxNodes new ones exist. The query is built only
+              // from the fixed strings passed in this script, never from pull request text.
+              const readNew = async (number, field, args, selection, fromEnd, isNew) => {
                 const nodes = [];
                 let cursor = null;
                 const page = fromEnd ? 'last: 100, before: $cursor' : 'first: 100, after: $cursor';
@@ -156,38 +156,41 @@ jobs:
                       ${field}(${args}${page}) { pageInfo { ${info} } nodes { ${selection} } }
                     } } }`, { ...context.repo, number, cursor });
                   const conn = res.repository.pullRequest[field];
-                  nodes.push(...(conn.nodes || []));
+                  const batch = fromEnd ? [...(conn.nodes || [])].reverse() : (conn.nodes || []);
+                  for (const n of batch) {
+                    if (!isNew(n)) return { nodes, truncated: false };
+                    if (nodes.length >= maxNodes) return { nodes, truncated: true };
+                    nodes.push(n);
+                  }
                   const more = fromEnd ? conn.pageInfo.hasPreviousPage : conn.pageInfo.hasNextPage;
                   if (!more) return { nodes, truncated: false };
-                  if (nodes.length >= maxNodes) return { nodes, truncated: true };
                   cursor = fromEnd ? conn.pageInfo.startCursor : conn.pageInfo.endCursor;
                 }
               };
 
-              // Returns a pull request's past and present titles and descriptions as { text, at } (at = when the text
-              // appeared, in ms; 0 when it was there from the start), the times versions were deleted from the edit
-              // history, when the label was last added, and whether either list was too long to read in full.
-              const history = async (number) => {
-                const edits = await readAll(number, 'userContentEdits', '', 'editedAt deletedAt diff');
-                const events = await readAll(number, 'timelineItems', 'itemTypes: [RENAMED_TITLE_EVENT, LABELED_EVENT], ',
-                  '__typename ... on RenamedTitleEvent { createdAt previousTitle currentTitle } ' +
-                  '... on LabeledEvent { createdAt label { name } }', true);
-                const texts = [];
-                const deleted = [];
-                let labelledAt = null;
+              // Returns every title and description a pull request has shown since the last good scan (since it
+              // opened, when there is no last scan), whether a version made since then was deleted from the edit
+              // history, and whether there were too many changes to read in full. Each version is read by the first
+              // good scan after it appeared and never again, so a labelled pull request needs no special case.
+              const history = async (pr) => {
+                const isNew = (iso) => since === null || Date.parse(iso) > since;
+                // Opened since the last scan: its first title and description are new too. A description never edited
+                // has no edit history, so the current one stands in for it.
+                const opened = isNew(pr.created_at);
+                const texts = opened ? [pr.title || '', pr.body || ''] : [];
+                const edits = await readNew(pr.number, 'userContentEdits', '', 'editedAt deletedAt diff', false,
+                  (n) => isNew(n.editedAt));
+                const renames = await readNew(pr.number, 'timelineItems', 'itemTypes: [RENAMED_TITLE_EVENT], ',
+                  '... on RenamedTitleEvent { createdAt previousTitle currentTitle }', true, (n) => isNew(n.createdAt));
+                let deleted = false;
                 for (const e of edits.nodes) {
-                  if (e.deletedAt) deleted.push(Date.parse(e.deletedAt) || 0);
-                  else texts.push({ text: e.diff || '', at: Date.parse(e.editedAt) || 0 });
+                  if (e.deletedAt) deleted = true;
+                  else texts.push(e.diff || '');
                 }
-                for (const ev of events.nodes) {
-                  const at = Date.parse(ev.createdAt) || 0;
-                  if (ev.__typename === 'RenamedTitleEvent') {
-                    texts.push({ text: ev.previousTitle || '', at: 0 }, { text: ev.currentTitle || '', at });
-                  } else if (ev.__typename === 'LabeledEvent' && ev.label && ev.label.name === label) {
-                    labelledAt = Math.max(labelledAt || 0, at);
-                  }
-                }
-                return { texts, deleted, labelledAt, truncated: edits.truncated || events.truncated };
+                // A rename's earlier title is either the first title (new only if the pull request opened since the
+                // last scan) or an earlier rename's new title, which this loop reads in its own right.
+                for (const r of renames.nodes) texts.push(r.currentTitle || '', ...(opened ? [r.previousTitle || ''] : []));
+                return { texts, deleted, truncated: edits.truncated || renames.truncated };
               };
 
               let since = null;
@@ -210,7 +213,10 @@ jobs:
 
               const norm = (s) => String(s || '').replace(/\r\n/g, '\n');
               const hasLabel = (pr) => (pr.labels || []).some((l) => l.name === label);
-              const outside = [...open, ...closed].filter((pr) => !isMaintainer(pr.author_association));
+              // A pull request closed between the two lists appears in both; keep it once.
+              const openNumbers = new Set(open.map((pr) => pr.number));
+              const outside = [...open, ...closed.filter((pr) => !openNumbers.has(pr.number))]
+                .filter((pr) => !isMaintainer(pr.author_association));
               let flagged = 0;
 
               // Alerts on one flagged pull request, and labels it unless it already had the label.
@@ -247,35 +253,30 @@ jobs:
                 await report(pr, reasons, false);
               }
 
-              // Then the edit history of every pull request changed since the last good scan; one not updated since
-              // then has no text that scan did not read. A pull request just reported above is skipped, because its
-              // alert already sends people to read the whole pull request.
+              // Then every title and description shown since the last good scan by a pull request changed since then;
+              // one not updated since then has no text that scan did not read. A pull request just reported above is
+              // skipped, because its alert already sends people to read the whole pull request. A labelled one is
+              // alerted again only on these new versions, so old text never repeats an alert.
               for (const pr of outside) {
                 if (reported.has(pr.number)) continue;
                 if (since !== null && !(Date.parse(pr.updated_at) >= since)) continue;
                 let h;
                 try {
-                  h = await history(pr.number);
+                  h = await history(pr);
                 } catch (e) {
                   core.warning(`Could not read the edit history of #${pr.number}: ${e.status || ''} ${e.message}`);
                   failed.push(`history of #${pr.number}`);
                   continue;
                 }
-                // A labelled pull request was reported already, so alert again only on text that appeared after the
-                // last good scan, which read everything before it. The label's own time is no guide, because a comment
-                // can add the label. Only when the last scan is unknown (that lookup failed, which fails the run) does
-                // the label time stand in, so a failing lookup does not repeat old alerts on every run.
-                const labelled = hasLabel(pr);
-                const newer = labelled ? (since ?? h.labelledAt ?? 0) : -Infinity;
                 const current = new Set([norm(pr.title), norm(pr.body)]);
                 const found = new Map();   // sign -> where it was found
                 const add = (reasons, where) => { for (const r of reasons) if (!found.has(r)) found.set(r, where); };
-                for (const v of h.texts) {
-                  if (v.at > newer) add(analyse(v.text), current.has(norm(v.text)) ? '' : ' (in an earlier version, since edited away)');
+                for (const text of h.texts) {
+                  add(analyse(text), current.has(norm(text)) ? '' : ' (in an earlier version, since edited away)');
                 }
-                if (h.deleted.some((at) => at > newer)) add(['a version deleted from the edit history'], '');
-                if (h.truncated) add([`an edit history too long to read in full (over ${maxNodes} entries)`], '');
-                if (found.size > 0) await report(pr, [...found].map(([r, where]) => r + where), labelled);
+                if (h.deleted) add(['a version deleted from the edit history'], '');
+                if (h.truncated) add([`more than ${maxNodes} changes since the last scan, too many to read in full`], '');
+                if (found.size > 0) await report(pr, [...found].map(([r, where]) => r + where), hasLabel(pr));
               }
               core.info(`Scanned ${open.length} open and ${closed.length} recently closed pull requests; ${flagged} flagged`);
               if (failed.length) {
