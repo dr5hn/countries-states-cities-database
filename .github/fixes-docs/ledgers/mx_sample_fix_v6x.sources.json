@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "top15_mx_sample_fix",
   "base_commit": "50c7c4ec9f926d4d9213c9c1c4926fa0c5a3aba4",
-  "ledger_sha256": "c755346ef6199e57e952bbbb3b30445e297004cc19c2d23f84a12622832536d7",
+  "ledger_sha256": "9d4936a1212f6910c9bf79f6399fa21e3441db69783eb85447fd23fb93cb4b5d",
   "sources": [
     {
       "path": "sources/MX.census.zip",
@@ -195,7 +195,62 @@
     }
   ],
   "attribution": "INEGI. Censo de Poblacion y Vivienda 2020, ITER; AGEEML catalogue. Naming and timezone corrections derived from source records. INEGI Terms of Free Use. Wikidata structured data CC0; English Wikipedia text used only to verify the own-item page title. IANA public-domain timezone data; timezone-boundary-builder ODbL boundary check.",
-  "held": [],
+  "held": [
+    {
+      "id": 73460,
+      "field": "translations.br",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.ko",
+      "value": "산 카를로스",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.hr",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.fa",
+      "value": "سن کارلوس",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.it",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.uk",
+      "value": "Сан-Карлос",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.pl",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.hi",
+      "value": "सैन कार्लोस",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.ar",
+      "value": "سان كارلوس",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    }
+  ],
   "retained_name_75484": "Own item Q20273388 binds INEGI P1976 300470026. INEGI and its Spanish label attest Tetelzingo. The item has no English Wikipedia sitelink; candidate English pages return 404. The English and Dutch labels attest Teteltzingo, so name and translations.nl remain. Only native and the wrong Spanish spelling change; no local spelling is substituted into the English name.",
   "identity_events": "None: same entities, same IDs and categories; scalar corrections are generated as changed_fields under migrations/README.md."
 }
