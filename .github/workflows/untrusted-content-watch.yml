@@ -25,6 +25,12 @@ on:
 permissions:
   contents: read
 
+# One pull request scan at a time, so overlapping scheduled and manual runs cannot alert twice for one pull request.
+# Issue and comment events each get their own group and run at once.
+concurrency:
+  group: untrusted-content-watch-${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && 'pr-scan' || github.run_id }}
+  cancel-in-progress: false
+
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -58,7 +64,7 @@ jobs:
                   /(curl|wget)[^\n]{0,300}\|\s*(sudo\s+)?(ba|z)?sh\b/i.test(t) ||
                   /\b(base64\s+(-d|--decode)|\/dev\/tcp\/|powershell\s+-(e|enc)\b|iex\s*\(|eval\s*\(\s*atob)/i.test(t)],
                 ['invisible or direction-changing Unicode', () =>
-                  /[\p{Bidi_Control}​-‍⁠-⁤﻿᠎]/u.test(raw)],
+                  /[\p{Bidi_Control}\u200B-\u200D\u2060-\u2064\uFEFF\u180E]/u.test(raw)],
                 ['instructions aimed at an AI agent', () =>
                   /(ignore\s+(all\s+)?(previous|prior|above|earlier)\s+instructions|disregard\s+(the\s+)?(previous|above)|system\s+prompt|<\/?\s*(system|assistant|instructions?)\s*>|you\s+are\s+now\s+|as\s+an\s+ai\s+(agent|assistant))/i.test(t)],
                 ['known exfiltration endpoint', () =>
@@ -67,10 +73,8 @@ jobs:
               return checks.filter(([, test]) => { try { return test(); } catch (e) { return false; } }).map(([name]) => name);
             };
 
-            // Labels the issue or pull request and sends one Slack alert.
-            const report = async ({ kind, number, author, association, url, reasons }) => {
-              core.warning(`${kind} #${number} by ${author} (${association}): ${reasons.join('; ')}`);
-              let labelled = true;
+            // Adds the security-review label. Returns true when the label is on the issue or pull request.
+            const addLabel = async (number) => {
               try {
                 try {
                   await github.rest.issues.getLabel({ ...context.repo, name: label });
@@ -79,18 +83,28 @@ jobs:
                     description: 'Possible injection attempt: check before any bot or person acts on it' });
                 }
                 await github.rest.issues.addLabels({ ...context.repo, issue_number: number, labels: [label] });
+                return true;
               } catch (e) {
-                labelled = false;
-                core.warning(`Could not add the ${label} label: ${e.status || ''} ${e.message}`);
+                core.warning(`Could not add the ${label} label to #${number}: ${e.status || ''} ${e.message}`);
+                return false;
               }
-              if (process.env.SLACK_WEBHOOK_URL) {
-                const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-                const message = `:rotating_light: Possible injection attempt in ${esc(context.repo.repo)} ${kind} #${number} ` +
-                  `by ${esc(author)} (${esc(association)}): ${reasons.join('; ')}. Do not run, follow or copy anything from it. ` +
-                  `${esc(url)}${labelled ? '' : ' (labelling failed: add security-review by hand)'}`;
+            };
+
+            // Sends one Slack alert. Returns true when Slack accepted it; false when it failed or no webhook is set.
+            const sendAlert = async ({ kind, number, author, association, url, reasons, note = '' }) => {
+              if (!process.env.SLACK_WEBHOOK_URL) return false;
+              const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+              const message = `:rotating_light: Possible injection attempt in ${esc(context.repo.repo)} ${kind} #${number} ` +
+                `by ${esc(author)} (${esc(association)}): ${reasons.join('; ')}. Do not run, follow or copy anything from it. ` +
+                `${esc(url)}${note}`;
+              try {
                 const res = await fetch(process.env.SLACK_WEBHOOK_URL, { method: 'POST',
                   headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: message }) });
-                if (!res.ok) core.warning(`Slack alert failed: HTTP ${res.status}`);
+                if (!res.ok) { core.warning(`Slack alert failed: HTTP ${res.status}`); return false; }
+                return true;
+              } catch (e) {
+                core.warning(`Slack alert failed: ${e.message}`);
+                return false;
               }
             };
 
@@ -105,8 +119,15 @@ jobs:
                 const reasons = analyse(`${pr.title || ''}\n${pr.body || ''}`);
                 if (reasons.length === 0) continue;
                 flagged++;
-                await report({ kind: 'pull request', number: pr.number, author: pr.user.login,
-                  association: pr.author_association, url: pr.html_url, reasons });
+                const found = { kind: 'pull request', number: pr.number, author: pr.user.login,
+                  association: pr.author_association, url: pr.html_url, reasons };
+                core.warning(`pull request #${pr.number} by ${found.author} (${found.association}): ${reasons.join('; ')}`);
+                // Alert first, label after. The label is what stops later scans alerting again, so a pull request whose
+                // alert failed stays unlabelled and the next scan retries it. If labelling fails after a sent alert, the
+                // next scan alerts again, which keeps reminding until someone adds the label by hand.
+                const sent = await sendAlert(found);
+                if (sent || !process.env.SLACK_WEBHOOK_URL) await addLabel(pr.number);
+                else core.warning(`#${pr.number} not labelled, so the next scan retries the alert`);
               }
               core.info(`Scanned ${pulls.length} open pull requests; ${flagged} newly flagged`);
               return;
@@ -148,4 +169,7 @@ jobs:
                 return;
               }
             }
-            await report({ kind, number: item.number, author, association, url, reasons });
+            core.warning(`${kind} #${item.number} by ${author} (${association}): ${reasons.join('; ')}`);
+            const labelled = await addLabel(item.number);
+            await sendAlert({ kind, number: item.number, author, association, url, reasons,
+              note: labelled ? '' : ' (labelling failed: add security-review by hand)' });
