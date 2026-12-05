@@ -201,10 +201,12 @@ jobs:
                 failed.push('finding the last scan');
               }
               const open = await github.paginate(github.rest.pulls.list, { ...context.repo, state: 'open', per_page: 100 });
-              // Pull requests closed since the last scan, so text that stood only until the pull request was closed is
-              // still read. Newest first; reading stops at the first page that reaches back past the last scan.
-              const closed = since === null ? [] : await github.paginate(github.rest.pulls.list,
-                { ...context.repo, state: 'closed', sort: 'updated', direction: 'desc', per_page: 100 },
+              // Every pull request updated since the last scan, open or closed, from one list sorted newest first, so
+              // one closed or reopened while the scan runs cannot fall between an open and a closed list, and text that
+              // stood only until a pull request was closed is still read. Reading stops at the first page that reaches
+              // back past the last scan. With no last scan, the open pull requests are read in full.
+              const changed = since === null ? open : await github.paginate(github.rest.pulls.list,
+                { ...context.repo, state: 'all', sort: 'updated', direction: 'desc', per_page: 100 },
                 (res, done) => {
                   const recent = res.data.filter((pr) => Date.parse(pr.updated_at) >= since);
                   if (recent.length < res.data.length) done();
@@ -213,10 +215,7 @@ jobs:
 
               const norm = (s) => String(s || '').replace(/\r\n/g, '\n');
               const hasLabel = (pr) => (pr.labels || []).some((l) => l.name === label);
-              // A pull request closed between the two lists appears in both; keep it once.
-              const openNumbers = new Set(open.map((pr) => pr.number));
-              const outside = [...open, ...closed.filter((pr) => !openNumbers.has(pr.number))]
-                .filter((pr) => !isMaintainer(pr.author_association));
+              const fromOutside = (pr) => !isMaintainer(pr.author_association);
               let flagged = 0;
 
               // Alerts on one flagged pull request, and labels it unless it already had the label.
@@ -245,7 +244,7 @@ jobs:
               // First the current title and description of every unlabelled pull request. This needs no further
               // request, so a slow or failing history read below cannot hold it up.
               const reported = new Set();
-              for (const pr of outside) {
+              for (const pr of open.filter(fromOutside)) {
                 if (hasLabel(pr)) continue;
                 const reasons = analyse(`${pr.title || ''}\n${pr.body || ''}`);
                 if (reasons.length === 0) continue;
@@ -256,10 +255,11 @@ jobs:
               // Then every title and description shown since the last good scan by a pull request changed since then;
               // one not updated since then has no text that scan did not read. A pull request just reported above is
               // skipped, because its alert already sends people to read the whole pull request. A labelled one is
-              // alerted again only on these new versions, so old text never repeats an alert.
-              for (const pr of outside) {
+              // alerted again only on these new versions, so old text never repeats an alert. A pull request listed
+              // twice (updated while the list was being paged) is read once.
+              for (const pr of changed.filter(fromOutside)) {
                 if (reported.has(pr.number)) continue;
-                if (since !== null && !(Date.parse(pr.updated_at) >= since)) continue;
+                reported.add(pr.number);
                 let h;
                 try {
                   h = await history(pr);
@@ -278,7 +278,7 @@ jobs:
                 if (h.truncated) add([`more than ${maxNodes} changes since the last scan, too many to read in full`], '');
                 if (found.size > 0) await report(pr, [...found].map(([r, where]) => r + where), hasLabel(pr));
               }
-              core.info(`Scanned ${open.length} open and ${closed.length} recently closed pull requests; ${flagged} flagged`);
+              core.info(`Scanned ${open.length} open and ${changed.length} changed pull requests; ${flagged} flagged`);
               if (failed.length) {
                 core.setFailed(`Failed: ${failed.join(', ')}. The next run reads everything since the last good scan again.`);
               }
