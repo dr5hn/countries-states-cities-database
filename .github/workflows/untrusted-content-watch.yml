@@ -7,6 +7,14 @@
 # (and on a manual run): GitHub blocks pull_request_target on public repositories by default (enforced 2 December
 # 2026), which stopped the scan of every fork pull request, and this workflow does not need that trigger.
 #
+# Because pull requests are read only every 15 minutes, each scan also reads every earlier title and description that
+# GitHub's edit history holds for a pull request changed since the last good scan, so text added and then edited away
+# between scans is still caught. A version deleted from that history is flagged too, and pull requests closed since the
+# last scan are read as well. A pull request that already has the label is alerted again only for text added after the
+# label and the last scan. A scan that cannot finish (a failed alert, label or history read) is marked failed, so the
+# next one reads everything since the last good scan again. Text still stands for up to one scan interval before
+# anyone is alerted; only a trigger on the pull request event itself would close that.
+#
 # Safety rules for this file (it reads attacker-controlled text):
 # - Event and pull request text is read only as a JavaScript value inside github-script. Never put event fields inside
 #   ${{ }} in this file, and never pass them to a shell.
@@ -36,6 +44,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
+      actions: read          # finds when the last successful scan started
       issues: write
       pull-requests: write
     steps:
@@ -108,28 +117,147 @@ jobs:
               }
             };
 
-            // Scheduled or manual run: scan every open pull request's title and description. A pull request that already
-            // carries the label has been reported, so it is not alerted again.
+            // Scheduled or manual run: scan pull requests from outside contributors, including every earlier title and
+            // description GitHub's edit history still holds, so text edited away between scans is still read.
             if (context.eventName === 'schedule' || context.eventName === 'workflow_dispatch') {
-              const pulls = await github.paginate(github.rest.pulls.list, { ...context.repo, state: 'open', per_page: 100 });
+              const maxNodes = 300;   // per pull request and list; a longer edit history is itself flagged
+              const failed = [];      // steps that failed; any failure marks the run failed so the next run retries
+
+              // Start time (ms) of the last successful scheduled or manual scan on this branch, or null when there is
+              // none. A failed run does not count, so whatever it missed is read again by the next run.
+              const lastScan = async () => {
+                const branch = String(context.ref || '').replace(/^refs\/heads\//, '');
+                let latest = null;
+                for (const event of ['schedule', 'workflow_dispatch']) {
+                  const { data } = await github.rest.actions.listWorkflowRuns({ ...context.repo,
+                    workflow_id: 'untrusted-content-watch.yml', ...(branch ? { branch } : {}), event, status: 'success',
+                    per_page: 1 });
+                  const run = (data.workflow_runs || [])[0];
+                  const started = run ? Date.parse(run.run_started_at || run.created_at) : NaN;
+                  if (!Number.isNaN(started) && (latest === null || started > latest)) latest = started;
+                }
+                return latest;
+              };
+
+              // Reads every node of one paged connection of a pull request, up to maxNodes. The query is built only
+              // from the fixed strings passed in this script, never from pull request text.
+              const readAll = async (number, field, args, selection) => {
+                const nodes = [];
+                let after = null;
+                for (;;) {
+                  const res = await github.graphql(`query($owner: String!, $repo: String!, $number: Int!, $after: String) {
+                    repository(owner: $owner, name: $repo) { pullRequest(number: $number) {
+                      ${field}(${args}first: 100, after: $after) { pageInfo { hasNextPage endCursor } nodes { ${selection} } }
+                    } } }`, { ...context.repo, number, after });
+                  const conn = res.repository.pullRequest[field];
+                  nodes.push(...(conn.nodes || []));
+                  if (!conn.pageInfo.hasNextPage) return { nodes, truncated: false };
+                  if (nodes.length >= maxNodes) return { nodes, truncated: true };
+                  after = conn.pageInfo.endCursor;
+                }
+              };
+
+              // Returns a pull request's past and present titles and descriptions as { text, at } (at = when the text
+              // appeared, in ms; 0 when it was there from the start), the times versions were deleted from the edit
+              // history, when the label was last added, and whether either list was too long to read in full.
+              const history = async (number) => {
+                const edits = await readAll(number, 'userContentEdits', '', 'editedAt deletedAt diff');
+                const events = await readAll(number, 'timelineItems', 'itemTypes: [RENAMED_TITLE_EVENT, LABELED_EVENT], ',
+                  '__typename ... on RenamedTitleEvent { createdAt previousTitle currentTitle } ' +
+                  '... on LabeledEvent { createdAt label { name } }');
+                const texts = [];
+                const deleted = [];
+                let labelledAt = null;
+                for (const e of edits.nodes) {
+                  if (e.deletedAt) deleted.push(Date.parse(e.deletedAt) || 0);
+                  else texts.push({ text: e.diff || '', at: Date.parse(e.editedAt) || 0 });
+                }
+                for (const ev of events.nodes) {
+                  const at = Date.parse(ev.createdAt) || 0;
+                  if (ev.__typename === 'RenamedTitleEvent') {
+                    texts.push({ text: ev.previousTitle || '', at: 0 }, { text: ev.currentTitle || '', at });
+                  } else if (ev.__typename === 'LabeledEvent' && ev.label && ev.label.name === label) {
+                    labelledAt = Math.max(labelledAt || 0, at);
+                  }
+                }
+                return { texts, deleted, labelledAt, truncated: edits.truncated || events.truncated };
+              };
+
+              let since = null;
+              try {
+                since = await lastScan();
+              } catch (e) {
+                core.warning(`Could not find when the last scan ran: ${e.status || ''} ${e.message}`);
+                failed.push('finding the last scan');
+              }
+              const open = await github.paginate(github.rest.pulls.list, { ...context.repo, state: 'open', per_page: 100 });
+              // Pull requests closed since the last scan, so text that stood only until the pull request was closed is
+              // still read. Newest first; reading stops at the first page that reaches back past the last scan.
+              const closed = since === null ? [] : await github.paginate(github.rest.pulls.list,
+                { ...context.repo, state: 'closed', sort: 'updated', direction: 'desc', per_page: 100 },
+                (res, done) => {
+                  const recent = res.data.filter((pr) => Date.parse(pr.updated_at) >= since);
+                  if (recent.length < res.data.length) done();
+                  return recent;
+                });
+
+              const norm = (s) => String(s || '').replace(/\r\n/g, '\n');
               let flagged = 0;
-              for (const pr of pulls) {
+              for (const pr of [...open, ...closed]) {
                 if (isMaintainer(pr.author_association)) continue;
-                if ((pr.labels || []).some((l) => l.name === label)) continue;
-                const reasons = analyse(`${pr.title || ''}\n${pr.body || ''}`);
-                if (reasons.length === 0) continue;
+                const labelled = (pr.labels || []).some((l) => l.name === label);
+                // A pull request not updated since the last good scan has no text that scan did not read.
+                const changed = since === null || Date.parse(pr.updated_at) >= since;
+                if (labelled && !changed) continue;
+                let h = null;
+                if (changed) {
+                  try {
+                    h = await history(pr.number);
+                  } catch (e) {
+                    core.warning(`Could not read the edit history of #${pr.number}: ${e.status || ''} ${e.message}`);
+                    failed.push(`history of #${pr.number}`);
+                  }
+                }
+                // A labelled pull request was reported already: alert again only on text that appeared after both the
+                // label and the last scan. An unlabelled one is checked in full.
+                const newer = labelled ? Math.max(since || 0, (h && h.labelledAt) || 0) : -Infinity;
+                const current = new Set([norm(pr.title), norm(pr.body)]);
+                const found = new Map();   // sign -> where it was found
+                const add = (reasons, where) => { for (const r of reasons) if (!found.has(r)) found.set(r, where); };
+                if (!labelled) add(analyse(`${pr.title || ''}\n${pr.body || ''}`), '');
+                if (h) {
+                  for (const v of h.texts) {
+                    if (v.at > newer) add(analyse(v.text), current.has(norm(v.text)) ? '' : ' (in an earlier version, since edited away)');
+                  }
+                  if (h.deleted.some((at) => at > newer)) add(['a version deleted from the edit history'], '');
+                  if (h.truncated && !labelled) add([`an edit history too long to read in full (over ${maxNodes} entries)`], '');
+                }
+                if (found.size === 0) continue;
                 flagged++;
-                const found = { kind: 'pull request', number: pr.number, author: pr.user.login,
-                  association: pr.author_association, url: pr.html_url, reasons };
-                core.warning(`pull request #${pr.number} by ${found.author} (${found.association}): ${reasons.join('; ')}`);
+                const reasons = [...found].map(([r, where]) => r + where);
+                const info = { kind: pr.state === 'closed' ? 'closed pull request' : 'pull request', number: pr.number,
+                  author: pr.user.login, association: pr.author_association, url: pr.html_url, reasons };
+                core.warning(`pull request #${pr.number} by ${info.author} (${info.association}): ${reasons.join('; ')}`);
+                if (labelled) {
+                  const sent = await sendAlert({ ...info, note: ` (already labelled ${label}; this text is new since the last scan)` });
+                  if (!sent && process.env.SLACK_WEBHOOK_URL) failed.push(`alert for #${pr.number}`);
+                  continue;
+                }
                 // Alert first, label after. The label is what stops later scans alerting again, so a pull request whose
                 // alert failed stays unlabelled and the next scan retries it. If labelling fails after a sent alert, the
                 // next scan alerts again, which keeps reminding until someone adds the label by hand.
-                const sent = await sendAlert(found);
-                if (sent || !process.env.SLACK_WEBHOOK_URL) await addLabel(pr.number);
-                else core.warning(`#${pr.number} not labelled, so the next scan retries the alert`);
+                const sent = await sendAlert(info);
+                if (sent || !process.env.SLACK_WEBHOOK_URL) {
+                  if (!(await addLabel(pr.number))) failed.push(`label on #${pr.number}`);
+                } else {
+                  core.warning(`#${pr.number} not labelled, so the next scan retries the alert`);
+                  failed.push(`alert for #${pr.number}`);
+                }
               }
-              core.info(`Scanned ${pulls.length} open pull requests; ${flagged} newly flagged`);
+              core.info(`Scanned ${open.length} open and ${closed.length} recently closed pull requests; ${flagged} flagged`);
+              if (failed.length) {
+                core.setFailed(`Failed: ${failed.join(', ')}. The next run reads everything since the last good scan again.`);
+              }
               return;
             }
 
