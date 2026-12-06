@@ -337,8 +337,13 @@ test('every current title and description is checked before any edit history is 
   assert.ok(!calls.historyReads.some(([n]) => n === 122));   // already reported, so its history is not read
 });
 
-test('the scan may run for most of the 15-minute interval', () => {
+test('pull requests are scanned every 30 minutes, and a run stays well inside that interval', () => {
+  assert.match(WORKFLOW, /^\s+- cron: '\*\/30 \* \* \* \*'$/m);
   assert.match(WORKFLOW, /^ {4}timeout-minutes: 14$/m);
+});
+
+test('a passing GitHub server error is retried instead of failing the run', () => {
+  assert.match(WORKFLOW, /^ {8}with:\n(?: {10}#.*\n)* {10}retries: 3\n {10}script: \|$/m);
 });
 
 test('pull requests closed since the last scan are read, older closed ones are not', async () => {
