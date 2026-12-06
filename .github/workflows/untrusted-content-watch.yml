@@ -58,8 +58,9 @@ jobs:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         with:
           # Retry a failed GitHub API request up to three times, so a passing server error (such as the 502 on the
-          # last-scan lookup on 6 Dec) does not fail the run. github-script's default leaves 400, 401, 403, 404 and 422
-          # unretried.
+          # last-scan lookup on 6 Dec) does not fail the run. This pinned version retries every failed request, including
+          # 400, 401, 403, 404 and 422 (it does not apply its exemption list), so a permanent error costs up to three extra
+          # quick requests and changes nothing else.
           retries: 3
           script: |
             const p = context.payload;
