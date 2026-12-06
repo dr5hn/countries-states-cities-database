@@ -3,11 +3,13 @@
 # invisible or direction-changing Unicode, instructions aimed at AI agents, or known data-exfiltration endpoints.
 # A match gets the `security-review` label and a Slack alert; nothing is posted publicly.
 #
-# Issues and comments are scanned as they arrive. Pull request titles and descriptions are scanned every 15 minutes
+# Issues and comments are scanned as they arrive. Pull request titles and descriptions are scanned every 30 minutes
 # (and on a manual run): GitHub blocks pull_request_target on public repositories by default (enforced 2 December
-# 2026), which stopped the scan of every fork pull request, and this workflow does not need that trigger.
+# 2026), which stopped the scan of every fork pull request, and this workflow does not need that trigger. Every 30
+# minutes rather than 15 halves the scheduled runs (48 a day instead of 96); the edit-history read below means a
+# longer gap misses no text, it only delays the alert.
 #
-# Because pull requests are read only every 15 minutes, each scan also reads, from GitHub's edit history, every title
+# Because pull requests are read only every 30 minutes, each scan also reads, from GitHub's edit history, every title
 # and description a pull request has shown since the last good scan, so text added and then edited away between scans
 # is still caught. Each version is read once, by the first good scan after it appeared, for labelled and unlabelled
 # pull requests alike. A version deleted from that history is flagged too, and pull requests closed since the last scan
@@ -28,7 +30,7 @@ on:
   issue_comment:
     types: [created, edited]
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -43,7 +45,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    # Under the 15-minute schedule, with room for reading many edit histories.
+    # Well under the 30-minute schedule, with room for reading many edit histories.
     timeout-minutes: 14
     permissions:
       actions: read          # finds when the last successful scan started
@@ -55,6 +57,11 @@ jobs:
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         with:
+          # Retry a failed GitHub API request up to three times, so a passing server error (such as the 502 on the
+          # last-scan lookup on 6 Dec) does not fail the run. This pinned version retries every failed request, including
+          # 400, 401, 403, 404 and 422 (it does not apply its exemption list), so a permanent error costs up to three extra
+          # quick requests and changes nothing else.
+          retries: 3
           script: |
             const p = context.payload;
             const label = 'security-review';
