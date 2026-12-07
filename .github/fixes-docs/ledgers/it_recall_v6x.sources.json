@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_commit": "da7b2fa5431a2c5d95dd6fe50a181ec965a2cae5",
   "ledger": ".github/fixes-docs/ledgers/it_recall_v6x.jsonl",
-  "ledger_sha256": "c2c51f780338a491c77a00c094ecb565e80d49b21fcdeddf42801741f0b1b7c4",
+  "ledger_sha256": "356e5e669538f0d9766d1b337cf035b30aec0d7784fa6da635887c572f5289f2",
   "counts": {
     "reviewed": 92,
     "matched_existing": 23,
@@ -4988,6 +4988,6 @@
     "ISTAT and Wikidata are already credited in SOURCES.txt. No new publisher supplies admitted data, so SOURCES.txt is unchanged.",
     "Ordinary additions are generated as added_ids by migrations.py. migrations/README.md defines no explicit addition event. events.jsonl is unchanged.",
     "23 holds are not classified as nonexistent or outside the model. The full 92-case close-out has not been achieved.",
-    "Simulation IDs are observations from an isolated MySQL import, not IDs supplied in the data patch."
+    "The ids 203877 to 203922 that an isolated MySQL import assigned are adopted as the 46 new rows' ids in contributions/cities/IT.json."
   ]
 }
