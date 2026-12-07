@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "title": "top15_mx_sample_fix",
+  "base_commit": "50c7c4ec9f926d4d9213c9c1c4926fa0c5a3aba4",
+  "ledger_sha256": "9d4936a1212f6910c9bf79f6399fa21e3441db69783eb85447fd23fb93cb4b5d",
+  "sources": [
+    {
+      "path": "sources/MX.census.zip",
+      "receipt": "sources/MX.census.zip.receipt.json",
+      "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+      "retrieved_at": "2026-10-11T09:51:38.800401+00:00",
+      "status": 200,
+      "size": 36615814,
+      "sha256": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60"
+    },
+    {
+      "path": "sources/MX.terms.html",
+      "receipt": "sources/MX.terms.html.receipt.json",
+      "url": "https://www.inegi.org.mx/inegi/terminos.html",
+      "retrieved_at": "2026-10-11T09:51:14.689354+00:00",
+      "status": 200,
+      "size": 10442,
+      "sha256": "97e97599169f75f455877e85edffcf941d512f56c5c00197ebfec783d802c67a"
+    },
+    {
+      "path": "sources/Q1658395.json",
+      "receipt": "sources/Q1658395.json.receipt.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1658395.json",
+      "retrieved_at": "2026-12-05T12:05:34.368099+00:00",
+      "status": 200,
+      "size": 17559,
+      "sha256": "a53cc1196b7eea2a92bd4868823f2227d3f3d3bfa8f19d92920f59cd90fe518a"
+    },
+    {
+      "path": "sources/Q1953046.json",
+      "receipt": "sources/Q1953046.json.receipt.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1953046.json",
+      "retrieved_at": "2026-12-05T12:05:36.292681+00:00",
+      "status": 200,
+      "size": 20932,
+      "sha256": "d8c06126f7d85393e5c3263eb00bcc5b3cccea16fe1993e6636f92d68773ab56"
+    },
+    {
+      "path": "sources/Q20273388.json",
+      "receipt": "sources/Q20273388.json.receipt.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20273388.json",
+      "retrieved_at": "2026-12-05T12:05:37.870299+00:00",
+      "status": 200,
+      "size": 10007,
+      "sha256": "c6f7487ad3b937920da37d4f6f9c0054dc0523e7f9862ba641b3c43c87bd71c6"
+    },
+    {
+      "path": "sources/ageeml_localidades_with_bajas.csv",
+      "receipt": "sources/ageeml_localidades_with_bajas.csv.receipt.json",
+      "url": "https://www.inegi.org.mx/app/api/cateml/catuniAPI/EXPLOCAGEML/?nquery=1&entidad=00&busqueda=cve_ent%3D00&fecha=01%2F08%2F2026&forNom=3&ri=0&rf=600000&orden=0+asc&union=1&type_=2&encodingType=1",
+      "retrieved_at": "2026-10-12T04:08:03.071116+00:00",
+      "status": 200,
+      "size": 70143464,
+      "sha256": "59a63e2c164b036944ef6c50ed7d731da1b6a83c0e0c8a2a2a595319827736bb"
+    },
+    {
+      "path": "sources/manuel.html",
+      "receipt": "sources/manuel.html.receipt.json",
+      "url": "https://en.wikipedia.org/wiki/Manuel_Benavides",
+      "retrieved_at": "2026-12-05T12:05:39.949906+00:00",
+      "status": 200,
+      "size": 113934,
+      "sha256": "866dfcb4429fdc232868f808dfd701dc366833d7b029bd5e5678ab03595b45af"
+    },
+    {
+      "path": "sources/pr_2265.json",
+      "receipt": "sources/pr_2265.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2265",
+      "retrieved_at": "2026-12-05T12:07:43.238043+00:00",
+      "status": 200,
+      "size": 24803,
+      "sha256": "765b567360ecef6d7c2d6267668a4aca8817f79b454e64a73ab2f1aefa74719d"
+    },
+    {
+      "path": "sources/pr_2308.json",
+      "receipt": "sources/pr_2308.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2308",
+      "retrieved_at": "2026-12-05T12:07:43.708822+00:00",
+      "status": 200,
+      "size": 28992,
+      "sha256": "4f9b5e312c3b3ffdf55ba2a87ed588f684b2224535fb35769d34ca49eeb73985"
+    },
+    {
+      "path": "sources/pr_2309.json",
+      "receipt": "sources/pr_2309.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2309",
+      "retrieved_at": "2026-12-05T12:07:44.404393+00:00",
+      "status": 200,
+      "size": 30740,
+      "sha256": "0560c051c44993fef3d450a262e2704222e45137c448e4fd2018962a8ae2b8e7"
+    },
+    {
+      "path": "sources/pr_2311.json",
+      "receipt": "sources/pr_2311.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2311",
+      "retrieved_at": "2026-12-05T12:07:45.040190+00:00",
+      "status": 200,
+      "size": 28901,
+      "sha256": "290dea6b428492b020661d5509ca513a5feeecb8e720ef9838f77dc37ea82cdd"
+    },
+    {
+      "path": "sources/pr_2316.json",
+      "receipt": "sources/pr_2316.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2316",
+      "retrieved_at": "2026-12-05T12:07:45.575497+00:00",
+      "status": 200,
+      "size": 24740,
+      "sha256": "2feb1a8d2d9ff256ae15fdbe3928c95842ea23c55217a497917c344a0a7f9d8e"
+    },
+    {
+      "path": "sources/pr_2319.json",
+      "receipt": "sources/pr_2319.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2319",
+      "retrieved_at": "2026-12-05T12:07:46.098728+00:00",
+      "status": 200,
+      "size": 23253,
+      "sha256": "ee70e22d828c73c9ffc02f9344a0c6d4b6e480518bec6cbdcfd4232cb2cba293"
+    },
+    {
+      "path": "sources/pr_2324.json",
+      "receipt": "sources/pr_2324.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2324",
+      "retrieved_at": "2026-12-05T12:07:46.625168+00:00",
+      "status": 200,
+      "size": 23782,
+      "sha256": "0544610b531c99ddd46288772e553ff1b3ec04ceddb5409088e9892c502865c2"
+    },
+    {
+      "path": "sources/pr_2327.json",
+      "receipt": "sources/pr_2327.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2327",
+      "retrieved_at": "2026-12-05T12:07:47.157737+00:00",
+      "status": 200,
+      "size": 26470,
+      "sha256": "ab85a954c2505848e82e70c8d39867d314893d16b11b45217a140b7054a8948f"
+    },
+    {
+      "path": "sources/pr_2341.json",
+      "receipt": "sources/pr_2341.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2341",
+      "retrieved_at": "2026-12-05T12:07:47.666522+00:00",
+      "status": 200,
+      "size": 23274,
+      "sha256": "a9705add18cba3ef824d021739ba8e5cdbfa0b401e774500e9203d8ec510c526"
+    },
+    {
+      "path": "sources/pr_2342.json",
+      "receipt": "sources/pr_2342.json.receipt.json",
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2342",
+      "retrieved_at": "2026-12-05T12:07:48.196005+00:00",
+      "status": 200,
+      "size": 22915,
+      "sha256": "363ad979e56ce034ec2cff645e61deb5aab6cec4bee743fd7118df12981cc48b"
+    },
+    {
+      "path": "sources/teteltzingo.html",
+      "receipt": "sources/teteltzingo.html.receipt.json",
+      "url": "https://en.wikipedia.org/wiki/Teteltzingo,_Veracruz",
+      "retrieved_at": "2026-12-05T12:05:40.957331+00:00",
+      "status": 404,
+      "size": 52775,
+      "sha256": "83cc9a26417aa83f62d0c011efe02393a0d0e77f25edb279c9846d9352be2836"
+    },
+    {
+      "path": "sources/tetelzingo.html",
+      "receipt": "sources/tetelzingo.html.receipt.json",
+      "url": "https://en.wikipedia.org/wiki/Tetelzingo",
+      "retrieved_at": "2026-12-05T12:05:42.194009+00:00",
+      "status": 404,
+      "size": 52198,
+      "sha256": "db92804e74d94d09266b0d6162a2516e5d4208d6e4a11a4d766be5fd696d3a31"
+    },
+    {
+      "path": "sources/timezones.geojson.zip",
+      "receipt": "sources/timezones.geojson.zip.receipt.json",
+      "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip",
+      "retrieved_at": "2026-11-24T10:47:27.014298+00:00",
+      "status": 200,
+      "size": 51940158,
+      "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01"
+    },
+    {
+      "path": "sources/tzdata2026e.tar.gz",
+      "receipt": "sources/tzdata2026e.tar.gz.receipt.json",
+      "url": "https://data.iana.org/time-zones/releases/tzdata2026e.tar.gz",
+      "retrieved_at": "2026-12-05T12:01:46.549041+00:00",
+      "status": 200,
+      "size": 481989,
+      "sha256": "b26882805f26aac59d5b222978e6580484b834ccdc98be89df2f05a6dc53a652"
+    }
+  ],
+  "attribution": "INEGI. Censo de Poblacion y Vivienda 2020, ITER; AGEEML catalogue. Naming and timezone corrections derived from source records. INEGI Terms of Free Use. Wikidata structured data CC0; English Wikipedia text used only to verify the own-item page title. IANA public-domain timezone data; timezone-boundary-builder ODbL boundary check.",
+  "held": [
+    {
+      "id": 73460,
+      "field": "translations.br",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.ko",
+      "value": "산 카를로스",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.hr",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.fa",
+      "value": "سن کارلوس",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.it",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.uk",
+      "value": "Сан-Карлос",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.pl",
+      "value": "San Carlos",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.hi",
+      "value": "सैन कार्लोस",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    },
+    {
+      "id": 73460,
+      "field": "translations.ar",
+      "value": "سان كارلوس",
+      "reason": "No label in this language in the pinned own-item Q1953046 snapshot."
+    }
+  ],
+  "retained_name_75484": "Own item Q20273388 binds INEGI P1976 300470026. INEGI and its Spanish label attest Tetelzingo. The item has no English Wikipedia sitelink; candidate English pages return 404. The English and Dutch labels attest Teteltzingo, so name and translations.nl remain. Only native and the wrong Spanish spelling change; no local spelling is substituted into the English name.",
+  "identity_events": "None: same entities, same IDs and categories; scalar corrections are generated as changed_fields under migrations/README.md."
+}
