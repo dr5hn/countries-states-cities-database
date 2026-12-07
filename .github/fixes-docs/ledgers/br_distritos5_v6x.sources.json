@@ -1,0 +1,1348 @@
+{
+  "schema_version": 1,
+  "base_commit": "20f85e36916285f80f6ce9931944a218a9e18ebc",
+  "ledger": ".github/fixes-docs/ledgers/br_distritos5_v6x.jsonl",
+  "ledger_sha256": "934baa6defe943668d21c314ace96a410c335519007dc86ffc23ef3fc43fd3b8",
+  "sources": [
+    {
+      "file": "sources/DTB_2025.zip",
+      "bytes": 1635600,
+      "sha256": "d077a0e48c36cf18bcc96268b4a436200c014c6b8522c1a62d894acaf39dad27",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip",
+        "retrieved_utc": "2026-10-09T03:42:34.006489+00:00",
+        "status": 200,
+        "bytes": 1635600,
+        "sha256": "d077a0e48c36cf18bcc96268b4a436200c014c6b8522c1a62d894acaf39dad27"
+      }
+    },
+    {
+      "file": "sources/Lagoa_wikipedia_search.json",
+      "bytes": 5950,
+      "sha256": "959214e4b2872c40c748ded66f180d0711f0acaa15ded40433ddf7d59c1b1d50",
+      "receipt": {
+        "url": "https://pt.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=Lagoa+da+Concei%C3%A7%C3%A3o&srlimit=10",
+        "retrieved_utc": "2026-12-07T08:33:24.282432+00:00",
+        "status": 200,
+        "bytes": 5950,
+        "sha256": "959214e4b2872c40c748ded66f180d0711f0acaa15ded40433ddf7d59c1b1d50"
+      }
+    },
+    {
+      "file": "sources/Localidades_Brasil_shp.zip",
+      "bytes": 4511488,
+      "sha256": "1c0bec392891f6f284675e1b72c761f1b4a976599bdd3f0cb87fabf471382ca9",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_Brasil_shp.zip",
+        "retrieved_utc": "2026-11-30T18:03:14.156268+00:00",
+        "status": 200,
+        "bytes": 4511488,
+        "sha256": "1c0bec392891f6f284675e1b72c761f1b4a976599bdd3f0cb87fabf471382ca9"
+      }
+    },
+    {
+      "file": "sources/Malha_2025_technical.pdf",
+      "bytes": 707028,
+      "sha256": "bc88c44624c8852b4796b72b525f9092cd770415403c1a3486a8d48bcefc9e89",
+      "receipt": {
+        "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf",
+        "retrieved_utc": "2026-11-16T07:44:43.284663+00:00",
+        "status": 200,
+        "bytes": 707028,
+        "sha256": "bc88c44624c8852b4796b72b525f9092cd770415403c1a3486a8d48bcefc9e89"
+      }
+    },
+    {
+      "file": "sources/Malha_2025_technical.txt",
+      "bytes": 138735,
+      "sha256": "fc55c5b182bd9b1a79dfa7a1cf99f67ce8ce1ddb6d4bc3c90013ba77fac6cc14",
+      "receipt": null
+    },
+    {
+      "file": "sources/RELATORIO_DTB_BRASIL_2025_DISTRITOS.ods.rows.json",
+      "bytes": 2122437,
+      "sha256": "803d27aaa2d5a823eb38d860d1dda45ed3edaec85568d46f65b2cabc5abf8f26",
+      "receipt": null
+    },
+    {
+      "file": "sources/RJ_districts.zip",
+      "bytes": 6277781,
+      "sha256": "5cfdbafdd5ca389da203098e484509f4fed88aa5c4e94098fa67ffd44d56cc42",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/RJ_distritos_CD2022.zip",
+        "retrieved_utc": "2026-12-05T11:55:05.513057+00:00",
+        "status": 200,
+        "bytes": 6277781,
+        "sha256": "5cfdbafdd5ca389da203098e484509f4fed88aa5c4e94098fa67ffd44d56cc42"
+      }
+    },
+    {
+      "file": "sources/SC_districts.zip",
+      "bytes": 32982324,
+      "sha256": "e0883d55e75f739e273474790a8545a7d4d827ec3764c822677fd20ca0a41373",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/SC_distritos_CD2022.zip",
+        "retrieved_utc": "2026-11-30T18:18:54.222321+00:00",
+        "status": 200,
+        "bytes": 32982324,
+        "sha256": "e0883d55e75f739e273474790a8545a7d4d827ec3764c822677fd20ca0a41373"
+      }
+    },
+    {
+      "file": "sources/Tapera_wikipedia_search.json",
+      "bytes": 4126,
+      "sha256": "8dd4e4d076e30bb62dfd9b5a19083ec9347d2ab3c29d97a61f107c81e464b08c",
+      "receipt": {
+        "url": "https://pt.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=Tapera+Florian%C3%B3polis&srlimit=10",
+        "retrieved_utc": "2026-12-07T08:33:24.793251+00:00",
+        "status": 200,
+        "bytes": 4126,
+        "sha256": "8dd4e4d076e30bb62dfd9b5a19083ec9347d2ab3c29d97a61f107c81e464b08c"
+      }
+    },
+    {
+      "file": "sources/Teresópolis_wikipedia_search.json",
+      "bytes": 4198,
+      "sha256": "7803cc7e56cd9b60d74bd30496a4209b11af0ebfa9c819625cf084a52d34b922",
+      "receipt": {
+        "url": "https://pt.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=Teres%C3%B3polis+distrito&srlimit=10",
+        "retrieved_utc": "2026-12-07T08:33:25.432844+00:00",
+        "status": 200,
+        "bytes": 4198,
+        "sha256": "7803cc7e56cd9b60d74bd30496a4209b11af0ebfa9c819625cf084a52d34b922"
+      }
+    },
+    {
+      "file": "sources/district_items2_wikipedia.json",
+      "bytes": 495,
+      "sha256": "e56443dd16d09b913d29bdad224aebb99ae836c3f2093b7ea6875a17ebad9008",
+      "receipt": {
+        "url": "https://pt.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Lagoa+da+Concei%C3%A7%C3%A3o+%28distrito%29%7CTapera+%28Florian%C3%B3polis%29%7CSaco+dos+Lim%C3%B5es+%28distrito%29%7CTapera+da+Base+%28distrito%29%7CTeres%C3%B3polis+%28distrito+de+Teres%C3%B3polis%29",
+        "retrieved_utc": "2026-12-07T08:34:04.060192+00:00",
+        "status": 200,
+        "bytes": 495,
+        "sha256": "e56443dd16d09b913d29bdad224aebb99ae836c3f2093b7ea6875a17ebad9008"
+      }
+    },
+    {
+      "file": "sources/district_items_wikipedia.json",
+      "bytes": 613,
+      "sha256": "c149ec1f89686e4f5c14eed38988dc181e528f510607024720298d056e6c23c9",
+      "receipt": {
+        "url": "https://pt.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Trindade+%28Florian%C3%B3polis%29%7CTapera+da+Base%7CSaco+dos+Lim%C3%B5es%7CLagoa+da+Concei%C3%A7%C3%A3o%7CCampeche+%28Florian%C3%B3polis%29%7CTeres%C3%B3polis+%28distrito%29",
+        "retrieved_utc": "2026-12-07T08:32:42.265109+00:00",
+        "status": 200,
+        "bytes": 613,
+        "sha256": "c149ec1f89686e4f5c14eed38988dc181e528f510607024720298d056e6c23c9"
+      }
+    },
+    {
+      "file": "sources/florianopolis_bairros.html",
+      "bytes": 180108,
+      "sha256": "27d1f91bbfbb5572583e614c23b11948d85e0c999678677be89410ab67993065",
+      "receipt": {
+        "url": "https://redeplanejamento.pmf.sc.gov.br/pt-BR/planos/bairros",
+        "retrieved_utc": "2026-12-05T11:54:16.922323+00:00",
+        "status": 200,
+        "bytes": 180108,
+        "sha256": "27d1f91bbfbb5572583e614c23b11948d85e0c999678677be89410ab67993065"
+      }
+    },
+    {
+      "file": "sources/florianopolis_decreto.pdf",
+      "bytes": 6110879,
+      "sha256": "9ff843be61944fccfcec2fa9b620cb3e6aa34330e27c9dca1e39f67faeef64d0",
+      "receipt": {
+        "url": "https://strapi.redeplanejamento.pmf.sc.gov.br/uploads/Decreto_n_29_142_2026_4bcc423a61.pdf",
+        "retrieved_utc": "2026-12-05T11:54:22.923527+00:00",
+        "status": 200,
+        "bytes": 6110879,
+        "sha256": "9ff843be61944fccfcec2fa9b620cb3e6aa34330e27c9dca1e39f67faeef64d0"
+      }
+    },
+    {
+      "file": "sources/florianopolis_decreto.txt",
+      "bytes": 5150,
+      "sha256": "d996b6c28ce299f705ecc236184baf5bad41a5187632419c0bd0e9368a429d23",
+      "receipt": null
+    },
+    {
+      "file": "sources/ibge_sc_districts_live.json",
+      "bytes": 9096,
+      "sha256": "a6225c703986021df525109182f7b7974d4c8d04f5cca35bbb7b34f262818426",
+      "receipt": {
+        "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/4205407/distritos",
+        "retrieved_utc": "2026-12-07T08:32:43.735496+00:00",
+        "status": 200,
+        "bytes": 9096,
+        "sha256": "a6225c703986021df525109182f7b7974d4c8d04f5cca35bbb7b34f262818426"
+      }
+    },
+    {
+      "file": "sources/ibge_trindade_mesh.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipt": {
+        "url": "https://servicodados.ibge.gov.br/api/v3/malhas/distritos/420540751?formato=application/vnd.geo+json&qualidade=maxima",
+        "retrieved_utc": "2026-12-07T08:34:04.367049+00:00",
+        "status": 404,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "file": "sources/issue1643.json",
+      "bytes": 4893,
+      "sha256": "e4e657a847b76ffb5bff5469e02a8e6164f6ff203384f176d969b7c31d5540c9",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/issues/1643",
+        "retrieved_utc": "2026-12-07T08:32:14.081452+00:00",
+        "status": 200,
+        "bytes": 4893,
+        "sha256": "e4e657a847b76ffb5bff5469e02a8e6164f6ff203384f176d969b7c31d5540c9"
+      }
+    },
+    {
+      "file": "sources/live/Q10315759.json",
+      "bytes": 3982,
+      "sha256": "e8e049f7d9ddb7703416eacd1f7a47dab861fd274e7e58f50c0ac46bc784c2f2",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10315759.json",
+        "retrieved_utc": "2026-12-07T08:33:06.384294+00:00",
+        "status": 200,
+        "bytes": 3982,
+        "sha256": "e8e049f7d9ddb7703416eacd1f7a47dab861fd274e7e58f50c0ac46bc784c2f2"
+      }
+    },
+    {
+      "file": "sources/live/Q10366792.json",
+      "bytes": 6292,
+      "sha256": "250bfa3fef08e89a9085720097b12db2ff474098fb267f32503cac5d04a47226",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10366792.json",
+        "retrieved_utc": "2026-12-07T08:33:07.951403+00:00",
+        "status": 200,
+        "bytes": 6292,
+        "sha256": "250bfa3fef08e89a9085720097b12db2ff474098fb267f32503cac5d04a47226"
+      }
+    },
+    {
+      "file": "sources/live/Q10384790.json",
+      "bytes": 5126,
+      "sha256": "bf287270abfe4f23559355c3c0fc4ab3bd05bfe20fc7f9f0af905aee4afb20e9",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10384790.json",
+        "retrieved_utc": "2026-12-07T08:33:09.546848+00:00",
+        "status": 200,
+        "bytes": 5126,
+        "sha256": "bf287270abfe4f23559355c3c0fc4ab3bd05bfe20fc7f9f0af905aee4afb20e9"
+      }
+    },
+    {
+      "file": "sources/live/Q132997.json",
+      "bytes": 127879,
+      "sha256": "e2707eb87fa2dbf573c3236a69b2b553786e0e7a0cbc307888f0a65fa6977f91",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q132997.json",
+        "retrieved_utc": "2026-12-07T08:37:26.708118+00:00",
+        "status": 200,
+        "bytes": 127879,
+        "sha256": "e2707eb87fa2dbf573c3236a69b2b553786e0e7a0cbc307888f0a65fa6977f91"
+      }
+    },
+    {
+      "file": "sources/live/Q19658107.json",
+      "bytes": 5693,
+      "sha256": "68451b9feb11d988b802678094edc494782035b6a63a356f7eec77275af0a4e4",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19658107.json",
+        "retrieved_utc": "2026-12-07T08:33:29.128618+00:00",
+        "status": 200,
+        "bytes": 5693,
+        "sha256": "68451b9feb11d988b802678094edc494782035b6a63a356f7eec77275af0a4e4"
+      }
+    },
+    {
+      "file": "sources/live/Q2038960.json",
+      "bytes": 6219,
+      "sha256": "734b579ffa2d2b490901c31ccc011c99ac7341a1b9cec18077571b1815b66b87",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2038960.json",
+        "retrieved_utc": "2026-12-07T08:34:31.444225+00:00",
+        "status": 200,
+        "bytes": 6219,
+        "sha256": "734b579ffa2d2b490901c31ccc011c99ac7341a1b9cec18077571b1815b66b87"
+      }
+    },
+    {
+      "file": "sources/live/Q22040078.json",
+      "bytes": 4867,
+      "sha256": "84e35bffa8c6d8f373e26d286f74fae4abcc78be966b11f76eef2b580c247ac6",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q22040078.json",
+        "retrieved_utc": "2026-12-07T08:33:27.521160+00:00",
+        "status": 200,
+        "bytes": 4867,
+        "sha256": "84e35bffa8c6d8f373e26d286f74fae4abcc78be966b11f76eef2b580c247ac6"
+      }
+    },
+    {
+      "file": "sources/live/Q22072141.json",
+      "bytes": 5647,
+      "sha256": "c39866526ec1b792a5d74ff696a2baa0ce331837feaf04ed4dabc785e5a3dde6",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q22072141.json",
+        "retrieved_utc": "2026-12-07T08:33:25.946932+00:00",
+        "status": 200,
+        "bytes": 5647,
+        "sha256": "c39866526ec1b792a5d74ff696a2baa0ce331837feaf04ed4dabc785e5a3dde6"
+      }
+    },
+    {
+      "file": "sources/live/Q3216179.json",
+      "bytes": 9838,
+      "sha256": "d5f8d5e5d41a3dbc8bb68f539b7f8fe0d7e0c362b30132ed4a009123f3be89c8",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3216179.json",
+        "retrieved_utc": "2026-12-07T08:34:29.937427+00:00",
+        "status": 200,
+        "bytes": 9838,
+        "sha256": "d5f8d5e5d41a3dbc8bb68f539b7f8fe0d7e0c362b30132ed4a009123f3be89c8"
+      }
+    },
+    {
+      "file": "sources/live/Q3624938.json",
+      "bytes": 6414,
+      "sha256": "dfbb7d408a70c7ff60355b65b2b4a1a85c09ce2f6f0f9682dcbc04a48e159ff3",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3624938.json",
+        "retrieved_utc": "2026-12-07T08:33:31.025513+00:00",
+        "status": 200,
+        "bytes": 6414,
+        "sha256": "dfbb7d408a70c7ff60355b65b2b4a1a85c09ce2f6f0f9682dcbc04a48e159ff3"
+      }
+    },
+    {
+      "file": "sources/live/Q41115.json",
+      "bytes": 305557,
+      "sha256": "863f70feb977fd0cc07ebd946aa32fe24e85d9c8b146a517b81234c9fc3e7845",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q41115.json",
+        "retrieved_utc": "2026-12-07T08:33:33.336073+00:00",
+        "status": 200,
+        "bytes": 305557,
+        "sha256": "863f70feb977fd0cc07ebd946aa32fe24e85d9c8b146a517b81234c9fc3e7845"
+      }
+    },
+    {
+      "file": "sources/live/Q622836.json",
+      "bytes": 73172,
+      "sha256": "e3c4be218909376c6c24844724b72a46991e4562275c5438f698e36d779bf3d3",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q622836.json",
+        "retrieved_utc": "2026-12-07T08:37:28.744153+00:00",
+        "status": 200,
+        "bytes": 73172,
+        "sha256": "e3c4be218909376c6c24844724b72a46991e4562275c5438f698e36d779bf3d3"
+      }
+    },
+    {
+      "file": "sources/live/Q65305970.json",
+      "bytes": 3746,
+      "sha256": "7809fa0ead1c3cec73ffa6451ef7b7632d725764423330aee13acc04116bf5a5",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q65305970.json",
+        "retrieved_utc": "2026-12-07T08:37:24.340376+00:00",
+        "status": 200,
+        "bytes": 3746,
+        "sha256": "7809fa0ead1c3cec73ffa6451ef7b7632d725764423330aee13acc04116bf5a5"
+      }
+    },
+    {
+      "file": "sources/live/Q678943.json",
+      "bytes": 11704,
+      "sha256": "9a7c50bab9f1236870738b43373aa594785dcba497db329d192747ecf366e9da",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q678943.json",
+        "retrieved_utc": "2026-12-07T08:33:04.811138+00:00",
+        "status": 200,
+        "bytes": 11704,
+        "sha256": "9a7c50bab9f1236870738b43373aa594785dcba497db329d192747ecf366e9da"
+      }
+    },
+    {
+      "file": "sources/mmd2025_index.html",
+      "bytes": 19855,
+      "sha256": "233e0937ce14605863405f377e1ece5f5a546c72ed086c4717f3bb2215da9624",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/",
+        "retrieved_utc": "2026-12-07T08:32:44.655548+00:00",
+        "status": 200,
+        "bytes": 19855,
+        "sha256": "233e0937ce14605863405f377e1ece5f5a546c72ed086c4717f3bb2215da9624"
+      }
+    },
+    {
+      "file": "sources/pr2319.json",
+      "bytes": 23253,
+      "sha256": "8c73f5b54854c4d99cd75d2702b866fd33374dc6b679a65fed3929f70f5aefcc",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2319",
+        "retrieved_utc": "2026-12-07T08:32:13.683404+00:00",
+        "status": 200,
+        "bytes": 23253,
+        "sha256": "8c73f5b54854c4d99cd75d2702b866fd33374dc6b679a65fed3929f70f5aefcc"
+      }
+    },
+    {
+      "file": "sources/prs/2055.json",
+      "bytes": 22466,
+      "sha256": "aed7124ce57ee6ae5d5fad979dbb7ee529315b9dfbe9cfbc11b3657c9c645c9a",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2055",
+        "retrieved_utc": "2026-12-05T11:56:54.027064+00:00",
+        "status": 200,
+        "bytes": 22466,
+        "sha256": "aed7124ce57ee6ae5d5fad979dbb7ee529315b9dfbe9cfbc11b3657c9c645c9a"
+      }
+    },
+    {
+      "file": "sources/prs/2057.json",
+      "bytes": 22027,
+      "sha256": "8e56744e18a4535bec2ff8de89469830dcb3af6dce88cab797de87c1e01ebe54",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2057",
+        "retrieved_utc": "2026-12-05T11:56:54.033318+00:00",
+        "status": 200,
+        "bytes": 22027,
+        "sha256": "8e56744e18a4535bec2ff8de89469830dcb3af6dce88cab797de87c1e01ebe54"
+      }
+    },
+    {
+      "file": "sources/prs/2060.json",
+      "bytes": 23052,
+      "sha256": "f64a5a5e0214e6d59816ab13f9fbf2f712784eeec4d162760d470624a402da38",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2060",
+        "retrieved_utc": "2026-12-05T11:56:54.182396+00:00",
+        "status": 200,
+        "bytes": 23052,
+        "sha256": "f64a5a5e0214e6d59816ab13f9fbf2f712784eeec4d162760d470624a402da38"
+      }
+    },
+    {
+      "file": "sources/prs/2063.json",
+      "bytes": 20996,
+      "sha256": "d08e0cd6a79e468bfc57e87f75d057746167a0797ac280abc8d382624416daa9",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2063",
+        "retrieved_utc": "2026-12-05T11:56:54.024810+00:00",
+        "status": 200,
+        "bytes": 20996,
+        "sha256": "d08e0cd6a79e468bfc57e87f75d057746167a0797ac280abc8d382624416daa9"
+      }
+    },
+    {
+      "file": "sources/prs/2069.json",
+      "bytes": 22788,
+      "sha256": "55c218be6d1c51b0f6cf79dd7169c9ff7d3896da724ba55a90a0a684588f8c00",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2069",
+        "retrieved_utc": "2026-12-05T11:56:54.543093+00:00",
+        "status": 200,
+        "bytes": 22788,
+        "sha256": "55c218be6d1c51b0f6cf79dd7169c9ff7d3896da724ba55a90a0a684588f8c00"
+      }
+    },
+    {
+      "file": "sources/prs/2075.json",
+      "bytes": 23329,
+      "sha256": "f89649cf11cc3d462d2425d1fa2fa12d3ef7093236210ae361cb3d2b8e6b34f2",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2075",
+        "retrieved_utc": "2026-12-05T11:56:54.722364+00:00",
+        "status": 200,
+        "bytes": 23329,
+        "sha256": "f89649cf11cc3d462d2425d1fa2fa12d3ef7093236210ae361cb3d2b8e6b34f2"
+      }
+    },
+    {
+      "file": "sources/prs/2079.json",
+      "bytes": 22643,
+      "sha256": "db26a699226d9c3220c8271c184c1b99caff3e678e3a05aa3174c970ac8737d7",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2079",
+        "retrieved_utc": "2026-12-05T11:56:54.513386+00:00",
+        "status": 200,
+        "bytes": 22643,
+        "sha256": "db26a699226d9c3220c8271c184c1b99caff3e678e3a05aa3174c970ac8737d7"
+      }
+    },
+    {
+      "file": "sources/prs/2088.json",
+      "bytes": 21853,
+      "sha256": "15911c46186df4086428bcec6d8e349454e567e823c4246401ddd3d26e58dbae",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2088",
+        "retrieved_utc": "2026-12-05T11:56:54.751799+00:00",
+        "status": 200,
+        "bytes": 21853,
+        "sha256": "15911c46186df4086428bcec6d8e349454e567e823c4246401ddd3d26e58dbae"
+      }
+    },
+    {
+      "file": "sources/prs/2089.json",
+      "bytes": 22665,
+      "sha256": "39c8870ddd0e39f88fe9f36bfcfa51e670b21d0a8ee1edb439d590dceb6c2962",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2089",
+        "retrieved_utc": "2026-12-05T11:56:55.202969+00:00",
+        "status": 200,
+        "bytes": 22665,
+        "sha256": "39c8870ddd0e39f88fe9f36bfcfa51e670b21d0a8ee1edb439d590dceb6c2962"
+      }
+    },
+    {
+      "file": "sources/prs/2098.json",
+      "bytes": 22208,
+      "sha256": "b014761a76c38c929618e2215200db1977231ec0d3693f4438fc3285afaa000d",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2098",
+        "retrieved_utc": "2026-12-05T11:56:55.006679+00:00",
+        "status": 200,
+        "bytes": 22208,
+        "sha256": "b014761a76c38c929618e2215200db1977231ec0d3693f4438fc3285afaa000d"
+      }
+    },
+    {
+      "file": "sources/prs/2099.json",
+      "bytes": 22002,
+      "sha256": "f5dd3c5bfb82df531fed376791c3cd5d97a1c501b173326ba7bbadcf2cd49d28",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2099",
+        "retrieved_utc": "2026-12-05T11:56:55.254931+00:00",
+        "status": 200,
+        "bytes": 22002,
+        "sha256": "f5dd3c5bfb82df531fed376791c3cd5d97a1c501b173326ba7bbadcf2cd49d28"
+      }
+    },
+    {
+      "file": "sources/prs/2100.json",
+      "bytes": 21861,
+      "sha256": "af591e126f81f4dc42c0b1cf2c36eb647ed4953af93cb104b202ed7254169d4a",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2100",
+        "retrieved_utc": "2026-12-05T11:56:55.505471+00:00",
+        "status": 200,
+        "bytes": 21861,
+        "sha256": "af591e126f81f4dc42c0b1cf2c36eb647ed4953af93cb104b202ed7254169d4a"
+      }
+    },
+    {
+      "file": "sources/prs/2101.json",
+      "bytes": 21828,
+      "sha256": "d4bb09b801fa027fdb1ee7f7188e2a77e4508141b0d931243711a3968af89ac2",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2101",
+        "retrieved_utc": "2026-12-05T11:56:55.519015+00:00",
+        "status": 200,
+        "bytes": 21828,
+        "sha256": "d4bb09b801fa027fdb1ee7f7188e2a77e4508141b0d931243711a3968af89ac2"
+      }
+    },
+    {
+      "file": "sources/prs/2102.json",
+      "bytes": 21728,
+      "sha256": "43920fdf84016b8626d6d5265569ca84ad0029228416a4bbefb30548c3cf6109",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2102",
+        "retrieved_utc": "2026-12-05T11:56:55.790707+00:00",
+        "status": 200,
+        "bytes": 21728,
+        "sha256": "43920fdf84016b8626d6d5265569ca84ad0029228416a4bbefb30548c3cf6109"
+      }
+    },
+    {
+      "file": "sources/prs/2104.json",
+      "bytes": 22783,
+      "sha256": "391fd6aaca044287a2ea7606bc8e5ef903118b29950e4d267d22c669ee3f8517",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2104",
+        "retrieved_utc": "2026-12-05T11:56:55.791995+00:00",
+        "status": 200,
+        "bytes": 22783,
+        "sha256": "391fd6aaca044287a2ea7606bc8e5ef903118b29950e4d267d22c669ee3f8517"
+      }
+    },
+    {
+      "file": "sources/prs/2108.json",
+      "bytes": 28461,
+      "sha256": "e9c3a4ad562f18aa7bc886b3e7e15a34a792e540a2cabd91edf3155843f086c7",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2108",
+        "retrieved_utc": "2026-12-05T11:56:56.652276+00:00",
+        "status": 200,
+        "bytes": 28461,
+        "sha256": "e9c3a4ad562f18aa7bc886b3e7e15a34a792e540a2cabd91edf3155843f086c7"
+      }
+    },
+    {
+      "file": "sources/prs/2109.json",
+      "bytes": 22417,
+      "sha256": "8fecec7cf85531ffcf02d75b20ac940984728431e585a6debc2b2b1c671080cb",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2109",
+        "retrieved_utc": "2026-12-05T11:56:56.200786+00:00",
+        "status": 200,
+        "bytes": 22417,
+        "sha256": "8fecec7cf85531ffcf02d75b20ac940984728431e585a6debc2b2b1c671080cb"
+      }
+    },
+    {
+      "file": "sources/prs/2111.json",
+      "bytes": 21809,
+      "sha256": "fe19f6f0766761dd1f15ba58e63315bdfd2ae885fc9b28a6fa44bdc8c07dd1f1",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2111",
+        "retrieved_utc": "2026-12-05T11:56:56.304692+00:00",
+        "status": 200,
+        "bytes": 21809,
+        "sha256": "fe19f6f0766761dd1f15ba58e63315bdfd2ae885fc9b28a6fa44bdc8c07dd1f1"
+      }
+    },
+    {
+      "file": "sources/prs/2112.json",
+      "bytes": 21624,
+      "sha256": "77795fdd0cd7f5a46d454537db047b6a0d94135ca4991d3b8f9fc4469beef489",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2112",
+        "retrieved_utc": "2026-12-05T11:56:56.547482+00:00",
+        "status": 200,
+        "bytes": 21624,
+        "sha256": "77795fdd0cd7f5a46d454537db047b6a0d94135ca4991d3b8f9fc4469beef489"
+      }
+    },
+    {
+      "file": "sources/prs/2114.json",
+      "bytes": 21959,
+      "sha256": "50001dc83b8f8e5c4a3b34a5d3551a31fc039e9ae8361e32a07412d247bc1f11",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2114",
+        "retrieved_utc": "2026-12-05T11:56:56.645353+00:00",
+        "status": 200,
+        "bytes": 21959,
+        "sha256": "50001dc83b8f8e5c4a3b34a5d3551a31fc039e9ae8361e32a07412d247bc1f11"
+      }
+    },
+    {
+      "file": "sources/prs/2115.json",
+      "bytes": 22047,
+      "sha256": "7d52063e69b27c95c5d28e1e8992f09ff7536a2d1350bccaa9be77d9a1986439",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2115",
+        "retrieved_utc": "2026-12-05T11:56:57.081759+00:00",
+        "status": 200,
+        "bytes": 22047,
+        "sha256": "7d52063e69b27c95c5d28e1e8992f09ff7536a2d1350bccaa9be77d9a1986439"
+      }
+    },
+    {
+      "file": "sources/prs/2116.json",
+      "bytes": 22163,
+      "sha256": "22652a342a2ad65305384a462027af41de60c4eae2d53705eb9851a8837b5231",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2116",
+        "retrieved_utc": "2026-12-05T11:56:57.229102+00:00",
+        "status": 200,
+        "bytes": 22163,
+        "sha256": "22652a342a2ad65305384a462027af41de60c4eae2d53705eb9851a8837b5231"
+      }
+    },
+    {
+      "file": "sources/prs/2117.json",
+      "bytes": 22167,
+      "sha256": "e03fad7aaaa8fb65814b7eee470dfbb6c1384cc741559abe77594db4bd29ddbf",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2117",
+        "retrieved_utc": "2026-12-05T11:56:57.115921+00:00",
+        "status": 200,
+        "bytes": 22167,
+        "sha256": "e03fad7aaaa8fb65814b7eee470dfbb6c1384cc741559abe77594db4bd29ddbf"
+      }
+    },
+    {
+      "file": "sources/prs/2120.json",
+      "bytes": 22093,
+      "sha256": "d9dd28d5c80c326dac89f532868b601aa6fb4bff388d12607a9067bc9a72577c",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2120",
+        "retrieved_utc": "2026-12-05T11:56:57.367735+00:00",
+        "status": 200,
+        "bytes": 22093,
+        "sha256": "d9dd28d5c80c326dac89f532868b601aa6fb4bff388d12607a9067bc9a72577c"
+      }
+    },
+    {
+      "file": "sources/prs/2127.json",
+      "bytes": 21638,
+      "sha256": "597ba44fec43e02a2a43c153d8426d03cfee4656d920de05c715fce4ac7b6f18",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2127",
+        "retrieved_utc": "2026-12-05T11:56:57.572426+00:00",
+        "status": 200,
+        "bytes": 21638,
+        "sha256": "597ba44fec43e02a2a43c153d8426d03cfee4656d920de05c715fce4ac7b6f18"
+      }
+    },
+    {
+      "file": "sources/prs/2130.json",
+      "bytes": 21819,
+      "sha256": "ea518b4e5c1985401bd81d38c84498e076803932286f9eae092ee18fa04c80a4",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2130",
+        "retrieved_utc": "2026-12-05T11:56:57.606266+00:00",
+        "status": 200,
+        "bytes": 21819,
+        "sha256": "ea518b4e5c1985401bd81d38c84498e076803932286f9eae092ee18fa04c80a4"
+      }
+    },
+    {
+      "file": "sources/prs/2131.json",
+      "bytes": 21582,
+      "sha256": "8f3e3b5267f56834ff7a9b258cd38968f6cb94194604add6a65d93c678198183",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2131",
+        "retrieved_utc": "2026-12-05T11:56:57.896387+00:00",
+        "status": 200,
+        "bytes": 21582,
+        "sha256": "8f3e3b5267f56834ff7a9b258cd38968f6cb94194604add6a65d93c678198183"
+      }
+    },
+    {
+      "file": "sources/prs/2134.json",
+      "bytes": 22056,
+      "sha256": "b4e11e00ed5194f210235192940cf998476aeb83c8987a194c56fc2528f34328",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2134",
+        "retrieved_utc": "2026-12-05T11:56:58.572083+00:00",
+        "status": 200,
+        "bytes": 22056,
+        "sha256": "b4e11e00ed5194f210235192940cf998476aeb83c8987a194c56fc2528f34328"
+      }
+    },
+    {
+      "file": "sources/prs/2143.json",
+      "bytes": 21050,
+      "sha256": "216c1689b6e594d6fa38ebb3984de2c85199bb072081422a7174ffe244746e56",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2143",
+        "retrieved_utc": "2026-12-05T11:56:58.111481+00:00",
+        "status": 200,
+        "bytes": 21050,
+        "sha256": "216c1689b6e594d6fa38ebb3984de2c85199bb072081422a7174ffe244746e56"
+      }
+    },
+    {
+      "file": "sources/prs/2161.json",
+      "bytes": 21787,
+      "sha256": "f879ae7a9c93cef0b381d1cf1a83af85a83736be1e4af2dcce08b2475464dc5c",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2161",
+        "retrieved_utc": "2026-12-05T11:56:58.085001+00:00",
+        "status": 200,
+        "bytes": 21787,
+        "sha256": "f879ae7a9c93cef0b381d1cf1a83af85a83736be1e4af2dcce08b2475464dc5c"
+      }
+    },
+    {
+      "file": "sources/prs/2164.json",
+      "bytes": 21535,
+      "sha256": "5690d792756d6078c55a29bde4f87b24e6d57ed40fc37b5b4c86e41611d1a818",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2164",
+        "retrieved_utc": "2026-12-05T11:56:58.620009+00:00",
+        "status": 200,
+        "bytes": 21535,
+        "sha256": "5690d792756d6078c55a29bde4f87b24e6d57ed40fc37b5b4c86e41611d1a818"
+      }
+    },
+    {
+      "file": "sources/prs/2165.json",
+      "bytes": 21541,
+      "sha256": "e95cca1497cfbb899636f1a02dbedf6ff97769b083fa96db93247a24ede7f0f6",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2165",
+        "retrieved_utc": "2026-12-05T11:56:58.579145+00:00",
+        "status": 200,
+        "bytes": 21541,
+        "sha256": "e95cca1497cfbb899636f1a02dbedf6ff97769b083fa96db93247a24ede7f0f6"
+      }
+    },
+    {
+      "file": "sources/prs/2167.json",
+      "bytes": 21924,
+      "sha256": "0bd1a6a9f5379afd0969115c59aecca5714819d4c72671c2bae1172fe4218e7e",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2167",
+        "retrieved_utc": "2026-12-05T11:56:58.580653+00:00",
+        "status": 200,
+        "bytes": 21924,
+        "sha256": "0bd1a6a9f5379afd0969115c59aecca5714819d4c72671c2bae1172fe4218e7e"
+      }
+    },
+    {
+      "file": "sources/prs/2168.json",
+      "bytes": 21221,
+      "sha256": "5bb21e1701a0c3a825c9db3cc18ba26ceaabd3f601a87710fc7f328814015b56",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2168",
+        "retrieved_utc": "2026-12-05T11:56:59.276230+00:00",
+        "status": 200,
+        "bytes": 21221,
+        "sha256": "5bb21e1701a0c3a825c9db3cc18ba26ceaabd3f601a87710fc7f328814015b56"
+      }
+    },
+    {
+      "file": "sources/prs/2171.json",
+      "bytes": 33281,
+      "sha256": "4df799dc44234bf0f492b32823fe9fe359c91ca4dd7a6960b0c5bdb3cf059eb7",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2171",
+        "retrieved_utc": "2026-12-05T11:56:59.328530+00:00",
+        "status": 200,
+        "bytes": 33281,
+        "sha256": "4df799dc44234bf0f492b32823fe9fe359c91ca4dd7a6960b0c5bdb3cf059eb7"
+      }
+    },
+    {
+      "file": "sources/prs/2176.json",
+      "bytes": 22317,
+      "sha256": "65539eb97cee8134adc9b2ce4fe1d5cc8cf96d38e13bfa3a68e6a6d85c691475",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2176",
+        "retrieved_utc": "2026-12-05T11:56:59.098671+00:00",
+        "status": 200,
+        "bytes": 22317,
+        "sha256": "65539eb97cee8134adc9b2ce4fe1d5cc8cf96d38e13bfa3a68e6a6d85c691475"
+      }
+    },
+    {
+      "file": "sources/prs/2179.json",
+      "bytes": 21437,
+      "sha256": "c4dbea0cf5358169498acb1c8b5100a8bb28a55a7eef28a380e17ae8f84cca64",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2179",
+        "retrieved_utc": "2026-12-05T11:56:59.100462+00:00",
+        "status": 200,
+        "bytes": 21437,
+        "sha256": "c4dbea0cf5358169498acb1c8b5100a8bb28a55a7eef28a380e17ae8f84cca64"
+      }
+    },
+    {
+      "file": "sources/prs/2180.json",
+      "bytes": 21670,
+      "sha256": "bd6e34e030442b8f1613be657cec698d8f3d852f634b515435111511410c78ed",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2180",
+        "retrieved_utc": "2026-12-05T11:56:59.801045+00:00",
+        "status": 200,
+        "bytes": 21670,
+        "sha256": "bd6e34e030442b8f1613be657cec698d8f3d852f634b515435111511410c78ed"
+      }
+    },
+    {
+      "file": "sources/prs/2190.json",
+      "bytes": 21840,
+      "sha256": "b1e35d7240b6a0de562f3aa5261f46e3499c8a13ce25068376ff6a93dc61d0b1",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2190",
+        "retrieved_utc": "2026-12-05T11:57:00.196145+00:00",
+        "status": 200,
+        "bytes": 21840,
+        "sha256": "b1e35d7240b6a0de562f3aa5261f46e3499c8a13ce25068376ff6a93dc61d0b1"
+      }
+    },
+    {
+      "file": "sources/prs/2193.json",
+      "bytes": 21187,
+      "sha256": "565a8d9df4981ae992f688567e7a176db054a6017716fa66fa9c5487a168bc3c",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2193",
+        "retrieved_utc": "2026-12-05T11:56:59.776660+00:00",
+        "status": 200,
+        "bytes": 21187,
+        "sha256": "565a8d9df4981ae992f688567e7a176db054a6017716fa66fa9c5487a168bc3c"
+      }
+    },
+    {
+      "file": "sources/prs/2208.json",
+      "bytes": 22074,
+      "sha256": "5071fa7906fa561fc9b58a5157747d8d3d155e5d59578d9ce48ddd59ee7c1c94",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2208",
+        "retrieved_utc": "2026-12-05T11:56:59.811921+00:00",
+        "status": 200,
+        "bytes": 22074,
+        "sha256": "5071fa7906fa561fc9b58a5157747d8d3d155e5d59578d9ce48ddd59ee7c1c94"
+      }
+    },
+    {
+      "file": "sources/prs/2223.json",
+      "bytes": 21896,
+      "sha256": "bc8be0c0baf58b5935f372d01ee098148f687d98329fdb627d0c1540528162ce",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2223",
+        "retrieved_utc": "2026-12-05T11:57:00.252621+00:00",
+        "status": 200,
+        "bytes": 21896,
+        "sha256": "bc8be0c0baf58b5935f372d01ee098148f687d98329fdb627d0c1540528162ce"
+      }
+    },
+    {
+      "file": "sources/prs/2231.json",
+      "bytes": 21451,
+      "sha256": "1f0b2cb9c7c123cc4e1856d82c6b9c8ab6d4719abed9d9fabd11afa20ee9bb84",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2231",
+        "retrieved_utc": "2026-12-05T11:57:00.889842+00:00",
+        "status": 200,
+        "bytes": 21451,
+        "sha256": "1f0b2cb9c7c123cc4e1856d82c6b9c8ab6d4719abed9d9fabd11afa20ee9bb84"
+      }
+    },
+    {
+      "file": "sources/prs/2233.json",
+      "bytes": 22683,
+      "sha256": "8bb65bd9a13570084c70713c6a5d79146a537f69caea1eac06ddde2128fbd375",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2233",
+        "retrieved_utc": "2026-12-05T11:57:00.283535+00:00",
+        "status": 200,
+        "bytes": 22683,
+        "sha256": "8bb65bd9a13570084c70713c6a5d79146a537f69caea1eac06ddde2128fbd375"
+      }
+    },
+    {
+      "file": "sources/prs/2236.json",
+      "bytes": 22498,
+      "sha256": "4f82cf8624c32e6a920a680f7d69d327bce62ccb70c5b351d93d071d4b4db497",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2236",
+        "retrieved_utc": "2026-12-05T11:57:00.672087+00:00",
+        "status": 200,
+        "bytes": 22498,
+        "sha256": "4f82cf8624c32e6a920a680f7d69d327bce62ccb70c5b351d93d071d4b4db497"
+      }
+    },
+    {
+      "file": "sources/prs/2251.json",
+      "bytes": 22931,
+      "sha256": "837525d56442a8d64b161b04eaa86d16d776faa83ead895ac476036f295680b4",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2251",
+        "retrieved_utc": "2026-12-05T11:57:00.729637+00:00",
+        "status": 200,
+        "bytes": 22931,
+        "sha256": "837525d56442a8d64b161b04eaa86d16d776faa83ead895ac476036f295680b4"
+      }
+    },
+    {
+      "file": "sources/prs/2253.json",
+      "bytes": 26172,
+      "sha256": "ec1cf8286d9452b83d5ff2a27afcd02cd9fdc503e43908041f5cf1a4fa47f49c",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2253",
+        "retrieved_utc": "2026-12-05T11:57:00.980457+00:00",
+        "status": 200,
+        "bytes": 26172,
+        "sha256": "ec1cf8286d9452b83d5ff2a27afcd02cd9fdc503e43908041f5cf1a4fa47f49c"
+      }
+    },
+    {
+      "file": "sources/prs/2254.json",
+      "bytes": 26358,
+      "sha256": "92875a6a679018ba08bb7dbe5fc97b941105abf6bb2131c6288b8ed8b19d44a5",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2254",
+        "retrieved_utc": "2026-12-05T11:57:01.356846+00:00",
+        "status": 200,
+        "bytes": 26358,
+        "sha256": "92875a6a679018ba08bb7dbe5fc97b941105abf6bb2131c6288b8ed8b19d44a5"
+      }
+    },
+    {
+      "file": "sources/prs/2256.json",
+      "bytes": 24459,
+      "sha256": "d03d3539b1dc5358e7fe9d3eb437cd6444eab934438781bc9d4afb110646a75a",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2256",
+        "retrieved_utc": "2026-12-05T11:57:01.381786+00:00",
+        "status": 200,
+        "bytes": 24459,
+        "sha256": "d03d3539b1dc5358e7fe9d3eb437cd6444eab934438781bc9d4afb110646a75a"
+      }
+    },
+    {
+      "file": "sources/prs/2257.json",
+      "bytes": 27433,
+      "sha256": "3c0900a22a61c0410cb002aed1cf10c4f8f06a405e8d72506248fb49a3d18a6c",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2257",
+        "retrieved_utc": "2026-12-05T11:57:01.365379+00:00",
+        "status": 200,
+        "bytes": 27433,
+        "sha256": "3c0900a22a61c0410cb002aed1cf10c4f8f06a405e8d72506248fb49a3d18a6c"
+      }
+    },
+    {
+      "file": "sources/prs/2258.json",
+      "bytes": 25789,
+      "sha256": "dc66e4d953e1ffd61ce64c4c70a611ea65e0354aed3fda833592876cbd5b193a",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2258",
+        "retrieved_utc": "2026-12-05T11:57:01.530806+00:00",
+        "status": 200,
+        "bytes": 25789,
+        "sha256": "dc66e4d953e1ffd61ce64c4c70a611ea65e0354aed3fda833592876cbd5b193a"
+      }
+    },
+    {
+      "file": "sources/prs/2260.json",
+      "bytes": 24779,
+      "sha256": "93f351d4b97ea2e947263101fb3e51d14232dfea919e73546d794017fab11efb",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2260",
+        "retrieved_utc": "2026-12-05T11:57:01.832460+00:00",
+        "status": 200,
+        "bytes": 24779,
+        "sha256": "93f351d4b97ea2e947263101fb3e51d14232dfea919e73546d794017fab11efb"
+      }
+    },
+    {
+      "file": "sources/prs/2261.json",
+      "bytes": 25271,
+      "sha256": "604bac694f06f7f4b55868d94461b87d34390b20adbca097211ec5ecd451b0fc",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2261",
+        "retrieved_utc": "2026-12-05T11:57:02.045232+00:00",
+        "status": 200,
+        "bytes": 25271,
+        "sha256": "604bac694f06f7f4b55868d94461b87d34390b20adbca097211ec5ecd451b0fc"
+      }
+    },
+    {
+      "file": "sources/prs/2263.json",
+      "bytes": 26080,
+      "sha256": "27f545ced9f4817206477389444f3a6473d6ce2a776a1a9658db438a5e5d1c3c",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2263",
+        "retrieved_utc": "2026-12-05T11:57:01.862538+00:00",
+        "status": 200,
+        "bytes": 26080,
+        "sha256": "27f545ced9f4817206477389444f3a6473d6ce2a776a1a9658db438a5e5d1c3c"
+      }
+    },
+    {
+      "file": "sources/prs/2265.json",
+      "bytes": 24803,
+      "sha256": "765b567360ecef6d7c2d6267668a4aca8817f79b454e64a73ab2f1aefa74719d",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2265",
+        "retrieved_utc": "2026-12-05T11:57:02.097716+00:00",
+        "status": 200,
+        "bytes": 24803,
+        "sha256": "765b567360ecef6d7c2d6267668a4aca8817f79b454e64a73ab2f1aefa74719d"
+      }
+    },
+    {
+      "file": "sources/prs/2268.json",
+      "bytes": 25766,
+      "sha256": "a279f2c0e49a7632a811b5e9248bbec056791e29efc055fbc9deb181160cbfc1",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2268",
+        "retrieved_utc": "2026-12-05T11:57:02.491197+00:00",
+        "status": 200,
+        "bytes": 25766,
+        "sha256": "a279f2c0e49a7632a811b5e9248bbec056791e29efc055fbc9deb181160cbfc1"
+      }
+    },
+    {
+      "file": "sources/prs/2274.json",
+      "bytes": 24596,
+      "sha256": "4c571197ff5f2100f0810922c10f9c42bb58ffa02d8b06a9f12d526914309470",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2274",
+        "retrieved_utc": "2026-12-05T11:57:02.354225+00:00",
+        "status": 200,
+        "bytes": 24596,
+        "sha256": "4c571197ff5f2100f0810922c10f9c42bb58ffa02d8b06a9f12d526914309470"
+      }
+    },
+    {
+      "file": "sources/prs/2277.json",
+      "bytes": 25058,
+      "sha256": "39e5aa1bbfaca38c43e1a53277d3803d2e0958f9d9bacd280856359d6a8bae0c",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2277",
+        "retrieved_utc": "2026-12-05T11:57:02.587701+00:00",
+        "status": 200,
+        "bytes": 25058,
+        "sha256": "39e5aa1bbfaca38c43e1a53277d3803d2e0958f9d9bacd280856359d6a8bae0c"
+      }
+    },
+    {
+      "file": "sources/prs/2278.json",
+      "bytes": 24557,
+      "sha256": "361bb7d26d9c30d9a46fd8e480926fe75e2d1086d7db1855fb2afaa95e4a7f3e",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2278",
+        "retrieved_utc": "2026-12-05T11:57:02.613467+00:00",
+        "status": 200,
+        "bytes": 24557,
+        "sha256": "361bb7d26d9c30d9a46fd8e480926fe75e2d1086d7db1855fb2afaa95e4a7f3e"
+      }
+    },
+    {
+      "file": "sources/prs/2283.json",
+      "bytes": 24211,
+      "sha256": "ccb2ff6984078611f88ba043300658d7d3674fd3d4413dc2b37e66720f72681b",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2283",
+        "retrieved_utc": "2026-12-05T11:57:02.802620+00:00",
+        "status": 200,
+        "bytes": 24211,
+        "sha256": "ccb2ff6984078611f88ba043300658d7d3674fd3d4413dc2b37e66720f72681b"
+      }
+    },
+    {
+      "file": "sources/prs/2289.json",
+      "bytes": 24580,
+      "sha256": "be299f0fb6745fbcd41acce883e44312590e3e1c91e5f19505c36b134f662cb9",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2289",
+        "retrieved_utc": "2026-12-05T11:57:02.943546+00:00",
+        "status": 200,
+        "bytes": 24580,
+        "sha256": "be299f0fb6745fbcd41acce883e44312590e3e1c91e5f19505c36b134f662cb9"
+      }
+    },
+    {
+      "file": "sources/prs/2294.json",
+      "bytes": 27591,
+      "sha256": "6546f76278f7898128f9b7809bec9d6652c93360b03b3455d35797c15f740a81",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2294",
+        "retrieved_utc": "2026-12-05T11:57:03.322195+00:00",
+        "status": 200,
+        "bytes": 27591,
+        "sha256": "6546f76278f7898128f9b7809bec9d6652c93360b03b3455d35797c15f740a81"
+      }
+    },
+    {
+      "file": "sources/prs/2298.json",
+      "bytes": 24755,
+      "sha256": "cc08d97e388f307e5bae5520a8cab77c0b8685185414ec2f5dbbf1b1ed1f7b00",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2298",
+        "retrieved_utc": "2026-12-05T11:57:03.814475+00:00",
+        "status": 200,
+        "bytes": 24755,
+        "sha256": "cc08d97e388f307e5bae5520a8cab77c0b8685185414ec2f5dbbf1b1ed1f7b00"
+      }
+    },
+    {
+      "file": "sources/prs/2303.json",
+      "bytes": 25050,
+      "sha256": "dfe0d591b6652ed8aa0b1c5d23d2c04762a03630477c8e4452d093c103952aeb",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2303",
+        "retrieved_utc": "2026-12-05T11:57:03.481492+00:00",
+        "status": 200,
+        "bytes": 25050,
+        "sha256": "dfe0d591b6652ed8aa0b1c5d23d2c04762a03630477c8e4452d093c103952aeb"
+      }
+    },
+    {
+      "file": "sources/prs/2308.json",
+      "bytes": 28992,
+      "sha256": "4f9b5e312c3b3ffdf55ba2a87ed588f684b2224535fb35769d34ca49eeb73985",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2308",
+        "retrieved_utc": "2026-12-05T11:57:03.431134+00:00",
+        "status": 200,
+        "bytes": 28992,
+        "sha256": "4f9b5e312c3b3ffdf55ba2a87ed588f684b2224535fb35769d34ca49eeb73985"
+      }
+    },
+    {
+      "file": "sources/prs/2309.json",
+      "bytes": 30740,
+      "sha256": "0560c051c44993fef3d450a262e2704222e45137c448e4fd2018962a8ae2b8e7",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2309",
+        "retrieved_utc": "2026-12-05T11:57:03.814411+00:00",
+        "status": 200,
+        "bytes": 30740,
+        "sha256": "0560c051c44993fef3d450a262e2704222e45137c448e4fd2018962a8ae2b8e7"
+      }
+    },
+    {
+      "file": "sources/prs/2311.json",
+      "bytes": 28901,
+      "sha256": "290dea6b428492b020661d5509ca513a5feeecb8e720ef9838f77dc37ea82cdd",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2311",
+        "retrieved_utc": "2026-12-05T11:57:05.017799+00:00",
+        "status": 200,
+        "bytes": 28901,
+        "sha256": "290dea6b428492b020661d5509ca513a5feeecb8e720ef9838f77dc37ea82cdd"
+      }
+    },
+    {
+      "file": "sources/prs/2316.json",
+      "bytes": 24740,
+      "sha256": "2feb1a8d2d9ff256ae15fdbe3928c95842ea23c55217a497917c344a0a7f9d8e",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2316",
+        "retrieved_utc": "2026-12-05T11:57:03.969335+00:00",
+        "status": 200,
+        "bytes": 24740,
+        "sha256": "2feb1a8d2d9ff256ae15fdbe3928c95842ea23c55217a497917c344a0a7f9d8e"
+      }
+    },
+    {
+      "file": "sources/prs/2317.json",
+      "bytes": 24235,
+      "sha256": "d6c2af48c30c0e4c34c34a334727f6fff8818ed2b3931e19997bf3bb6f1584e2",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2317",
+        "retrieved_utc": "2026-12-05T11:57:04.349435+00:00",
+        "status": 200,
+        "bytes": 24235,
+        "sha256": "d6c2af48c30c0e4c34c34a334727f6fff8818ed2b3931e19997bf3bb6f1584e2"
+      }
+    },
+    {
+      "file": "sources/prs/2319.json",
+      "bytes": 23253,
+      "sha256": "ee70e22d828c73c9ffc02f9344a0c6d4b6e480518bec6cbdcfd4232cb2cba293",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2319",
+        "retrieved_utc": "2026-12-05T11:57:04.470064+00:00",
+        "status": 200,
+        "bytes": 23253,
+        "sha256": "ee70e22d828c73c9ffc02f9344a0c6d4b6e480518bec6cbdcfd4232cb2cba293"
+      }
+    },
+    {
+      "file": "sources/prs/2324.json",
+      "bytes": 23782,
+      "sha256": "0544610b531c99ddd46288772e553ff1b3ec04ceddb5409088e9892c502865c2",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2324",
+        "retrieved_utc": "2026-12-05T11:57:04.408961+00:00",
+        "status": 200,
+        "bytes": 23782,
+        "sha256": "0544610b531c99ddd46288772e553ff1b3ec04ceddb5409088e9892c502865c2"
+      }
+    },
+    {
+      "file": "sources/prs/2327.json",
+      "bytes": 26470,
+      "sha256": "ab85a954c2505848e82e70c8d39867d314893d16b11b45217a140b7054a8948f",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2327",
+        "retrieved_utc": "2026-12-05T11:57:04.867322+00:00",
+        "status": 200,
+        "bytes": 26470,
+        "sha256": "ab85a954c2505848e82e70c8d39867d314893d16b11b45217a140b7054a8948f"
+      }
+    },
+    {
+      "file": "sources/prs/2341.json",
+      "bytes": 23274,
+      "sha256": "a9705add18cba3ef824d021739ba8e5cdbfa0b401e774500e9203d8ec510c526",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2341",
+        "retrieved_utc": "2026-12-05T11:57:04.889279+00:00",
+        "status": 200,
+        "bytes": 23274,
+        "sha256": "a9705add18cba3ef824d021739ba8e5cdbfa0b401e774500e9203d8ec510c526"
+      }
+    },
+    {
+      "file": "sources/prs/2342.json",
+      "bytes": 22915,
+      "sha256": "363ad979e56ce034ec2cff645e61deb5aab6cec4bee743fd7118df12981cc48b",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2342",
+        "retrieved_utc": "2026-12-05T11:57:05.161577+00:00",
+        "status": 200,
+        "bytes": 22915,
+        "sha256": "363ad979e56ce034ec2cff645e61deb5aab6cec4bee743fd7118df12981cc48b"
+      }
+    },
+    {
+      "file": "sources/sao_pedro_ibge2022.pdf",
+      "bytes": 13540,
+      "sha256": "55c6026f416fe1232e6bd72ee455edd6f8c419d10b6c68a5e751b7ccbc66cf99",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_para_fins_de_levantamentos_estatisticos/censo_demografico_2022/mapas_e_descritivos_de_setores_censitarios/RJ/3305802/33058020500/MSU/330580205000040/d_330580205000040.pdf",
+        "retrieved_utc": "2026-12-05T11:55:07.074849+00:00",
+        "status": 200,
+        "bytes": 13540,
+        "sha256": "55c6026f416fe1232e6bd72ee455edd6f8c419d10b6c68a5e751b7ccbc66cf99"
+      }
+    },
+    {
+      "file": "sources/sao_pedro_ibge2022.txt",
+      "bytes": 2338,
+      "sha256": "0c7520a72d9fc2319cec885023949506e8dfaab40b5b715e90110520fa5b3fad",
+      "receipt": null
+    },
+    {
+      "file": "sources/sc2025_index.html",
+      "bytes": 20387,
+      "sha256": "52cf2a8c181fc6eeaea2e0a5197208c5211d3dfef4b37221c8f24246dd8848cc",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/UFs/SC/",
+        "retrieved_utc": "2026-12-07T08:32:15.080781+00:00",
+        "status": 200,
+        "bytes": 20387,
+        "sha256": "52cf2a8c181fc6eeaea2e0a5197208c5211d3dfef4b37221c8f24246dd8848cc"
+      }
+    },
+    {
+      "file": "sources/teresopolis_bairros.html",
+      "bytes": 520666,
+      "sha256": "081a1fd9b2115608650febfa54f01d969783f84e977db65bd2c4a8edbe35100c",
+      "receipt": {
+        "url": "https://camarateresopolis.com.br/biblioteca/leis-municipais/leis-municipais-por-assunto/89-loteamento-parcelamento-de-solo/2385-lei-municipal-n-1805-de-08121997-divide-o-municipio-de-teresopolis-em-area-urbana-area-de-expa.html",
+        "retrieved_utc": "2026-12-05T11:55:10.454403+00:00",
+        "status": 200,
+        "bytes": 520666,
+        "sha256": "081a1fd9b2115608650febfa54f01d969783f84e977db65bd2c4a8edbe35100c"
+      }
+    },
+    {
+      "file": "sources/territory_mesh_index.html",
+      "bytes": 20076,
+      "sha256": "942e42e59990727c087ee1199e46bdb2ff5ce42811d143b41d33e8a9eb5bf76f",
+      "receipt": {
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/",
+        "retrieved_utc": "2026-12-07T08:33:11.952524+00:00",
+        "status": 200,
+        "bytes": 20076,
+        "sha256": "942e42e59990727c087ee1199e46bdb2ff5ce42811d143b41d33e8a9eb5bf76f"
+      }
+    }
+  ],
+  "distritos_added": 3,
+  "district_proposals_held": 3,
+  "bairros_linked": 3,
+  "bairros_held": 10,
+  "method": "Exact #2319 route: own DTB2025 code and name, original IBGE 2022 distrito polygon and contained official Localidades seat point; whole-município parent. Child links require unchanged point in that own 2022 polygon plus municipal agreement. No synthetic, borrowed or unlicensed point.",
+  "rights": "IBGE existing federal open-data/technical notices and official Localidades seat points. Wikidata structured facts CC0, own items only. Municipal sources supply factual parent corroboration only; no municipal point, geometry or prose copied. New publisher credits appended only.",
+  "population": "All three additions omit population and population_year.",
+  "migration": "No edited child is an unresolved baseline key; no identity, category or depth changes. Like #2319, additions and pure parent changes are generated as added_ids and changed_fields. No manual addition event exists. No new identity event is warranted."
+}
