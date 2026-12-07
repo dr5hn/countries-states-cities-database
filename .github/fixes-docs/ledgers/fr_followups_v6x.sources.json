@@ -1,0 +1,305 @@
+{
+  "title": "top15_fr_followups",
+  "base_commit": "05cf4097a2dc0ff46c4a3e7c13b1593ce4e2f964",
+  "evidence_root": "runs/specs/top15_fr_close/work_followups",
+  "sources": {
+    "sources/COG2025.zip": {
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/cog_ensemble_2025_csv.zip",
+      "retrieved_utc": "2026-12-07T10:44:17.502039+00:00",
+      "status": 200,
+      "size": 1943027,
+      "sha256": "89329a7fc6669e215f90d557b123a7eb83cb926cdb769946b1a9a8bf19bc12d9"
+    },
+    "sources/COG2026.zip": {
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/cog_ensemble_2026_csv.zip",
+      "retrieved_utc": "2026-12-07T10:44:24.213189+00:00",
+      "status": 200,
+      "size": 1961824,
+      "sha256": "5c037e2977c9d476cfe2e7b7f923bbe09a87cbe448c59e492a71ef6a917aa53f"
+    },
+    "sources/Q1087897.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1087897.json",
+      "retrieved_utc": "2026-12-07T10:42:52.706305+00:00",
+      "status": 200,
+      "size": 74803,
+      "sha256": "96e0dc1e622e6c8a1b319db662b326af8a6a5f6fa94881bfcc789a8eb9e1bbfc"
+    },
+    "sources/Q1095613.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1095613.json",
+      "retrieved_utc": "2026-12-07T10:43:13.248330+00:00",
+      "status": 200,
+      "size": 30761,
+      "sha256": "eceaa85e87f72c4b24e0c907c84e3356160e451c546d126c224bbd2c40151fed"
+    },
+    "sources/Q1102347.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1102347.json",
+      "retrieved_utc": "2026-12-07T10:43:08.031724+00:00",
+      "status": 200,
+      "size": 95393,
+      "sha256": "d97d690424240b178c3e813ebb4d7e93cf4ad0963ccf4b9291c47f736ac27e54"
+    },
+    "sources/Q1325646.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1325646.json",
+      "retrieved_utc": "2026-12-07T10:43:16.897428+00:00",
+      "status": 200,
+      "size": 73391,
+      "sha256": "9a61b0d03a27a1400d8365160a54f7af2604cbfc796f12d643c93f73ec4ba124"
+    },
+    "sources/Q209821.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q209821.json",
+      "retrieved_utc": "2026-12-07T10:42:50.752717+00:00",
+      "status": 200,
+      "size": 73482,
+      "sha256": "60274744855b46a653d392297a063742210c4da03980b489699932fb2109816a"
+    },
+    "sources/Q213644.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q213644.json",
+      "retrieved_utc": "2026-12-07T10:42:40.720367+00:00",
+      "status": 200,
+      "size": 49715,
+      "sha256": "f09909b116c4f0fd32f0e3b29718726e78315d6502bffaf1fe144ce377459a7e"
+    },
+    "sources/Q217056.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q217056.json",
+      "retrieved_utc": "2026-12-07T10:42:32.978493+00:00",
+      "status": 200,
+      "size": 74339,
+      "sha256": "9b22327c2373ad2e0b4037280434d2dd1fc38ecca891d0771b299b95f7039095"
+    },
+    "sources/Q217155.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q217155.json",
+      "retrieved_utc": "2026-12-07T10:42:23.769308+00:00",
+      "status": 200,
+      "size": 70466,
+      "sha256": "cb557c6662d392d2f4a6bdce33899a0db3f5f6c34e047abedbfe0d5fbd1630da"
+    },
+    "sources/Q21979616.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21979616.json",
+      "retrieved_utc": "2026-12-07T10:43:15.047423+00:00",
+      "status": 200,
+      "size": 36225,
+      "sha256": "6e334f35bd29a1e583c7d566499df72836f571482ef081f1452fce7e95c559b3"
+    },
+    "sources/Q21979707.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21979707.json",
+      "retrieved_utc": "2026-12-07T10:42:59.077650+00:00",
+      "status": 200,
+      "size": 39334,
+      "sha256": "43983ea80cbcdc49a18c8c3e7689b03252ae3e9f8384ea68c3cfbe74d8713ea6"
+    },
+    "sources/Q26413661.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26413661.json",
+      "retrieved_utc": "2026-12-07T10:43:00.765550+00:00",
+      "status": 200,
+      "size": 34944,
+      "sha256": "bbb905d240684771318b499502bc675587dec48ad967bf2c23ac8ddd1f355a74"
+    },
+    "sources/Q27031507.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27031507.json",
+      "retrieved_utc": "2026-12-07T10:43:04.270959+00:00",
+      "status": 200,
+      "size": 30077,
+      "sha256": "fb286560f532ccc33f842c74bcf6de7c1e25364113632deecfd4d3899a571e2a"
+    },
+    "sources/Q273393.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q273393.json",
+      "retrieved_utc": "2026-12-07T10:42:44.705740+00:00",
+      "status": 200,
+      "size": 55841,
+      "sha256": "d19a353d3a2f8ab67da5ad68abe35ad459f83a43d351ec66caa65ebdc3df182c"
+    },
+    "sources/Q28110023.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28110023.json",
+      "retrieved_utc": "2026-12-07T10:43:02.631502+00:00",
+      "status": 200,
+      "size": 32869,
+      "sha256": "041a84c84a9335b1bc1568f518eaeba48cff8fda9bd7bfbb4afbb83e65bbfa6c"
+    },
+    "sources/Q28681086.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28681086.json",
+      "retrieved_utc": "2026-12-07T10:42:27.107044+00:00",
+      "status": 200,
+      "size": 51550,
+      "sha256": "786705e99bac9f91ebdeadeb7b3b20219480077b6e3d92fe1985fc2c92dbf2d1"
+    },
+    "sources/Q320654.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q320654.json",
+      "retrieved_utc": "2026-12-07T10:43:10.658753+00:00",
+      "status": 200,
+      "size": 64391,
+      "sha256": "5143ae2ca1e05234087cbd4422168504beab998f0fe05c93942b042a97bd0eb8"
+    },
+    "sources/Q331426.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q331426.json",
+      "retrieved_utc": "2026-12-07T10:42:37.155745+00:00",
+      "status": 200,
+      "size": 54102,
+      "sha256": "7a369c7919cc4ab071f039426f3a1253676713c92b74faa5ab3c1e8e3b35c2b1"
+    },
+    "sources/Q382746.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q382746.json",
+      "retrieved_utc": "2026-12-07T10:42:25.440480+00:00",
+      "status": 200,
+      "size": 46881,
+      "sha256": "e6b615702ce11708b505e12458e1ab5b1f19ec2fc65a6c90f1cccf54a0bfc8ca"
+    },
+    "sources/Q383510.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q383510.json",
+      "retrieved_utc": "2026-12-07T10:42:21.591737+00:00",
+      "status": 200,
+      "size": 60596,
+      "sha256": "febb67ce508f50c433da7b9e00470cd1fa388d910202887f703c3648673962d3"
+    },
+    "sources/Q429148.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q429148.json",
+      "retrieved_utc": "2026-12-07T10:42:56.449121+00:00",
+      "status": 200,
+      "size": 73077,
+      "sha256": "bad882409c260dd4f20b77104f5aa6d6cf189e6aa7adc46a4723a83e2cb0fbed"
+    },
+    "sources/Q470563.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q470563.json",
+      "retrieved_utc": "2026-12-07T10:43:05.877296+00:00",
+      "status": 200,
+      "size": 76861,
+      "sha256": "95cb9958790a09de849d085417da0e180bf5620886374b2ed54a42eb86cf7585"
+    },
+    "sources/Q478259.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q478259.json",
+      "retrieved_utc": "2026-12-07T10:42:39.075315+00:00",
+      "status": 200,
+      "size": 37552,
+      "sha256": "9ffea990ea0bcb4768008bc36d0c8fe167477606efe6fa7a9d7a06899f27d4ea"
+    },
+    "sources/Q542534.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q542534.json",
+      "retrieved_utc": "2026-12-07T10:42:54.676393+00:00",
+      "status": 200,
+      "size": 76196,
+      "sha256": "a7ad103e6ca685684641b269cbb30831f93b21a82af5a7f1c01605720a954b14"
+    },
+    "sources/Q627872.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q627872.json",
+      "retrieved_utc": "2026-12-07T10:42:29.198791+00:00",
+      "status": 200,
+      "size": 48598,
+      "sha256": "3a3946529e29b7cc39b0b466585e7d48340f5c84055f7df1ad1269fe6678cd78"
+    },
+    "sources/Q648636.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q648636.json",
+      "retrieved_utc": "2026-12-07T10:42:48.162121+00:00",
+      "status": 200,
+      "size": 75243,
+      "sha256": "3749a4dd5a3906a84c6d837e116c5c8e57759e538c7c2a2f87654964704110c6"
+    },
+    "sources/Q651802.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q651802.json",
+      "retrieved_utc": "2026-12-07T10:42:42.531350+00:00",
+      "status": 200,
+      "size": 77193,
+      "sha256": "e7e6f577d9710dc84f54b0be6009c3b99a0970c87bd430bdb22a1bd95695c1be"
+    },
+    "sources/Q677911.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q677911.json",
+      "retrieved_utc": "2026-12-07T10:42:31.113594+00:00",
+      "status": 200,
+      "size": 81503,
+      "sha256": "e0583feed779ab1fc366caa3f80575a1fbd5b9e0c068f7ae9ea2727bd6a4784a"
+    },
+    "sources/Q829640.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q829640.json",
+      "retrieved_utc": "2026-12-07T10:42:46.409108+00:00",
+      "status": 200,
+      "size": 54715,
+      "sha256": "6ae626394db6dae229e45debb19bfca9f36206f1d83e230c891dfb707fcdc56b"
+    },
+    "sources/Q8358.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8358.json",
+      "retrieved_utc": "2026-12-07T10:42:35.189994+00:00",
+      "status": 200,
+      "size": 79066,
+      "sha256": "935e469cfd38e99e37beb839be4d21c23c40d4f8790ca826e580d98ced2d992e"
+    },
+    "sources/Q978920.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q978920.json",
+      "retrieved_utc": "2026-12-07T10:43:18.710366+00:00",
+      "status": 200,
+      "size": 40092,
+      "sha256": "1ae147d280ea8261d8d0d97e0b683eb465bab9d85dce6efaa0d1d21eae3c629a"
+    },
+    "sources/aigremont_population.html": {
+      "url": "https://www.insee.fr/fr/statistiques/8680726?geo=COM-52002",
+      "retrieved_utc": "2026-12-07T10:43:27.371032+00:00",
+      "status": 500,
+      "size": 44168,
+      "sha256": "6b5de2f3c7ab1c021ccd93e4a796cdc727d386183b7794196435ee993eb6a47e"
+    },
+    "sources/arrondissements.json": {
+      "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ADMINEXPRESS-COG.2026%3Aarrondissement&count=100&outputFormat=application%2Fjson&srsName=EPSG%3A4326&CQL_FILTER=code_insee+IN+%28%272B2%27%2C%27401%27%2C%272B3%27%2C%272A1%27%2C%27482%27%2C%27481%27%2C%27522%27%2C%27521%27%2C%27523%27%2C%27783%27%29",
+      "retrieved_utc": "2026-12-07T10:44:33.832761+00:00",
+      "status": 200,
+      "size": 7081665,
+      "sha256": "a3dfb4af7c9ec0ca4cf7889ceb19567551668a9afd6fd95c643210f47f101404"
+    },
+    "sources/chefs.json": {
+      "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ADMINEXPRESS-COG.2026%3Achef_lieu_de_commune&count=100&outputFormat=application%2Fjson&srsName=EPSG%3A4326&CQL_FILTER=code_insee_de_la_commune+IN+%28%2769149%27%2C%272B148%27%2C%2740271%27%2C%272B342%27%2C%272A154%27%2C%272B095%27%2C%272B162%27%2C%2748099%27%2C%2748146%27%2C%2748094%27%2C%2748087%27%2C%2748176%27%2C%2752002%27%2C%2752140%27%2C%2752411%27%2C%2752044%27%2C%2778007%27%29",
+      "retrieved_utc": "2026-12-07T10:44:30.638983+00:00",
+      "status": 200,
+      "size": 9489,
+      "sha256": "bd232a847e7a416b074a33c8f9ba21a0cf50bca69593e48953073b93967efc81"
+    },
+    "sources/communes.json": {
+      "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ADMINEXPRESS-COG.2026%3Acommune&count=100&outputFormat=application%2Fjson&srsName=EPSG%3A4326&CQL_FILTER=code_insee+IN+%28%2769149%27%2C%272B148%27%2C%2740271%27%2C%272B342%27%2C%272A154%27%2C%272B095%27%2C%272B162%27%2C%2748099%27%2C%2748146%27%2C%2748094%27%2C%2748087%27%2C%2748176%27%2C%2752002%27%2C%2752140%27%2C%2752411%27%2C%2752044%27%2C%2778007%27%29",
+      "retrieved_utc": "2026-12-07T10:44:31.577726+00:00",
+      "status": 200,
+      "size": 689133,
+      "sha256": "d211a95cff38815075865d810706115171aa13cc820d5fe7af80737314b14af1"
+    },
+    "sources/delegated.json": {
+      "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ADMINEXPRESS-COG.2026%3Acommune_associee_ou_deleguee&count=100&outputFormat=application%2Fjson&srsName=EPSG%3A4326&CQL_FILTER=code_insee+IN+%28%2752140%27%29",
+      "retrieved_utc": "2026-12-07T10:44:33.266974+00:00",
+      "status": 200,
+      "size": 13484,
+      "sha256": "40b96d27be4d3fc43f161649943883f6b0261cce2db381f37489abc0c38f6a9f"
+    },
+    "sources/population2023.zip": {
+      "url": "https://www.insee.fr/fr/statistiques/fichier/8680726/ensemble.zip",
+      "retrieved_utc": "2026-12-07T10:43:20.591433+00:00",
+      "status": 200,
+      "size": 1032385,
+      "sha256": "5174fc225398a4c072fb8bb5298b7ccf30c017834c7a4171f44787379d83b3f5"
+    },
+    "sources/population_page.html": {
+      "url": "https://www.insee.fr/fr/statistiques/8680726",
+      "retrieved_utc": "2026-12-07T10:43:26.020557+00:00",
+      "status": 200,
+      "size": 61673,
+      "sha256": "5d3a2b6d73d14f88901f356c431c3c9098cd967b90ba3907883acdddd4022fbf"
+    }
+  },
+  "source_credit": "INSEE COG and RP2023, IGN ADMIN EXPRESS COG 2026: Licence Ouverte 2.0; Wikidata: CC0. Existing SOURCES.txt credit retained.",
+  "upstream_proofs": [
+    {
+      "path": "contributions/cities/FR.json",
+      "sha256": "d55bba8b0eb4702fcff880fc553394ce554b8061b93a2d65617a8fec7f897d35"
+    },
+    {
+      "path": ".github/fixes-docs/ledgers/fr_conflicts_v6x.jsonl",
+      "sha256": "1051132fe3d64127334afe386a5d7dc783ddbfbb3cab10e6932e456947456dd5"
+    },
+    {
+      "path": ".github/fixes-docs/ledgers/fr_links_v6x.jsonl",
+      "sha256": "ee6db9dab09759de0c17fc295657083b897cf316323df79c63436e9525b96090"
+    },
+    {
+      "path": ".github/fixes-docs/ledgers/fr_tld_v6x.jsonl",
+      "sha256": "63b35c70b984cc51cef0278f76165c6dadae8d88bf54fc254558c3a8e49b006a"
+    }
+  ],
+  "parent_queue": {
+    "path": "runs/specs/top15/sweep2/FR_H_missing.csv",
+    "sha256": "d374c443868af71ea859b649e8b02b085192b74a9e293f5204cd16140483cc01"
+  },
+  "H_applicability_decision": "2026-12-07 task instruction: a row whose own immediate parent row is absent is not applicable; record parent row absent. A mismatched existing parent remains applicable.",
+  "events": "No removal, identity, category or depth changes. County links and own population corrections require no new migrations/events.jsonl event."
+}
