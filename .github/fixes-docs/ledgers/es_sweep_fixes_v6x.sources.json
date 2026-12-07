@@ -588,6 +588,13 @@
       "status": 200,
       "size": 7293,
       "sha256": "42044b20ad39d5da2b899a6df744629341557e66cc5f64f7d90e85f503ad3de4"
+    },
+    "padron.zip": {
+      "url": "https://www.ine.es/pob_xls/pobmun.zip",
+      "retrieved_at": "2026-10-20T08:16:28.715422+00:00",
+      "status": 200,
+      "size": 10118293,
+      "sha256": "b4251c99ecb1319ddc8e49da12d00e3b0a2343ca4c8ac43ff3382532a221ffb4"
     }
   },
   "derived_artifacts": {
@@ -606,6 +613,11 @@
     "row_guards.json": {
       "sha256": "d9430c07b0875c8b0c1c558a835fd09110562d69e5a83f1081cf61eb2f6564ab",
       "size": 718490
+    },
+    "sources/pobmun25.xlsx": {
+      "sha256": "34d62a036d16dddac811e98b3edf341e3f9abe1fbf51f646c06f42947c5352da",
+      "size": 422268,
+      "from": "padron.zip:pobmun/pobmun25.xlsx"
     }
   },
   "rights": "INE and IGN/CNIG and ICGC CC BY 4.0; Wikidata CC0. Council pages corroborate jurisdiction only, with links and publisher credit; no council prose, coordinates, creative table or geometry is redistributed.",
