@@ -108,6 +108,17 @@ jobs:
           printf '%s\n' '[{"id": 999001, "name": "TEST ONLY stateless city", "state_id": null, "state_code": null,' \
             '"country_id": 244, "country_code": "EH", "latitude": "26.73900000", "longitude": "-11.67100000"}]' \
             > contributions/cities/EH.json
+          # TEST DATA ONLY: a new city written the way contributions/README.md asks, with no id, must come back unchanged
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path('contributions/cities/AD.json')
+          rows = json.loads(path.read_text(encoding='utf-8'))
+          rows.append({'name': 'TEST ONLY city without an id', 'state_id': 488, 'state_code': '07', 'country_id': 6,
+                       'country_code': 'AD', 'latitude': '42.50000000', 'longitude': '1.52000000',
+                       'timezone': 'Europe/Andorra'})
+          path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          PY
           # what the import receives, fixture included: the round trip is compared with this copy
           cp -R contributions "$RUNNER_TEMP/contributions-imported"
           mysql -uroot -proot -e "CREATE DATABASE world CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"

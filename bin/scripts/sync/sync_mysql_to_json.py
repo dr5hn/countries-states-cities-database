@@ -181,9 +181,11 @@ class MySQLToJSONSync:
                 existing = {r['id']: r for r in json.loads(original_text) if r.get('id') is not None}
             cities = []
             for row in rows:
-                # Preserve contribution field order and omitted null fields on round trips.
+                # Preserve contribution field order and omitted null fields on round trips. A row the file does not
+                # hold yet (such as a contributed city without an id) gets only its non-null fields, so it comes back
+                # as it was written plus its new id.
                 old = existing.get(row['id'])
-                fields = [c for c in old if c in columns] if old else list(columns)
+                fields = [c for c in old if c in columns] if old else []
                 fields += [c for c in columns if c not in fields and row[c] is not None]
                 fields += [c for c in ('state_id', 'state_code') if c in columns and c not in fields]   # required, even when null (v5)
                 city = self.process_row(row, fields, excluded)
