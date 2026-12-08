@@ -109,7 +109,8 @@ A gazetted populated place is `locality` at level 3, with its gazetteer class in
 A town bound to its own ABS Urban Centre and Locality (UCL) takes the ABS ASGS Edition 3
 class Urban Centre, stored as `urban centre` in `type_local`, when its own unit is an Urban Centre. A suburb or locality
 bound to an ABS SAL retains the class from its openly licensed state locality data.
-The Geoscience Australia gazetteer is used only to cross-check names; no value from it is stored in a row.
+The Geoscience Australia gazetteer is used to cross-check names; no label or code from it is stored in a row.
+Burnie 204242, which #2370 identified through it, is held until its own ABS binding is proved.
 The reviewed [AU type ledger](.github/fixes-docs/ledgers/types_au_v5x.jsonl) and
 [shared source catalogue](.github/fixes-docs/ledgers/types_au_v5x.sources.json) retain
 exact edition, retrieval date, source hash and attribution. Conflicting identity,
