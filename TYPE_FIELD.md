@@ -106,9 +106,10 @@ it the separate town of that name. Bind a namesake row using its own Wikidata it
 official ABS LGA code/name/state and the unchanged point inside its LGA boundary.
 A gazetted populated place is `locality` at level 3, with its gazetteer class in
 `type_local`, only when name, state, point and its own place item agree.
-A town bound to its own ABS Urban Centre and Locality (UCL) or to the gazetteer's own urban place, rather
-than to a suburb or locality register, takes the gazetteer's own place class: `population centre` for Queensland and New South Wales urban
-centres, `town site` for Western Australian town sites.
+A town bound to its own ABS Urban Centre and Locality (UCL) takes the ABS ASGS Edition 3
+class Urban Centre, stored as `urban centre` in `type_local`, when its own unit is an Urban Centre. A suburb or locality
+bound to an ABS SAL retains the class from its openly licensed state locality data.
+The Geoscience Australia gazetteer is used only to cross-check names; no value from it is stored in a row.
 The reviewed [AU type ledger](.github/fixes-docs/ledgers/types_au_v5x.jsonl) and
 [shared source catalogue](.github/fixes-docs/ledgers/types_au_v5x.sources.json) retain
 exact edition, retrieval date, source hash and attribution. Conflicting identity,
