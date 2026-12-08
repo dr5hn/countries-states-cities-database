@@ -278,19 +278,21 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(compare('contributions/cities/US.json', json.loads(before), after), [])
 
     def test_new_state_and_country_without_id_round_trip(self):
-        """A contributed state or country with no id comes back with only its new id added; held rows keep every
-        column, nulls included, as before."""
+        """A contributed state or country comes back as written, before and after a maintainer gives it an id: a row
+        the file holds keeps exactly its stored fields (nulls included where stored), a row it does not hold yet gets
+        only its non-null fields, and a second sync changes nothing."""
         from check_round_trip import compare
         for table, path in (('states', 'contributions/states/states.json'),
                             ('countries', 'contributions/countries/countries.json')):
             with self.subTest(table=table):
                 columns = ['id', 'name', 'iso2', 'type', 'population']
-                held = {'id': 1, 'name': 'Held', 'iso2': 'HE', 'type': None, 'population': None}
+                full = {'id': 1, 'name': 'Held', 'iso2': 'HE', 'type': None, 'population': None}
+                given_id = {'id': 3, 'name': 'Given', 'iso2': 'GI'}   # contributed earlier, id added by a maintainer
                 contributed = {'name': 'New', 'iso2': 'NE'}
                 Path(path).parent.mkdir(parents=True, exist_ok=True)
-                before = [held, contributed]
+                before = [full, given_id, contributed]
                 Path(path).write_text(json.dumps(before, indent=2) + '\n')
-                rows = [held, dict(contributed, id=2, type=None, population=None)]
+                rows = [full, dict(given_id, type=None, population=None), dict(contributed, id=2, type=None, population=None)]
                 answers = {'SHOW COLUMNS': [{'Field': c} for c in columns], f'FROM {table}': rows}
                 state = {}
 
@@ -303,8 +305,11 @@ class SyncTest(unittest.TestCase):
                 with contextlib.redirect_stdout(io.StringIO()):
                     getattr(self.sync, f'sync_{table}')()
                 after = json.loads(Path(path).read_text())
-                self.assertEqual(after, [held, {'id': 2, **contributed}])
+                self.assertEqual(after, [full, given_id, {'id': 2, **contributed}])
                 self.assertEqual(compare(path, before, after), [])
+                with contextlib.redirect_stdout(io.StringIO()):
+                    getattr(self.sync, f'sync_{table}')()
+                self.assertEqual(json.loads(Path(path).read_text()), after)
 
 
 if __name__ == '__main__':

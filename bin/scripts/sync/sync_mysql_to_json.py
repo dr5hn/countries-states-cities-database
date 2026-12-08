@@ -106,18 +106,21 @@ class MySQLToJSONSync:
         return result
 
     @staticmethod
-    def held_ids(path: str) -> Set[Any]:
-        """Ids of the rows a contribution file already holds; an empty set when the file does not exist yet."""
+    def held_rows(path: str) -> Dict[Any, Dict[str, Any]]:
+        """The rows a contribution file already holds, by id; empty when the file does not exist yet."""
         if not os.path.exists(path):
-            return set()
+            return {}
         with open(path, encoding='utf-8') as f:
-            return {r.get('id') for r in json.load(f) if r.get('id') is not None}
+            return {r['id']: r for r in json.load(f) if r.get('id') is not None}
 
     @staticmethod
-    def row_columns(row: Dict[str, Any], columns: List[str], held: Set[Any]) -> List[str]:
-        """Every column for a row the file holds; only the non-null ones for a row it does not hold yet (such as a
-        contributed one without an id), so that row comes back as it was written plus its new id."""
-        return columns if row.get('id') in held else [c for c in columns if row.get(c) is not None]
+    def row_columns(row: Dict[str, Any], columns: List[str], held: Dict[Any, Dict[str, Any]]) -> List[str]:
+        """For a row the file holds, its stored fields in their stored order plus any column that has gained a value;
+        for a row it does not hold yet (such as a contributed one without an id), only the non-null columns. Either way
+        a row comes back as it was written, plus its new id, and a second sync changes nothing (as sync_cities does)."""
+        old = held.get(row.get('id'))
+        fields = [c for c in old if c in columns] if old else []
+        return fields + [c for c in columns if c not in fields and row.get(c) is not None]
 
     def sync_countries(self):
         """Sync countries table to contributions/countries/countries.json"""
@@ -130,7 +133,7 @@ class MySQLToJSONSync:
         rows = self.cursor.fetchall()
 
         output_file = os.path.join('contributions', 'countries', 'countries.json')
-        held = self.held_ids(output_file)
+        held = self.held_rows(output_file)
         countries = []
         for row in rows:
             countries.append(self.process_row(row, self.row_columns(row, columns, held), excluded))
@@ -152,7 +155,7 @@ class MySQLToJSONSync:
         rows = self.cursor.fetchall()
 
         output_file = os.path.join('contributions', 'states', 'states.json')
-        held = self.held_ids(output_file)
+        held = self.held_rows(output_file)
         states = []
         for row in rows:
             states.append(self.process_row(row, self.row_columns(row, columns, held), excluded))
