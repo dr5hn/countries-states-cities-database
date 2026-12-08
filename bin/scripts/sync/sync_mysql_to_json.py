@@ -105,6 +105,20 @@ class MySQLToJSONSync:
 
         return result
 
+    @staticmethod
+    def held_ids(path: str) -> Set[Any]:
+        """Ids of the rows a contribution file already holds; an empty set when the file does not exist yet."""
+        if not os.path.exists(path):
+            return set()
+        with open(path, encoding='utf-8') as f:
+            return {r.get('id') for r in json.load(f) if r.get('id') is not None}
+
+    @staticmethod
+    def row_columns(row: Dict[str, Any], columns: List[str], held: Set[Any]) -> List[str]:
+        """Every column for a row the file holds; only the non-null ones for a row it does not hold yet (such as a
+        contributed one without an id), so that row comes back as it was written plus its new id."""
+        return columns if row.get('id') in held else [c for c in columns if row.get(c) is not None]
+
     def sync_countries(self):
         """Sync countries table to contributions/countries/countries.json"""
         print("\n📦 Syncing countries...")
@@ -115,11 +129,12 @@ class MySQLToJSONSync:
         self.cursor.execute("SELECT * FROM countries ORDER BY id")
         rows = self.cursor.fetchall()
 
+        output_file = os.path.join('contributions', 'countries', 'countries.json')
+        held = self.held_ids(output_file)
         countries = []
         for row in rows:
-            countries.append(self.process_row(row, columns, excluded))
+            countries.append(self.process_row(row, self.row_columns(row, columns, held), excluded))
 
-        output_file = os.path.join('contributions', 'countries', 'countries.json')
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(countries, f, ensure_ascii=False, indent=2)
 
@@ -136,11 +151,12 @@ class MySQLToJSONSync:
         self.cursor.execute("SELECT * FROM states ORDER BY id")
         rows = self.cursor.fetchall()
 
+        output_file = os.path.join('contributions', 'states', 'states.json')
+        held = self.held_ids(output_file)
         states = []
         for row in rows:
-            states.append(self.process_row(row, columns, excluded))
+            states.append(self.process_row(row, self.row_columns(row, columns, held), excluded))
 
-        output_file = os.path.join('contributions', 'states', 'states.json')
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(states, f, ensure_ascii=False, indent=2)
 

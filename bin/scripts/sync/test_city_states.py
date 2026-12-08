@@ -277,6 +277,35 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(after[1], {'id': 7, **contributed})
         self.assertEqual(compare('contributions/cities/US.json', json.loads(before), after), [])
 
+    def test_new_state_and_country_without_id_round_trip(self):
+        """A contributed state or country with no id comes back with only its new id added; held rows keep every
+        column, nulls included, as before."""
+        from check_round_trip import compare
+        for table, path in (('states', 'contributions/states/states.json'),
+                            ('countries', 'contributions/countries/countries.json')):
+            with self.subTest(table=table):
+                columns = ['id', 'name', 'iso2', 'type', 'population']
+                held = {'id': 1, 'name': 'Held', 'iso2': 'HE', 'type': None, 'population': None}
+                contributed = {'name': 'New', 'iso2': 'NE'}
+                Path(path).parent.mkdir(parents=True, exist_ok=True)
+                before = [held, contributed]
+                Path(path).write_text(json.dumps(before, indent=2) + '\n')
+                rows = [held, dict(contributed, id=2, type=None, population=None)]
+                answers = {'SHOW COLUMNS': [{'Field': c} for c in columns], f'FROM {table}': rows}
+                state = {}
+
+                def execute(query, params=None, answers=answers, state=state):
+                    """Remember which rows the next fetchall returns."""
+                    state['rows'] = answers[next(k for k in answers if k in query)]
+
+                self.sync.cursor.execute.side_effect = execute
+                self.sync.cursor.fetchall.side_effect = lambda state=state: state['rows']
+                with contextlib.redirect_stdout(io.StringIO()):
+                    getattr(self.sync, f'sync_{table}')()
+                after = json.loads(Path(path).read_text())
+                self.assertEqual(after, [held, {'id': 2, **contributed}])
+                self.assertEqual(compare(path, before, after), [])
+
 
 if __name__ == '__main__':
     unittest.main()
