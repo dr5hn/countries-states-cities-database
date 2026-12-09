@@ -2,35 +2,37 @@
   "schema_version": 1,
   "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
   "ledger": ".github/fixes-docs/ledgers/us_links_v6x.jsonl",
-  "ledger_sha256": "2d718fc6b7cc55aad99fa8176edbc2a6ea1001a1a342e05fbf4b748db9024aa4",
+  "ledger_sha256": "5e76173405771f579424f2c2be920beb4202d9292f4b8c2dad103b771e8f00d1",
   "counts": {
     "queue_rows": 980,
-    "set_rows": 160,
-    "held_rows": 820,
+    "set_rows": 163,
+    "held_rows": 672,
+    "not_applicable_rows": 145,
     "set_fields": {
       "type": 0,
       "type_local": 0,
       "level": 0,
-      "county_id": 160,
+      "county_id": 163,
       "parent_id": 0
     },
     "gates": {
-      "L": {
-        "held": 356
-      },
       "D": {
         "held": 356
       },
+      "L": {
+        "held": 356
+      },
       "C": {
-        "set": 160,
-        "held": 463
+        "set": 163,
+        "held": 308,
+        "not_applicable": 152
       },
       "H": {
         "held": 40
       }
     }
   },
-  "policy": "Census own entity and complete single-county place parts or county-subdivision prefix; positively proved section membership in a single-county parent; existing unique same-state county row. All identity conflicts held. Archived sources retain original retrieval times. No new publisher.",
+  "policy": "Census own entity and complete single-county place parts or county-subdivision prefix; positively proved section membership in a single-county parent; existing unique same-state county row. All identity conflicts held. Archived sources retain original retrieval times. No new publisher. Decision taken on 9 Dec 2026: exclude exactly the 152 US/PR C-ledger records from county-gate applicability under MULTI_LEVEL_TERRITORIES.md Policy point 3; preserve their data rows and all non-C holds. Validate every stored county link even outside the applicable cohort.",
   "sources": [
     {
       "source_id": "2024_Gaz_place_national_cf262fc92b23.zip",
@@ -7626,6 +7628,78 @@
         "status": 200,
         "size": 1154548,
         "sha256": "da016bfe838e58c3ed9e5610cf124092f48deef9b1b9eb6317281dcf27ba5533"
+      }
+    },
+    {
+      "source_id": "tiger24_DC_28_92aa61001fff.json",
+      "path": "sources/tiger24_DC_28_92aa61001fff.json",
+      "pin": "700897de2ea4a7e30e7938c86fb3356b07b41a66",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/28/query?where=STATE%3D%2711%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:33:25.572598+00:00",
+        "status": "retained-archive",
+        "size": 168356,
+        "sha256": "92aa61001fff3de3735b5ea75b4f338bdd87b14b97ef4a1f7b37cd8074a11db2"
+      }
+    },
+    {
+      "source_id": "tiger24_DC_82_0d3814c27f98.json",
+      "path": "sources/tiger24_DC_82_0d3814c27f98.json",
+      "pin": "700897de2ea4a7e30e7938c86fb3356b07b41a66",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/82/query?where=STATE%3D%2711%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:41:01.838181+00:00",
+        "status": "retained-archive",
+        "size": 168326,
+        "sha256": "0d3814c27f982875f24a10bf8677b6e2c287844f2a26072ebd64b744fbe08494"
+      }
+    },
+    {
+      "source_id": "pl2020_DC_ce426e42b248.deflate",
+      "path": "sources/pl2020_DC_ce426e42b248.deflate",
+      "pin": "700897de2ea4a7e30e7938c86fb3356b07b41a66",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/District_of_Columbia/dc2020.pl.zip",
+        "retrieved_at": "2026-10-19T09:01:10.726243+00:00",
+        "status": "retained-archive",
+        "size": 374035,
+        "sha256": "ce426e42b24856644287359beafa11e26010a35ea718e20fd6b176f17487068b"
+      }
+    },
+    {
+      "source_id": "city_dc_f6c703_a204ffe5262b.geojson",
+      "path": "sources/city_dc_f6c703_a204ffe5262b.geojson",
+      "pin": "700897de2ea4a7e30e7938c86fb3356b07b41a66",
+      "receipt": {
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Administrative_Other_Boundaries_WebMercator/MapServer/17/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+        "retrieved_at": "2026-11-28T12:46:27.436218+00:00",
+        "status": 200,
+        "size": 1579068,
+        "sha256": "a204ffe5262b68ebb4a76068c5ec2b329c1aeac2020b85111200f07d16f04b44"
+      }
+    },
+    {
+      "source_id": "MULTI_LEVEL_TERRITORIES_9d5be3265934.md",
+      "path": "sources/MULTI_LEVEL_TERRITORIES_9d5be3265934.md",
+      "pin": "700897de2ea4a7e30e7938c86fb3356b07b41a66",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/700897de2ea4a7e30e7938c86fb3356b07b41a66/MULTI_LEVEL_TERRITORIES.md",
+        "retrieved_at": "2026-12-09T08:26:44.875187+00:00",
+        "status": "git-object",
+        "size": 14084,
+        "sha256": "9d5be32659349cd2a97396cd72cc308d2078f73980b77aeba75c34cac113b692"
+      }
+    },
+    {
+      "source_id": "city_dc_f6c703_item_6af15b03cabb.json",
+      "path": "sources/city_dc_f6c703_item_6af15b03cabb.json",
+      "pin": "700897de2ea4a7e30e7938c86fb3356b07b41a66",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/f6c703ebe2534fc3800609a07bad8f5b?f=pjson",
+        "retrieved_at": "2026-11-28T12:46:24.286400+00:00",
+        "status": 200,
+        "size": 4426,
+        "sha256": "6af15b03cabb5bea85aefbb19e620c92c85a7479383e357b4ea0bc9f18f4b692"
       }
     }
   ]
