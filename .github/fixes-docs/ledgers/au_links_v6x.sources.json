@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
   "ledger": ".github/fixes-docs/ledgers/au_links_v6x.jsonl",
-  "ledger_sha256": "ec5bf593510f6a9f9d6c2865ae6772e70073b76dd508384b59be03900239cb48",
+  "ledger_sha256": "62d170be90b7a3b5a81e6e16be04a73bfe81116e4ee33f6c66ea275305f21fc0",
   "sources": {
     "contributions/cities/AU.json": {
       "pin": "366faca82c766826bb32a88a12d645ed69d8f273",
@@ -161,9 +161,9 @@
       }
     },
     "geoscape_nsw_localities.zip": {
-      "pin": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
       "path": "runs/specs/top15_au/work_tld4/sources/geoscape_nsw_localities.zip",
-      "edition": "Geoscape Administrative Boundaries AUG26; original gazetted locality polygons",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
       "licence": "CC BY 4.0",
       "receipt": {
         "url": "https://data.gov.au/data/dataset/91e70237-d9d1-4719-a82f-e71b811154c6/resource/28165339-450a-4863-959f-8ab683611331/download/nsw_loc_gda2020.zip",
@@ -174,9 +174,9 @@
       }
     },
     "geoscape_vic_localities.zip": {
-      "pin": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
       "path": "runs/specs/top15_au/work_tld4/sources/geoscape_vic_localities.zip",
-      "edition": "Geoscape Administrative Boundaries AUG26; original gazetted locality polygons",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
       "licence": "CC BY 4.0",
       "receipt": {
         "url": "https://data.gov.au/data/dataset/af33dd8c-0534-4e18-9245-fc64440f742e/resource/1266e841-89fb-4005-95cd-54113212378b/download/vic_loc_gda2020.zip",
@@ -187,9 +187,9 @@
       }
     },
     "geoscape_qld_localities.zip": {
-      "pin": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
       "path": "runs/specs/top15_au/work_tld4/sources/geoscape_qld_localities.zip",
-      "edition": "Geoscape Administrative Boundaries AUG26; original gazetted locality polygons",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
       "licence": "CC BY 4.0",
       "receipt": {
         "url": "https://data.gov.au/data/dataset/6bedcb55-1b1f-457b-b092-58e88952e9f0/resource/f49bb1ab-13d1-4ba8-b759-5a99f433bfa3/download/qld_loc_gda2020.zip",
@@ -200,9 +200,9 @@
       }
     },
     "geoscape_sa_localities.zip": {
-      "pin": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
       "path": "runs/specs/top15_au/work_tld4/sources/geoscape_sa_localities.zip",
-      "edition": "Geoscape Administrative Boundaries AUG26; original gazetted locality polygons",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
       "licence": "CC BY 4.0",
       "receipt": {
         "url": "https://data.gov.au/data/dataset/bcfcfc9a-7c8d-479a-9bdf-b95ca66ad29a/resource/cb118876-5e7a-497f-86f3-8fd820292016/download/sa_loc_gda2020.zip",
@@ -213,9 +213,9 @@
       }
     },
     "geoscape_wa_localities.zip": {
-      "pin": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
       "path": "runs/specs/top15_au/work_tld4/sources/geoscape_wa_localities.zip",
-      "edition": "Geoscape Administrative Boundaries AUG26; original gazetted locality polygons",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
       "licence": "CC BY 4.0",
       "receipt": {
         "url": "https://data.gov.au/data/dataset/6a0ec945-c880-4882-8a81-4dbcb85e74e5/resource/d88e0e12-a74c-4085-b7e8-31bb2aee080a/download/wa_loc_gda2020.zip",
@@ -3175,6 +3175,266 @@
         "size": 27301,
         "sha256": "2d19882ec60530b29c4390d908e69f825297e289051c067fce8a3b9415dbf24c"
       }
+    },
+    "geoscape_nsw_lga.zip": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15_au/work_tld4/sources/geoscape_nsw_lga.zip",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/f6a00643-1842-48cd-9c2f-df23a3a1dc1e/resource/243eaaa7-83eb-4d55-9567-7849ce0298e3/download/nsw_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:35.282501+00:00",
+        "status": 200,
+        "size": 20053872,
+        "sha256": "faeef580c7185c1630043a3df4f23abb340800117c0a5dae2b01fe0c0bccdf5c"
+      }
+    },
+    "geoscape_qld_lga.zip": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15_au/work_tld4/sources/geoscape_qld_lga.zip",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/16803f0b-6934-41ae-bf82-d16265784c7f/resource/5b2212a5-eefc-46b6-88ed-4daae5e6904e/download/qld_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:33.100252+00:00",
+        "status": 200,
+        "size": 3954943,
+        "sha256": "6471b525192a91118aafc8049182e380f34a5465ac603b596a10951edd9febca"
+      }
+    },
+    "geoscape_sa_lga.zip": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15_au/work_tld4/sources/geoscape_sa_lga.zip",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/b71223e0-2235-4973-90e9-d279687b7ef8/resource/730e2557-0b90-4068-83bc-0b95bbebe570/download/sa_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:33.701115+00:00",
+        "status": 200,
+        "size": 10390420,
+        "sha256": "265eca49de8276c3fc6c5c22a10b4a1dc9cb0364d60ca2b227c97d77f652a601"
+      }
+    },
+    "geoscape_vic_lga.zip": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15_au/work_tld4/sources/geoscape_vic_lga.zip",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/bdf92691-c6fe-42b9-a0e2-a4cd716fa811/resource/0d633f4a-6664-4ccc-ac41-1d2bf5c52231/download/vic_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:31.805931+00:00",
+        "status": 200,
+        "size": 7857631,
+        "sha256": "713f7103cd0c8682cd5e8b0a7a9ae3f1365c3dc67288123ce3949037d0e40239"
+      }
+    },
+    "geoscape_wa_lga.zip": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15_au/work_tld4/sources/geoscape_wa_lga.zip",
+      "edition": "Geoscape Administrative Boundaries AUG26; GDA2020",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/8a8e0037-e474-422f-8026-241c7c88551f/resource/4d2422e2-9b15-4932-89f8-f6e756fb5b82/download/wa_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:30.809998+00:00",
+        "status": 200,
+        "size": 4057678,
+        "sha256": "c4e99470add80bdf2392e6a5ab7274fbefba0c2e1863a9ee519aa54b0e1cb2dd"
+      }
+    },
+    "Q4849747_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q4849747.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4849747.json",
+        "retrieved_at": "2026-12-12T10:35:16.212968+00:00",
+        "status": 200,
+        "size": 31548,
+        "sha256": "7130149602ebef1b66c6b0bc956f3b4338673e1b261d26c2e3de8ba7f7033cb5"
+      }
+    },
+    "Q5000668_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q5000668.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5000668.json",
+        "retrieved_at": "2026-12-12T10:35:18.194381+00:00",
+        "status": 200,
+        "size": 23258,
+        "sha256": "f3b79be0b7cf1da8f33ded2100e8a1ebe03c3f2cd823d8932bb2e04e3acb2c28"
+      }
+    },
+    "Q5133240_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q5133240.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5133240.json",
+        "retrieved_at": "2026-12-12T10:35:19.911344+00:00",
+        "status": 200,
+        "size": 31103,
+        "sha256": "e9e2d8a180c570b8963847c92bc31b0c334a51e6338057ba20970bccc9efe053"
+      }
+    },
+    "Q5167527_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q5167527.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5167527.json",
+        "retrieved_at": "2026-12-12T10:35:21.865070+00:00",
+        "status": 200,
+        "size": 23797,
+        "sha256": "3c2f838175ace9201cb7b82bc66e2b833fbfcac479cae5a719b4e6285a3409cf"
+      }
+    },
+    "Q1241302_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q1241302.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1241302.json",
+        "retrieved_at": "2026-12-12T10:35:24.283981+00:00",
+        "status": 200,
+        "size": 27841,
+        "sha256": "e0e81157faff5344745483cbcfefb40d083d3c2e0fe4becf1658d18bc09505db"
+      }
+    },
+    "Q5501469_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q5501469.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5501469.json",
+        "retrieved_at": "2026-12-12T10:35:25.986651+00:00",
+        "status": 200,
+        "size": 27238,
+        "sha256": "413a8dacf90fd9bcffda8ae5a74d8d5a81deb42c70d77f4789dfcadc6b0d080c"
+      }
+    },
+    "Q5658455_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q5658455.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5658455.json",
+        "retrieved_at": "2026-12-12T10:35:27.701518+00:00",
+        "status": 200,
+        "size": 25666,
+        "sha256": "e39c6a145dfcd33aac9829c0b5cc056145f6f7e7efae6872a05a6f74ea7f5022"
+      }
+    },
+    "Q31405970_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q31405970.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31405970.json",
+        "retrieved_at": "2026-12-12T10:35:29.617105+00:00",
+        "status": 200,
+        "size": 23389,
+        "sha256": "67e996980041619eaf9e64b6e2f4d48254b2c64e69b046e8442241311dd50406"
+      }
+    },
+    "Q4011294_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q4011294.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4011294.json",
+        "retrieved_at": "2026-12-12T10:35:31.536399+00:00",
+        "status": 200,
+        "size": 30435,
+        "sha256": "802a9ca939c5adae85b57b9f12c91de3daf0edeb7f0e00175f55d9ffcace2b63"
+      }
+    },
+    "Q8050155_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q8050155.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8050155.json",
+        "retrieved_at": "2026-12-12T10:35:33.219074+00:00",
+        "status": 200,
+        "size": 32366,
+        "sha256": "91e3f2c203073a0939844157e7aee512793a7775a24454a535b9ee5ed7fdfca0"
+      }
+    },
+    "Q1090857_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q1090857.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1090857.json",
+        "retrieved_at": "2026-12-12T10:35:34.930802+00:00",
+        "status": 200,
+        "size": 25765,
+        "sha256": "e8abc674c145fa48cf0ce152ebf5a690ef350b5e387b458bac9b2d7c5e62eba3"
+      }
+    },
+    "Q178439_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q178439.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q178439.json",
+        "retrieved_at": "2026-12-12T10:35:36.638373+00:00",
+        "status": 200,
+        "size": 27340,
+        "sha256": "6a7c1a6599f9f66c48d82aac404cef4180ec8afa59bd2bc37c8e550fa50c7c4e"
+      }
+    },
+    "Q991138_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q991138.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q991138.json",
+        "retrieved_at": "2026-12-12T10:35:38.323477+00:00",
+        "status": 200,
+        "size": 27301,
+        "sha256": "2d19882ec60530b29c4390d908e69f825297e289051c067fce8a3b9415dbf24c"
+      }
+    },
+    "Q21896036_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/live/Q21896036.json",
+      "edition": "Literal single-item capture, 12 Dec 2026",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21896036.json",
+        "retrieved_at": "2026-12-12T10:35:40.033484+00:00",
+        "status": 200,
+        "size": 23267,
+        "sha256": "6a564f11d815e02e88f965d4f58728f5890419384db2c4eaa2c84144652407de"
+      }
+    },
+    "Geoscape_catalogue_20261212": {
+      "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+      "path": "runs/specs/top15/au_county_close/public_link_0.body",
+      "edition": "Current catalogue link check, 12 Dec 2026",
+      "licence": "Checking only; no catalogue value supplies any field",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/geoscape-administrative-boundaries",
+        "retrieved_at": "2026-12-12T10:41:52.650023+00:00",
+        "status": 200,
+        "size": 518152,
+        "sha256": "700e20a97818db77848c7211c572e8cfba15ce7433ccd3473af6fa07e73f7756"
+      }
     }
   },
   "attribution": {
@@ -3182,5 +3442,14 @@
     "Geoscape": "Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence. AUG26 locality identities.",
     "Wikidata": "Wikidata contributors, CC0 1.0. Literal serial Special:EntityData captures."
   },
-  "publisher_credit": "All admitted data publishers are already credited in SOURCES.txt; no new publisher is imported."
+  "publisher_credit": "All admitted data publishers are already credited in SOURCES.txt; no new publisher is imported.",
+  "county_close_decision": {
+    "date": "2026-12-12",
+    "choice": "Leave out 10, check 14 (Recommended)",
+    "pin": "122d51c3ad17d1544f8dc96a3e30764115ff8b19",
+    "reviewed": 14,
+    "set": 14,
+    "held": 0,
+    "not_applicable": 10
+  }
 }
