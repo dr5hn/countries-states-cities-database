@@ -2576,3 +2576,12 @@ Source: Composite Gazetteer of Australia, place-name cross-checks.
 https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer
 Use: to cross-check names. The catalogue specifies no reuse licence. No Geoscience Australia label or code is stored in any row. One row it identified in #2370, Burnie 204242, is held until its own ABS binding is proved. No endorsement.
 Evidence: .github/fixes-docs/ledgers/au_recall_v6x.jsonl and .github/fixes-docs/ledgers/au_ga_replace_v6x.jsonl; source receipts are in their corresponding .sources.json registries.
+
+US unincorporated-community recall additions (us_recall2_v6x, #1643):
+US Geological Survey, GNIS Populated Places national download: own names and original own points padded to eight decimals. US Census Bureau 2020 place/subdivision Gazetteers and original TIGER/Line place polygons, 2024 county Gazetteer and ACS2024 TIGERweb county polygons: exclusion, identity and county containment checks. US federal public domain under 17 USC 105.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/PopulatedPlaces_National_Text.zip
+https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_place_national.zip
+Wikidata contributors: own-item identifiers and federal identity codes, CC0 1.0. GeoNames, CC BY 4.0: frozen benchmark checking only; no stored name, point, population or timezone copied.
+Timezones: Evan Siroky and timezone-boundary-builder contributors; © OpenStreetMap contributors. Original 2026e land/all-zones polygons, ODbL 1.0: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip ; https://www.openstreetmap.org/copyright ; https://opendatacommons.org/licenses/odbl/1-0/ . Changes: queried each own GNIS point to derive its timezone identifier; no geometry or polygon-derived coordinates redistributed. Retain attribution and ODbL notices and comply with share-alike and access requirements; derived timezone bindings and source records are supplied in the cohort ledger.
+IANA tzdata2026e, public domain except material explicitly noted in accompanying LICENSE: https://data.iana.org/time-zones/releases/tzdata2026e.tar.gz . Literal US zone.tab identifiers and own northamerica Zone entries verified; no cross-country merged substitute.
+No population copied; no endorsement. Exact editions, five-field receipts, hashes, changes and per-row evidence: .github/fixes-docs/ledgers/us_recall2_v6x.jsonl and us_recall2_v6x.sources.json. Prior notices retained.
