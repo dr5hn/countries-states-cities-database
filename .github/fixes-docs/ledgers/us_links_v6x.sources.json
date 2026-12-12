@@ -2,34 +2,34 @@
   "schema_version": 1,
   "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
   "ledger": ".github/fixes-docs/ledgers/us_links_v6x.jsonl",
-  "ledger_sha256": "1e249f616f12fdf9a845ac390241f78622bc910e796f0792b3072df8f68337ae",
+  "ledger_sha256": "dc2c9f7f173902bf2ca77501e260d6d8cdc557fc54a8d5483277d65d2d7c5776",
   "counts": {
     "queue_rows": 980,
-    "set_rows": 180,
-    "held_rows": 800,
+    "set_rows": 184,
+    "held_rows": 796,
     "set_fields": {
       "type": 0,
       "type_local": 0,
-      "level": 17,
-      "county_id": 163,
-      "parent_id": 16
+      "level": 21,
+      "county_id": 167,
+      "parent_id": 20
     },
     "gates": {
       "L": {
         "held": 356
       },
       "D": {
-        "held": 339,
-        "set": 17
+        "held": 335,
+        "set": 21
       },
       "C": {
-        "set": 163,
+        "set": 167,
         "held": 308,
         "not_applicable": 152
       },
       "H": {
-        "held": 24,
-        "set": 16
+        "held": 20,
+        "set": 20
       }
     }
   },
@@ -6885,7 +6885,8 @@
         "status": 200,
         "size": 6322228,
         "sha256": "b4ab3ba65b504ac41659e0385fefd35903b511ef59fa43c79212d2e75cdf2dca"
-      }
+      },
+      "licence": "US Census Bureau public domain under 17 USC 105"
     },
     {
       "source_id": "tiger24_MT_82_f1fc13afbcaf.json",
@@ -6921,7 +6922,8 @@
         "status": 200,
         "size": 3342115,
         "sha256": "5af245bff4202def8fbbd11245f02489332d5543c1b203efb87f230848251643"
-      }
+      },
+      "licence": "US Census Bureau public domain under 17 USC 105"
     },
     {
       "source_id": "tiger24_WA_82_b40cc09f7ee7.json",
@@ -8612,16 +8614,330 @@
         "size": 2356495,
         "sha256": "c60dc879c61791e830d38dc7e5269352b174c802429dfe6268d45773cfcf18c2"
       }
+    },
+    {
+      "source_id": "Q108131.json",
+      "path": "sources/Q108131.json",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q108131.json",
+        "retrieved_at": "2026-12-12T11:33:25.166614+00:00",
+        "status": 200,
+        "size": 99861,
+        "sha256": "8e443987f376e9ab8f44aeecd8d16d74ac159c4fef365baaa7fc50ecfd681aa3"
+      }
+    },
+    {
+      "source_id": "Q311904.json",
+      "path": "sources/Q311904.json",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q311904.json",
+        "retrieved_at": "2026-12-12T11:31:30.700885+00:00",
+        "status": 200,
+        "size": 77767,
+        "sha256": "10c4c5dfeccd88a3d9aee05278a4b253549cb849fdde5d39c1780f575a6e86c0"
+      }
+    },
+    {
+      "source_id": "Q497999.json",
+      "path": "sources/Q497999.json",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q497999.json",
+        "retrieved_at": "2026-12-12T11:33:29.623866+00:00",
+        "status": 200,
+        "size": 67156,
+        "sha256": "71e148be05506e3f1dda2871f9dbf6dddcb08450e74da8fe2cc33f986634b142"
+      }
+    },
+    {
+      "source_id": "Q5925.json",
+      "path": "sources/Q5925.json",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5925.json",
+        "retrieved_at": "2026-12-12T11:31:40.162877+00:00",
+        "status": 200,
+        "size": 124592,
+        "sha256": "fd17b253b50ca28e32f221c875576b4671abdfa9eceec704ad285184b1c542c1"
+      }
+    },
+    {
+      "source_id": "census_changes_0.html",
+      "path": "sources/census_changes_0.html",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/boundary-change-notes.html",
+        "retrieved_at": "2026-12-12T15:28:22.335447+00:00",
+        "status": 200,
+        "size": 375998,
+        "sha256": "5b6eb010f220eb7eac26190a130c419ae77da39112d0f1c8f2af61d1237de870"
+      }
+    },
+    {
+      "source_id": "census_changes_1970-1999.html",
+      "path": "sources/census_changes_1970-1999.html",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/boundary-change-notes.1970-1999.html",
+        "retrieved_at": "2026-12-12T15:28:42.545987+00:00",
+        "status": 200,
+        "size": 392531,
+        "sha256": "a6d3f6aa877dd92ee734c22d58b5ad6966b4f75f7d8b4565c4ec2ce267ed8419"
+      }
+    },
+    {
+      "source_id": "census_changes_2000-2010.html",
+      "path": "sources/census_changes_2000-2010.html",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/boundary-change-notes.2000-2010.html",
+        "retrieved_at": "2026-12-12T15:28:39.995536+00:00",
+        "status": 200,
+        "size": 393389,
+        "sha256": "094b40cfa3e53a72c45828036a3df2244023b3cf3d3fb4fd9381fd30efb8527e"
+      }
+    },
+    {
+      "source_id": "census_changes_2011-2020.html",
+      "path": "sources/census_changes_2011-2020.html",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/boundary-change-notes.2011-2020.html",
+        "retrieved_at": "2026-12-12T15:30:47.730086+00:00",
+        "status": 200,
+        "size": 431716,
+        "sha256": "6a75d4810bf184001dab4cb5d6f8506d1770f2a48fec30e1d9b6ef7b1f3c19cf"
+      }
+    },
+    {
+      "source_id": "census_copyright.html",
+      "path": "sources/census_copyright.html",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www.census.gov/about/policies/quality/guidelines.html",
+        "retrieved_at": "2026-12-12T15:29:48.789644+00:00",
+        "status": 200,
+        "size": 338260,
+        "sha256": "e647d35bde4c280034035e29930e5c7f1a296fe986c2f7db0d6c3621112a3999"
+      }
+    },
+    {
+      "source_id": "national_gcn_1970_1999.txt",
+      "path": "sources/national_gcn_1970_1999.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_1970_1999.txt",
+        "retrieved_at": "2026-12-12T15:29:40.446410+00:00",
+        "status": 200,
+        "size": 1119455,
+        "sha256": "3dbba3f5acaf052f3dc5ad502fbac1bcf60f8a20f927684065e138f1b139238b"
+      }
+    },
+    {
+      "source_id": "national_gcn_2000_2010.txt",
+      "path": "sources/national_gcn_2000_2010.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_2000_2010.txt",
+        "retrieved_at": "2026-12-12T15:29:38.967918+00:00",
+        "status": 200,
+        "size": 1399236,
+        "sha256": "eacd6c53752e352a4fc870b8575e85e25544196330443d0050c8eec9fb010a7d"
+      }
+    },
+    {
+      "source_id": "national_gcn_2014_2020.txt",
+      "path": "sources/national_gcn_2014_2020.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_2014_2020.txt",
+        "retrieved_at": "2026-12-12T15:31:31.310469+00:00",
+        "status": 200,
+        "size": 807712,
+        "sha256": "34d62f49a80b00a417a7e0ef169befd4445696d84e0ad67c05de2921e3e3efe7"
+      }
+    },
+    {
+      "source_id": "national_gcn_2021.txt",
+      "path": "sources/national_gcn_2021.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_2021.txt",
+        "retrieved_at": "2026-12-12T15:31:32.673891+00:00",
+        "status": 200,
+        "size": 67001,
+        "sha256": "39c922ae9e90de0b8fa279c980ddf896f9c3e781be71e34748050c62e74c6cc7"
+      }
+    },
+    {
+      "source_id": "national_gcn_2022.txt",
+      "path": "sources/national_gcn_2022.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_2022.txt",
+        "retrieved_at": "2026-12-12T15:31:33.305360+00:00",
+        "status": 200,
+        "size": 352324,
+        "sha256": "7c6fa2a0bba01ceaccbc70bf2d9d6d90ad6e662c35e7888bf90f70bd961b8aca"
+      }
+    },
+    {
+      "source_id": "national_gcn_2023.txt",
+      "path": "sources/national_gcn_2023.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_2023.txt",
+        "retrieved_at": "2026-12-12T15:31:34.393444+00:00",
+        "status": 200,
+        "size": 33395,
+        "sha256": "8484f5e7aaddf3dcb8c3f7c3772be64a00c6b879d78a4bda7685c6c398d14e90"
+      }
+    },
+    {
+      "source_id": "national_gcn_2024.txt",
+      "path": "sources/national_gcn_2024.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_2024.txt",
+        "retrieved_at": "2026-12-12T15:31:35.010176+00:00",
+        "status": 200,
+        "size": 18854,
+        "sha256": "4a72e252bae706f1abaf927dcad334a4c127a4e85d6e01f327f7be3c200c6fb3"
+      }
+    },
+    {
+      "source_id": "national_gcn_2025.txt",
+      "path": "sources/national_gcn_2025.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/national_gcn_2025.txt",
+        "retrieved_at": "2026-12-12T15:30:23.322865+00:00",
+        "status": 200,
+        "size": 38840,
+        "sha256": "886c1061707f53b9e4f8a9cecae72dec0d3da4ccc16f53ff5bc71b156eb0189f"
+      }
+    },
+    {
+      "source_id": "st06_ca_gcn_1970_1999.txt",
+      "path": "sources/st06_ca_gcn_1970_1999.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/st06_ca_gcn_1970_1999.txt",
+        "retrieved_at": "2026-12-12T15:29:00.994738+00:00",
+        "status": 200,
+        "size": 28766,
+        "sha256": "205b7e68b454736038079b0f248594eefd5913abfa63aaf467ac2d13aab15717"
+      }
+    },
+    {
+      "source_id": "st06_ca_gcn_2000_2010.txt",
+      "path": "sources/st06_ca_gcn_2000_2010.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/st06_ca_gcn_2000_2010.txt",
+        "retrieved_at": "2026-12-12T15:28:59.862903+00:00",
+        "status": 200,
+        "size": 82400,
+        "sha256": "978d311ec758e8e1689de75911113a61a4e8ffc9aaca74bf9b83bebfecf51822"
+      }
+    },
+    {
+      "source_id": "st08_co_gcn_1970_1999.txt",
+      "path": "sources/st08_co_gcn_1970_1999.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/st08_co_gcn_1970_1999.txt",
+        "retrieved_at": "2026-12-12T15:29:02.296603+00:00",
+        "status": 200,
+        "size": 5105,
+        "sha256": "c0c932fb4ea235f1e875803641908c416a57f20e41893a13925744d6190e0b58"
+      }
+    },
+    {
+      "source_id": "st08_co_gcn_2000_2010.txt",
+      "path": "sources/st08_co_gcn_2000_2010.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/st08_co_gcn_2000_2010.txt",
+        "retrieved_at": "2026-12-12T15:29:01.635112+00:00",
+        "status": 200,
+        "size": 20542,
+        "sha256": "6055c8df57f919fe5acc63a97fe4c0275ec5c7af97a57ca94b80aaad6e0be4dd"
+      }
+    },
+    {
+      "source_id": "st26_mi_gcn_1970_1999.txt",
+      "path": "sources/st26_mi_gcn_1970_1999.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/st26_mi_gcn_1970_1999.txt",
+        "retrieved_at": "2026-12-12T15:29:03.760153+00:00",
+        "status": 200,
+        "size": 16448,
+        "sha256": "529b435b8a7aa0e159bea4f1418af7395f9022aeab117c45132c531e7474caee"
+      }
+    },
+    {
+      "source_id": "st26_mi_gcn_2000_2010.txt",
+      "path": "sources/st26_mi_gcn_2000_2010.txt",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/reference/bndrychange/st26_mi_gcn_2000_2010.txt",
+        "retrieved_at": "2026-12-12T15:29:03.133844+00:00",
+        "status": 200,
+        "size": 27011,
+        "sha256": "5728a3a5663881216db59a469600108e1fba46ad1714153efdbfa3e0bff7f575"
+      }
+    },
+    {
+      "source_id": "tiger24_MI_Iron_82.json",
+      "path": "sources/tiger24_MI_Iron_82.json",
+      "pin": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+      "licence": "US Census Bureau public domain under 17 USC 105",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/82/query?where=GEOID%3D%2726071%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-12-12T15:30:23.956516+00:00",
+        "status": 200,
+        "size": 68136,
+        "sha256": "99b889fffda5c8b6c247c0e9d00f1ea8ac32d33cb7a81ee820ebb0061c397ac1"
+      }
     }
   ],
   "revision": {
-    "name": "top15_us_parents",
-    "base_commit": "08acfa71aa2d6977feac693d6a324ac75bb9b85d",
-    "revised_records": 41,
-    "set_parent_ids": 16,
-    "level_corrections": 17,
+    "name": "top15_us_parents2",
+    "base_commit": "4ecbc8ec48cf9d25dbcf283daa8fb75538742eeb",
+    "revised_records": 25,
+    "set_parent_ids": 4,
+    "level_corrections": 4,
+    "county_assignments": 4,
+    "held_H_rows": 20,
     "absent_parent_rows": 0,
-    "held_H_rows": 24,
-    "historical_record_policy": "Unchanged records retain their original base and guards. Revised records carry the current base and previous canonical record hash."
+    "issue_2382": "Corrected from the already registered pinned Q18426 snapshot; proved concerns own borough depth.",
+    "historical_record_policy": "Unchanged records retain their historical guards. The four new classifications have current row guards; the Bronx historical level guard is preserved."
   }
 }
