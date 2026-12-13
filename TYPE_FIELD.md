@@ -133,7 +133,7 @@ In `PL.json`, `municipality` is a gmina (`gmina wiejska` or `gmina miejsko-wiejs
 not a town. An urban-rural gmina and its town can share a name (Krobia, Nowogrodziec), and the gmina's population
 includes the town's, so do not add the two. An urban gmina (`gmina miejska`) is the town itself and is typed `city`.
 Villages (`village` / `wieś`) and towns (`city` / `miasto`) are level 4, linked by `parent_id` to their gmina where
-the gmina has a reviewed row (494 level-4 villages and towns are not yet linked). This describes reviewed rows. The 61 legacy `adm3` rows remain held; no `adm2` rows remain.
+the gmina has a reviewed row (475 level-4 villages and towns are not yet linked). This describes reviewed rows. The 61 legacy `adm3` rows remain held; no `adm2` rows remain.
 For example, Abramów (85775) still carries a gmina's Wikidata item without a unique own current SIMC,
 so keep these rows in a settlement list. Jastrzębie-Zdrój (86528) is now a reviewed level-2 city with its own city-county link.
 The two retained Warsaw rows (88480 and 88481) both represent the national capital and use `capital / gmina miejska / 2`,
