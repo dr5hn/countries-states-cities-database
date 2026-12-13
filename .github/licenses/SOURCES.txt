@@ -2610,3 +2610,9 @@ https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Built_up_Area
 Cabinet Office, official list of UK cities, OGL v3.0. Wikidata contributors, literal own-item classes, CC0 1.0. Existing NRS/NISRA notices remain applicable to evidence checks.
 Modifications: the original 62 rows were selected through own item class, exact official unit and unchanged point; four additional type-only corrections use own literal Wikidata P31 and absence from the official UK city list, leaving local designation, depth and links unchanged; corrected type and local designation, and added depth/district links only when proved. No source geometry copied into place rows. The 2011 statistical units are not represented as current statutory parishes or as 2022 geography. No endorsement. Per-row decisions, field holds and five-field receipts: gb_city_v6x.jsonl and gb_city_v6x.sources.json.
 Review follow-up: five exactly bound ONS sub-divisions carry the local designation built-up area sub-division; their reviewed own-item village types are retained.
+
+GB held legacy city type corrections (gb_city2_v6x).
+Wikidata contributors: own item P31 classes, names and aliases, retrieved 13 December 2026. CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Cabinet Office: List of cities, retrieved 13 December 2026. https://www.gov.uk/government/publications/list-of-cities/list-of-cities-html
+Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+ONS, NRS and NISRA official geometry retained for exact-unit checks; source URLs, editions, original retrieval times, OGL attribution and byte hashes are in .github/fixes-docs/ledgers/gb_city2_v6x.sources.json. No new local designation or depth is inferred.
