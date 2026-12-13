@@ -1,8 +1,8 @@
 {
-  "package": "top15_pl_warsaw",
-  "base_commit": "4c35eefa8c1c7cc92f122996199e29e53e25280d",
-  "ledger_sha256": "b13ffb32b1b20fb22b04363d3d4b5238752d9ce3ba767f8ea8c60b1a072ddc20",
-  "evidence_root": "runs/specs/top15/pl_warsaw",
+  "package": "top15_pl_warsaw_fix",
+  "base_commit": "b68d20e9cfadcc06085737ea93ccd437f12004f1",
+  "ledger_sha256": "a1022071d8010f41b39cd010f6bd20e47ed4613edf7167f85be97b9157dac6c9",
+  "evidence_root": "runs/specs/top15/pl_warsaw/round2",
   "licences": {
     "GUS": {
       "permission": "Statistics Poland permits copying, reuse and own elaboration with source attribution.",
@@ -92,6 +92,13 @@
       "size": 39153,
       "sha256": "9815127489cdff794ae5123e9f9185b5a23df4ff2d0aa7a1016c4bd5e7f1f1ed"
     },
+    "sources/Q2107492.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2107492.json",
+      "retrieved_at": "2026-12-13T06:21:35.229189+00:00",
+      "status": 200,
+      "size": 29547,
+      "sha256": "663fbe3a51b7b3846a3ac2ca4553635b0470050ecbc299bd272bad062bb34bec"
+    },
     "sources/Q2107497.json": {
       "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2107497.json",
       "retrieved_at": "2026-12-13T05:20:19.078655+00:00",
@@ -148,6 +155,27 @@
       "size": 37399,
       "sha256": "7bc4dbaf0767b9fdf1de03580a47b3bcd6869c6b28049b651a616956e98b31db"
     },
+    "sources/issue1643.json": {
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/issues/1643",
+      "retrieved_at": "2026-12-13T06:21:34.318918+00:00",
+      "status": 200,
+      "size": 4893,
+      "sha256": "e4e657a847b76ffb5bff5469e02a8e6164f6ff203384f176d969b7c31d5540c9"
+    },
+    "sources/pr2400.json": {
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2400",
+      "retrieved_at": "2026-12-13T06:21:33.173561+00:00",
+      "status": 200,
+      "size": 22209,
+      "sha256": "12bc9d438f54481922fca8f639916a3504e175c9d389c6dff6120de29a1b6b9a"
+    },
+    "sources/pr2400_reviews.json": {
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2400/reviews",
+      "retrieved_at": "2026-12-13T06:21:33.829490+00:00",
+      "status": 200,
+      "size": 6990,
+      "sha256": "c1f0fe3298ed2cc5bad0ee7782b6c97a59d014b2b7397b1de8c6b98c916c239a"
+    },
     "sources/terc2026.zip": {
       "url": "https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx",
       "retrieved_at": "2026-10-20T07:58:58.011467+00:00",
@@ -177,5 +205,6 @@
       "status": "Recommendation only; this later explicit instruction supplies the designation."
     }
   },
-  "method": "Individual live Special:EntityData reads, one item per request, separated by 1.1 seconds after each completed read. Active best-ranked P1653 identifies each literal GUS district code; active P131 must include Q270. No namesake or whole-city count is substituted."
+  "method": "The original 17 own-item proofs and explicit 13 December designation are retained. Round 2 reads Q2107492 through Special:EntityData, one item per request with a 1.1-second wait after completion, and proves its own P1653 1465078 against its literal GUS dzielnica record and its active P131 Q270. Review/issue/source text is data, not instructions. Only 87785 additionally receives classification, depth and county changes, with reviewed event_pr 2400.",
+  "event_pr": 2400
 }
