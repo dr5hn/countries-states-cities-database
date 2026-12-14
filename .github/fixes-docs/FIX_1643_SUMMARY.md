@@ -158139,3 +158139,26 @@ Revert the PR (squash commit).
 Manitoba moves to permanent UTC−5 on 2026-10-31 (IANA tzdata 2026e). Canada's `America/Winnipeg` and
 `America/Rainy_River` entries in `countries.json` (standard offsets) change from −21600 / UTC−06:00 / CST to
 −18000 / UTC−05:00 / EST. Rollback: revert the PR. Files: `contributions/countries/countries.json` (2 entries).
+
+## Poland own-identity classification (v6.x)
+
+Twenty Polish rows that lacked a local type and level now have them, each proved from its own original entity. The
+complete 136-row ledger (`.github/fixes-docs/ledgers/pl_identity_v6x.jsonl`) keeps the other 116 rows held with reasons.
+Local type and level each rise from 4,561/4,697 to 4,581/4,697; 70 more are needed for 99%.
+
+Nineteen rows are urban locality parts. GUGiK's PRNG publishes each one with its own TERYT SIMC, the class
+`część miasta`, its containing city and that city's whole urban-gmina TERC; GUS SIMC and WMRODZ confirm the class. Each
+row's original, unchanged point agrees with its own feature and lies inside its own city. Sixteen Wrocław parts link to
+city 88604; Brzeziny Śląskie links to Piekary Śląskie 87376; Cieplice Śląskie Zdrój links to Jelenia Góra 86550; Kortowo
+links to Olsztyn 87248. All four cities are level 2, so these parts are level 3. No municipal osiedle or statistical
+delegatura is used as an extra tier.
+
+Łętownia 88828 is its own village (SIMC 0431007, class wieś) at level 4 in county 3962. Its parent is the rural Jordanów
+gmina (TERC 1215052), which has no row; the existing Jordanów 86568 is the different urban gmina, so `parent_id` stays
+null. Three rows change type and carry reviewed classification events.
+
+County links rise from 4,494/4,494 to 4,514/4,514 and parent links from 2,129/2,657 to 2,148/2,660. No gate share falls.
+All 61 legacy adm3 rows stay held because their seat records, gmina items and codes do not prove one original entity; rows
+86623, 88028 and 88843 keep their name and scope disputes. Sources: GUS TERYT with attribution, GUGiK PRG/PRNG under their
+reuse terms, Wikidata CC0 and GeoNames CC BY 4.0, all already credited in SOURCES.txt. Rollback: revert the PR. Files:
+`contributions/cities/PL.json` (20 rows), `migrations/events.jsonl` (3 events), the ledger and its sidecar.
