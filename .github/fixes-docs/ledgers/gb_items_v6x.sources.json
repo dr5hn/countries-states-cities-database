@@ -4,15 +4,15 @@
   "country": "GB",
   "base_commit": "bd3f7ef0a8d5faa7352150ad34398b9c63582492",
   "looked_up": 283,
-  "admitted": 134,
-  "held": 149,
+  "admitted": 135,
+  "held": 148,
   "counts": {
     "rows": 3869,
     "looked_up": 283,
-    "items_set": 134,
-    "held": 149,
+    "items_set": 135,
+    "held": 148,
     "before_W": 3586,
-    "after_W": 3720,
+    "after_W": 3721,
     "needed": 3676,
     "hold_reasons": {
       "class or scope mismatch: Addiewell whole settlement does not prove the own Addiebrownhill quarter": 1,
@@ -31,11 +31,10 @@
       "class or scope mismatch: parish/community scope is not the row's bound own parish/community; mixed settlement scope is not assumed": 35,
       "class or scope mismatch: wrong country": 6,
       "class or scope mismatch: combined Kells and Connor item is not Connor alone": 1,
-      "class or scope mismatch: dissolved item": 1,
-      "class or scope mismatch: item Q5224262 is a housing estate": 1
+      "class or scope mismatch: dissolved item": 1
     },
     "hold_categories": {
-      "class or scope mismatch": 140,
+      "class or scope mismatch": 139,
       "item owned by another row": 8,
       "no candidate": 1
     },
@@ -80,6 +79,7 @@
       49180,
       49185,
       49200,
+      49237,
       49266,
       49272,
       49330,
@@ -176,7 +176,7 @@
       166615
     ]
   },
-  "ledger_sha256": "e52d0fb4b6a88d894c4e397a204e91d63dfc904fa8566cfbb2a593908b5b6459",
+  "ledger_sha256": "af638f10279681b10bb044efb80ee9d31f0f37657db09e0340181f01e63bf795",
   "prior_package": {
     "ledger_lines": 289,
     "ledger_sha256": "6285d248691ab1e11076a46619104afe8b52d413274b5cc9458315dc157c278d",
@@ -2145,10 +2145,10 @@
       "counts": {
         "rows": 3869,
         "looked_up": 283,
-        "items_set": 134,
-        "held": 149,
+        "items_set": 135,
+        "held": 148,
         "before_W": 3586,
-        "after_W": 3720,
+        "after_W": 3721,
         "needed": 3676,
         "hold_reasons": {
           "class or scope mismatch: Addiewell whole settlement does not prove the own Addiebrownhill quarter": 1,
@@ -2167,11 +2167,10 @@
           "class or scope mismatch: parish/community scope is not the row's bound own parish/community; mixed settlement scope is not assumed": 35,
           "class or scope mismatch: wrong country": 6,
           "class or scope mismatch: combined Kells and Connor item is not Connor alone": 1,
-          "class or scope mismatch: dissolved item": 1,
-          "class or scope mismatch: item Q5224262 is a housing estate": 1
+          "class or scope mismatch: dissolved item": 1
         },
         "hold_categories": {
-          "class or scope mismatch": 140,
+          "class or scope mismatch": 139,
           "item owned by another row": 8,
           "no candidate": 1
         },
@@ -2216,6 +2215,7 @@
           49180,
           49185,
           49200,
+          49237,
           49266,
           49272,
           49330,
@@ -2363,7 +2363,8 @@
           "An item that also represents a parish/community needs the row's exact earlier own parish/community code.",
           "Current parent P131 must reach the exact own authority P836 code; matching state item alone is insufficient.",
           "A retained administrative row is not rebound to a same-name settlement; an own parish/community requires an exact own-unit binding.",
-          "Mixed settlement/parish or community items remain held without the exact own statutory-unit binding; a nearby point does not equate statutory and statistical scopes."
+          "Mixed settlement/parish or community items remain held without the exact own statutory-unit binding; a nearby point does not equate statutory and statistical scopes.",
+          "Only current classes count. A P31 statement that is deprecated, has an end time (P582) or dissolution (P576) qualifier, or starts after 14 December 2026 is left out of candidate_checks, so a former civil parish that is now a settlement is not a mixed settlement/parish item."
         ],
         "class_evidence": "Fresh individual EntityData files for each listed class; exact labels/descriptions/P279 in candidate_classes.json."
       },
@@ -12163,6 +12164,10 @@
         "candidates.json": {
           "size": 147125,
           "sha256": "869f54a840c586fa93c95271696edd9f0504ee3dfc655d2c72b325c7585ef542"
+        },
+        "candidate_classes.json": {
+          "size": 16863,
+          "sha256": "ccd31667052d5918efbf9140dc210e499962304f3a9898ded8ba59dfdda74f1a"
         }
       }
     }
