@@ -1,0 +1,888 @@
+{
+  "schema_version": 1,
+  "base_commit": "6592c12db10fe16c4215906ab1ee3e49f8259b92",
+  "evidence_root": "runs/specs/top15/de_part_pop",
+  "ledger_sha256": "4ef1c3042207ee31a6b4bd0236e551a62709e70927c24f8e248663755527d606",
+  "publisher_sources": {
+    "dortmund": {
+      "publisher": "Stadt Dortmund, Dortmunder Statistik",
+      "edition": "31 December 2023",
+      "lic": "by",
+      "data": "dortmund2023_rows.json",
+      "meta": "dortmund2023.json",
+      "total": "insgesamt_zusammen",
+      "unit": "Statistischer Bezirk",
+      "method": "Registered main residence; publisher five-person rounding",
+      "licence": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+      "data_receipt": {
+        "url": "https://open-data.dortmund.de/api/explore/v2.1/catalog/datasets/ds-bevolkerung-nach-geschlecht-und-migrationshintergrund-2023/records?limit=100",
+        "retrieved_at": "2026-12-14T11:31:18.158256+00:00",
+        "status": 200,
+        "size": 53446,
+        "sha256": "82b3e47ac52ebf9317f7d3114a15a99b040ce2221a37fa2c5ae8cb21ad039702"
+      },
+      "metadata_receipt": {
+        "url": "https://open-data.dortmund.de/api/explore/v2.1/catalog/datasets/ds-bevolkerung-nach-geschlecht-und-migrationshintergrund-2023",
+        "retrieved_at": "2026-12-14T11:31:18.154571+00:00",
+        "status": 200,
+        "size": 9729,
+        "sha256": "610de81b74230d9997c671aeb4e97f53ec742e14518cffcbcd4f62a916e9dd94"
+      }
+    },
+    "braunschweig": {
+      "publisher": "Stadt Braunschweig, Referat Stadtentwicklung, Statistik",
+      "edition": "31 December 2024",
+      "lic": "ccby",
+      "data": "braunschweig2024.csv",
+      "meta": "braunschweig_demographie.html",
+      "total": "A0001G",
+      "unit": "Statistischer Bezirk (SBZ60)",
+      "method": "Municipal population register",
+      "licence": "CC BY 4.0",
+      "data_receipt": {
+        "url": "https://opendata.braunschweig.de/sites/default/files/BS_OPDA_1_SBZ_60_Open_Data_2024.csv",
+        "retrieved_at": "2026-12-14T11:31:18.158744+00:00",
+        "status": 200,
+        "size": 11238,
+        "sha256": "688a682ff81c5647fb0842058ca61ffd5d9df0517241d201055b77cc985ecf05"
+      },
+      "metadata_receipt": {
+        "url": "https://opendata.braunschweig.de/dataset/demographie",
+        "retrieved_at": "2026-12-14T11:31:19.179907+00:00",
+        "status": 200,
+        "size": 58533,
+        "sha256": "363cd82a000714599e2ae192f5fcdf410934678785c8b33e6300708782b8694a"
+      }
+    },
+    "frankfurt": {
+      "publisher": "Stadt Frankfurt am Main, Bürgeramt, Statistik und Wahlen",
+      "edition": "2024 year-labelled observation",
+      "lic": "by",
+      "data": "frankfurt_halbjahr.csv",
+      "meta": "frankfurt_halbjahr.html",
+      "total": "Anzahl",
+      "unit": "Stadtteil",
+      "method": "Municipal population register; year as explicitly labelled, no day inferred",
+      "licence": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+      "data_receipt": {
+        "url": "https://offenedaten.frankfurt.de/dcat/dataset/de-he-frankfurtam-einwohnerzahlen_im_halbjahr/content.csv",
+        "retrieved_at": "2026-12-14T11:31:19.243015+00:00",
+        "status": 200,
+        "size": 9626,
+        "sha256": "5870b2c18706ba3114d40d4d0dd447b5cab32805c3f25eb1b8a04ad1066e89a8"
+      },
+      "metadata_receipt": {
+        "url": "https://offenedaten.frankfurt.de/dcat/dataset/de-he-frankfurtam-einwohnerzahlen_im_halbjahr.html",
+        "retrieved_at": "2026-12-14T11:31:19.248221+00:00",
+        "status": 200,
+        "size": 3866,
+        "sha256": "f9932fb92de45a13f04be229f962724245a04e4488e3e09932416e379ac7c46b"
+      }
+    },
+    "konstanz": {
+      "publisher": "Stadt Konstanz, Statistik",
+      "edition": "31 December 2025",
+      "lic": "cc0",
+      "data": "konstanz_stadtteile.csv",
+      "meta": "konstanz_meta.html",
+      "total": "wohnbev_insg",
+      "unit": "Stadtteil",
+      "method": "Own population progression, main-residence population",
+      "licence": "CC0 1.0",
+      "data_receipt": {
+        "url": "https://offenedaten-konstanz.de/sites/default/files/Einwohner_deutsch-nichtdeutsch_Stadtteile_2010-2025.csv",
+        "retrieved_at": "2026-12-14T11:31:19.940729+00:00",
+        "status": 200,
+        "size": 23455,
+        "sha256": "5eca65fbf016f91305e351de67b066021c0448fb9ae6b96d71c7587a735e1897"
+      },
+      "metadata_receipt": {
+        "url": "https://offenedaten-konstanz.de/dataset/einwohner-deutsch-nichtdeutsch",
+        "retrieved_at": "2026-12-14T11:31:22.011622+00:00",
+        "status": 200,
+        "size": 64140,
+        "sha256": "4b05c5c679304abc6715f750dda1c3ecb3540aa00d397036fd429fff9641353e"
+      }
+    },
+    "langerwehe": {
+      "publisher": "Gemeinde Langerwehe via kdvz Rhein-Erft-Rur",
+      "edition": "30 June 2026",
+      "lic": "cc0",
+      "data": "langerwehe_counts.csv",
+      "meta": "langerwehe_meta.html",
+      "total": "gesamt",
+      "unit": "Ortsteil",
+      "method": "Main or sole residence",
+      "licence": "CC0 1.0",
+      "data_receipt": {
+        "url": "https://offenedaten.kdvz.nrw/sites/default/files/EWO_990_sim_OpDat26DH_20260731.csv",
+        "retrieved_at": "2026-12-14T11:31:20.785659+00:00",
+        "status": 200,
+        "size": 1302,
+        "sha256": "921482b989dde6f53615f3ceecec7b2d1f09fd306f7f409f8c2425037e606457"
+      },
+      "metadata_receipt": {
+        "url": "https://offenedaten.kdvz.nrw/dataset/d29-einwohner-nach-wohnsitzart-ortsteil-und-geschlecht-langerwehe",
+        "retrieved_at": "2026-12-14T11:31:22.179489+00:00",
+        "status": 200,
+        "size": 38837,
+        "sha256": "603cd7cfa02f629f835c37ebf765d82dcada6801d7d16e0fad724fbad21a856f"
+      }
+    },
+    "muenster": {
+      "publisher": "Stadt Münster, Statistik",
+      "edition": "31 December 2023",
+      "lic": "by",
+      "data": "muenster_counts.json",
+      "meta": "muenster_meta.html",
+      "total": "WERT",
+      "unit": "Stadtteil / statistischer Bezirk",
+      "method": "Wohnberechtigte Bevölkerung; not relabelled main-residence or census population",
+      "licence": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+      "data_receipt": {
+        "url": "https://opendata.stadt-muenster.de/sites/default/files/Wohnberechtigte-Bev%C3%B6lkerung-Export-bis-2023_0.csv",
+        "retrieved_at": "2026-12-14T11:31:20.923434+00:00",
+        "status": 200,
+        "size": 66989,
+        "sha256": "fdecb57ad486a61c142691a5599e24f5f9c5883ea3e768b316e3d36e0e49dc1c"
+      },
+      "metadata_receipt": {
+        "url": "https://opendata.stadt-muenster.de/dataset/wohnberechtigte-bev%C3%B6lkerung-pro-stadtteil-im-verlauf",
+        "retrieved_at": "2026-12-14T11:31:22.467236+00:00",
+        "status": 200,
+        "size": 35411,
+        "sha256": "b86de1cd47bfd9be51f3c2db9bca9dc8e14f34d49398a1d349103cf567e2da3e"
+      }
+    },
+    "luebeck": {
+      "publisher": "Hansestadt Lübeck, Kommunale Statistikstelle",
+      "edition": "31 December 2025",
+      "lic": "ccby",
+      "data": "luebeck_counts.csv",
+      "meta": "luebeck_count_meta.html",
+      "total": "einwohner",
+      "unit": "Stadtteil",
+      "method": "Publisher resident population time series",
+      "licence": "CC BY 4.0",
+      "data_receipt": {
+        "url": "https://opendata.luebeck.de/bereich/1.102/statistik/bevoelkerung/einwohner-stadtteile/einwohner-stadtteile.csv",
+        "retrieved_at": "2026-12-14T11:31:20.945313+00:00",
+        "status": 200,
+        "size": 16870,
+        "sha256": "17c498bd23c25fa4dec2a6233c4ada30c53e46b14f496083ec841a5135d4da9b"
+      },
+      "metadata_receipt": {
+        "url": "https://opendata.luebeck.de/bereich/1.102/statistik/bevoelkerung/einwohner-stadtteile/index.html",
+        "retrieved_at": "2026-12-14T11:32:36.113152+00:00",
+        "status": 200,
+        "size": 7991,
+        "sha256": "6fd044c3a93d266fab35961ebdf148c3341599be31648da6bed78eaa85b7dc14"
+      }
+    },
+    "hamburg": {
+      "publisher": "Statistisches Amt für Hamburg und Schleswig-Holstein (Statistikamt Nord)",
+      "edition": "31 December 2025, AI S1 j 25, T3_1",
+      "lic": "by",
+      "data": "hamburg_2025.xlsx",
+      "meta": "hamburg_meta.html",
+      "total": "C100 (zus.)",
+      "unit": "Stadtteil",
+      "method": "Population register, both sexes together",
+      "licence": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+      "data_receipt": {
+        "url": "https://www.statistik-nord.de/fileadmin/Dokumente/AI_S1_j_25.xlsx",
+        "retrieved_at": "2026-12-14T11:31:21.590473+00:00",
+        "status": 200,
+        "size": 981184,
+        "sha256": "dc3c509601ffdc9e0e34fa4eca2b620d4ed9e48ed1b7f19d5abb149e94053852"
+      },
+      "metadata_receipt": {
+        "url": "https://suche.transparenz.hamburg.de/dataset/bevoelkerung-in-hamburg-am-31-12-2025-auszaehlung-aus-dem-melderegister",
+        "retrieved_at": "2026-12-14T11:31:24.850446+00:00",
+        "status": 200,
+        "size": 57661,
+        "sha256": "d6a8010c84035f8110660f6c9df9cc57efdf58d136f039582f5f33e1190ba1e8"
+      }
+    },
+    "bergheim": {
+      "publisher": "Kreisstadt Bergheim via kdvz Rhein-Erft-Rur",
+      "edition": "31 December 2021",
+      "lic": "ccby",
+      "data": "bergheim_counts.csv",
+      "meta": "bergheim_meta.html",
+      "total": null,
+      "unit": "Ortsteil",
+      "method": "Nationality components only; no literal total",
+      "licence": "CC BY 4.0",
+      "data_receipt": {
+        "url": "https://offenedaten.kdvz.nrw/sites/default/files/EWO_990_sim_OpDat804_20220116.csv",
+        "retrieved_at": "2026-12-14T11:31:20.952760+00:00",
+        "status": 200,
+        "size": 748,
+        "sha256": "f41693b9d52419f2121bb845529c6578815f6361cbf09895fceeab4e89fad229"
+      },
+      "metadata_receipt": {
+        "url": "https://offenedaten.kdvz.nrw/dataset/d04-einwohner-nach-ortsteile-stadt-bergheim",
+        "retrieved_at": "2026-12-14T11:31:23.781840+00:00",
+        "status": 200,
+        "size": 48092,
+        "sha256": "74df538944e212969a76db687c9f72e62de218b40f6924a3f287fe972fb14553"
+      }
+    },
+    "kerpen": {
+      "publisher": "Kolpingstadt Kerpen via kdvz Rhein-Erft-Rur",
+      "edition": "31 December 2021",
+      "lic": "ccby",
+      "data": "kerpen_counts.csv",
+      "meta": "kerpen_meta.html",
+      "total": null,
+      "unit": "Ortsteil",
+      "method": "Nationality components only; no literal total",
+      "licence": "CC BY 4.0",
+      "data_receipt": {
+        "url": "https://offenedaten.kdvz.nrw/sites/default/files/EWO_990_sim_OpDat774_20220116.csv",
+        "retrieved_at": "2026-12-14T11:31:21.012043+00:00",
+        "status": 200,
+        "size": 554,
+        "sha256": "22fa1849821c613f9ad4418dc2e353bf40edf51276111531a5a2f9c6baae5533"
+      },
+      "metadata_receipt": {
+        "url": "https://offenedaten.kdvz.nrw/dataset/d04-einwohner-nach-ortsteilen-kerpen",
+        "retrieved_at": "2026-12-14T11:31:23.983546+00:00",
+        "status": 200,
+        "size": 47721,
+        "sha256": "ad479fc0e887013c70448d7ecc1aa8473a230eb7b4e2829f820693607e7a234b"
+      }
+    },
+    "wetterau": {
+      "publisher": "Wetteraukreis",
+      "edition": "1 January 2026",
+      "lic": null,
+      "data": "wetterau2026.csv",
+      "meta": "wetterau_meta.html",
+      "total": "Einwohner 1.1.26",
+      "unit": "Ortsbezirk",
+      "method": "Held: CC BY version unnamed",
+      "licence": "CC BY; version unnamed",
+      "data_receipt": {
+        "url": "https://opendata.hessen.de/dataset/0e63ed5f-d5a7-4fbc-9509-6545a02903cf/resource/d1d01416-bbbb-47e3-9d00-6ba007ffd7f8/download/einwohner-wetteraukreis_ortsbezirke_1_1_26.csv",
+        "retrieved_at": "2026-12-14T11:31:21.429054+00:00",
+        "status": 200,
+        "size": 3096,
+        "sha256": "4ca4d5167e88ed305f6b79ed0584af9dc83fb39772fbe6e5e8eb9aae1ef1fa1f"
+      },
+      "metadata_receipt": {
+        "url": "https://opendata.hessen.de/dataset/wetteraukreis-einwohner-ortsbezirke_januar2026",
+        "retrieved_at": "2026-12-14T11:31:24.616172+00:00",
+        "status": 200,
+        "size": 91785,
+        "sha256": "0ae56e1e2154b291fdb83860b27e9f1914828d61e485ade3c69a7c43f40edcd2"
+      }
+    }
+  },
+  "source_receipts": {
+    "sources/kerpen_meta.html": {
+      "url": "https://offenedaten.kdvz.nrw/dataset/d04-einwohner-nach-ortsteilen-kerpen",
+      "retrieved_at": "2026-12-14T11:31:23.983546+00:00",
+      "status": 200,
+      "size": 47721,
+      "sha256": "ad479fc0e887013c70448d7ecc1aa8473a230eb7b4e2829f820693607e7a234b"
+    },
+    "sources/Münster_geometry_1": {
+      "url": "https://opendata.stadt-muenster.de/dataset/geokoordinaten-der-stadtteil-grenzen-geometriedaten-der-kleinr%C3%A4umigen-gebietsgliederung-4",
+      "retrieved_at": "2026-12-14T11:32:11.855776+00:00",
+      "status": 200,
+      "size": 23014,
+      "sha256": "9db18050320ea24437ae7175624a0f5e6d62fe54b282f812c57e32cd166eeb53"
+    },
+    "sources/Münster_geometry_6": {
+      "url": "https://opendata.stadt-muenster.de/dataset/geokoordinaten-der-stadtteil-grenzen-geometriedaten-der-kleinr%C3%A4umigen-gebietsgliederung-6",
+      "retrieved_at": "2026-12-14T11:32:13.047866+00:00",
+      "status": 200,
+      "size": 22123,
+      "sha256": "7517e57d788aa771a6baab43d5a5b2430f118f8b20cd6e09da5db6bcad6ef730"
+    },
+    "sources/wetterau_meta.html": {
+      "url": "https://opendata.hessen.de/dataset/wetteraukreis-einwohner-ortsbezirke_januar2026",
+      "retrieved_at": "2026-12-14T11:31:24.616172+00:00",
+      "status": 200,
+      "size": 91785,
+      "sha256": "0ae56e1e2154b291fdb83860b27e9f1914828d61e485ade3c69a7c43f40edcd2"
+    },
+    "sources/Münster_geometry_8": {
+      "url": "https://opendata.stadt-muenster.de/dataset/geometriedaten-der-kleinr%C3%A4umigen-gebietsgliederung/resource/d751b7c6-a717-4d0e-b98f",
+      "retrieved_at": "2026-12-14T11:32:13.359961+00:00",
+      "status": 200,
+      "size": 21311,
+      "sha256": "3174250419ebd4eea19cf1f699180ca669cd6ed5f7dacf80de4224589d432dca"
+    },
+    "sources/konstanz_stadtteile_layer.json": {
+      "url": "https://geoportal.konstanz.digital/server/rest/services/Hosted/Stadtteile_Konstanz/FeatureServer/0?f=pjson",
+      "retrieved_at": "2026-12-14T11:34:31.056311+00:00",
+      "status": 200,
+      "size": 10327,
+      "sha256": "24cc25192753b2520a76c1a91f146f3b6f4d90faeb45f97976d86c56b71bb0b9"
+    },
+    "sources/langerwehe_counts.csv": {
+      "url": "https://offenedaten.kdvz.nrw/sites/default/files/EWO_990_sim_OpDat26DH_20260731.csv",
+      "retrieved_at": "2026-12-14T11:31:20.785659+00:00",
+      "status": 200,
+      "size": 1302,
+      "sha256": "921482b989dde6f53615f3ceecec7b2d1f09fd306f7f409f8c2425037e606457"
+    },
+    "sources/konstanz_stadtteile_map.pdf": {
+      "url": "https://www.konstanz.de/site/Konstanz/get/params_E-1057977402_Dattachment/73631/Karte%20mit%20Stadtteilgrenzen.pdf",
+      "retrieved_at": "2026-12-14T11:33:26.393191+00:00",
+      "status": 200,
+      "size": 421516,
+      "sha256": "458d72b44fc6c3e7671cce1d6ee1653c8e0d9e9a6b5e2458845bb3f93389c5ec"
+    },
+    "sources/geo_catalog_Frankfurt.json": {
+      "url": "https://www.govdata.de/ckan/api/3/action/package_search?q=Frankfurt+%28Stadtteile+OR+Ortsteile+OR+statistische+Bezirke%29&rows=100",
+      "retrieved_at": "2026-12-14T11:31:25.901734+00:00",
+      "status": 200,
+      "size": 49690,
+      "sha256": "952a44e139e3a85f46ddb7fe127f05901d764973e8038f3ae48b8e48be0566b4"
+    },
+    "sources/Münster_geometry_9": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/Stadtzellen-Muenster-2023-08-01.xlsx",
+      "retrieved_at": "2026-12-14T11:32:13.368246+00:00",
+      "status": 200,
+      "size": 14490,
+      "sha256": "3149c0719c181027bd09961230ed5c96b89a8d9331126c3a46c95882ca60af9e"
+    },
+    "sources/Münster_geometry_7": {
+      "url": "https://opendata.stadt-muenster.de/dataset/geometriedaten-der-kleinr%C3%A4umigen-gebietsgliederung/resource/9ebb80b4-6b63-4dfa-994e",
+      "retrieved_at": "2026-12-14T11:32:13.300972+00:00",
+      "status": 200,
+      "size": 21400,
+      "sha256": "a8b8062fac1164f69154ee82d2c45b203e3f0ca1ab05965bfe62dc3f6b70b94d"
+    },
+    "sources/Münster_geometry_0": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/05515000_shp_stadtbezirk.zip",
+      "retrieved_at": "2026-12-14T11:32:11.854747+00:00",
+      "status": 200,
+      "size": 42153,
+      "sha256": "e7cc02e2f1c8fd9ca0ba2a154e6078b9f4b0738dfa15b24db4be713a0b6ac7a2"
+    },
+    "sources/konstanz_f9d0213e5d714dc19c900d006acd86f6_service.json": {
+      "url": "https://geoportal.konstanz.digital/server/rest/services/Hosted/Stadtteile_Konstanz/FeatureServer?f=json",
+      "retrieved_at": "2026-12-14T11:33:55.989831+00:00",
+      "status": 200,
+      "size": 2575,
+      "sha256": "d21a00f8927734fa5bf1bf65c053954d674fcf1e232ab9c22ff05615714e5c91"
+    },
+    "sources/geo_catalog_Lübeck.json": {
+      "url": "https://www.govdata.de/ckan/api/3/action/package_search?q=L%C3%BCbeck+%28Stadtteile+OR+Ortsteile+OR+statistische+Bezirke%29&rows=100",
+      "retrieved_at": "2026-12-14T11:31:26.334146+00:00",
+      "status": 200,
+      "size": 77372,
+      "sha256": "e8b2a5dd9a3d72f8531d6b25c2f1f3bcae05300afbc343ed59836ac2175dec45"
+    },
+    "sources/hamburg_meta.html": {
+      "url": "https://suche.transparenz.hamburg.de/dataset/bevoelkerung-in-hamburg-am-31-12-2025-auszaehlung-aus-dem-melderegister",
+      "retrieved_at": "2026-12-14T11:31:24.850446+00:00",
+      "status": 200,
+      "size": 57661,
+      "sha256": "d6a8010c84035f8110660f6c9df9cc57efdf58d136f039582f5f33e1190ba1e8"
+    },
+    "sources/langerwehe_meta.html": {
+      "url": "https://offenedaten.kdvz.nrw/dataset/d29-einwohner-nach-wohnsitzart-ortsteil-und-geschlecht-langerwehe",
+      "retrieved_at": "2026-12-14T11:31:22.179489+00:00",
+      "status": 200,
+      "size": 38837,
+      "sha256": "603cd7cfa02f629f835c37ebf765d82dcada6801d7d16e0fad724fbad21a856f"
+    },
+    "sources/konstanz_area.html": {
+      "url": "https://www.konstanz.de/start/leben+in+konstanz/flaechennutzung.html",
+      "retrieved_at": "2026-12-14T11:32:50.308096+00:00",
+      "status": 200,
+      "size": 246850,
+      "sha256": "f6e1d482a24136df279156b2274cc140a938fdadc2064de109d73bd12acd9639"
+    },
+    "sources/wetterau2026.csv": {
+      "url": "https://opendata.hessen.de/dataset/0e63ed5f-d5a7-4fbc-9509-6545a02903cf/resource/d1d01416-bbbb-47e3-9d00-6ba007ffd7f8/download/einwohner-wetteraukreis_ortsbezirke_1_1_26.csv",
+      "retrieved_at": "2026-12-14T11:31:21.429054+00:00",
+      "status": 200,
+      "size": 3096,
+      "sha256": "4ca4d5167e88ed305f6b79ed0584af9dc83fb39772fbe6e5e8eb9aae1ef1fa1f"
+    },
+    "sources/frankfurt_halbjahr.html": {
+      "url": "https://offenedaten.frankfurt.de/dcat/dataset/de-he-frankfurtam-einwohnerzahlen_im_halbjahr.html",
+      "retrieved_at": "2026-12-14T11:31:19.248221+00:00",
+      "status": 200,
+      "size": 3866,
+      "sha256": "f9932fb92de45a13f04be229f962724245a04e4488e3e09932416e379ac7c46b"
+    },
+    "sources/konstanz_arcgis_search.json": {
+      "url": "https://geoportal.konstanz.digital/portal/sharing/rest/search?q=Stadtteile&f=json&num=100",
+      "retrieved_at": "2026-12-14T11:33:26.393292+00:00",
+      "status": 200,
+      "size": 22740,
+      "sha256": "ec623aeb9f0013a9606bcf8bd3f84ca7f8b457e3d1483c17d7e0a20e4d024687"
+    },
+    "sources/licence_by20.html": {
+      "url": "https://www.govdata.de/dl-de/by-2-0",
+      "retrieved_at": "2026-12-14T11:31:25.661212+00:00",
+      "status": 200,
+      "size": 32078,
+      "sha256": "3e1fecffe417b908203335315f2d154dad4a01199313dc4d0f6010c2779670ec"
+    },
+    "sources/Münster_geometry_10": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/stadtbezirk_und_teilbereich.geojson",
+      "retrieved_at": "2026-12-14T11:32:14.370607+00:00",
+      "status": 200,
+      "size": 250924,
+      "sha256": "3a80a51eb73e96eef1e9bc91d9138b99b234b89dfd435a62a0715888102ca083"
+    },
+    "sources/hamburg_stadtteile_geo.json": {
+      "url": "https://geodienste.hamburg.de/HH_WFS_Verwaltungsgrenzen?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:stadtteile&outputFormat=application%2Fgeo%2Bjson&srsName=EPSG:4326",
+      "retrieved_at": "2026-12-14T11:31:21.703482+00:00",
+      "status": 200,
+      "size": 5859354,
+      "sha256": "d4d373d512eacc2ff0872edebb0aab36a1edc0f298814aa285d75e7c1cf7b7d7"
+    },
+    "sources/braunschweig2024_metadata.csv": {
+      "url": "https://opendata.braunschweig.de/sites/default/files/BS_OPDA_1_SBZ_60_Open_Data_2024_Metadatenbeschreibung.csv",
+      "retrieved_at": "2026-12-14T11:31:18.159125+00:00",
+      "status": 200,
+      "size": 4451,
+      "sha256": "04977fdac7ac6258c70be7a886642691f160f587decdeb635d4960eb30368b5e"
+    },
+    "sources/kdvz_bergheim_page2.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Bergheim&page=1",
+      "retrieved_at": "2026-12-14T11:33:26.393081+00:00",
+      "status": 200,
+      "size": 39442,
+      "sha256": "962ab31f72ebc5b05b7a6f7bd6e8f4cbd2cd45fb947a10ed7d926c6b1f47f89e"
+    },
+    "sources/licence_cc010.html": {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrieved_at": "2026-12-14T11:31:25.878962+00:00",
+      "status": 200,
+      "size": 31006,
+      "sha256": "377a0571c14fea4b79e2f483897f7ebc7811c8274f0ac5c5687fb4aae3dba291"
+    },
+    "sources/dortmund_geometry_meta.json": {
+      "url": "https://open-data.dortmund.de/api/explore/v2.1/catalog/datasets/fb62-statistischebezirke",
+      "retrieved_at": "2026-12-14T11:31:21.933406+00:00",
+      "status": 200,
+      "size": 6446,
+      "sha256": "6de1854b9e2b97ac685a6509e760b0e6800e38d16ac6e3a91774b2409867063f"
+    },
+    "sources/licence_ccby40.html": {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieved_at": "2026-12-14T11:31:25.815246+00:00",
+      "status": 200,
+      "size": 32708,
+      "sha256": "b50a41ceeda16673bf99e5ba38b0a578a4ff8d3e72b5fd6cdc6b80155531554b"
+    },
+    "sources/bergheim_meta.html": {
+      "url": "https://offenedaten.kdvz.nrw/dataset/d04-einwohner-nach-ortsteile-stadt-bergheim",
+      "retrieved_at": "2026-12-14T11:31:23.781840+00:00",
+      "status": 200,
+      "size": 48092,
+      "sha256": "74df538944e212969a76db687c9f72e62de218b40f6924a3f287fe972fb14553"
+    },
+    "sources/dortmund_polygons.json": {
+      "url": "https://open-data.dortmund.de/api/explore/v2.1/catalog/datasets/fb62-statistischebezirke/exports/geojson",
+      "retrieved_at": "2026-12-14T11:31:18.158447+00:00",
+      "status": 200,
+      "size": 98310,
+      "sha256": "ad0a175da09f5a40cf1debd12ec9586144321d9e91399df6619529f443ffe3b4"
+    },
+    "sources/gebietsgeometrien-der-statistischen-bezirke.geojson": {
+      "url": "https://opendata.luebeck.de/bereich/1.102/statistik/gebiete/statistische-bezirke/statistische-bezirke.geojson",
+      "retrieved_at": "2026-12-14T11:32:35.596885+00:00",
+      "status": 200,
+      "size": 293156,
+      "sha256": "6a95799e18c80cba7ca7a95b57e557aaa3a662302d06499165d8b14cd0892aa1"
+    },
+    "sources/Lübeck_geometry_0": {
+      "url": "https://opendata.luebeck.de/bereich/1.102/statistik/gebiete/stadtbezirke/stadtbezirke.geojson",
+      "retrieved_at": "2026-12-14T11:32:14.433992+00:00",
+      "status": 200,
+      "size": 143695,
+      "sha256": "1aecebb59cf934f34e212132ff33f4fb15e2813ce5f7b939733004961b9115a5"
+    },
+    "sources/kdvz_kerpen_page3.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Kerpen&page=2",
+      "retrieved_at": "2026-12-14T11:33:26.392956+00:00",
+      "status": 200,
+      "size": 39244,
+      "sha256": "55d083df04cceb41ada3544c329b59bdfa4a8121cb9c7ad6924e366e3da002e0"
+    },
+    "sources/braunschweig_geometry.zip": {
+      "url": "https://opendata.braunschweig.de/sites/default/files/BS_OPDA_Karte_SHAPE_2020_SBZ60_Brutto.zip",
+      "retrieved_at": "2026-12-14T11:31:18.956345+00:00",
+      "status": 200,
+      "size": 55539,
+      "sha256": "0afcd19032ee8ef10219c719fc7a3f389c4b3bac73716d8830c775310ac52073"
+    },
+    "sources/geokoordinaten-der-stadtteil-grenzen-geometriedaten-der-kleinraumigen-gebietsgliederung.geojson": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/stadtbezirk_und_teilbereich.geojson",
+      "retrieved_at": "2026-12-14T11:32:36.103914+00:00",
+      "status": 200,
+      "size": 250924,
+      "sha256": "3a80a51eb73e96eef1e9bc91d9138b99b234b89dfd435a62a0715888102ca083"
+    },
+    "sources/kdvz_kerpen_realpage1.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Kerpen&q=search/type/dataset&sort_by=changed&page=0%2C2",
+      "retrieved_at": "2026-12-14T11:33:56.585580+00:00",
+      "status": 200,
+      "size": 29095,
+      "sha256": "5b33a49745d853397f41112591363b5df4129827cfcd024fe3970ee48a15a583"
+    },
+    "sources/luebeck_count_meta.html": {
+      "url": "https://opendata.luebeck.de/bereich/1.102/statistik/bevoelkerung/einwohner-stadtteile/index.html",
+      "retrieved_at": "2026-12-14T11:32:36.113152+00:00",
+      "status": 200,
+      "size": 7991,
+      "sha256": "6fd044c3a93d266fab35961ebdf148c3341599be31648da6bed78eaa85b7dc14"
+    },
+    "sources/bergheim_counts.csv": {
+      "url": "https://offenedaten.kdvz.nrw/sites/default/files/EWO_990_sim_OpDat804_20220116.csv",
+      "retrieved_at": "2026-12-14T11:31:20.952760+00:00",
+      "status": 200,
+      "size": 748,
+      "sha256": "f41693b9d52419f2121bb845529c6578815f6361cbf09895fceeab4e89fad229"
+    },
+    "sources/kdvz_kerpen_realpage0.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Kerpen&q=search/type/dataset&sort_by=changed&page=0%2C1",
+      "retrieved_at": "2026-12-14T11:33:55.989920+00:00",
+      "status": 200,
+      "size": 40108,
+      "sha256": "5329b3360003e034fbc8a195b925d88a5d0a547aacf7921f7985a35474352aed"
+    },
+    "sources/kdvz_kerpen_page2.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Kerpen&page=1",
+      "retrieved_at": "2026-12-14T11:33:26.391780+00:00",
+      "status": 200,
+      "size": 39244,
+      "sha256": "e7b6f67e374ff468404a65f59921e08c1449203335f45032f9107673ed86fde0"
+    },
+    "sources/muenster_counts.json": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/Wohnberechtigte-Bev%C3%B6lkerung-Export-bis-2023_0.csv",
+      "retrieved_at": "2026-12-14T11:31:20.923434+00:00",
+      "status": 200,
+      "size": 66989,
+      "sha256": "fdecb57ad486a61c142691a5599e24f5f9c5883ea3e768b316e3d36e0e49dc1c"
+    },
+    "sources/braunschweig_demographie.json": {
+      "url": "https://opendata.braunschweig.de/dcatapde/dataset/demographie.json",
+      "retrieved_at": "2026-12-14T11:32:33.069245+00:00",
+      "status": 200,
+      "size": 22244,
+      "sha256": "f6fbab1cf2e4fc364393046ec3fecf578036c84db88ee73907d0acc48ab07a2c"
+    },
+    "sources/konstanz_meta.json": {
+      "url": "https://offenedaten-konstanz.de/dcatapde/dataset/einwohner-deutsch-nichtdeutsch.json",
+      "retrieved_at": "2026-12-14T11:32:33.067853+00:00",
+      "status": 200,
+      "size": 16358,
+      "sha256": "217e23f0e8a03ab1a4726b64398f2218a7380f37467c8181d2fd7f96ea2a10e7"
+    },
+    "sources/langerwehe_history.html": {
+      "url": "https://www.langerwehe.de/gemeinde/geschichte.php",
+      "retrieved_at": "2026-12-14T11:34:31.057574+00:00",
+      "status": 200,
+      "size": 71194,
+      "sha256": "96d6757ad42426d380c56cc86c992cbf8a677ab7aa9f385f1e1616f98e305855"
+    },
+    "sources/kdvz_bergheim_search.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Bergheim",
+      "retrieved_at": "2026-12-14T11:32:50.308339+00:00",
+      "status": 200,
+      "size": 39419,
+      "sha256": "754c58ae883c4402ecc537c4c3c5fc2796f0cf54fe7a9d8fa88560e12714a884"
+    },
+    "sources/hamburg_2025.xlsx": {
+      "url": "https://www.statistik-nord.de/fileadmin/Dokumente/AI_S1_j_25.xlsx",
+      "retrieved_at": "2026-12-14T11:31:21.590473+00:00",
+      "status": 200,
+      "size": 981184,
+      "sha256": "dc3c509601ffdc9e0e34fa4eca2b620d4ed9e48ed1b7f19d5abb149e94053852"
+    },
+    "sources/konstanz_geo_catalog.json": {
+      "url": "https://offenedaten-konstanz.de/api/3/action/package_search?q=stadtteil&rows=100",
+      "retrieved_at": "2026-12-14T11:32:15.240424+00:00",
+      "status": 404,
+      "size": 26761,
+      "sha256": "ba7112d80b6983b6567f628b5a692f0b12d884d5c0d05724634322a946eca71d"
+    },
+    "sources/luebeck_meta.html": {
+      "url": "https://opendata.luebeck.de/dataset/einwohner-stadtteile",
+      "retrieved_at": "2026-12-14T11:31:23.311807+00:00",
+      "status": 404,
+      "size": 146,
+      "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+    },
+    "sources/Münster_geometry_5": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/stadtteile-statistische-bezirke-muenster.geojson",
+      "retrieved_at": "2026-12-14T11:32:12.969046+00:00",
+      "status": 200,
+      "size": 504537,
+      "sha256": "739085c1b74ecd07a9bb6feef951824460000af3c5d8080b3a06ba87868cd3d0"
+    },
+    "sources/braunschweig_demographie.html": {
+      "url": "https://opendata.braunschweig.de/dataset/demographie",
+      "retrieved_at": "2026-12-14T11:31:19.179907+00:00",
+      "status": 200,
+      "size": 58533,
+      "sha256": "363cd82a000714599e2ae192f5fcdf410934678785c8b33e6300708782b8694a"
+    },
+    "sources/Münster_geometry_2": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/05515000_shp_stadtbezirk_und_teilbereich.zip",
+      "retrieved_at": "2026-12-14T11:32:11.855941+00:00",
+      "status": 200,
+      "size": 52923,
+      "sha256": "b227ac7b8caa619e3a5823eab3961a357734e03c5332ac1a2667f74052939995"
+    },
+    "sources/dortmund2023_rows.json": {
+      "url": "https://open-data.dortmund.de/api/explore/v2.1/catalog/datasets/ds-bevolkerung-nach-geschlecht-und-migrationshintergrund-2023/records?limit=100",
+      "retrieved_at": "2026-12-14T11:31:18.158256+00:00",
+      "status": 200,
+      "size": 53446,
+      "sha256": "82b3e47ac52ebf9317f7d3114a15a99b040ce2221a37fa2c5ae8cb21ad039702"
+    },
+    "sources/frankfurt_capabilities.xml": {
+      "url": "https://geowebdienste.frankfurt.de/WFS_Stadtgebietsgliederung?service=WFS&version=2.0.0&request=GetCapabilities",
+      "retrieved_at": "2026-12-14T11:32:15.077320+00:00",
+      "status": 200,
+      "size": 16439,
+      "sha256": "04c7c1811217e55c7b23480f7c4f9ff73f27b019f071f705b1f1e0b500d525f5"
+    },
+    "sources/konstanz_meta.html": {
+      "url": "https://offenedaten-konstanz.de/dataset/einwohner-deutsch-nichtdeutsch",
+      "retrieved_at": "2026-12-14T11:31:22.011622+00:00",
+      "status": 200,
+      "size": 64140,
+      "sha256": "4b05c5c679304abc6715f750dda1c3ecb3540aa00d397036fd429fff9641353e"
+    },
+    "sources/konstanz_4edfd2ec878f4b80b5d68900cd5937e6_item.json": {
+      "url": "https://geoportal.konstanz.digital/portal/sharing/rest/content/items/4edfd2ec878f4b80b5d68900cd5937e6?f=json",
+      "retrieved_at": "2026-12-14T11:33:55.987604+00:00",
+      "status": 200,
+      "size": 1640,
+      "sha256": "e1d34dd18a2df9c8914ab5e56068cc076bec757d42fce194bd514a92ea76bb96"
+    },
+    "sources/langerwehe_climate.pdf": {
+      "url": "https://www.langerwehe.de/IKSK-Gemeinde-Langerwehe-2023.pdf",
+      "retrieved_at": "2026-12-14T11:34:31.057630+00:00",
+      "status": 0,
+      "size": 58,
+      "sha256": "0af2cee2a12b390fc6bb2effe9d93e824403232d2fe29bbe7d4a01c0a48efc60"
+    },
+    "sources/konstanz_stadtteile.geojson": {
+      "url": "https://geoportal.konstanz.digital/server/rest/services/Hosted/Stadtteile_Konstanz/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+      "retrieved_at": "2026-12-14T11:34:31.057423+00:00",
+      "status": 200,
+      "size": 473080,
+      "sha256": "70a155ba580d235ff71e833eb3273a8243455bec66d723a27acba7932e00c49c"
+    },
+    "sources/kerpen_counts.csv": {
+      "url": "https://offenedaten.kdvz.nrw/sites/default/files/EWO_990_sim_OpDat774_20220116.csv",
+      "retrieved_at": "2026-12-14T11:31:21.012043+00:00",
+      "status": 200,
+      "size": 554,
+      "sha256": "22fa1849821c613f9ad4418dc2e353bf40edf51276111531a5a2f9c6baae5533"
+    },
+    "sources/Münster_geometry_3": {
+      "url": "https://opendata.stadt-muenster.de/dataset/geokoordinaten-der-stadtteil-grenzen-geometriedaten-der-kleinr%C3%A4umigen-gebietsgliederung-8",
+      "retrieved_at": "2026-12-14T11:32:11.856101+00:00",
+      "status": 200,
+      "size": 21975,
+      "sha256": "b40d1582cbb83de09f4a40f15209e1c7afb87416654ca8577d4f5eed7a366030"
+    },
+    "sources/muenster_meta.html": {
+      "url": "https://opendata.stadt-muenster.de/dataset/wohnberechtigte-bev%C3%B6lkerung-pro-stadtteil-im-verlauf",
+      "retrieved_at": "2026-12-14T11:31:22.467236+00:00",
+      "status": 200,
+      "size": 35411,
+      "sha256": "b86de1cd47bfd9be51f3c2db9bca9dc8e14f34d49398a1d349103cf567e2da3e"
+    },
+    "sources/Münster_geometry_4": {
+      "url": "https://opendata.stadt-muenster.de/sites/default/files/05515000_shp_stadtteil_statistischer-bezirk.zip",
+      "retrieved_at": "2026-12-14T11:32:11.856047+00:00",
+      "status": 200,
+      "size": 100695,
+      "sha256": "211d74736b0f63044e904686918fadef41a2bd8ddfe88842d6e5213d3324767a"
+    },
+    "sources/gebietsgeometrien-der-stadtbezirke.geojson": {
+      "url": "https://opendata.luebeck.de/bereich/1.102/statistik/gebiete/stadtbezirke/stadtbezirke.geojson",
+      "retrieved_at": "2026-12-14T11:32:36.068972+00:00",
+      "status": 200,
+      "size": 143695,
+      "sha256": "1aecebb59cf934f34e212132ff33f4fb15e2813ce5f7b939733004961b9115a5"
+    },
+    "sources/konstanz_geoportal.html": {
+      "url": "https://www.konstanz.de/geoportal",
+      "retrieved_at": "2026-12-14T11:32:50.307168+00:00",
+      "status": 200,
+      "size": 254596,
+      "sha256": "51889f50dd8bcf470a5065062eba13d4607df352b0562cc7f9a7a312b8d19114"
+    },
+    "sources/gebietsgeometrien-der-stadtteile.geojson": {
+      "url": "https://opendata.luebeck.de/bereich/1.102/statistik/gebiete/stadtteile/stadtteile.geojson",
+      "retrieved_at": "2026-12-14T11:32:35.937600+00:00",
+      "status": 200,
+      "size": 87419,
+      "sha256": "94e3964ef7681bf650eea0b340528434113385bf75e4c042c183ae66cbe964ec"
+    },
+    "sources/kdvz_bergheim_realpage0.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Bergheim&q=search/type/dataset&sort_by=changed&page=0%2C1",
+      "retrieved_at": "2026-12-14T11:33:56.590362+00:00",
+      "status": 200,
+      "size": 36864,
+      "sha256": "2177dd3916a3d90ba70876fb8cf19cd75cf3cdfd1a9391d26c2a002de1b8f972"
+    },
+    "sources/bergheim_meta.json": {
+      "url": "https://offenedaten.kdvz.nrw/dcatapde/dataset/d04-einwohner-nach-ortsteile-stadt-bergheim.json",
+      "retrieved_at": "2026-12-14T11:32:33.068889+00:00",
+      "status": 200,
+      "size": 20422,
+      "sha256": "560cb62edaf9f48100bd21117eb67f72ff3b8bd2b4071fa76f2357bc89879568"
+    },
+    "sources/braunschweig_demographie2024.html": {
+      "url": "https://opendata.braunschweig.de/dataset/demographie-2024-stadtbezirke",
+      "retrieved_at": "2026-12-14T11:31:19.235491+00:00",
+      "status": 200,
+      "size": 46449,
+      "sha256": "58b695f5845623ace4ced58a51aa916adedcff46ffe8e2d223405d0ba1fff52b"
+    },
+    "sources/kdvz_kerpen_search.html": {
+      "url": "https://offenedaten.kdvz.nrw/search/type/dataset?query=Kerpen",
+      "retrieved_at": "2026-12-14T11:32:50.308395+00:00",
+      "status": 200,
+      "size": 39221,
+      "sha256": "88984315c2b65381efd002de0a575b27c3bcc8cf0ec996ee087b2e5116df2ad9"
+    },
+    "sources/frankfurt_stadtteile.json": {
+      "url": "https://geowebdienste.frankfurt.de/WFS_Stadtgebietsgliederung?service=WFS&version=2.0.0&request=GetFeature&typeNames=Stadtgebietsgliederung%3AStadtteile&outputFormat=GEOJSON&srsName=EPSG%3A4326",
+      "retrieved_at": "2026-12-14T11:32:50.308444+00:00",
+      "status": 200,
+      "size": 683583,
+      "sha256": "9aae4ff32499472c6e412e2949ba00498ade28d9cecc1699fa3cbf5604a354f3"
+    },
+    "sources/geo_catalog_Münster.json": {
+      "url": "https://www.govdata.de/ckan/api/3/action/package_search?q=M%C3%BCnster+%28Stadtteile+OR+Ortsteile+OR+statistische+Bezirke%29&rows=100",
+      "retrieved_at": "2026-12-14T11:31:26.250310+00:00",
+      "status": 200,
+      "size": 88990,
+      "sha256": "867322ad893e2cbdf59db77ac7617d726b217970c54ef1e6c2e77b3887d2cc6f"
+    },
+    "sources/braunschweig2024.csv": {
+      "url": "https://opendata.braunschweig.de/sites/default/files/BS_OPDA_1_SBZ_60_Open_Data_2024.csv",
+      "retrieved_at": "2026-12-14T11:31:18.158744+00:00",
+      "status": 200,
+      "size": 11238,
+      "sha256": "688a682ff81c5647fb0842058ca61ffd5d9df0517241d201055b77cc985ecf05"
+    },
+    "sources/hamburg_geometa.html": {
+      "url": "https://suche.transparenz.hamburg.de/dataset/verwaltungsgrenzen-hamburg",
+      "retrieved_at": "2026-12-14T11:31:25.314216+00:00",
+      "status": 500,
+      "size": 36956,
+      "sha256": "2ef72119d56f037f16c08e96ba80d1662c3aa4ce5fae8d2eaea7d6eed038d270"
+    },
+    "sources/frankfurt_halbjahr.csv": {
+      "url": "https://offenedaten.frankfurt.de/dcat/dataset/de-he-frankfurtam-einwohnerzahlen_im_halbjahr/content.csv",
+      "retrieved_at": "2026-12-14T11:31:19.243015+00:00",
+      "status": 200,
+      "size": 9626,
+      "sha256": "5870b2c18706ba3114d40d4d0dd447b5cab32805c3f25eb1b8a04ad1066e89a8"
+    },
+    "sources/geo_catalog_Konstanz.json": {
+      "url": "https://www.govdata.de/ckan/api/3/action/package_search?q=Konstanz+%28Stadtteile+OR+Ortsteile+OR+statistische+Bezirke%29&rows=100",
+      "retrieved_at": "2026-12-14T11:31:25.937481+00:00",
+      "status": 200,
+      "size": 41931,
+      "sha256": "879dddf46641aa5ee045636b9ca543597972c2174d037f10a41c561234457f76"
+    },
+    "sources/langerwehe_meta.json": {
+      "url": "https://offenedaten.kdvz.nrw/dcatapde/dataset/d29-einwohner-nach-wohnsitzart-ortsteil-und-geschlecht-langerwehe.json",
+      "retrieved_at": "2026-12-14T11:32:33.069000+00:00",
+      "status": 200,
+      "size": 6368,
+      "sha256": "dafa9b80a04db6399fa888d216e62a32defa543666fde9a782675326dd173aa6"
+    },
+    "sources/dortmund2023.json": {
+      "url": "https://open-data.dortmund.de/api/explore/v2.1/catalog/datasets/ds-bevolkerung-nach-geschlecht-und-migrationshintergrund-2023",
+      "retrieved_at": "2026-12-14T11:31:18.154571+00:00",
+      "status": 200,
+      "size": 9729,
+      "sha256": "610de81b74230d9997c671aeb4e97f53ec742e14518cffcbcd4f62a916e9dd94"
+    },
+    "sources/luebeck_counts.csv": {
+      "url": "https://opendata.luebeck.de/bereich/1.102/statistik/bevoelkerung/einwohner-stadtteile/einwohner-stadtteile.csv",
+      "retrieved_at": "2026-12-14T11:31:20.945313+00:00",
+      "status": 200,
+      "size": 16870,
+      "sha256": "17c498bd23c25fa4dec2a6233c4ada30c53e46b14f496083ec841a5135d4da9b"
+    },
+    "sources/konstanz_4edfd2ec878f4b80b5d68900cd5937e6_service.json": {
+      "url": "https://geoportal.konstanz.digital/server/rest/services/Kleinr%C3%A4umige_Gliederung/FeatureServer?f=json",
+      "retrieved_at": "2026-12-14T11:33:55.989609+00:00",
+      "status": 200,
+      "size": 62,
+      "sha256": "9391b9fed9af9331e9610e664979f5b6ec08586990e93cac77ab3ffec71c0e61"
+    },
+    "sources/geo_catalog_Langerwehe.json": {
+      "url": "https://www.govdata.de/ckan/api/3/action/package_search?q=Langerwehe+%28Stadtteile+OR+Ortsteile+OR+statistische+Bezirke%29&rows=100",
+      "retrieved_at": "2026-12-14T11:31:26.693785+00:00",
+      "status": 200,
+      "size": 41931,
+      "sha256": "879dddf46641aa5ee045636b9ca543597972c2174d037f10a41c561234457f76"
+    },
+    "sources/geo_catalog_Kerpen.json": {
+      "url": "https://www.govdata.de/ckan/api/3/action/package_search?q=Kerpen+%28Stadtteile+OR+Ortsteile+OR+statistische+Bezirke%29&rows=100",
+      "retrieved_at": "2026-12-14T11:31:27.087292+00:00",
+      "status": 200,
+      "size": 41931,
+      "sha256": "879dddf46641aa5ee045636b9ca543597972c2174d037f10a41c561234457f76"
+    },
+    "sources/konstanz_f9d0213e5d714dc19c900d006acd86f6_item.json": {
+      "url": "https://geoportal.konstanz.digital/portal/sharing/rest/content/items/f9d0213e5d714dc19c900d006acd86f6?f=json",
+      "retrieved_at": "2026-12-14T11:33:55.989758+00:00",
+      "status": 200,
+      "size": 1303,
+      "sha256": "e1a43c885c9b063da481a3f50e60e786f503e844b592713a1a7ef6c1472cf875"
+    },
+    "sources/geo_catalog_Bergheim.json": {
+      "url": "https://www.govdata.de/ckan/api/3/action/package_search?q=Bergheim+%28Stadtteile+OR+Ortsteile+OR+statistische+Bezirke%29&rows=100",
+      "retrieved_at": "2026-12-14T11:31:26.776153+00:00",
+      "status": 200,
+      "size": 41931,
+      "sha256": "879dddf46641aa5ee045636b9ca543597972c2174d037f10a41c561234457f76"
+    },
+    "sources/kerpen_meta.json": {
+      "url": "https://offenedaten.kdvz.nrw/dcatapde/dataset/d04-einwohner-nach-ortsteilen-kerpen.json",
+      "retrieved_at": "2026-12-14T11:32:33.069197+00:00",
+      "status": 200,
+      "size": 19784,
+      "sha256": "0bffb7a0487b082e98eef908240d92bc07c34feb1e3891530d5f0e4796671f62"
+    },
+    "sources/konstanz_stadtteile.csv": {
+      "url": "https://offenedaten-konstanz.de/sites/default/files/Einwohner_deutsch-nichtdeutsch_Stadtteile_2010-2025.csv",
+      "retrieved_at": "2026-12-14T11:31:19.940729+00:00",
+      "status": 200,
+      "size": 23455,
+      "sha256": "5eca65fbf016f91305e351de67b066021c0448fb9ae6b96d71c7587a735e1897"
+    }
+  },
+  "counts": {
+    "set": 54,
+    "by_source": {
+      "dortmund": 32,
+      "braunschweig": 12,
+      "frankfurt": 2,
+      "konstanz": 5,
+      "muenster": 1,
+      "luebeck": 1,
+      "hamburg": 1
+    },
+    "held": 12,
+    "wetterau_held": 5
+  },
+  "note": "Geometry verifies scope only. No geometry or shape coordinates are imported into the contribution. Konstanz geometry metadata has no named licence; it supplies no stored field value. Wetterau supplies no stored field value. All receipts have exactly five fields."
+}
