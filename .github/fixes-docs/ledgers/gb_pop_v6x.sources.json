@@ -1,0 +1,1787 @@
+{
+  "schema_version": 1,
+  "base_commit": "d56db28ba8d4474ae6022149c432b960f12d31a8",
+  "ledger_sha256": "f581a8c2d9f6daa14c45423a8ab57245cdfc92bbaf4c950f4ad144c5326d6555",
+  "sources": {
+    "nomis_population.csv": {
+      "path": "runs/specs/top15/gb_pop/sources/nomis_population.csv",
+      "receipt": {
+        "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2352_1.data.csv?geography=TYPE160&date=latest&c_sex=0&measures=20100&select=date_name%2Cgeography_name%2Cgeography_code%2Cc_sex_name%2Cmeasures_name%2Cobs_value%2Cobs_status%2Cobs_status_name%2Crecord_count",
+        "retrieved_at": "2026-12-14T16:10:05.835423+00:00",
+        "status": 200,
+        "size": 977645,
+        "sha256": "b2d8f01d8beb17839ac4bf7402961c283bf2b1bcbc3928d578b60aa4d0c708e6"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "statistical value",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "work_village__bua_census2021.xlsx": {
+      "path": "runs/specs/top15/gb_pop/sources/work_village__bua_census2021.xlsx",
+      "receipt": {
+        "url": "https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fhousing%2Fdatasets%2Ftownsandcitiescharacteristicsofbuiltupareasenglandandwalescensus2021%2F2021%2Ftownsandcitiescharacteristicsofbuiltupareasenglandandwalescensus2021.xlsx",
+        "retrieved_at": "2026-12-14T16:10:15.827411+00:00",
+        "status": 200,
+        "size": 29676541,
+        "sha256": "48bbff9e6a8c42444e7274f4682d143c8527aee8e224b535d0b4d60ac0838a7a"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "statistical value",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "nrs_data.xlsx": {
+      "path": "runs/specs/top15/gb_pop/sources/nrs_data.xlsx",
+      "receipt": {
+        "url": "https://www.nrscotland.gov.uk/media/wtwjdfuo/data-tables.xlsx",
+        "retrieved_at": "2026-12-14T16:10:23.266190+00:00",
+        "status": 200,
+        "size": 683451,
+        "sha256": "1c0806c6504c0462b69014f8cca74fbcdb662add22de53e8e9a7fbb04866e325"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "statistical value",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "nisra_ct0046.xlsx": {
+      "path": "runs/specs/top15/gb_pop/sources/nisra_ct0046.xlsx",
+      "receipt": {
+        "url": "https://www.nisra.gov.uk/system/files/statistics/census-2021-commissioned-table-ct0046.xlsx",
+        "retrieved_at": "2026-12-14T16:10:24.060161+00:00",
+        "status": 200,
+        "size": 184763,
+        "sha256": "be4a1f75c8ce345fdceeedceda4cdb495880a2f443200bca68563a64dea894e0"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "statistical value",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "nomis_pp002.html": {
+      "path": "runs/specs/top15/gb_pop/sources/nomis_pp002.html",
+      "receipt": {
+        "url": "https://www.nomisweb.co.uk/datasets/c2021pp002",
+        "retrieved_at": "2026-12-14T16:10:25.655348+00:00",
+        "status": 200,
+        "size": 34807,
+        "sha256": "9d098ace493b2f358d21b5d400af1e3c962d5215c4dbb48e3d47798a64a63a1b"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "nomis_method.html": {
+      "path": "runs/specs/top15/gb_pop/sources/nomis_method.html",
+      "receipt": {
+        "url": "https://www.nomisweb.co.uk/sources/census_2021_pp",
+        "retrieved_at": "2026-12-14T16:10:26.649382+00:00",
+        "status": 200,
+        "size": 38094,
+        "sha256": "ee8a9d7f714c95178dd34c361eace569bb0d6e02f8573696ac0552fc48c15312"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "nomis_copyright.html": {
+      "path": "runs/specs/top15/gb_pop/sources/nomis_copyright.html",
+      "receipt": {
+        "url": "https://www.nomisweb.co.uk/home/copyright.asp",
+        "retrieved_at": "2026-12-14T16:10:29.343484+00:00",
+        "status": 200,
+        "size": 27371,
+        "sha256": "2ac1486ab204b813202dae46fb063d3173978ce601169c3b2b9046a3cb1b70d8"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "ons_licence.html": {
+      "path": "runs/specs/top15/gb_pop/sources/ons_licence.html",
+      "receipt": {
+        "url": "https://www.ons.gov.uk/methodology/geography/licences",
+        "retrieved_at": "2026-12-14T16:10:30.111275+00:00",
+        "status": 200,
+        "size": 35418,
+        "sha256": "afbea0d788ec04e3b32a82bca83f429717b37d7716be9087602976152b9fc75a"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "ons_bua_method.html": {
+      "path": "runs/specs/top15/gb_pop/sources/ons_bua_method.html",
+      "receipt": {
+        "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/articles/townsandcitiescharacteristicsofbuiltupareasenglandandwales/census2021",
+        "retrieved_at": "2026-12-14T16:10:30.691773+00:00",
+        "status": 200,
+        "size": 109551,
+        "sha256": "22fcd6eb2cb69a50f6b9afa8de5531e697c63d7e54caffce9f5f71d3987781f0"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "nrs_licence.html": {
+      "path": "runs/specs/top15/gb_pop/sources/nrs_licence.html",
+      "receipt": {
+        "url": "https://www.nrscotland.gov.uk/publications/geography-products-licensing-and-pricing/",
+        "retrieved_at": "2026-12-14T16:10:31.104340+00:00",
+        "status": 200,
+        "size": 46697,
+        "sha256": "8df0fb2119a27fe457efe5c70a37db1c69917586ee17f16554ee3fae7525a387"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "nisra_licence.html": {
+      "path": "runs/specs/top15/gb_pop/sources/nisra_licence.html",
+      "receipt": {
+        "url": "https://www.nisra.gov.uk/crown-copyright",
+        "retrieved_at": "2026-12-14T16:10:31.769920+00:00",
+        "status": 200,
+        "size": 27440,
+        "sha256": "59ee8cca3d97595b48da00322253dc202f7e4540c52ca2bd1c098ad5d0c423ef"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "ogl.html": {
+      "path": "runs/specs/top15/gb_pop/sources/ogl.html",
+      "receipt": {
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "retrieved_at": "2026-12-14T16:10:32.039846+00:00",
+        "status": 200,
+        "size": 10450,
+        "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "role": "methodology/licence check",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: ONS/Nomis, National Records of Scotland or NISRA as identified by URL. Contains National Statistics and OS data © Crown copyright and database right 2026."
+    },
+    "runs/specs/top15_gb/work_tld2/sources/Register_of_Geographic_Codes_(June_2026)_UK.xlsx": {
+      "path": "runs/specs/top15/gb_pop/sources/8c2b581cfe06_8c2b581cfe06_Register_of_Geographic_Codes_(June_2026)_UK.xlsx",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/ef9bb98c8c62471684aaf42b8898f220/data",
+        "retrieved_at": "2026-10-10T02:07:30.938432+00:00",
+        "status": null,
+        "size": 24318355,
+        "sha256": "8c2b581cfe0613fc7367eb532d1d0cde2df63af02772f2cc5e17e8b32ceb8294"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_014.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/0b442d6aa33d_0b442d6aa33d_0b442d6aa33d_bua_extra_014.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63006395%27%2C%27E63006427%27%2C%27E63006487%27%2C%27E63006488%27%2C%27E63006515%27%2C%27E63006522%27%2C%27E63006540%27%2C%27E63006544%27%2C%27E63006564%27%2C%27E63006588%27%2C%27E63006610%27%2C%27E63006648%27%2C%27E63006691%27%2C%27E63006692%27%2C%27E63006696%27%2C%27E63006709%27%2C%27E63006717%27%2C%27E63006732%27%2C%27E63006736%27%2C%27E63006737%27%2C%27E63006743%27%2C%27E63006744%27%2C%27E63006747%27%2C%27E63006768%27%2C%27E63006800%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:11.844196+00:00",
+        "status": 200,
+        "size": 302373,
+        "sha256": "0b442d6aa33d6c40ddc615b10138cef6a43a80970a4fec85cfbc9f9747a1dcef"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_01800_ebeb5ea9d20c.json": {
+      "path": "runs/specs/top15/gb_pop/sources/4f36151e4d79_4f36151e4d79_4f36151e4d79_gb3_bua22_geom_01800_ebeb5ea9d20c.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=5700%2C5707%2C5708%2C5717%2C5726%2C5727%2C5737%2C5739%2C5740%2C5741%2C5745%2C5747%2C5758%2C5759%2C5779%2C5781%2C5785%2C5786%2C5789%2C5791%2C5794%2C5796%2C5797%2C5811%2C5813%2C5814%2C5827%2C5834%2C5837%2C5843%2C5846%2C5848%2C5856%2C5860%2C5861%2C5865%2C5871%2C5876%2C5881%2C5882%2C5885%2C5889%2C5894%2C5897%2C5900%2C5912%2C5913%2C5914%2C5917%2C5925%2C5929%2C5931%2C5934%2C5937%2C5946%2C5948%2C5951%2C5952%2C5954%2C5955&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:15.375979+00:00",
+        "status": null,
+        "size": 2109894,
+        "sha256": "4f36151e4d79cd5694a38982b887b20b7edcf1b41c3ba1950aebd4f843ced4e5"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_013.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/dda3f35b25fd_dda3f35b25fd_dda3f35b25fd_bua_extra_013.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63005921%27%2C%27E63005940%27%2C%27E63005947%27%2C%27E63005994%27%2C%27E63006002%27%2C%27E63006006%27%2C%27E63006008%27%2C%27E63006018%27%2C%27E63006025%27%2C%27E63006053%27%2C%27E63006069%27%2C%27E63006084%27%2C%27E63006117%27%2C%27E63006156%27%2C%27E63006158%27%2C%27E63006191%27%2C%27E63006238%27%2C%27E63006243%27%2C%27E63006307%27%2C%27E63006335%27%2C%27E63006345%27%2C%27E63006351%27%2C%27E63006359%27%2C%27E63006380%27%2C%27E63006392%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:10.615286+00:00",
+        "status": 200,
+        "size": 214054,
+        "sha256": "dda3f35b25fd2356a78c54a9196b68437758d43127afb234685d1679175918f6"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_00660_5a066b58faf1.json": {
+      "path": "runs/specs/top15/gb_pop/sources/e64e179c9746_e64e179c9746_e64e179c9746_gb3_bua22_geom_00660_5a066b58faf1.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=1750%2C1751%2C1754%2C1756%2C1759%2C1760%2C1770%2C1773%2C1775%2C1780%2C1785%2C1786%2C1788%2C1791%2C1792%2C1800%2C1801%2C1803%2C1804%2C1805%2C1808%2C1813%2C1823%2C1842%2C1845%2C1861%2C1862%2C1865%2C1871%2C1872%2C1878%2C1880%2C1887%2C1888%2C1889%2C1890%2C1894%2C1899%2C1905%2C1910%2C1911%2C1915%2C1917%2C1918%2C1925%2C1927%2C1928%2C1930%2C1931%2C1932%2C1939%2C1940%2C1943%2C1948%2C1952%2C1954%2C1958%2C1961%2C1974%2C1975&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:14.398386+00:00",
+        "status": null,
+        "size": 2256933,
+        "sha256": "e64e179c97465d833b0386a30604bd482512239ce74ec0bf889e4cb06d88b71c"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_003.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/bfca70abb317_bfca70abb317_bfca70abb317_bua_extra_003.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63001126%27%2C%27E63001133%27%2C%27E63001156%27%2C%27E63001168%27%2C%27E63001169%27%2C%27E63001190%27%2C%27E63001208%27%2C%27E63001241%27%2C%27E63001246%27%2C%27E63001260%27%2C%27E63001273%27%2C%27E63001280%27%2C%27E63001281%27%2C%27E63001310%27%2C%27E63001320%27%2C%27E63001323%27%2C%27E63001325%27%2C%27E63001332%27%2C%27E63001369%27%2C%27E63001404%27%2C%27E63001413%27%2C%27E63001417%27%2C%27E63001426%27%2C%27E63001440%27%2C%27E63001455%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:06.620564+00:00",
+        "status": 200,
+        "size": 482583,
+        "sha256": "bfca70abb31777a2ceece8fa79b667fa1af1cb365cc8bb27e1cdc13acc4011c8"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_00240_73f099d3415d.json": {
+      "path": "runs/specs/top15/gb_pop/sources/3dd4868b30db_3dd4868b30db_3dd4868b30db_gb3_bua22_geom_00240_73f099d3415d.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=643%2C644%2C646%2C647%2C648%2C649%2C651%2C652%2C653%2C655%2C657%2C660%2C666%2C667%2C670%2C675%2C676%2C677%2C681%2C685%2C687%2C688%2C690%2C693%2C694%2C697%2C701%2C702%2C706%2C707%2C708%2C710%2C712%2C713%2C716%2C719%2C720%2C723%2C724%2C725%2C726%2C727%2C733%2C736%2C739%2C742%2C743%2C744%2C747%2C748%2C750%2C754%2C755%2C762%2C763%2C764%2C765%2C768%2C771%2C773&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:13.911124+00:00",
+        "status": null,
+        "size": 1607252,
+        "sha256": "3dd4868b30dbc69107d9de8c9308758ae12fc6ed634bbde360e9d2eed0d58791"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_00300_402dd458641f.json": {
+      "path": "runs/specs/top15/gb_pop/sources/ba474b730434_ba474b730434_ba474b730434_gb3_bua22_geom_00300_402dd458641f.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=778%2C780%2C783%2C784%2C786%2C788%2C789%2C790%2C791%2C792%2C793%2C795%2C796%2C799%2C800%2C801%2C803%2C804%2C810%2C811%2C814%2C817%2C818%2C819%2C821%2C823%2C825%2C833%2C834%2C835%2C837%2C838%2C840%2C841%2C842%2C843%2C847%2C848%2C849%2C852%2C856%2C858%2C860%2C861%2C864%2C867%2C875%2C890%2C895%2C896%2C898%2C899%2C900%2C903%2C905%2C906%2C907%2C908%2C910%2C913&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:13.981678+00:00",
+        "status": null,
+        "size": 2849314,
+        "sha256": "ba474b730434fe950c93440661c89d27f666daebd3d96fd8eb36d4ecfb1be6ee"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_00060_d7a91f79fc25.json": {
+      "path": "runs/specs/top15/gb_pop/sources/4761071f67d9_4761071f67d9_4761071f67d9_gb3_bua22_geom_00060_d7a91f79fc25.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=133%2C135%2C140%2C146%2C155%2C158%2C161%2C163%2C166%2C168%2C169%2C170%2C172%2C174%2C175%2C176%2C178%2C179%2C181%2C183%2C184%2C188%2C190%2C193%2C194%2C199%2C204%2C206%2C207%2C212%2C214%2C216%2C221%2C222%2C224%2C225%2C226%2C228%2C230%2C232%2C236%2C239%2C241%2C242%2C243%2C244%2C245%2C246%2C255%2C257%2C264%2C265%2C267%2C268%2C278%2C283%2C284%2C287%2C288%2C292&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:13.976700+00:00",
+        "status": null,
+        "size": 2171201,
+        "sha256": "4761071f67d9d4e3703c98fa4cc9f57c2c630b31bca725f966ad442e4b2de885"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_009.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/7d160b4b3343_7d160b4b3343_7d160b4b3343_bua_extra_009.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63003856%27%2C%27E63003894%27%2C%27E63003916%27%2C%27E63003935%27%2C%27E63003937%27%2C%27E63003994%27%2C%27E63004016%27%2C%27E63004022%27%2C%27E63004024%27%2C%27E63004085%27%2C%27E63004103%27%2C%27E63004107%27%2C%27E63004112%27%2C%27E63004116%27%2C%27E63004130%27%2C%27E63004140%27%2C%27E63004148%27%2C%27E63004151%27%2C%27E63004201%27%2C%27E63004217%27%2C%27E63004258%27%2C%27E63004266%27%2C%27E63004273%27%2C%27E63004278%27%2C%27E63004313%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:08.975082+00:00",
+        "status": 200,
+        "size": 177267,
+        "sha256": "7d160b4b33434ea5337d8a047b091d450a11120f327127a514a61d06365610a9"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_00120_866c0f3ee218.json": {
+      "path": "runs/specs/top15/gb_pop/sources/a544f6748ac5_a544f6748ac5_a544f6748ac5_gb3_bua22_geom_00120_866c0f3ee218.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=295%2C298%2C300%2C302%2C306%2C307%2C309%2C310%2C311%2C312%2C321%2C323%2C324%2C325%2C326%2C327%2C328%2C329%2C334%2C335%2C336%2C337%2C338%2C339%2C349%2C352%2C353%2C356%2C361%2C362%2C366%2C375%2C377%2C381%2C382%2C383%2C386%2C389%2C390%2C393%2C394%2C396%2C398%2C400%2C403%2C404%2C405%2C417%2C422%2C425%2C435%2C436%2C449%2C450%2C453%2C454%2C458%2C468%2C470%2C472&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:13.891310+00:00",
+        "status": null,
+        "size": 2293600,
+        "sha256": "a544f6748ac57f3f1097bbba51f661a7b3630581134a2f5d86b0173f9fc3a51e"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_00420_b6ee21c5ef18.json": {
+      "path": "runs/specs/top15/gb_pop/sources/53d9d98b4376_53d9d98b4376_53d9d98b4376_gb3_bua22_geom_00420_b6ee21c5ef18.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=1062%2C1063%2C1068%2C1069%2C1070%2C1073%2C1075%2C1077%2C1081%2C1082%2C1083%2C1086%2C1087%2C1088%2C1089%2C1095%2C1100%2C1101%2C1106%2C1108%2C1110%2C1112%2C1115%2C1118%2C1121%2C1123%2C1124%2C1127%2C1128%2C1130%2C1131%2C1134%2C1135%2C1136%2C1142%2C1143%2C1144%2C1146%2C1149%2C1151%2C1152%2C1153%2C1154%2C1155%2C1160%2C1166%2C1167%2C1172%2C1173%2C1176%2C1177%2C1179%2C1181%2C1185%2C1187%2C1191%2C1192%2C1195%2C1197%2C1198&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:14.228794+00:00",
+        "status": null,
+        "size": 2614948,
+        "sha256": "53d9d98b4376e42a025f0bbca971b5048688aabe1ff29ad116bd46acdce9a98e"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_01200_5ec539ec4d7f.json": {
+      "path": "runs/specs/top15/gb_pop/sources/376acfcbe587_376acfcbe587_376acfcbe587_gb3_bua22_geom_01200_5ec539ec4d7f.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=3678%2C3682%2C3686%2C3687%2C3695%2C3696%2C3697%2C3698%2C3699%2C3708%2C3709%2C3712%2C3721%2C3728%2C3733%2C3736%2C3740%2C3747%2C3748%2C3759%2C3760%2C3762%2C3766%2C3767%2C3769%2C3770%2C3774%2C3775%2C3781%2C3783%2C3787%2C3791%2C3795%2C3798%2C3801%2C3805%2C3812%2C3813%2C3818%2C3825%2C3830%2C3831%2C3835%2C3840%2C3841%2C3842%2C3845%2C3846%2C3853%2C3857%2C3858%2C3865%2C3866%2C3871%2C3873%2C3882%2C3884%2C3888%2C3892%2C3897&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:14.876439+00:00",
+        "status": null,
+        "size": 2596360,
+        "sha256": "376acfcbe5877d9bb3fd012ee42cb67b80e2612b285b8088c31ab1d044bb0125"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_01440_c6c70f2fa1c6.json": {
+      "path": "runs/specs/top15/gb_pop/sources/2735b22ffacf_2735b22ffacf_2735b22ffacf_gb3_bua22_geom_01440_c6c70f2fa1c6.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=4550%2C4552%2C4560%2C4569%2C4573%2C4576%2C4578%2C4579%2C4581%2C4583%2C4585%2C4586%2C4589%2C4592%2C4607%2C4610%2C4611%2C4612%2C4617%2C4618%2C4623%2C4624%2C4625%2C4631%2C4632%2C4633%2C4641%2C4645%2C4650%2C4655%2C4661%2C4663%2C4665%2C4668%2C4669%2C4670%2C4673%2C4678%2C4683%2C4685%2C4693%2C4697%2C4701%2C4708%2C4711%2C4713%2C4716%2C4717%2C4720%2C4721%2C4722%2C4727%2C4728%2C4731%2C4732%2C4734%2C4735%2C4738%2C4742%2C4744&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:15.270480+00:00",
+        "status": null,
+        "size": 2073294,
+        "sha256": "2735b22ffacff22da14dc85a677b9bee7feca806da760e4038a195fb6d4d95ec"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_006.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/acbe61bead9b_acbe61bead9b_acbe61bead9b_bua_extra_006.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63002361%27%2C%27E63002370%27%2C%27E63002378%27%2C%27E63002453%27%2C%27E63002455%27%2C%27E63002478%27%2C%27E63002481%27%2C%27E63002489%27%2C%27E63002499%27%2C%27E63002504%27%2C%27E63002519%27%2C%27E63002520%27%2C%27E63002560%27%2C%27E63002612%27%2C%27E63002661%27%2C%27E63002716%27%2C%27E63002767%27%2C%27E63002772%27%2C%27E63002781%27%2C%27E63002829%27%2C%27E63002834%27%2C%27E63002836%27%2C%27E63002848%27%2C%27E63002862%27%2C%27E63002880%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:07.764273+00:00",
+        "status": 200,
+        "size": 189575,
+        "sha256": "acbe61bead9b2a1acfe5c818144c949480235c999594b2de8a758756551c5cf8"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_00780_f0333137b284.json": {
+      "path": "runs/specs/top15/gb_pop/sources/885f5c10f909_885f5c10f909_885f5c10f909_gb3_bua22_geom_00780_f0333137b284.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=2224%2C2229%2C2230%2C2234%2C2238%2C2239%2C2245%2C2251%2C2256%2C2259%2C2260%2C2262%2C2264%2C2266%2C2269%2C2272%2C2273%2C2275%2C2278%2C2279%2C2284%2C2285%2C2286%2C2291%2C2294%2C2295%2C2297%2C2300%2C2304%2C2312%2C2313%2C2316%2C2317%2C2319%2C2323%2C2331%2C2336%2C2338%2C2339%2C2351%2C2357%2C2360%2C2362%2C2366%2C2374%2C2375%2C2377%2C2389%2C2393%2C2395%2C2399%2C2400%2C2401%2C2408%2C2415%2C2417%2C2419%2C2425%2C2427%2C2428&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:14.514906+00:00",
+        "status": null,
+        "size": 1998653,
+        "sha256": "885f5c10f9093e762769713ab84fb81a2beab95fabd9930bb4f04f55976ffbaa"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_01740_990308f03e25.json": {
+      "path": "runs/specs/top15/gb_pop/sources/9e828001212b_9e828001212b_9e828001212b_gb3_bua22_geom_01740_990308f03e25.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=5489%2C5491%2C5494%2C5495%2C5498%2C5502%2C5505%2C5507%2C5515%2C5516%2C5520%2C5528%2C5532%2C5533%2C5535%2C5536%2C5538%2C5546%2C5550%2C5552%2C5554%2C5558%2C5559%2C5560%2C5562%2C5565%2C5569%2C5571%2C5577%2C5580%2C5581%2C5584%2C5586%2C5591%2C5592%2C5603%2C5610%2C5611%2C5613%2C5619%2C5621%2C5624%2C5631%2C5635%2C5642%2C5652%2C5658%2C5663%2C5665%2C5666%2C5667%2C5669%2C5671%2C5680%2C5681%2C5682%2C5686%2C5687%2C5691%2C5692&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:15.271586+00:00",
+        "status": null,
+        "size": 2147583,
+        "sha256": "9e828001212b459d7c1049a5f9b1c513c83978bb0dfb02a286197aaf1fdd903b"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/gb3_bua22_geom_02760_69525265cec8.json": {
+      "path": "runs/specs/top15/gb_pop/sources/6f6e142434bd_6f6e142434bd_6f6e142434bd_gb3_bua22_geom_02760_69525265cec8.json",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?f=geojson&objectIds=8387%2C8393%2C8398%2C8399%2C8402%2C8403%2C8405%2C8407%2C8408%2C8410%2C8414%2C8416%2C8417%2C8421%2C8423%2C8424%2C8426%2C8427%2C8430%2C8433%2C8436%2C8441%2C8443%2C8446%2C8448%2C8449%2C8450%2C8453%2C8454%2C8457%2C8458%2C8460%2C8462%2C8463%2C8465%2C8468%2C8469%2C8470%2C8474%2C8476%2C8478%2C8483%2C8490%2C8495%2C8502%2C8503%2C8507%2C8509%2C8510%2C8514%2C8515%2C8519%2C8521%2C8528%2C8531%2C8532%2C8535%2C8537%2C8544&outFields=%2A&returnGeometry=true&outSR=4326",
+        "retrieved_at": "2026-10-11T08:49:15.990894+00:00",
+        "status": null,
+        "size": 2770416,
+        "sha256": "6f6e142434bd6e61f4fc54b612088b92330d0ce2c4272ff76e443f6b919339b4"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_012.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/3088ef90b198_3088ef90b198_3088ef90b198_bua_extra_012.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63005324%27%2C%27E63005327%27%2C%27E63005335%27%2C%27E63005338%27%2C%27E63005442%27%2C%27E63005443%27%2C%27E63005486%27%2C%27E63005549%27%2C%27E63005567%27%2C%27E63005574%27%2C%27E63005598%27%2C%27E63005605%27%2C%27E63005620%27%2C%27E63005632%27%2C%27E63005636%27%2C%27E63005653%27%2C%27E63005662%27%2C%27E63005675%27%2C%27E63005679%27%2C%27E63005722%27%2C%27E63005746%27%2C%27E63005776%27%2C%27E63005832%27%2C%27E63005907%27%2C%27E63005919%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:10.547827+00:00",
+        "status": 200,
+        "size": 421626,
+        "sha256": "3088ef90b198c469fe84e30dd354bac2abc2464b23d8e964adb2477cfa0bd327"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_002.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/cd188ff3cc08_cd188ff3cc08_cd188ff3cc08_bua_extra_002.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63000829%27%2C%27E63000830%27%2C%27E63000836%27%2C%27E63000859%27%2C%27E63000869%27%2C%27E63000873%27%2C%27E63000891%27%2C%27E63000901%27%2C%27E63000912%27%2C%27E63000974%27%2C%27E63000988%27%2C%27E63001012%27%2C%27E63001018%27%2C%27E63001021%27%2C%27E63001028%27%2C%27E63001041%27%2C%27E63001060%27%2C%27E63001061%27%2C%27E63001071%27%2C%27E63001074%27%2C%27E63001085%27%2C%27E63001097%27%2C%27E63001098%27%2C%27E63001104%27%2C%27E63001109%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:06.264277+00:00",
+        "status": 200,
+        "size": 543116,
+        "sha256": "cd188ff3cc08f30cf622e99be433f14af3b9d2762a61c988e598a6c8a23b77fd"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15_gb/work_tld2/sources/bua_extra_011.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/94ecb314ba53_94ecb314ba53_94ecb314ba53_bua_extra_011.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/BUA_2022_GB/FeatureServer/0/query?where=BUA22CD+IN+%28%27E63004925%27%2C%27E63004931%27%2C%27E63004997%27%2C%27E63005004%27%2C%27E63005012%27%2C%27E63005024%27%2C%27E63005031%27%2C%27E63005036%27%2C%27E63005045%27%2C%27E63005050%27%2C%27E63005076%27%2C%27E63005088%27%2C%27E63005119%27%2C%27E63005131%27%2C%27E63005142%27%2C%27E63005146%27%2C%27E63005163%27%2C%27E63005195%27%2C%27E63005204%27%2C%27E63005209%27%2C%27E63005216%27%2C%27E63005250%27%2C%27E63005257%27%2C%27E63005258%27%2C%27E63005306%27%29&outFields=%2A&outSR=27700&f=geojson&returnGeometry=true",
+        "retrieved_at": "2026-11-19T17:47:10.057442+00:00",
+        "status": 200,
+        "size": 328194,
+        "sha256": "94ecb314ba53c35b9823aa001fea0a0c9787c3503e59bd0ff8e5af5a0d4ab12c"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Contains National Statistics and OS data © Crown copyright and database right 2026. Source: ONS, NRS or NISRA as identified by the source URL.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2044679.json": {
+      "path": "runs/specs/top15/gb_pop/sources/0b02a423fc2e_0b02a423fc2e_Q2044679.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2044679.json",
+        "retrieved_at": "2026-12-14T10:00:08.092402+00:00",
+        "status": 200,
+        "size": 29390,
+        "sha256": "0b02a423fc2edeb146301f7d9257e4337dd936635f3b049d28b75fcb0ea0c696"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0020.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/91ae2ba0c165_91ae2ba0c165_parish_geometry_0020.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04000545%27%2C%27E04000587%27%2C%27E04000667%27%2C%27E04000790%27%2C%27E04000816%27%2C%27E04000843%27%2C%27E04000880%27%2C%27E04000908%27%2C%27E04000938%27%2C%27E04000998%27%2C%27E04001005%27%2C%27E04001108%27%2C%27E04001120%27%2C%27E04001164%27%2C%27E04001169%27%2C%27E04001191%27%2C%27E04001236%27%2C%27E04001315%27%2C%27E04001318%27%2C%27E04001321%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:57:55.905889+00:00",
+        "status": 200,
+        "size": 958860,
+        "sha256": "91ae2ba0c1655d00efd7f73bfee62a1006cda5e2afa7f1c5801a27399b679b07"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1519568.json": {
+      "path": "runs/specs/top15/gb_pop/sources/b77de0282859_b77de0282859_Q1519568.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1519568.json",
+        "retrieved_at": "2026-12-14T10:21:37.274258+00:00",
+        "status": 200,
+        "size": 30985,
+        "sha256": "b77de0282859e1bc7fed706939530957b1460c1619b9eb82850dede5a5543426"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0220.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/7db6da606dce_7db6da606dce_parish_geometry_0220.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04011556%27%2C%27E04011664%27%2C%27E04011665%27%2C%27E04011737%27%2C%27E04011770%27%2C%27E04011787%27%2C%27E04011823%27%2C%27E04011901%27%2C%27E04011921%27%2C%27E04011989%27%2C%27E04011992%27%2C%27E04012036%27%2C%27E04012060%27%2C%27E04012109%27%2C%27E04012137%27%2C%27E04012178%27%2C%27E04012179%27%2C%27E04012220%27%2C%27E04012233%27%2C%27E04012250%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:40.384543+00:00",
+        "status": 200,
+        "size": 793772,
+        "sha256": "7db6da606dcece2b3cb8d51f230c84df4387a82eed67d1fb5093191b2578a1b8"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q3811275.json": {
+      "path": "runs/specs/top15/gb_pop/sources/7238714e5588_7238714e5588_Q3811275.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3811275.json",
+        "retrieved_at": "2026-12-14T10:22:26.569968+00:00",
+        "status": 200,
+        "size": 30805,
+        "sha256": "7238714e558821021a887fad3d0fdba1da437311f501dd22e533a687622bac8b"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0240.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/4341fedbab57_4341fedbab57_parish_geometry_0240.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04012256%27%2C%27E04012265%27%2C%27E04012272%27%2C%27E04012293%27%2C%27E04012321%27%2C%27E04012334%27%2C%27E04012348%27%2C%27E04012407%27%2C%27E04012454%27%2C%27E04012507%27%2C%27E04012530%27%2C%27E04012657%27%2C%27E04012658%27%2C%27E04012661%27%2C%27E04012732%27%2C%27E04012749%27%2C%27E04012767%27%2C%27E04012830%27%2C%27E04012832%27%2C%27E04012844%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:43.066366+00:00",
+        "status": 200,
+        "size": 1180544,
+        "sha256": "4341fedbab577c14840d8700de506bee3f1ec3ef60ced6b472082273b681db47"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q7993522.json": {
+      "path": "runs/specs/top15/gb_pop/sources/6ffabaf1edb9_6ffabaf1edb9_Q7993522.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7993522.json",
+        "retrieved_at": "2026-12-14T10:22:50.008361+00:00",
+        "status": 200,
+        "size": 29861,
+        "sha256": "6ffabaf1edb97363e15041de77a52882c19d191abf63eee44046ad796e588589"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0120.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/7d8ceb526104_7d8ceb526104_parish_geometry_0120.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04005350%27%2C%27E04005351%27%2C%27E04005357%27%2C%27E04005363%27%2C%27E04005497%27%2C%27E04005528%27%2C%27E04005611%27%2C%27E04005623%27%2C%27E04005807%27%2C%27E04005835%27%2C%27E04005843%27%2C%27E04005855%27%2C%27E04005928%27%2C%27E04005964%27%2C%27E04006035%27%2C%27E04006079%27%2C%27E04006085%27%2C%27E04006148%27%2C%27E04006187%27%2C%27E04006207%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:11.716172+00:00",
+        "status": 200,
+        "size": 628404,
+        "sha256": "7d8ceb5261048dc94f0322d8894d58a7b1fa33fe2fa7cc5d21da418d125806c9"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2294753.json": {
+      "path": "runs/specs/top15/gb_pop/sources/0dbd2d617b9e_0dbd2d617b9e_Q2294753.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2294753.json",
+        "retrieved_at": "2026-12-14T10:00:23.707386+00:00",
+        "status": 200,
+        "size": 24198,
+        "sha256": "0dbd2d617b9ea378bf6923a85a970f87e6b750c4cf634a36072a6ecb8d653fff"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0200.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/04e81b024a5a_04e81b024a5a_parish_geometry_0200.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04010372%27%2C%27E04010409%27%2C%27E04010442%27%2C%27E04010454%27%2C%27E04010462%27%2C%27E04010517%27%2C%27E04010549%27%2C%27E04010611%27%2C%27E04010652%27%2C%27E04010783%27%2C%27E04010883%27%2C%27E04010889%27%2C%27E04010890%27%2C%27E04011012%27%2C%27E04011024%27%2C%27E04011046%27%2C%27E04011139%27%2C%27E04011144%27%2C%27E04011145%27%2C%27E04011295%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:37.900889+00:00",
+        "status": 200,
+        "size": 1242683,
+        "sha256": "04e81b024a5a6e15ceb1de389f9642d42efc4c2d48d0f56d08a599660734ffd8"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2645869.json": {
+      "path": "runs/specs/top15/gb_pop/sources/a41dfe312c6b_a41dfe312c6b_Q2645869.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2645869.json",
+        "retrieved_at": "2026-12-14T10:06:35.186872+00:00",
+        "status": 200,
+        "size": 29457,
+        "sha256": "a41dfe312c6b4d2a25e011c742239b1ca71520f3a408aa358cd3208b0244dd9d"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0000.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/153321d36b5d_153321d36b5d_parish_geometry_0000.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04000005%27%2C%27E04000017%27%2C%27E04000021%27%2C%27E04000026%27%2C%27E04000036%27%2C%27E04000088%27%2C%27E04000124%27%2C%27E04000134%27%2C%27E04000155%27%2C%27E04000218%27%2C%27E04000230%27%2C%27E04000296%27%2C%27E04000314%27%2C%27E04000322%27%2C%27E04000414%27%2C%27E04000442%27%2C%27E04000465%27%2C%27E04000488%27%2C%27E04000496%27%2C%27E04000540%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:57:50.511521+00:00",
+        "status": 200,
+        "size": 1056380,
+        "sha256": "153321d36b5dddb7ca7e98f45cf47a2c468497a2123df9a91f0d7c97088044d1"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1018557.json": {
+      "path": "runs/specs/top15/gb_pop/sources/5a3cf02d30ff_5a3cf02d30ff_Q1018557.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1018557.json",
+        "retrieved_at": "2026-12-14T10:05:39.894688+00:00",
+        "status": 200,
+        "size": 35884,
+        "sha256": "5a3cf02d30ffea72c9a6db531e8117b9ec5c0f9ffcb9cbaf8909b5a56ee2f959"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0180.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/411f2308a0e6_411f2308a0e6_parish_geometry_0180.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04009196%27%2C%27E04009233%27%2C%27E04009294%27%2C%27E04009382%27%2C%27E04009542%27%2C%27E04009543%27%2C%27E04009549%27%2C%27E04009551%27%2C%27E04009591%27%2C%27E04009606%27%2C%27E04009730%27%2C%27E04009732%27%2C%27E04009805%27%2C%27E04009856%27%2C%27E04009891%27%2C%27E04009902%27%2C%27E04009932%27%2C%27E04009948%27%2C%27E04009973%27%2C%27E04010311%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:35.035806+00:00",
+        "status": 200,
+        "size": 970143,
+        "sha256": "411f2308a0e6808a2d7034702d93de70a0411339375727ed241268714608ebff"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2618433.json": {
+      "path": "runs/specs/top15/gb_pop/sources/a4030b5a5cc2_a4030b5a5cc2_Q2618433.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2618433.json",
+        "retrieved_at": "2026-12-14T10:06:33.473503+00:00",
+        "status": 200,
+        "size": 30089,
+        "sha256": "a4030b5a5cc2d8bc90017c362087a73e75f2a7c47ada9dd32128a333f4af33cf"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0100.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/a0e3a57f3713_a0e3a57f3713_parish_geometry_0100.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04004708%27%2C%27E04004716%27%2C%27E04004750%27%2C%27E04004793%27%2C%27E04004798%27%2C%27E04004805%27%2C%27E04004807%27%2C%27E04004814%27%2C%27E04004901%27%2C%27E04004924%27%2C%27E04005020%27%2C%27E04005139%27%2C%27E04005198%27%2C%27E04005209%27%2C%27E04005211%27%2C%27E04005234%27%2C%27E04005235%27%2C%27E04005285%27%2C%27E04005310%27%2C%27E04005346%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:09.685377+00:00",
+        "status": 200,
+        "size": 1343357,
+        "sha256": "a0e3a57f3713eb79d600780d1c11b383070b26ec84cf00d43fbb7be1521469d6"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2694929.json": {
+      "path": "runs/specs/top15/gb_pop/sources/04ef4725161d_04ef4725161d_Q2694929.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2694929.json",
+        "retrieved_at": "2026-12-14T10:00:56.290517+00:00",
+        "status": 200,
+        "size": 31386,
+        "sha256": "04ef4725161d0ec540eaac5a4f9e356a2c8110b25795dcd42d2954a97c986434"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q992474.json": {
+      "path": "runs/specs/top15/gb_pop/sources/4943b22ddee4_4943b22ddee4_Q992474.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q992474.json",
+        "retrieved_at": "2026-12-14T10:04:33.469966+00:00",
+        "status": 200,
+        "size": 42995,
+        "sha256": "4943b22ddee45765de7758ef480428828e39fac297cf5442e6014b7be14091c8"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0040.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/abbfa9db1676_abbfa9db1676_parish_geometry_0040.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04001324%27%2C%27E04001490%27%2C%27E04001491%27%2C%27E04001500%27%2C%27E04001517%27%2C%27E04001539%27%2C%27E04001552%27%2C%27E04001570%27%2C%27E04001581%27%2C%27E04001590%27%2C%27E04001608%27%2C%27E04001618%27%2C%27E04001624%27%2C%27E04001678%27%2C%27E04001680%27%2C%27E04001763%27%2C%27E04001840%27%2C%27E04002396%27%2C%27E04002427%27%2C%27E04002438%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:57:58.720546+00:00",
+        "status": 200,
+        "size": 935933,
+        "sha256": "abbfa9db16767d63ad2a499876f630edbefc8e42b5f099cfcc9543ea8679da42"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2081463.json": {
+      "path": "runs/specs/top15/gb_pop/sources/d68ce23d96b4_d68ce23d96b4_Q2081463.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2081463.json",
+        "retrieved_at": "2026-12-14T11:25:44.623460+00:00",
+        "status": 200,
+        "size": 76340,
+        "sha256": "d68ce23d96b4880d3ce831e2487b8c95829157eee8defcbc13051050d25bab04"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2051589.json": {
+      "path": "runs/specs/top15/gb_pop/sources/31bf7c22691b_31bf7c22691b_Q2051589.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2051589.json",
+        "retrieved_at": "2026-12-14T10:21:48.602444+00:00",
+        "status": 200,
+        "size": 37277,
+        "sha256": "31bf7c22691bf4e2832d0c71dd204e834f5a419fc7cfdef591089efc0d923eb4"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q7618827.json": {
+      "path": "runs/specs/top15/gb_pop/sources/f74a2e22a078_f74a2e22a078_Q7618827.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7618827.json",
+        "retrieved_at": "2026-12-14T10:22:46.718527+00:00",
+        "status": 200,
+        "size": 29995,
+        "sha256": "f74a2e22a078de67fda5ad53c1e4a1e2b7ec5725d7fab044e5a2bf5af6ea92d8"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0260.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/feb8aa9d2e4f_feb8aa9d2e4f_parish_geometry_0260.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04012845%27%2C%27E04012882%27%2C%27E04012896%27%2C%27E04012921%27%2C%27E04012975%27%2C%27E04013020%27%2C%27E04013026%27%2C%27E04013036%27%2C%27E04013116%27%2C%27E04013122%27%2C%27W04000192%27%2C%27W04000238%27%2C%27W04000456%27%2C%27W04000529%27%2C%27W04000858%27%2C%27W04000866%27%2C%27W04000890%27%2C%27W04000891%27%2C%27W04000897%27%2C%27W04000902%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:45.559138+00:00",
+        "status": 200,
+        "size": 1093505,
+        "sha256": "feb8aa9d2e4fd1c7abf80fa93f536ed58bfd441d49932bd797af1288799f4fdf"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q588293.json": {
+      "path": "runs/specs/top15/gb_pop/sources/18ae64abf4c2_18ae64abf4c2_Q588293.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q588293.json",
+        "retrieved_at": "2026-12-14T10:02:35.005640+00:00",
+        "status": 200,
+        "size": 34774,
+        "sha256": "18ae64abf4c277d9206d5ec1fe48a62b122a217e2b2c73c4069f368fb77d321b"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q7543657.json": {
+      "path": "runs/specs/top15/gb_pop/sources/a2ce294fc370_a2ce294fc370_Q7543657.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7543657.json",
+        "retrieved_at": "2026-12-14T11:26:04.085832+00:00",
+        "status": 200,
+        "size": 30656,
+        "sha256": "a2ce294fc370b97f0007f62575b73d297f64aaf89fa70fb25297f8072fd5e3b1"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0060.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/d0f520dcd2cf_d0f520dcd2cf_parish_geometry_0060.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04002449%27%2C%27E04002450%27%2C%27E04002570%27%2C%27E04002688%27%2C%27E04002691%27%2C%27E04002713%27%2C%27E04002731%27%2C%27E04002805%27%2C%27E04002811%27%2C%27E04002814%27%2C%27E04002839%27%2C%27E04002857%27%2C%27E04002864%27%2C%27E04002885%27%2C%27E04002940%27%2C%27E04002986%27%2C%27E04003135%27%2C%27E04003358%27%2C%27E04003373%27%2C%27E04003409%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:01.371992+00:00",
+        "status": 200,
+        "size": 1523946,
+        "sha256": "d0f520dcd2cf044b0a0dadcde6fcb6687ed7611a952504e49f7a7c2b8752d350"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q4991598.json": {
+      "path": "runs/specs/top15/gb_pop/sources/a6b3b8ff7fc1_a6b3b8ff7fc1_Q4991598.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4991598.json",
+        "retrieved_at": "2026-12-14T10:22:34.115333+00:00",
+        "status": 200,
+        "size": 28128,
+        "sha256": "a6b3b8ff7fc182e3317c8701ec16f0f97b41a76369545e953aa7db783a060b9f"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1235885.json": {
+      "path": "runs/specs/top15/gb_pop/sources/3b9967b110a0_3b9967b110a0_Q1235885.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1235885.json",
+        "retrieved_at": "2026-12-14T10:21:30.141625+00:00",
+        "status": 200,
+        "size": 41389,
+        "sha256": "3b9967b110a0dc8f4f111028bd1bf5358f8ebffe499fcabeaa723cc38c16565f"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q19945.json": {
+      "path": "runs/specs/top15/gb_pop/sources/757edf403f68_757edf403f68_Q19945.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19945.json",
+        "retrieved_at": "2026-12-14T10:00:02.458189+00:00",
+        "status": 200,
+        "size": 33150,
+        "sha256": "757edf403f68e7c912f4d8debe6bf3b85d160eb6446f50407b956ee90866ad88"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2569095.json": {
+      "path": "runs/specs/top15/gb_pop/sources/c10fee442b6b_c10fee442b6b_Q2569095.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2569095.json",
+        "retrieved_at": "2026-12-14T10:06:30.983644+00:00",
+        "status": 200,
+        "size": 92570,
+        "sha256": "c10fee442b6b907039a1e79bab8e60d7ac2f5c745432f1eb7eb19fdc551bd20f"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2337139.json": {
+      "path": "runs/specs/top15/gb_pop/sources/9f0003284f4f_9f0003284f4f_Q2337139.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2337139.json",
+        "retrieved_at": "2026-12-14T10:06:10.702126+00:00",
+        "status": 200,
+        "size": 34497,
+        "sha256": "9f0003284f4f08ead47a316a77f86f00f3ec77fb621eee47cb4cdad6c8f483f1"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2465292.json": {
+      "path": "runs/specs/top15/gb_pop/sources/7aa58f76e59e_7aa58f76e59e_Q2465292.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2465292.json",
+        "retrieved_at": "2026-12-14T10:06:16.341707+00:00",
+        "status": 200,
+        "size": 30279,
+        "sha256": "7aa58f76e59e20cd924d189f2236f9fd0caa8ba8b8b6a3f0aa4d54e75c70c0c4"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q998491.json": {
+      "path": "runs/specs/top15/gb_pop/sources/89d7c77b6a06_89d7c77b6a06_Q998491.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q998491.json",
+        "retrieved_at": "2026-12-14T10:04:35.218247+00:00",
+        "status": 200,
+        "size": 34091,
+        "sha256": "89d7c77b6a069e43259b655a385a6282a0b22546e33648b7cc4a09cb9fd787df"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2405594.json": {
+      "path": "runs/specs/top15/gb_pop/sources/3fc9243aa05a_3fc9243aa05a_Q2405594.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2405594.json",
+        "retrieved_at": "2026-12-14T10:22:05.571186+00:00",
+        "status": 200,
+        "size": 30832,
+        "sha256": "3fc9243aa05a830bd8e9e069d62e771e98c0288c9b2f1399a1e7625ce25b283b"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2741081.json": {
+      "path": "runs/specs/top15/gb_pop/sources/26421401a940_26421401a940_Q2741081.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2741081.json",
+        "retrieved_at": "2026-12-14T10:22:16.710926+00:00",
+        "status": 200,
+        "size": 32551,
+        "sha256": "26421401a94017f19aaedfae9c53b6cda3a9f63b0f11c703efe5e95b7ad49d1c"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q7070441.json": {
+      "path": "runs/specs/top15/gb_pop/sources/3069e8512149_3069e8512149_Q7070441.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7070441.json",
+        "retrieved_at": "2026-12-14T10:22:44.770615+00:00",
+        "status": 200,
+        "size": 34811,
+        "sha256": "3069e851214969498fa92167a4cdecf6ed5a8dc3c08b3312c0abf2807ecefec0"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2054729.json": {
+      "path": "runs/specs/top15/gb_pop/sources/b0f3892d5f98_b0f3892d5f98_Q2054729.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2054729.json",
+        "retrieved_at": "2026-12-14T10:21:50.293519+00:00",
+        "status": 200,
+        "size": 35154,
+        "sha256": "b0f3892d5f98b5f66facf9bde8254f1f5cf48c848a6af4663f7d0bd63578e811"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0160.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/577b68cac308_577b68cac308_parish_geometry_0160.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04007556%27%2C%27E04007611%27%2C%27E04007740%27%2C%27E04007792%27%2C%27E04007842%27%2C%27E04007862%27%2C%27E04007950%27%2C%27E04008030%27%2C%27E04008337%27%2C%27E04008574%27%2C%27E04008660%27%2C%27E04008694%27%2C%27E04008905%27%2C%27E04008941%27%2C%27E04008965%27%2C%27E04009005%27%2C%27E04009013%27%2C%27E04009064%27%2C%27E04009093%27%2C%27E04009129%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:31.913106+00:00",
+        "status": 200,
+        "size": 661236,
+        "sha256": "577b68cac308e4a2f55a1d82993ed7c9051250bbaf79282a27bf5372dca3e410"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q7057738.json": {
+      "path": "runs/specs/top15/gb_pop/sources/6447b59facb3_6447b59facb3_Q7057738.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7057738.json",
+        "retrieved_at": "2026-12-14T10:03:21.707101+00:00",
+        "status": 200,
+        "size": 31794,
+        "sha256": "6447b59facb398bf4175c195bfce04cfade7f7aa07bf9849e678e9fedb1b77b5"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1994015.json": {
+      "path": "runs/specs/top15/gb_pop/sources/7e5a02d6a9b3_7e5a02d6a9b3_Q1994015.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1994015.json",
+        "retrieved_at": "2026-12-14T10:21:45.162358+00:00",
+        "status": 200,
+        "size": 29544,
+        "sha256": "7e5a02d6a9b3c093aa814384e20943fea45d8e111bf11af3143ebf538a8e200a"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2950337.json": {
+      "path": "runs/specs/top15/gb_pop/sources/f235049b39df_f235049b39df_Q2950337.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2950337.json",
+        "retrieved_at": "2026-12-14T10:22:20.828848+00:00",
+        "status": 200,
+        "size": 32359,
+        "sha256": "f235049b39df06e3ec3f232b9e1dee0b3c866188fbaffc9c34c75cb782c48895"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0080.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/f9240b1b6fbd_f9240b1b6fbd_parish_geometry_0080.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04003536%27%2C%27E04003574%27%2C%27E04003886%27%2C%27E04003949%27%2C%27E04003951%27%2C%27E04004085%27%2C%27E04004156%27%2C%27E04004285%27%2C%27E04004359%27%2C%27E04004413%27%2C%27E04004442%27%2C%27E04004468%27%2C%27E04004470%27%2C%27E04004486%27%2C%27E04004505%27%2C%27E04004546%27%2C%27E04004570%27%2C%27E04004589%27%2C%27E04004600%27%2C%27E04004706%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:06.882740+00:00",
+        "status": 200,
+        "size": 696613,
+        "sha256": "f9240b1b6fbd1a8abc61a6f86e111dfdba8db596329c6a391d4a58faa5d74856"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2554095.json": {
+      "path": "runs/specs/top15/gb_pop/sources/a24794153e4b_a24794153e4b_Q2554095.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2554095.json",
+        "retrieved_at": "2026-12-14T10:06:28.442759+00:00",
+        "status": 200,
+        "size": 30708,
+        "sha256": "a24794153e4be37fa846e892a25f270a5cf5540d85a18f4aa823e2328fbd354c"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1829347.json": {
+      "path": "runs/specs/top15/gb_pop/sources/dfcc9d4bdd9a_dfcc9d4bdd9a_Q1829347.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1829347.json",
+        "retrieved_at": "2026-12-14T10:06:01.858561+00:00",
+        "status": 200,
+        "size": 28116,
+        "sha256": "dfcc9d4bdd9a54c0bbfe6a58c10cc58218351fd97716be0d66cbb91c1d6b4588"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q6661456.json": {
+      "path": "runs/specs/top15/gb_pop/sources/1ac086a66062_1ac086a66062_Q6661456.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6661456.json",
+        "retrieved_at": "2026-12-14T10:03:02.607786+00:00",
+        "status": 200,
+        "size": 27211,
+        "sha256": "1ac086a66062fa3c9f742ba8db80a99ff7ba0486a21b65fb2b2bb6c0b824a104"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q991253.json": {
+      "path": "runs/specs/top15/gb_pop/sources/9f7a8209aa5f_9f7a8209aa5f_Q991253.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q991253.json",
+        "retrieved_at": "2026-12-14T10:04:31.429463+00:00",
+        "status": 200,
+        "size": 31903,
+        "sha256": "9f7a8209aa5f6941bd4902dd87e94b24d7ab592d4bc942c51b82ddd5972f24cf"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2708607.json": {
+      "path": "runs/specs/top15/gb_pop/sources/1f5a24954a0e_1f5a24954a0e_Q2708607.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2708607.json",
+        "retrieved_at": "2026-12-14T10:06:38.755119+00:00",
+        "status": 200,
+        "size": 35385,
+        "sha256": "1f5a24954a0ee0800772a8e9bf874c1015e35b03a591b46a903a7f72c02bb80c"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1611353.json": {
+      "path": "runs/specs/top15/gb_pop/sources/9d3b185544bf_9d3b185544bf_Q1611353.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1611353.json",
+        "retrieved_at": "2026-12-14T10:05:56.451018+00:00",
+        "status": 200,
+        "size": 29994,
+        "sha256": "9d3b185544bfba74fd13938713cc69c8eb1b4de85273020d29a49de473c02d35"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q6032672.json": {
+      "path": "runs/specs/top15/gb_pop/sources/6578aa881fb1_6578aa881fb1_Q6032672.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6032672.json",
+        "retrieved_at": "2026-12-14T10:22:39.243503+00:00",
+        "status": 200,
+        "size": 24664,
+        "sha256": "6578aa881fb1cdbe3663e9f74f43b3018bb6d5f1e528dae760dc8703aedd2f87"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q967166.json": {
+      "path": "runs/specs/top15/gb_pop/sources/3a30dcb46122_3a30dcb46122_Q967166.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q967166.json",
+        "retrieved_at": "2026-12-14T10:22:52.103347+00:00",
+        "status": 200,
+        "size": 46733,
+        "sha256": "3a30dcb46122679a08b5c6179ce822cfaf0727b0b82c51bc4d19e0b144638e8b"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q616126.json": {
+      "path": "runs/specs/top15/gb_pop/sources/de998101acff_de998101acff_Q616126.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q616126.json",
+        "retrieved_at": "2026-12-14T11:25:55.485632+00:00",
+        "status": 200,
+        "size": 30459,
+        "sha256": "de998101acff829b28b8cd74620c81c367140bac23fc62f49f8ad3ebf042a271"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q691558.json": {
+      "path": "runs/specs/top15/gb_pop/sources/b314f50c100e_b314f50c100e_Q691558.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q691558.json",
+        "retrieved_at": "2026-12-14T10:22:41.398963+00:00",
+        "status": 200,
+        "size": 43409,
+        "sha256": "b314f50c100e751ce1a25a5d86fa2b658a314a2b765bc1572eeaa847ee1961d7"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0140.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/a2971ae59465_a2971ae59465_parish_geometry_0140.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27E04006244%27%2C%27E04006264%27%2C%27E04006317%27%2C%27E04006421%27%2C%27E04006431%27%2C%27E04006457%27%2C%27E04006480%27%2C%27E04006549%27%2C%27E04006767%27%2C%27E04007065%27%2C%27E04007098%27%2C%27E04007124%27%2C%27E04007229%27%2C%27E04007241%27%2C%27E04007380%27%2C%27E04007408%27%2C%27E04007421%27%2C%27E04007452%27%2C%27E04007507%27%2C%27E04007520%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:14.401649+00:00",
+        "status": 200,
+        "size": 832881,
+        "sha256": "a2971ae594652571e34151d0465b1967df2a281f2e620cb87fca489ce588be34"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2021876.json": {
+      "path": "runs/specs/top15/gb_pop/sources/9de46b824678_9de46b824678_Q2021876.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2021876.json",
+        "retrieved_at": "2026-12-14T10:21:46.872423+00:00",
+        "status": 200,
+        "size": 28683,
+        "sha256": "9de46b8246780019a9eedfe87c69bfc0582ba5db13eb77fc2082b3ba117aa74a"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2198178.json": {
+      "path": "runs/specs/top15/gb_pop/sources/03599ea3ff8e_03599ea3ff8e_Q2198178.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2198178.json",
+        "retrieved_at": "2026-12-14T10:00:20.097080+00:00",
+        "status": 200,
+        "size": 32593,
+        "sha256": "03599ea3ff8ea91895cae5811e1ea603c63fabecc9d29e56e95f4072bc083ed2"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q4539223.json": {
+      "path": "runs/specs/top15/gb_pop/sources/34736f7519ab_34736f7519ab_Q4539223.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4539223.json",
+        "retrieved_at": "2026-12-14T10:22:30.764501+00:00",
+        "status": 200,
+        "size": 31889,
+        "sha256": "34736f7519abdcc49ef8729168b1aadeb2697ab1ab6e91d58d1eee7059bcdd21"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1013608.json": {
+      "path": "runs/specs/top15/gb_pop/sources/35cd6038e800_35cd6038e800_Q1013608.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1013608.json",
+        "retrieved_at": "2026-12-14T10:05:38.184813+00:00",
+        "status": 200,
+        "size": 41457,
+        "sha256": "35cd6038e8003b3d21d685b3e2e87406411dcb17074874498b646465dd84c2fb"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2537605.json": {
+      "path": "runs/specs/top15/gb_pop/sources/6c90f8aae8cf_6c90f8aae8cf_Q2537605.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2537605.json",
+        "retrieved_at": "2026-12-14T10:06:26.481286+00:00",
+        "status": 200,
+        "size": 80819,
+        "sha256": "6c90f8aae8cfee16c98072bef0d5eded54ad9d55b8d22d328a607f312ee40e88"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q5567956.json": {
+      "path": "runs/specs/top15/gb_pop/sources/66564f3811e5_66564f3811e5_Q5567956.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5567956.json",
+        "retrieved_at": "2026-12-14T10:02:24.816602+00:00",
+        "status": 200,
+        "size": 27216,
+        "sha256": "66564f3811e58700a44efd8d5826be1599a79362ce81260ac149563c0f732d3d"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q5458375.json": {
+      "path": "runs/specs/top15/gb_pop/sources/824bbc414b3b_824bbc414b3b_Q5458375.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5458375.json",
+        "retrieved_at": "2026-12-14T10:07:03.091315+00:00",
+        "status": 200,
+        "size": 25131,
+        "sha256": "824bbc414b3b0b90ce2e48acff15919fd9acce0e3373576bf3449fa1df78233a"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1420608.json": {
+      "path": "runs/specs/top15/gb_pop/sources/f9990b9fd39c_f9990b9fd39c_Q1420608.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1420608.json",
+        "retrieved_at": "2026-12-14T10:05:51.234872+00:00",
+        "status": 200,
+        "size": 32388,
+        "sha256": "f9990b9fd39c9bef306f74bafa7e18ee08efac558e7f7ae1b7ac649509f02b11"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q5435975.json": {
+      "path": "runs/specs/top15/gb_pop/sources/6d242eafc5a8_6d242eafc5a8_Q5435975.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5435975.json",
+        "retrieved_at": "2026-12-14T10:07:01.164130+00:00",
+        "status": 200,
+        "size": 29489,
+        "sha256": "6d242eafc5a8148fa833e0e67684696c1534f2905b869612b47b4ef103e5d081"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q777509.json": {
+      "path": "runs/specs/top15/gb_pop/sources/4afc51731911_4afc51731911_Q777509.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q777509.json",
+        "retrieved_at": "2026-12-14T11:26:06.016814+00:00",
+        "status": 200,
+        "size": 36993,
+        "sha256": "4afc51731911b1f52d7d9c9234deac740c9135c6067b2290b3cd7c34e16c6c0b"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q5315782.json": {
+      "path": "runs/specs/top15/gb_pop/sources/ab243eea9f6e_ab243eea9f6e_Q5315782.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5315782.json",
+        "retrieved_at": "2026-12-14T10:02:12.227096+00:00",
+        "status": 200,
+        "size": 27418,
+        "sha256": "ab243eea9f6e450b914eb9734dea5fcb606e63d01a289c10fc153abff5ead7e8"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/official/parish_geometry_0280.geojson": {
+      "path": "runs/specs/top15/gb_pop/sources/7274033b3067_7274033b3067_parish_geometry_0280.geojson",
+      "receipt": {
+        "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Parishes_December_2022_EW_BFC/FeatureServer/0/query?where=PAR22CD+IN+%28%27W04000942%27%2C%27W04000963%27%2C%27W04001006%27%29&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson",
+        "retrieved_at": "2026-12-14T09:58:46.554807+00:00",
+        "status": 200,
+        "size": 62455,
+        "sha256": "7274033b30671059285cf6c7f920c1271c24375cddb2da1f967becf46a0ca474"
+      },
+      "licence": "Open Government Licence v3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Office for National Statistics / National Records of Scotland / NISRA, as identified by the URL. Contains National Statistics and OS data © Crown copyright and database right 2026. Contains public sector information licensed under OGL v3.0.",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q5278448.json": {
+      "path": "runs/specs/top15/gb_pop/sources/2ec41952ef02_2ec41952ef02_Q5278448.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5278448.json",
+        "retrieved_at": "2026-12-14T10:22:35.850489+00:00",
+        "status": 200,
+        "size": 32568,
+        "sha256": "2ec41952ef02e66f00d9fd12d76258b092d9c37ff6f6987da2659110dd92516d"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q9666.json": {
+      "path": "runs/specs/top15/gb_pop/sources/c99ae19b7c3d_c99ae19b7c3d_Q9666.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9666.json",
+        "retrieved_at": "2026-12-14T10:04:24.931523+00:00",
+        "status": 200,
+        "size": 39758,
+        "sha256": "c99ae19b7c3df970b4fb53f1fc2e13141f0d4ecbd66695273a01c48d422e414d"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q266981.json": {
+      "path": "runs/specs/top15/gb_pop/sources/91da21613ffb_91da21613ffb_Q266981.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q266981.json",
+        "retrieved_at": "2026-12-14T10:22:12.532148+00:00",
+        "status": 200,
+        "size": 33157,
+        "sha256": "91da21613ffbd4fd8af1dbc5e8a86ab42202607503bd4e5d95e66529bc3d45ba"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2338882.json": {
+      "path": "runs/specs/top15/gb_pop/sources/e574ce45054f_e574ce45054f_Q2338882.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2338882.json",
+        "retrieved_at": "2026-12-14T10:21:57.651348+00:00",
+        "status": 200,
+        "size": 44105,
+        "sha256": "e574ce45054f2e007ffdb6ba417108dc9ba088ce5cdbd805259d173358488807"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q5099270.json": {
+      "path": "runs/specs/top15/gb_pop/sources/d24415518ea2_d24415518ea2_Q5099270.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5099270.json",
+        "retrieved_at": "2026-12-14T10:06:55.916210+00:00",
+        "status": 200,
+        "size": 30157,
+        "sha256": "d24415518ea2c7d8316e3350797d67b69fccf941e8b6c252b998dbda89949788"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q5001042.json": {
+      "path": "runs/specs/top15/gb_pop/sources/42c6be03b0f1_42c6be03b0f1_Q5001042.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5001042.json",
+        "retrieved_at": "2026-12-14T10:06:52.553039+00:00",
+        "status": 200,
+        "size": 26598,
+        "sha256": "42c6be03b0f158895894f94b457466cb05a3a2fdc66eb8ebef1c6fb393e66d5f"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2993171.json": {
+      "path": "runs/specs/top15/gb_pop/sources/3fbedf9cbd9a_3fbedf9cbd9a_Q2993171.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2993171.json",
+        "retrieved_at": "2026-12-14T10:06:42.118839+00:00",
+        "status": 200,
+        "size": 31424,
+        "sha256": "3fbedf9cbd9a025da3dbd14a31b07adb76809db197a37f1ef53df0100a53f932"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1267619.json": {
+      "path": "runs/specs/top15/gb_pop/sources/996b3471afce_996b3471afce_Q1267619.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1267619.json",
+        "retrieved_at": "2026-12-14T10:05:47.290826+00:00",
+        "status": 200,
+        "size": 34232,
+        "sha256": "996b3471afce92bcb6fe5162a54bfe15f969eb90cdb58c02e4e6322a6f5871d8"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2753237.json": {
+      "path": "runs/specs/top15/gb_pop/sources/9068beca0c3f_9068beca0c3f_Q2753237.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2753237.json",
+        "retrieved_at": "2026-12-14T10:22:18.373649+00:00",
+        "status": 200,
+        "size": 28084,
+        "sha256": "9068beca0c3f515963f3627cfff4435b2530faf210d8c7a46af792c72a6d2031"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2976308.json": {
+      "path": "runs/specs/top15/gb_pop/sources/7e9d10e59942_7e9d10e59942_Q2976308.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2976308.json",
+        "retrieved_at": "2026-12-14T10:01:07.107038+00:00",
+        "status": 200,
+        "size": 22534,
+        "sha256": "7e9d10e5994273091cbc0acf36072ce986167777c69a625201c6f5542409a50b"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q682112.json": {
+      "path": "runs/specs/top15/gb_pop/sources/7ddc43270d3d_7ddc43270d3d_Q682112.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q682112.json",
+        "retrieved_at": "2026-12-14T11:26:01.738030+00:00",
+        "status": 200,
+        "size": 41141,
+        "sha256": "7ddc43270d3db68ae6fd35e424121900602b2887675cc91cfb3566bb9e0d856e"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q647940.json": {
+      "path": "runs/specs/top15/gb_pop/sources/1dde3bc8fd26_1dde3bc8fd26_Q647940.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q647940.json",
+        "retrieved_at": "2026-12-14T11:25:57.159387+00:00",
+        "status": 200,
+        "size": 33464,
+        "sha256": "1dde3bc8fd2610000a09d92698105e31809b5657793032b4e24262eac6712c3f"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q692124.json": {
+      "path": "runs/specs/top15/gb_pop/sources/2dd35458b3fe_2dd35458b3fe_Q692124.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q692124.json",
+        "retrieved_at": "2026-12-14T10:22:43.123001+00:00",
+        "status": 200,
+        "size": 51468,
+        "sha256": "2dd35458b3fe3cdc6547c59b72ac5a7454ab6b9063d1c5edcb59ba6a9798ecc6"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q1830491.json": {
+      "path": "runs/specs/top15/gb_pop/sources/633226c4ca6d_633226c4ca6d_Q1830491.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1830491.json",
+        "retrieved_at": "2026-12-14T10:06:03.825229+00:00",
+        "status": 200,
+        "size": 34015,
+        "sha256": "633226c4ca6d7fb6934d124ed47e2ede697fa9cce9c605e89a5ecd4ac39507e2"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q7320726.json": {
+      "path": "runs/specs/top15/gb_pop/sources/30b286e14c32_30b286e14c32_Q7320726.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7320726.json",
+        "retrieved_at": "2026-12-14T10:03:31.653958+00:00",
+        "status": 200,
+        "size": 26495,
+        "sha256": "30b286e14c324348ed138830009ba5345e94e8696601c7a934204360f0c010ef"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q637711.json": {
+      "path": "runs/specs/top15/gb_pop/sources/293e803c257a_293e803c257a_Q637711.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q637711.json",
+        "retrieved_at": "2026-12-14T10:02:45.644732+00:00",
+        "status": 200,
+        "size": 32935,
+        "sha256": "293e803c257a70779073ccbad4fc3c42eb682ce788dddd600e637a10bb676aad"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q984128.json": {
+      "path": "runs/specs/top15/gb_pop/sources/79fb3fa60f43_79fb3fa60f43_Q984128.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q984128.json",
+        "retrieved_at": "2026-12-14T10:04:29.505094+00:00",
+        "status": 200,
+        "size": 28769,
+        "sha256": "79fb3fa60f43c33b98b7791b18ecfe0be7dd80c8d8b31f211038196bb3a3ee06"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q3293556.json": {
+      "path": "runs/specs/top15/gb_pop/sources/a1d20fbf3071_a1d20fbf3071_Q3293556.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3293556.json",
+        "retrieved_at": "2026-12-14T10:01:14.536190+00:00",
+        "status": 200,
+        "size": 28609,
+        "sha256": "a1d20fbf307138891443b9699cdeff718039bc49f58a501a8db5bc2b5d6eabbc"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q774388.json": {
+      "path": "runs/specs/top15/gb_pop/sources/080d3319576f_080d3319576f_Q774388.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q774388.json",
+        "retrieved_at": "2026-12-14T10:03:52.049864+00:00",
+        "status": 200,
+        "size": 26469,
+        "sha256": "080d3319576fd92b200cfc2014a6124c65a4c3b36de271fc84eefc5b8c0782dc"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2185669.json": {
+      "path": "runs/specs/top15/gb_pop/sources/b158c8563670_b158c8563670_Q2185669.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2185669.json",
+        "retrieved_at": "2026-12-14T10:21:53.958803+00:00",
+        "status": 200,
+        "size": 27172,
+        "sha256": "b158c8563670378515a297c875c655b1f36b325f4c00507299dadae770088df1"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q6519181.json": {
+      "path": "runs/specs/top15/gb_pop/sources/d400ebd78b6d_d400ebd78b6d_Q6519181.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6519181.json",
+        "retrieved_at": "2026-12-14T10:02:58.808962+00:00",
+        "status": 200,
+        "size": 23638,
+        "sha256": "d400ebd78b6d78aed758d7e0b9555118faed4c664c781f2165a7d7a388d9d271"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q2380835.json": {
+      "path": "runs/specs/top15/gb_pop/sources/f34456d399a6_f34456d399a6_Q2380835.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2380835.json",
+        "retrieved_at": "2026-12-14T10:00:31.644828+00:00",
+        "status": 200,
+        "size": 29583,
+        "sha256": "f34456d399a685862b9747e243c9b82fa23bff696c8187e430efb74a68cc0584"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q19924.json": {
+      "path": "runs/specs/top15/gb_pop/sources/bc474f952cc1_bc474f952cc1_Q19924.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19924.json",
+        "retrieved_at": "2026-12-14T09:59:57.389896+00:00",
+        "status": 200,
+        "size": 23623,
+        "sha256": "bc474f952cc108646ed0e119555b16da54683a68072f53b527702a7c6148f704"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q6966799.json": {
+      "path": "runs/specs/top15/gb_pop/sources/398bb396b3ae_398bb396b3ae_Q6966799.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6966799.json",
+        "retrieved_at": "2026-12-14T10:03:16.610277+00:00",
+        "status": 200,
+        "size": 26782,
+        "sha256": "398bb396b3ae8a6817048b0247ecb750dc7d1d892c72d7b35961de954fa1da0f"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    },
+    "runs/specs/top15/gb_recall/live/Q7796421.json": {
+      "path": "runs/specs/top15/gb_pop/sources/1ff2ce7a2774_1ff2ce7a2774_Q7796421.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7796421.json",
+        "retrieved_at": "2026-12-14T10:03:53.692206+00:00",
+        "status": 200,
+        "size": 14166,
+        "sha256": "1ff2ce7a2774011f03edd3fcc2c9688290cfe489442e83238a86558214ae17b5"
+      },
+      "licence": "CC0 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors",
+      "role": "own-unit binding check"
+    }
+  },
+  "prior_ledgers": {
+    "gb_tld_v6x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_tld_v6x.jsonl",
+      "sha256": "724e70dc22fe09013d7d40e8ecf9d729b34e5cda8f37447df7a63d6cb0d26425",
+      "size": 13977560
+    },
+    "gb_city_v6x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_city_v6x.jsonl",
+      "sha256": "e9e0f8a8a718ebe89bd27fca809ef757ffb35b607981b1156c2038404c1140b3",
+      "size": 1542598
+    },
+    "gb_recall_v6x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_recall_v6x.jsonl",
+      "sha256": "8cef5acdeed5a398ff7a16a9e8228fba36833ed7929e84d36bbd9e0684470adb",
+      "size": 2340953
+    },
+    "gb_followup_v6x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_followup_v6x.jsonl",
+      "sha256": "0f2f1d40eb4c44d34b1d47500b3d7de4927010c6459aa21fb243d1b1f32fce51",
+      "size": 29680
+    },
+    "gb_pop_v5x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_pop_v5x.jsonl",
+      "sha256": "fcf90b240ff349cdf502470c73afc4dbf18d55df3730189d6a903a5133ac51df",
+      "size": 1970762
+    },
+    "gb_parish_pop_v5x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_parish_pop_v5x.jsonl",
+      "sha256": "963ed9ccaa5fdacfeba7c18138408cf5b804162725d52db53e0d4066c098a246",
+      "size": 1204246
+    },
+    "gb_pop3_v6x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_pop3_v6x.jsonl",
+      "sha256": "9cd7a5d71020dee1b503450e28e72451c2f1adb11771e5557601729d8bf43248",
+      "size": 3497100
+    },
+    "gb_items_v6x.jsonl": {
+      "path": "runs/specs/top15/gb_pop/inputs/ledgers/gb_items_v6x.jsonl",
+      "sha256": "6285d248691ab1e11076a46619104afe8b52d413274b5cc9458315dc157c278d",
+      "size": 352507
+    }
+  },
+  "existing_credits": {
+    "path": ".github/licenses/SOURCES.txt",
+    "decision": "All consumed statistical products and binding-check publishers already credited; no new credit block and no SOURCES.txt change."
+  },
+  "policy": {
+    "value_licence": "Open Government Licence v3.0",
+    "value_sources": [
+      "ONS/Nomis PP002",
+      "ONS Census 2021 BUA",
+      "NRS mid-2020 locality",
+      "NISRA Census 2021 CT0046 settlement"
+    ],
+    "other_sources": "Checking only; never used for population values.",
+    "receipts": "Only url, retrieved_at, status, size and sha256. Original archive retrieval times are retained, never presented as fresh requests.",
+    "scope": "A legacy dual settlement/parish item without exclusive parish scope stays held. Newly added explicitly bound parish rows retain their declared own parish scope."
+  }
+}
