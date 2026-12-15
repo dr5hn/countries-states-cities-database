@@ -1,0 +1,1605 @@
+{
+  "package": "top15_pl_recall2",
+  "base_commit": "90194d586116ed654ebfc0aea6c345fcc6d8267f",
+  "evidence_root": "runs/specs/top15/pl_recall2",
+  "ledger_sha256": "ddf30d87429fefbc3db31e93ec7dd9799a5a136bbc4725bdd456db3e590b704a",
+  "counts": {
+    "added": 21,
+    "linked": 21,
+    "new_links": 21,
+    "existing_links_added": 0,
+    "held": 1,
+    "id_min": 212200,
+    "id_max": 212220,
+    "existing_rows": 4995,
+    "after_rows": 5016,
+    "own_items": 7,
+    "population_dated": 0
+  },
+  "per_city_containment_model": [
+    {
+      "city": "Wrocław",
+      "parent_id": 88604,
+      "city_SIMC": "0986283",
+      "whole_TERC": "0264011",
+      "county_id": 3861,
+      "parts": 16,
+      "parent_level": 2,
+      "part_level": 3,
+      "relation": "Own PRNG containing-city code; own SIMC RM99 / część miasta. No intervening statutory tier; statistical delegaturas and municipal auxiliary units do not supply another tier.",
+      "parent_row_sha256": "a4a8f572e8ce31208b104ecd54c086b637d3453d7fe1ae034098a24715b00973"
+    },
+    {
+      "city": "Kraków",
+      "parent_id": 86763,
+      "city_SIMC": "0950463",
+      "whole_TERC": "1261011",
+      "county_id": 3967,
+      "parts": 2,
+      "parent_level": 2,
+      "part_level": 3,
+      "relation": "Own PRNG containing-city code; own SIMC RM99 / część miasta. No intervening statutory tier; statistical delegaturas and municipal auxiliary units do not supply another tier.",
+      "parent_row_sha256": "4cb89d48216949e02c486e62d69c155a45044aa82cb2060ebef13df72eef33de"
+    }
+  ],
+  "exact_accepted_model": {
+    "commit": "6102ef43a9239eb9f91fbd03fac3faddb23e933e",
+    "proofs": [
+      {
+        "path": ".github/fixes-docs/FIX_1643_SUMMARY.md",
+        "start": 65913,
+        "end": 65940,
+        "text": "## Poland: powiats as counties; city type, level and county links from TERYT\n\n### Problem\nPoland's 2,810 city records had no level, mostly the type `city` whether gmina, town or village, and no link to their\npowiat; the counties dataset had no Polish units.\n\n### Fix\nFrom GUS TERYT (TERC units, SIMC places with their official category) and GUGiK PRG boundaries, current editions:\n\n- **380 counties** in the new `contributions/counties/PL.json` (ids 3833–4212): 314 powiats and\n  66 cities with powiat rights (Warsaw included), all level 2 under their województwo, named in the official\n  form (powiat bolesławiecki), each point inside its own PRG polygon.\n- **551** gmina records: 295 urban gminas (gmina miejska, typed `city`: a town with city rights, as a German\n  Stadt), 195 rural and 61 urban-rural gminas (`municipality`); level 3, or 2 for a city with powiat\n  rights, which is powiat and gmina at once.\n- **631 towns** (miasto, `city`) and **1,383 villages** (wieś, `village`) at level 4, below their gmina; the town of\n  an urban-rural gmina is its own SIMC place, not the gmina. 7 other places (osada, kolonia) are `locality`, and 33\n  are `section`: 14 Warsaw districts (dzielnica), 16 city parts (część miasta) and 3 village parts (część). An\n  urban city and its gmina are one unit, so a part of it is one level below the city record and links to it.\n- **2,605** records get `county_id`; 55 get `parent_id` where their immediate parent is a CSC record.\n\nEach record is matched through the TERYT/SIMC code on its own Wikidata item (P1653 gmina, P4046 SIMC), with an\nagreeing official name and the point inside the gmina polygon. Gmina categories come from TERC, place and part\ncategories from SIMC (with WMRODZ); none from names.\n\nHeld (205): unusable own codes, missing or unresolved items, name, state or containment conflicts, settlement points\nfar from their item, duplicate Warsaw identities, items that are a county, and records whose municipal identity is not\nestablished."
+      },
+      {
+        "path": ".github/fixes-docs/FIX_1643_SUMMARY.md",
+        "start": 158143,
+        "end": 158167,
+        "text": "## Poland own-identity classification (v6.x)\n\nTwenty Polish rows that lacked a local type and level now have them, each proved from its own original entity. The\ncomplete 136-row ledger (`.github/fixes-docs/ledgers/pl_identity_v6x.jsonl`) keeps the other 116 rows held with reasons.\nLocal type and level each rise from 4,561/4,697 to 4,581/4,697; 70 more are needed for 99%.\n\nNineteen rows are urban locality parts. GUGiK's PRNG publishes each one with its own TERYT SIMC, the class\n`część miasta`, its containing city and that city's whole urban-gmina TERC; GUS SIMC and WMRODZ confirm the class. Each\nrow's original, unchanged point agrees with its own feature and lies inside its own city. Sixteen Wrocław parts link to\ncity 88604; Brzeziny Śląskie links to Piekary Śląskie 87376; Cieplice Śląskie Zdrój links to Jelenia Góra 86550; Kortowo\nlinks to Olsztyn 87248. All four cities are level 2, so these parts are level 3. No municipal osiedle or statistical\ndelegatura is used as an extra tier.\n\nŁętownia 88828 is its own village (SIMC 0431007, class wieś) at level 4 in county 3962. Its parent is the rural Jordanów\ngmina (TERC 1215052), which has no row; the existing Jordanów 86568 is the different urban gmina, so `parent_id` stays\nnull. Three rows change type and carry reviewed classification events.\n\nCounty links rise from 4,494/4,494 to 4,514/4,514 and parent links from 2,129/2,657 to 2,148/2,660. No gate share falls.\nAll 61 legacy adm3 rows stay held because their seat records, gmina items and codes do not prove one original entity; rows\n86623, 88028 and 88843 keep their name and scope disputes. Sources: GUS TERYT with attribution, GUGiK PRG/PRNG under their\nreuse terms, Wikidata CC0 and GeoNames CC BY 4.0, all already credited in SOURCES.txt. Rollback: revert the PR. Files:\n`contributions/cities/PL.json` (20 rows), `migrations/events.jsonl` (3 events), the ledger and its sidecar."
+      },
+      {
+        "path": "TYPE_FIELD.md",
+        "start": 130,
+        "end": 142,
+        "text": "### Poland\n\nIn `PL.json`, `municipality` is a gmina (`gmina wiejska` or `gmina miejsko-wiejska`), the council area at level 3,\nnot a town. An urban-rural gmina and its town can share a name (Krobia, Nowogrodziec), and the gmina's population\nincludes the town's, so do not add the two. An urban gmina (`gmina miejska`) is the town itself and is typed `city`.\nVillages (`village` / `wieś`) and towns (`city` / `miasto`) are level 4, linked by `parent_id` to their gmina where\nthe gmina has a reviewed row (55 level-4 villages and towns are not yet linked). This describes reviewed rows. The 56 legacy `adm3` rows remain held; no `adm2` rows remain.\nFor example, Abramów (85775) still carries a gmina's Wikidata item without a unique own current SIMC,\nso keep these rows in a settlement list. Jastrzębie-Zdrój (86528) is now a reviewed level-2 city with its own city-county link.\nThe two retained Warsaw rows (88480 and 88481) both represent the national capital and use `capital / gmina miejska / 2`,\nwith their own city-county link; the `capital` role takes precedence over the generic `city` class. Many gminy have no separate row for their seat yet, so leaving out\n`municipality` would drop that place too. The settlement filter below keeps Polish rows until v7 reviews them, so its\nresults include gminy."
+      }
+    ]
+  },
+  "licences": {
+    "TERYT": {
+      "name": "CC BY 4.0",
+      "proof": "sources/TERYT_API_dataset.json",
+      "resource_crosswalk": "sources/TERYT_API_resources.json",
+      "catalogue_page": "sources/TERYT_API_catalogue.html",
+      "scope": "Catalogue 747: TERC, SIMC and WMRODZ registers, including full XML downloads; official names, codes, types and administrative relations"
+    },
+    "PRNG": {
+      "name": "CC BY 4.0",
+      "proof": "sources/PRNG_licence.json",
+      "resource_crosswalk": "sources/PRNG_resources.json",
+      "scope": "GUGiK original own locality points and own-city relation; exact retained PRNG_MIEJSCOWOSCI_SHP.zip"
+    },
+    "Wikidata": {
+      "name": "CC0 1.0",
+      "proof": "sources/retained/65c8596b64b37a70_wikidata_terms.html",
+      "scope": "Exact own SIMC-bound items and their structured English article titles"
+    },
+    "IANA": {
+      "name": "public domain",
+      "proof": "sources/retained/e2e8e31c4e10f445_iana_zone.tab",
+      "scope": "Own Polish point and Europe/Warsaw zone"
+    },
+    "GeoNames": {
+      "name": "CC BY 4.0",
+      "scope": "Frozen benchmark only; no stored value supplied"
+    },
+    "GUS_point": {
+      "name": null,
+      "scope": "Whole-gmina workbook check-only; no named open licence proved"
+    },
+    "Wikipedia": {
+      "name": "CC BY-SA",
+      "scope": "Check-only title discovery; stored article-title strings supplied by bound own CC0 items"
+    },
+    "PRG": {
+      "name": "CC BY 4.0",
+      "scope": "Check-only strict unit containment"
+    }
+  },
+  "receipts": {
+    "sources/GUGIK_datasets.json": {
+      "url": "https://api.dane.gov.pl/datasets?institution=40",
+      "retrieved_at": "2026-12-15T17:52:42.795455+00:00",
+      "status": 422,
+      "size": 269,
+      "sha256": "98a1cad43cfc09caf7094cfaa71b1cf8b62e06417628696c33acd03beb2066d5"
+    },
+    "sources/GUS_centroid_page.html": {
+      "url": "https://stat.gov.pl/statystyki-eksperymentalne/obszary-funkcjonalne-oraz-dostepnosc-terytorialna/oszacowanie-czasu-przejazdu-i-odleglosci-pomiedzy-gminami-w-polsce-w-2021-roku,11,2.html",
+      "retrieved_at": "2026-12-15T17:54:00.642076+00:00",
+      "status": 200,
+      "size": 43076,
+      "sha256": "0208dd661926647d0356c9974cefb313ba0468514dd2f4122ee6e1f82224243d"
+    },
+    "sources/GUS_centroid_search.json": {
+      "url": "https://api.dane.gov.pl/datasets?q=%22centroidy%22",
+      "retrieved_at": "2026-12-15T17:52:21.876332+00:00",
+      "status": 200,
+      "size": 346,
+      "sha256": "16522b78f8aa3cdad304a5e72dee55ef03764b0c5e6b5dd629bf1d9c18e5d155"
+    },
+    "sources/GUS_copyright.html": {
+      "url": "https://stat.gov.pl/copyright?contrast=default",
+      "retrieved_at": "2026-12-15T17:54:01.946193+00:00",
+      "status": 200,
+      "size": 37400,
+      "sha256": "5eea00a116e88c9b9d9e1b5c567ca7eb98ecffb62d25056b0d0f0a8ccfe2d39e"
+    },
+    "sources/GUS_distance_datasets.json": {
+      "url": "https://api.dane.gov.pl/datasets?q=%22odleg%C5%82o%C5%9Bci%22",
+      "retrieved_at": "2026-12-15T17:54:53.217614+00:00",
+      "status": 200,
+      "size": 49902,
+      "sha256": "a5671d2e5bade0f87b0193e3138b127e8dc103e43003ba2aba088d4f448c7afb"
+    },
+    "sources/GUS_matrices_page.html": {
+      "url": "https://stat.gov.pl/statystyki-eksperymentalne/obszary-funkcjonalne-oraz-dostepnosc-terytorialna/macierz-odleglosci-drogowych-miedzy-gminami,11,2.html",
+      "retrieved_at": "2026-12-15T17:53:22.974763+00:00",
+      "status": 404,
+      "size": 528,
+      "sha256": "fb5894bfcf45c7f45d58ae3cda64be6905af94a7b9a8cfb666ab383e4bd9e65e"
+    },
+    "sources/GUS_matrix_datasets.json": {
+      "url": "https://api.dane.gov.pl/datasets?q=%22macierz%20dost%C4%99pno%C5%9Bci%22",
+      "retrieved_at": "2026-12-15T17:54:54.989868+00:00",
+      "status": 200,
+      "size": 51493,
+      "sha256": "69b5f5ca54e5ca9ce844520c7d4254c1803475449c5a7730d1af8da9af82917a"
+    },
+    "sources/GUS_resource_search.json": {
+      "url": "https://api.dane.gov.pl/resources?q=oszacowanie",
+      "retrieved_at": "2026-12-15T17:54:03.043329+00:00",
+      "status": 200,
+      "size": 61359,
+      "sha256": "ee32f8761dde6116e2e2e63c874bef5bf925077cd2f239abb06204ccd458c06b"
+    },
+    "sources/PRNG_727.json": {
+      "url": "https://api.dane.gov.pl/datasets/727",
+      "retrieved_at": "2026-12-15T17:52:22.826868+00:00",
+      "status": 404,
+      "size": 224,
+      "sha256": "3faa4c6b6fa75de99aee5b671e3db32d1d6ad5488fc85846c17d3268230509ff"
+    },
+    "sources/PRNG_licence.json": {
+      "url": "https://api.dane.gov.pl/datasets/780",
+      "retrieved_at": "2026-12-15T17:53:12.582491+00:00",
+      "status": 200,
+      "size": 9335,
+      "sha256": "f29e857027ac557a5b09559b131a19a58e24af6bc4633d993b9f60e0687d0f5f"
+    },
+    "sources/PRNG_resources.json": {
+      "url": "https://api.dane.gov.pl/datasets/780/resources",
+      "retrieved_at": "2026-12-15T17:54:06.034192+00:00",
+      "status": 200,
+      "size": 39465,
+      "sha256": "09f94687d5c3e01cf882f107f68289afc8cce210745cdac1aa26e38eff38c843"
+    },
+    "sources/PRNG_search.json": {
+      "url": "https://api.dane.gov.pl/datasets?title=Pa%C5%84stwowy%20rejestr%20nazw%20geograficznych&page_size=100",
+      "retrieved_at": "2026-12-15T17:51:59.888150+00:00",
+      "status": 200,
+      "size": 62199,
+      "sha256": "19c981697201339e7efdf87bbe07725db0d868cdf7a3d5ad9f862b3d6d249dbc"
+    },
+    "sources/PRNG_search_exact.json": {
+      "url": "https://api.dane.gov.pl/datasets?q=%22Pa%C5%84stwowy%20rejestr%20nazw%20geograficznych%22",
+      "retrieved_at": "2026-12-15T17:52:20.081651+00:00",
+      "status": 200,
+      "size": 54640,
+      "sha256": "1fde13153223ab81e8eb02ebacd44d4dcb202566a6ed0b68234c0abf641de1e1"
+    },
+    "sources/PRNG_search_short.json": {
+      "url": "https://api.dane.gov.pl/datasets?q=PRNG",
+      "retrieved_at": "2026-12-15T17:52:39.091869+00:00",
+      "status": 200,
+      "size": 58365,
+      "sha256": "5aa71593bc15927f36639dd1eac46b15544095885846dac252f79bd097d4c365"
+    },
+    "sources/TERYT_API_catalogue.html": {
+      "url": "https://dane.gov.pl/pl/dataset/747",
+      "retrieved_at": "2026-12-15T18:29:59.763169+00:00",
+      "status": 200,
+      "size": 60165,
+      "sha256": "64b5fd6d5f433b655b3e462f99875cc04710a537d5950ca032a6becb58606546"
+    },
+    "sources/TERYT_API_dataset.json": {
+      "url": "https://api.dane.gov.pl/datasets/747",
+      "retrieved_at": "2026-12-15T18:26:38.328915+00:00",
+      "status": 200,
+      "size": 4245,
+      "sha256": "812bde820ff577483f6c9db43848b54e12d8b93aa4106a069f08f04546713965"
+    },
+    "sources/TERYT_API_resources.json": {
+      "url": "https://api.dane.gov.pl/datasets/747/resources",
+      "retrieved_at": "2026-12-15T18:26:40.284911+00:00",
+      "status": 200,
+      "size": 3927,
+      "sha256": "acbfca59520735e6301609d8a57b0d1e120d71ca1968112e01874819b5e51410"
+    },
+    "sources/TERYT_licence.json": {
+      "url": "https://api.dane.gov.pl/datasets/58",
+      "retrieved_at": "2026-12-15T17:51:57.596308+00:00",
+      "status": 200,
+      "size": 2958,
+      "sha256": "9a53c830f683d041eeb54b9376f0614ccc9b2df7ae405de0415a57b292789364"
+    },
+    "sources/centroid_matrix_search.json": {
+      "url": "https://api.dane.gov.pl/datasets?q=macierz",
+      "retrieved_at": "2026-12-15T17:52:40.682681+00:00",
+      "status": 200,
+      "size": 50909,
+      "sha256": "9f427b49b350ff3bea79da19c608fc74c3db76415c13347a61fda325d9c9f29f"
+    },
+    "sources/centroids_resources.json": {
+      "url": "https://api.dane.gov.pl/resources?q=centroidy",
+      "retrieved_at": "2026-12-15T17:53:20.752582+00:00",
+      "status": 200,
+      "size": 311,
+      "sha256": "3a8eca189b0dc346970ab31fe57a47d184a9a19f6f874b8c32c88dfa8e04528e"
+    },
+    "sources/centroids_search.json": {
+      "url": "https://api.dane.gov.pl/datasets?title=centroid&page_size=100",
+      "retrieved_at": "2026-12-15T17:52:01.240449+00:00",
+      "status": 200,
+      "size": 380,
+      "sha256": "b1fdc06065fba7c7d3d039f174ba65fa6294244026817c3542dc7b3faa56d8bb"
+    },
+    "sources/english_titles.json": {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageprops&titles=Bystra%7CBystra%2C+Gorlice+County%7CBrze%C5%BAnica%7CBrze%C5%BAnica%2C+Bochnia+County%7CBie%C5%84czyce%7CBie%C5%84czyce%2C+Krak%C3%B3w%7C%C5%BBerniki%7C%C5%BBerniki%2C+Wroc%C5%82aw%7CO%C5%82taszyn%7CO%C5%82taszyn%2C+Wroc%C5%82aw%7CObora%7CObora%2C+Lower+Silesian+Voivodeship%7CMa%C5%9Blice%7CMa%C5%9Blice%2C+Wroc%C5%82aw%7CLipa+Piotrowska%7CLipa+Piotrowska%2C+Wroc%C5%82aw%7CGrzeg%C3%B3rzki%7CGrzeg%C3%B3rzki%2C+Krak%C3%B3w%7CKu%C5%BAniki%7CKu%C5%BAniki%2C+Wroc%C5%82aw%7CMuchob%C3%B3r+Ma%C5%82y%7CMuchob%C3%B3r+Ma%C5%82y%2C+Wroc%C5%82aw%7CMuchob%C3%B3r+Wielki%7CMuchob%C3%B3r+Wielki%2C+Wroc%C5%82aw%7CNowy+Dw%C3%B3r%7CNowy+Dw%C3%B3r%2C+Wroc%C5%82aw%7CBorek%7CBorek%2C+Wroc%C5%82aw%7CGaj%7CGaj%2C+Wroc%C5%82aw%7CHuby%7CHuby%2C+Wroc%C5%82aw%7CJagodno%7CJagodno%2C+Wroc%C5%82aw%7CTarnogaj%7CTarnogaj%2C+Wroc%C5%82aw%7CKleczk%C3%B3w%7CKleczk%C3%B3w%2C+Wroc%C5%82aw%7CPlac+Grunwaldzki%7CPlac+Grunwaldzki%2C+Wroc%C5%82aw%7CKowale%7CKowale%2C+Wroc%C5%82aw",
+      "retrieved_at": "2026-12-15T17:53:59.378115+00:00",
+      "status": 200,
+      "size": 8882,
+      "sha256": "bc4890bca6ee4162c8110342fac2f4649bc3f4afbda93646d19587e7afcf3982"
+    },
+    "sources/github_open_prs.json": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/pulls",
+      "retrieved_at": "2026-12-15T18:01:44.670021+00:00",
+      "status": null,
+      "size": 49677,
+      "sha256": "300da0cfd7388f90da24f93e8578a4e331a8ba5bf6e9cef1829ee26f3dbcd3a8"
+    },
+    "sources/github_open_prs_final.json": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/pulls",
+      "retrieved_at": "2026-12-15T18:02:38.496507+00:00",
+      "status": null,
+      "size": 49783,
+      "sha256": "a35a3c0f71b91f71a85eb2332749f7255a8fb8cbf1887e8e50d0189520c016df"
+    },
+    "sources/github_open_prs_fix.json": {
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls?state=open&per_page=100&page=1",
+      "retrieved_at": "2026-12-15T18:27:39.336793+00:00",
+      "status": null,
+      "size": 4062,
+      "sha256": "e2a2249def385842e69a6926e8ddf4427dda0a92945e9ecfcda853a8cdfa918b"
+    },
+    "sources/matrix_resources.json": {
+      "url": "https://api.dane.gov.pl/resources?q=macierz_dostepnosci",
+      "retrieved_at": "2026-12-15T17:53:22.116120+00:00",
+      "status": 200,
+      "size": 341,
+      "sha256": "ded11066f1ef50b704339be612c6cee1ba4e611504d5f3e3b2e1b1f15ba641c9"
+    },
+    "sources/plwiki_candidates_fix2_0.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=25+Komenda+Odcinka+Kowale+Oleckie%7CBajorski+Gaj%7CBie%C5%84czyce%7CBie%C5%84czyce+%28Krak%C3%B3w%29%7CBie%C5%84czyce+%28osada%29%7CBie%C5%84czyce+%28stacja+kolejowa%29%7CBie%C5%84czyce+%28zajezdnia+autobusowa%29%7CBorek%7CBorek+%28Beskid+Wyspowy%29%7CBorek+%28Wola+Filipowska%29%7CBorek+%28Wroc%C5%82aw%29%7CBorek+%28herb+szlachecki%29%7CBorek+%28kraj+Wysoczyna%29%7CBorek+%28kraj+hradecki%29%7CBorek+%28kraj+pardubicki%29%7CBorek+%28kraj+po%C5%82udniowoczeski%29%7CBorek+%28kraj+%C5%9Brodkowoczeski%29%7CBorek+%28powiat+i%C5%82awski%29%7CBorek+%28powiat+szamotulski%29%7CBorek+%28rejon+bras%C5%82awski%29%7CBorek+%28rejon+miorski%29%7CBorek+%28rejon+wilejski%29%7CBorek+%28sielsowiet+Koz%C5%82owszczyzna%29%7CBorek+%28silelsowiet+Bildziugi%29%7CBorek+Fa%C5%82%C4%99cki%7CBorek+Fa%C5%82%C4%99cki+%28gmina%29%7CBorek+I%7CBorek+I+%28obw%C3%B3d+witebski%29%7CBorek+II%7CBorek+II+%28obw%C3%B3d+witebski%29%7CBorek+III%7CBorek+III+%28obw%C3%B3d+witebski%29%7CBorek+IV%7CBorek+Lipi%C5%84ski%7CBorek+Mikoci%C5%84ski%7CBorek+Nowy+%28gromada%29%7CBorek+Sedl%C3%A1k%7CBorek+Stary+%28gromada%29%7CBorek+Szlachecki+%28gromada%29%7CBorek+Szyszkowski%7CBorek+V%7CBorek+Wielki+%28gmina%29%7CBorek+Wielki+%28gromada%29%7CBorek+Wielkopolski%7CBorek+Wielkopolski+%28gmina%29%7CBorek+Wierzchnia%C5%84ski%7CBorek+%C5%81opatowski%7CBorki+%28gmina+Kowale+Oleckie%29%7CBo%C5%99ek+Do%C4%8Dkal%7CChe%C5%82chy+%28gmina+Kowale+Oleckie%29",
+      "retrieved_at": "2026-12-15T18:55:57.267407+00:00",
+      "status": 200,
+      "size": 5575,
+      "sha256": "8197edfb891aa2d772d54d8937eb4309fc9e21053d31299a5159475d36eef405"
+    },
+    "sources/plwiki_candidates_fix2_1.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Chrusty+%28%C5%BBerniki+G%C3%B3rne%29%7CCmentarz+wojenny+nr+398+%E2%80%93+Bie%C5%84czyce%7CCzes%C5%82awice+%28%C5%BBerniki+G%C3%B3rne%29%7CDekanat+Krak%C3%B3w-Bie%C5%84czyce%7CDunajek+%28osada+w+powiecie+go%C5%82dapskim%29%7CDzielnica+II+Grzeg%C3%B3rzki%7CDzielnica+XVI+Bie%C5%84czyce%7CD%C4%99bowy+Gaj%7CFort+g%C5%82%C3%B3wny+artyleryjski+52+%E2%80%9EBorek%E2%80%9D%7CGaj+%28Armenia%29%7CGaj+%28Chwa%C5%9Bcice%29%7CGaj+%28Knorydy%29%7CGaj+%28Ostr%C3%B3w%29%7CGaj+%28Wroc%C5%82aw%29%7CGaj+%28gmina+Bre%C5%BEice%29%7CGaj+%28gmina+Gornji+Vakuf-Uskoplje%29%7CGaj+%28gmina+Kiseljak%29%7CGaj+%28gmina+Nevesinje%29%7CGaj+%28gmina+Przedb%C3%B3rz%29%7CGaj+%28gmina+Slovenska+Bistrica%29%7CGaj+%28gmina+Srebrenica%29%7CGaj+%28gmina+%C5%A0marje+pri+Jel%C5%A1ah%29%7CGaj+%28gromada+w+powiecie+koneckim%29%7CGaj+%28gromada+w+powiecie+%C5%82%C4%99czyckim%29%7CGaj+%28kanton+bo%C5%9Bniacko-podri%C5%84ski%29%7CGaj+%28powiat+bartoszycki%29%7CGaj+%28powiat+brzezi%C5%84ski%29%7CGaj+%28powiat+koni%C5%84ski%29%7CGaj+%28powiat+olszty%C5%84ski%29%7CGaj+%28powiat+piotrkowski%29%7CGaj+%28powiat+rawski%29%7CGaj+%28powiat+%C5%82owicki%29%7CGaj+%28powiat+%C5%9Bremski%29%7CGaj+%28rejon+szarkowszczy%C5%84ski%29%7CGaj+%28rejon+wisagi%C5%84ski%29%7CGaj+%28wojew%C3%B3dztwo+dolno%C5%9Bl%C4%85skie%29%7CGaj+Koniem%C5%82ocki%7CGaj+Ma%C5%82y%7CGaj+Niw%7CGaj+Nowy+%28gromada%29%7CGaj+Stolarski%7CGaj+Wielki+%28wie%C5%9B%29%7CGaj+Zuzowski%7CGaj+oliwny%7CGaj+palmowy+w+Elche%7CGaj+%C5%BBelechowski%7CGaj-Grzmi%C4%99ca%7CGaja+Gaj%7CGrzeg%C3%B3rzki%7CGrzeg%C3%B3rzki+%28wojew%C3%B3dztwo+warmi%C5%84sko-mazurskie%29",
+      "retrieved_at": "2026-12-15T18:56:00.778932+00:00",
+      "status": 200,
+      "size": 5696,
+      "sha256": "24e7d8ffe2847b594e65f5e98ca6974e85ba00ae408c7d215188050d82c448aa"
+    },
+    "sources/plwiki_candidates_fix2_2.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Herb+Nowego+Dworu+Gda%C5%84skiego%7CJamio%C5%82ki-Kowale%7CKleczk%C3%B3w%7CKolonia+%28%C5%BBerniki+G%C3%B3rne%29%7CKopina+%28Chmieleniec%29%7CKowale%7CKowale+%28Chwaszczyno%29%7CKowale+%28Dobcza%29%7CKowale+%28Gda%C5%84sk%29%7CKowale+%28Wroc%C5%82aw%29%7CKowale+%28gromada+w+powiecie+trzebnickim%29%7CKowale+%28gromada+w+powiecie+wielu%C5%84skim%29%7CKowale+%28le%C5%9Bnicz%C3%B3wka%29%7CKowale+%28powiat+bielski%29%7CKowale+%28powiat+cieszy%C5%84ski%29%7CKowale+%28powiat+gda%C5%84ski%29%7CKowale+%28powiat+kartuski%29%7CKowale+%28powiat+kwidzy%C5%84ski%29%7CKowale+%28powiat+sok%C3%B3lski%29%7CKowale+%28rejon+g%C5%82%C4%99bocki%29%7CKowale+%28rejon+miadzielski%29%7CKowale+%28rejon+postawski%29%7CKowale+%28rejon+szarkowszczy%C5%84ski%29%7CKowale+%28sielsowiet+Ejsymonty%29%7CKowale+%28sielsowiet+Nowosi%C3%B3%C5%82ki%29%7CKowale+%28sielsowiet+S%C5%82oboda%29%7CKowale+%28sielsowiet+%C5%81u%C5%BCki%29%7CKowale+%28wojew%C3%B3dztwo+dolno%C5%9Bl%C4%85skie%29%7CKowale+%28wojew%C3%B3dztwo+mazowieckie%29%7CKowale+%28wojew%C3%B3dztwo+opolskie%29%7CKowale+%28wojew%C3%B3dztwo+warmi%C5%84sko-mazurskie%29%7CKowale+%28wojew%C3%B3dztwo+wielkopolskie%29%7CKowale+%28wojew%C3%B3dztwo+%C5%82%C3%B3dzkie%29%7CKowale+Jakubie%C5%84skie%7CKowale+Ksi%C4%99%C5%BCe%7CKowale+Oleckie%7CKowale+Oleckie+%28gmina%29%7CKowale+Oleckie+%28gromada%29%7CKowale+Pa%C5%84skie%7CKowale+Pa%C5%84skie+%28gmina%29%7CKowale+Pa%C5%84skie+%28gromada%29%7CKowale+Pa%C5%84skie-Kolonia%7CKowale-Kolonia%7CKo%C5%82o+Szosy+%28%C5%BBerniki+G%C3%B3rne%29%7CKo%C5%9Bci%C3%B3%C5%82+ewangelicki+na+Muchoborze+Wielkim%7CKo%C5%9Bci%C3%B3%C5%82+%C5%9Bw.+Ducha+we+Wroc%C5%82awiu+%28Tarnogaj%29%7CKrak%C3%B3w+Grzeg%C3%B3rzki%7CKrak%C3%B3w+Grzeg%C3%B3rzki+%28linia+kolejowa+nr+111%29%7CKrak%C3%B3w+Grzeg%C3%B3rzki+%28linia+kolejowa+nr+629%29%7CKrasny+Borek+%28rejon+wilejski%29",
+      "retrieved_at": "2026-12-15T18:56:04.293124+00:00",
+      "status": 200,
+      "size": 5955,
+      "sha256": "dc4d84ea5c8019d8e2894a67b461e250559c6f3af98d08e4c6887fb58d5527ff"
+    },
+    "sources/plwiki_candidates_fix2_3.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Kruh%C5%82y+Borek%7CKsi%C4%99%C5%BCe+Kowale%7CKu%C5%BAniki%7CKu%C5%BAniki+%28Wroc%C5%82aw%29%7CKu%C5%BAniki+%28wojew%C3%B3dztwo+kujawsko-pomorskie%29%7CKu%C5%BAniki+%28wojew%C3%B3dztwo+wielkopolskie%29%7CLipa+Piotrowska%7CLipusz+%28gmina%29%7CL%C4%85dowisko+%C5%BBerniki%7CMaciej%C3%B3w+%28Nowy+Gaj%29%7CMarian%C3%B3w+%28%C5%BBerniki+G%C3%B3rne%29%7CMazury+%28gmina+Kowale+Oleckie%29%7CMa%C5%9Blice%7CMa%C5%9Blice+Ma%C5%82e%7CMa%C5%9Blice+Wielkie%7CMuchob%C3%B3r+Ma%C5%82y%7CMuchob%C3%B3r+Wielki%7CNowy+Borek+%28wojew%C3%B3dztwo+podlaskie%29%7CNowy+Dw%C3%B3r%7CNowy+Dw%C3%B3r+%28Hopowo%29%7CNowy+Dw%C3%B3r+%28Kowalowice%29%7CNowy+Dw%C3%B3r+%28Wroc%C5%82aw%29%7CNowy+Dw%C3%B3r+%28gmina+Koronowo%29%7CNowy+Dw%C3%B3r+%28gmina+w+wojew%C3%B3dztwie+nowogr%C3%B3dzkim%29%7CNowy+Dw%C3%B3r+%28gmina+w+wojew%C3%B3dztwie+wo%C5%82y%C5%84skim%29%7CNowy+Dw%C3%B3r+%28gmina+w+wojew%C3%B3dztwie+w%C5%82oc%C5%82awskim%29%7CNowy+Dw%C3%B3r+%28gmina%29%7CNowy+Dw%C3%B3r+%28gromada+w+powiecie+d%C4%85browskim%29%7CNowy+Dw%C3%B3r+%28gromada+w+powiecie+radziejowskim%29%7CNowy+Dw%C3%B3r+%28gromada+w+powiecie+szczycie%C5%84skim%29%7CNowy+Dw%C3%B3r+%28osada+le%C5%9Bna+w+powiecie+dzia%C5%82dowskim%29%7CNowy+Dw%C3%B3r+%28powiat+chojnicki%29%7CNowy+Dw%C3%B3r+%28powiat+elbl%C4%85ski%29%7CNowy+Dw%C3%B3r+%28powiat+kartuski%29%7CNowy+Dw%C3%B3r+%28powiat+kwidzy%C5%84ski%29%7CNowy+Dw%C3%B3r+%28powiat+ostr%C3%B3dzki%29%7CNowy+Dw%C3%B3r+%28powiat+pilski%29%7CNowy+Dw%C3%B3r+%28powiat+s%C4%99pole%C5%84ski%29%7CNowy+Dw%C3%B3r+%28powiat+tczewski%29%7CNowy+Dw%C3%B3r+%28powiat+trzebnicki%29%7CNowy+Dw%C3%B3r+%28powiat+z%C5%82otowski%29%7CNowy+Dw%C3%B3r+%28rejon+g%C5%82%C4%99bocki%29%7CNowy+Dw%C3%B3r+%28rejon+miorski%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Mie%C5%BCany%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Nowy+Dw%C3%B3r%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Urzecze%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Widze%29%7CNowy+Dw%C3%B3r+%28wie%C5%9B+w+powiecie+dzia%C5%82dowskim%29%7CNowy+Dw%C3%B3r+%28wie%C5%9B+w+wojew%C3%B3dztwie+%C5%82%C3%B3dzkim%29%7CNowy+Dw%C3%B3r+%28wojew%C3%B3dztwo+podlaskie%29",
+      "retrieved_at": "2026-12-15T18:56:07.805639+00:00",
+      "status": 200,
+      "size": 6145,
+      "sha256": "2aa507e9917d0e3a5cd1d115d1db9bbb3540d24e551cfc0bf878f3f192457605"
+    },
+    "sources/plwiki_candidates_fix2_4.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Nowy+Dw%C3%B3r+%28wojew%C3%B3dztwo+%C5%9Bwi%C4%99tokrzyskie%29%7CNowy+Dw%C3%B3r+Bratia%C5%84ski+%28gmina%29%7CNowy+Dw%C3%B3r+Gda%C5%84ski%7CNowy+Dw%C3%B3r+Gda%C5%84ski+%28gmina%29%7CNowy+Dw%C3%B3r+Gda%C5%84ski+W%C4%85skotorowy%7CNowy+Dw%C3%B3r+Mazowiecki%7CNowy+Dw%C3%B3r+Momaj%C5%84ski%7CNowy+Dw%C3%B3r+Wejherowski%7CNowy+Dw%C3%B3r+Wejherowski+%28gromada%29%7CNowy+Dw%C3%B3r+w+Kowarach%7COsiedle+mieszkaniowe+Tarnogaj+we+Wroc%C5%82awiu%7CO%C5%82taszyn%7CParafia+Matki+Bo%C5%BCej+Kr%C3%B3lowej+Polski+w+Krakowie+%28Bie%C5%84czyce%29%7CParafia+Mi%C5%82osierdzia+Bo%C5%BCego+w+Krakowie+%28Grzeg%C3%B3rzki%29%7CParafia+%C5%9Bw.+J%C3%B3zefa+Oblubie%C5%84ca+Naj%C5%9Bwi%C4%99tszej+Maryi+Panny+w+Krakowie+%28Bie%C5%84czyce%29%7CParafia+%C5%9Bw.+Kazimierza+w+Krakowie+%28Grzeg%C3%B3rzki%29%7CParafia+%C5%9Bw.+Stanis%C5%82awa+Biskupa+i+M%C4%99czennika+w+Krakowie+%28Grzeg%C3%B3rzki%29%7CPark+Plac+Grunwaldzki%7CPetrov+Gaj%7CPlac+Grunwaldzki%7CPlac+Grunwaldzki+%28osiedle+Wroc%C5%82awia%29%7CPlac+Grunwaldzki+w+Bytomiu%7CPlac+Grunwaldzki+w+Gorzowie+Wielkopolskim%7CPlac+Grunwaldzki+w+Katowicach%7CPlac+Grunwaldzki+w+Szczecinie%7CPlac+Grunwaldzki+w+Warszawie%7CPlac+Grunwaldzki+w+Wa%C5%82brzychu%7CPlac+Grunwaldzki+w+%C5%BBywcu%7CPlac+Grunwaldzki+we+Wroc%C5%82awiu%7CPlac%C3%B3wka+Stra%C5%BCy+Celnej+%E2%80%9EBorek%E2%80%9D%7CPlac%C3%B3wka+Stra%C5%BCy+Celnej+%E2%80%9EKowale%E2%80%9D%7CPlac%C3%B3wka+Stra%C5%BCy+Granicznej+I+linii+%E2%80%9EBorek%E2%80%9D%7CPodlesie+%28%C5%BBerniki+G%C3%B3rne%29%7CRezerwat+przyrody+Borek+%28wojew%C3%B3dztwo+kujawsko-pomorskie%29%7CRezerwat+przyrody+Gaj+Kraje%C5%84ski%7CRogojny+%28gmina+Kowale+Oleckie%29%7CStra%C5%BCnica+KOP+%E2%80%9ECzarne+Kowale%E2%80%9D%7CStra%C5%BCnica+KOP+%E2%80%9EKorno%E2%80%9D%7CStra%C5%BCnica+WOP+Romaliny%7CSynagoga+w+Bytomiu+%28plac+Grunwaldzki+6%29%7CSzeszki+%28gmina+Kowale+Oleckie%29%7CSzewczenkowski+gaj+%28skansen%29%7CTarnogaj%7CWielkopole+%28powiat+w%C5%82oszczowski%29%7CWroc%C5%82aw+Kowale%7CWroc%C5%82aw+Ku%C5%BAniki%7CWroc%C5%82aw+Nowy+Dw%C3%B3r%7CWroc%C5%82aw+%C5%BBerniki%7CWroc%C5%82awska+Kolej+Dojazdowa%7CZakupniki+%28%C5%BBerniki+G%C3%B3rne%29",
+      "retrieved_at": "2026-12-15T18:56:11.359434+00:00",
+      "status": 200,
+      "size": 6296,
+      "sha256": "4cebc2a93db0158ccd8b8681c5c18695e584c95873294dc35dd4642d887a73a9"
+    },
+    "sources/plwiki_candidates_fix2_5.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Zamek+Nowy+Dw%C3%B3r+w+Wa%C5%82brzychu%7CZb%C4%85szy%C5%84+%28gromada%29%7CZielony+Gaj+%28powiat+sok%C3%B3lski%29%7CZielonyj+Gaj+%28rejon+rylski%29%7CZ%C5%82oty+Borek%7C%C5%9Awit+Nowy+Dw%C3%B3r+Mazowiecki%7C%C5%9Awi%C4%99ty+gaj+%28antropologia%29%7C%C5%BBerniki+%28Wroc%C5%82aw%29%7C%C5%BBerniki+%28powiat+inowroc%C5%82awski%29%7C%C5%BBerniki+%28powiat+obornicki%29%7C%C5%BBerniki+%28powiat+opatowski%29%7C%C5%BBerniki+%28powiat+wrzesi%C5%84ski%29%7C%C5%BBerniki+%28wojew%C3%B3dztwo+%C5%82%C3%B3dzkie%29%7C%C5%BBerniki+G%C3%B3rne%7C%C5%BBerniki+G%C3%B3rne-Kolonia%7C%C5%BBerniki+Wroc%C5%82awskie%7C%C5%BBerniki-Grabie%7C%C5%BBerniki-Gr%C3%B3jec",
+      "retrieved_at": "2026-12-15T18:56:14.856173+00:00",
+      "status": 200,
+      "size": 2155,
+      "sha256": "3483acb38446b4e83a428dd2861bc2de2f0c2bf113fa3112f7adc97eb0bf426c"
+    },
+    "sources/plwiki_search_fix2/212200.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Bystra%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:20.615985+00:00",
+      "status": 200,
+      "size": 7840,
+      "sha256": "39319257215bdc1225ba117f00633fe80f00eed6534ff68532a75ebedc6bb4a7"
+    },
+    "sources/plwiki_search_fix2/212201.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Brze%C5%BAnica%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:21.205397+00:00",
+      "status": 200,
+      "size": 8577,
+      "sha256": "95ba7cabe5bc21b6719a83e247a68351a48de61f706e12a0c75cbdde207eaa55"
+    },
+    "sources/plwiki_search_fix2/212202.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Bie%C5%84czyce%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:21.743888+00:00",
+      "status": 200,
+      "size": 4139,
+      "sha256": "d51c487a7237ffdabd0ab3728c9bb6a81c558549763a3417646a7a0225b1260c"
+    },
+    "sources/plwiki_search_fix2/212203.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22%C5%BBerniki%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:22.262135+00:00",
+      "status": 200,
+      "size": 8716,
+      "sha256": "21ac22cc03deae55c97160826bc4c4eddcb672e1fb0590bb944eaa1f353ece6a"
+    },
+    "sources/plwiki_search_fix2/212204.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22O%C5%82taszyn%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:22.806106+00:00",
+      "status": 200,
+      "size": 439,
+      "sha256": "ab74cae194cbdb2fc8b378afb10f5b6a47b6d650e853eca6465b6577c8cb9d12"
+    },
+    "sources/plwiki_search_fix2/212205.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Obora%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:23.347644+00:00",
+      "status": 200,
+      "size": 6707,
+      "sha256": "f3d5438484568617557f1861318a4df92fd43c25b5284bdf0134c4ac93b32e1f"
+    },
+    "sources/plwiki_search_fix2/212206.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Ma%C5%9Blice%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:23.881141+00:00",
+      "status": 200,
+      "size": 1253,
+      "sha256": "5fedb8d1d19a857fc49128f9f65544fd539585d68299631a9525e6783ed863ce"
+    },
+    "sources/plwiki_search_fix2/212207.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Lipa+Piotrowska%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:24.403758+00:00",
+      "status": 200,
+      "size": 574,
+      "sha256": "36f9f152d84f00758b359f4ffd734194c23e000881aab75e4836a08a4b24e0f6"
+    },
+    "sources/plwiki_search_fix2/212208.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Grzeg%C3%B3rzki%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:24.949079+00:00",
+      "status": 200,
+      "size": 3712,
+      "sha256": "c27c9c3b2fe9bb9503ad360b56d1807ff1051dc74094be1d4a88e48c00b944bb"
+    },
+    "sources/plwiki_search_fix2/212209.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Ku%C5%BAniki%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:25.468788+00:00",
+      "status": 200,
+      "size": 2073,
+      "sha256": "84c42fe43fd9f59d3e5396a8fb3a2f8aca7665ddf39fd9e0ed0020c6f99374f5"
+    },
+    "sources/plwiki_search_fix2/212210.html": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Muchob%C3%B3r+Ma%C5%82y%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:26.019518+00:00",
+      "status": 429,
+      "size": 274,
+      "sha256": "04e45eda85ad9a9283354a3d3cbe65f274e4602a46457e6c0395dbf63858d5b0"
+    },
+    "sources/plwiki_search_fix2/212210.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Muchob%C3%B3r+Ma%C5%82y%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:24.138129+00:00",
+      "status": 200,
+      "size": 467,
+      "sha256": "61a6babb57c5e45f7c6423282a5fedae3637e174b8cef2b7ec53173ca899851f"
+    },
+    "sources/plwiki_search_fix2/212211.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Muchob%C3%B3r+Wielki%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:27.701175+00:00",
+      "status": 200,
+      "size": 930,
+      "sha256": "4a30797f2d610fcd010ee3d941fbc2b6dd4beeab40ca5a5041dad1ee8480c6d0"
+    },
+    "sources/plwiki_search_fix2/212212.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Nowy+Dw%C3%B3r%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:31.207897+00:00",
+      "status": 200,
+      "size": 22416,
+      "sha256": "5b9a4ac7600466244a3ddab51e4e33b074c9aa3795b0f122f83c95ebe7afb592"
+    },
+    "sources/plwiki_search_fix2/212213.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Borek%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:35.133970+00:00",
+      "status": 200,
+      "size": 18940,
+      "sha256": "fe4c8951b83cb028b0f0435df8c2886851fc177335f5175b4603997df907da1c"
+    },
+    "sources/plwiki_search_fix2/212214.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Gaj%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:38.987179+00:00",
+      "status": 200,
+      "size": 20219,
+      "sha256": "5a153e821b7a5c5bbdea4d843b160627aa8b1ceb6f38187414bccc40f05105e7"
+    },
+    "sources/plwiki_search_fix2/212217.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Tarnogaj%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:42.811383+00:00",
+      "status": 200,
+      "size": 1279,
+      "sha256": "223edd4b1aecd812fa16092b42d109543ef914feed4cf6323a026842f046f728"
+    },
+    "sources/plwiki_search_fix2/212218.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Kleczk%C3%B3w%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:46.311640+00:00",
+      "status": 200,
+      "size": 421,
+      "sha256": "0a5925467063efc717793d8ccfdd7ccc81257799d593fe3c79d3088deb452006"
+    },
+    "sources/plwiki_search_fix2/212219.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Plac+Grunwaldzki%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:49.830999+00:00",
+      "status": 200,
+      "size": 5182,
+      "sha256": "6449dba1cbb7135d5edc06d5583818694b846907bfdce5503facac1c13239f47"
+    },
+    "sources/plwiki_search_fix2/212220.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Kowale%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:53.439024+00:00",
+      "status": 200,
+      "size": 19897,
+      "sha256": "1c986298e37fdb96068e1ad3d5429a55d53f7b2008f88a4faaf250f35968d018"
+    },
+    "sources/polish_titles_fix2.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Bie%C5%84czyce+%28Krak%C3%B3w%29%7CGrzeg%C3%B3rzki+%28Krak%C3%B3w%29%7C%C5%BBerniki+%28Wroc%C5%82aw%29%7CO%C5%82taszyn%7CMa%C5%9Blice%7CLipa+Piotrowska%7CKu%C5%BAniki+%28Wroc%C5%82aw%29%7CMuchob%C3%B3r+Ma%C5%82y%7CMuchob%C3%B3r+Wielki%7CNowy+Dw%C3%B3r+%28Wroc%C5%82aw%29%7CBorek+%28Wroc%C5%82aw%29%7CGaj+%28Wroc%C5%82aw%29%7CTarnogaj%7CKleczk%C3%B3w%7CPlac+Grunwaldzki+%28Wroc%C5%82aw%29%7CKowale+%28Wroc%C5%82aw%29%7CBystra+%28powiat+gorlicki%29%7CBrze%C5%BAnica+%28powiat+boche%C5%84ski%29%7CObora+%28powiat+lubi%C5%84ski%29%7CHuby+%28Wroc%C5%82aw%29%7CJagodno+%28Wroc%C5%82aw%29",
+      "retrieved_at": "2026-12-15T18:53:50.656221+00:00",
+      "status": 200,
+      "size": 2279,
+      "sha256": "b5d83f0686788afc185883b30c1657148dbaadfd1e817fd21ea53bcb32a48589"
+    },
+    "sources/retained/08fab4859cdac2ee_Q4981447.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4981447.json",
+      "retrieved_at": "2026-12-13T07:33:18.445407+00:00",
+      "status": 200,
+      "size": 19612,
+      "sha256": "08fab4859cdac2eebc93abbc35307bfcb4be258ee6aeb1d9ac71cbcae3f234bd"
+    },
+    "sources/retained/1ad3461c774625ed_A03_Granice_gmin.shp": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:21.399889+00:00",
+      "status": null,
+      "size": 83485764,
+      "sha256": "1ad3461c774625ede261e183dcc841605eab76b82185f7831c392bcb60233ac5"
+    },
+    "sources/retained/1b7db3fd7af3391c_simc2021_stat.zip": {
+      "url": "https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx",
+      "retrieved_at": "2026-10-20T07:55:26.437600+00:00",
+      "status": null,
+      "size": 4530590,
+      "sha256": "1b7db3fd7af3391c8e387092164253732f3d0ce2f2a07c43e9f1dcba3b8e28fd"
+    },
+    "sources/retained/1d73d2a118be0020_A02_Granice_powiatow.prj": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:20.890448+00:00",
+      "status": null,
+      "size": 147,
+      "sha256": "1d73d2a118be0020575764d43a69c16a11d0cecfae4a5a6499179943a5343486"
+    },
+    "sources/retained/1d73d2a118be0020_A03_Granice_gmin.prj": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:21.065425+00:00",
+      "status": null,
+      "size": 147,
+      "sha256": "1d73d2a118be0020575764d43a69c16a11d0cecfae4a5a6499179943a5343486"
+    },
+    "sources/retained/2951eb7986df0223_bdl_variable.json": {
+      "url": "https://bdl.stat.gov.pl/api/v1/variables/1639616?format=json",
+      "retrieved_at": "2026-12-13T07:34:12.703300+00:00",
+      "status": 200,
+      "size": 120,
+      "sha256": "2951eb7986df02236526a26910dea6da934262a6950cc0439f6234fcad6c2917"
+    },
+    "sources/retained/35d6e6ccb8a97797_wd_053.json": {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q637708%7CQ638725%7CQ639212%7CQ639224%7CQ639241%7CQ640109%7CQ640223%7CQ640355%7CQ640368%7CQ640453%7CQ640469%7CQ640493%7CQ6405232%7CQ641847%7CQ6420863%7CQ6420933%7CQ642192%7CQ642416%7CQ6424564%7CQ6428853%7CQ6429346%7CQ643085%7CQ6433708%7CQ6434930%7CQ6435575%7CQ6435578%7CQ6435596%7CQ6435791%7CQ6436013%7CQ6436225%7CQ643761%7CQ6439132%7CQ643915%7CQ6439731%7CQ6439891%7CQ6439923%7CQ6439943%7CQ6440009%7CQ644002%7CQ6440266&props=claims%7Clabels%7Caliases&languages=pl%7Cen&format=json&formatversion=2",
+      "retrieved_at": "2026-10-20T07:59:02.312248+00:00",
+      "status": null,
+      "size": 799471,
+      "sha256": "35d6e6ccb8a977978c924bc0dc57d54ae84c00700327447be7075f4df90e5cf7"
+    },
+    "sources/retained/383eac1579b69419_wmrodz.zip": {
+      "url": "https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx",
+      "retrieved_at": "2026-10-08T09:44:15.576929+00:00",
+      "status": null,
+      "size": 48607,
+      "sha256": "383eac1579b69419b2fff7da6a25221ad70c03cb5360eed09f844bf419bbcad9"
+    },
+    "sources/retained/3ad3031f5503a440_A02_Granice_powiatow.cpg": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:20.886478+00:00",
+      "status": null,
+      "size": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "sources/retained/3ad3031f5503a440_A03_Granice_gmin.cpg": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:21.052003+00:00",
+      "status": null,
+      "size": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "sources/retained/3d6670660a142aa2_prg_terms.json": {
+      "url": "https://api.dane.gov.pl/datasets/726",
+      "retrieved_at": "2026-12-13T07:33:57.727573+00:00",
+      "status": 200,
+      "size": 4981,
+      "sha256": "3d6670660a142aa2752ed66bdd88247f56c9d56b0e7e74daefaddd801651a94d"
+    },
+    "sources/retained/40dc1b41a31a0a86_gdansk_dzielnice.zip": {
+      "url": "https://ckan.multimediagdansk.pl/dataset/6a7eb20f-7b5a-478c-a5c6-385ff0c4247d/resource/9ebca2d2-7771-49c3-9321-2165cc61e3a3/download/dzielnice.zip",
+      "retrieved_at": "2026-12-13T07:34:14.664244+00:00",
+      "status": 200,
+      "size": 147730,
+      "sha256": "40dc1b41a31a0a86928b93c278aae90cc7b230b547de613a86134b951ed0773f"
+    },
+    "sources/retained/4b54ffdd57d3e69d_gminy_wd_007.json": {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1995967%7CQ1996183%7CQ1996688%7CQ1998673%7CQ2001557%7CQ2002467%7CQ2006547%7CQ2012175%7CQ2013016%7CQ2013773%7CQ2014506%7CQ2014515%7CQ2015471%7CQ201729%7CQ2019532%7CQ2020391%7CQ2020403%7CQ2020414%7CQ2020427%7CQ2020448%7CQ2020457%7CQ2020715%7CQ2020850%7CQ2020877%7CQ2020886%7CQ2020894%7CQ202160%7CQ2022205%7CQ2022813%7CQ2023951%7CQ2025022%7CQ2026113%7CQ2026294%7CQ2027054%7CQ2030445%7CQ2039533%7CQ2040997%7CQ2046780%7CQ2048120%7CQ2049384&props=claims%7Clabels%7Caliases&format=json&formatversion=2",
+      "retrieved_at": "2026-10-29T10:14:54.061726+00:00",
+      "status": 200,
+      "size": 638775,
+      "sha256": "4b54ffdd57d3e69de2efbb68d864511b2bdb8ee146a0b18e20ed428eaea143d4"
+    },
+    "sources/retained/4f8e2280489a0704_bdl_terms.json": {
+      "url": "https://api.dane.gov.pl/datasets/1036",
+      "retrieved_at": "2026-12-13T07:34:09.472308+00:00",
+      "status": 200,
+      "size": 5182,
+      "sha256": "4f8e2280489a070474e0c2431cd2f3a08b08cebef1c2e5426402c86d320d46e1"
+    },
+    "sources/retained/54d6d49d5432725a_Q5004544.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5004544.json",
+      "retrieved_at": "2026-12-13T07:33:19.496747+00:00",
+      "status": 200,
+      "size": 20604,
+      "sha256": "54d6d49d5432725af5c7af9825f9042a6fe060289b4aba7536508107f9b7daa0"
+    },
+    "sources/retained/5bcc7c2f341fb938_Q1836974.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1836974.json",
+      "retrieved_at": "2026-12-13T07:32:35.908007+00:00",
+      "status": 200,
+      "size": 24377,
+      "sha256": "5bcc7c2f341fb938f7ecb142e1d6951c3c7c3125ba23b05ed0400dcc5f2c5b73"
+    },
+    "sources/retained/5d4111da14565c80_Q2192638.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2192638.json",
+      "retrieved_at": "2026-12-13T07:32:44.362075+00:00",
+      "status": 200,
+      "size": 21459,
+      "sha256": "5d4111da14565c8032e02fc3d0a74d69da5c5bb606cf23717c5f6271fcd0145a"
+    },
+    "sources/retained/5eea00a116e88c9b_gus_copyright.html": {
+      "url": "https://stat.gov.pl/copyright?contrast=default",
+      "retrieved_at": "2026-12-13T07:33:54.225806+00:00",
+      "status": 200,
+      "size": 37400,
+      "sha256": "5eea00a116e88c9b9d9e1b5c567ca7eb98ecffb62d25056b0d0f0a8ccfe2d39e"
+    },
+    "sources/retained/5fa8911a0f34e2f3_prng_terms.html": {
+      "url": "https://www.geoportal.gov.pl/pl/dane/panstwowy-rejestr-nazw-geograficznych-prng/",
+      "retrieved_at": "2026-12-13T07:33:55.377816+00:00",
+      "status": 200,
+      "size": 104149,
+      "sha256": "5fa8911a0f34e2f302459a549569bbe6ff3b7ca035071b5cadd460f2c5f6a1c6"
+    },
+    "sources/retained/65c8596b64b37a70_wikidata_terms.html": {
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "retrieved_at": "2026-12-13T07:34:13.692640+00:00",
+      "status": 200,
+      "size": 66259,
+      "sha256": "65c8596b64b37a701ceec5f48f8577418257ca5ea61d16d757e5b617017b309c"
+    },
+    "sources/retained/6c9e30e5d65abce8_complete_current_bindings.json": {
+      "url": null,
+      "retrieved_at": null,
+      "status": null,
+      "size": 1958533,
+      "sha256": "6c9e30e5d65abce880dde476692d693df6c0b279cc971b3cc86519adb37471e4"
+    },
+    "sources/retained/6d011c50fdf40b5f_A02_Granice_powiatow.shp": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:21.024068+00:00",
+      "status": null,
+      "size": 34995724,
+      "sha256": "6d011c50fdf40b5fc0c50617ce78774aadb52ce422b3dede41985940265305a0"
+    },
+    "sources/retained/742d73c727992691_prng_localities.zip": {
+      "url": "https://api.dane.gov.pl/media/resources/20201112/PRNG_MIEJSCOWOSCI_SHP_80d8f8d9.zip",
+      "retrieved_at": "2026-12-02T19:17:44.684153+00:00",
+      "status": 200,
+      "size": 20736090,
+      "sha256": "742d73c727992691e575cdd65d84512113c535ed59fa33cb246120abaa1d98ff"
+    },
+    "sources/retained/769b253634778998_Q101575.json": {
+      "url": null,
+      "retrieved_at": null,
+      "status": null,
+      "size": 40019,
+      "sha256": "769b253634778998cbf68c8c151cb41306196b1c59d19b37a1e24b54e437cb6a"
+    },
+    "sources/retained/8158ebba602d395d_A03_Granice_gmin.dbf": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:21.056561+00:00",
+      "status": null,
+      "size": 3114554,
+      "sha256": "8158ebba602d395d20979331ea2a8ccc9b6b011839b0c4acd6ff9ab785350f62"
+    },
+    "sources/retained/99b7f51d91086bc5_gdansk_dataset.json": {
+      "url": "https://ckan.multimediagdansk.pl/api/3/action/package_show?id=granice-dzielnic-w-gdansku",
+      "retrieved_at": "2026-12-13T07:34:14.042826+00:00",
+      "status": 200,
+      "size": 3063,
+      "sha256": "99b7f51d91086bc5577ff14bfad66661894fe4862b212a6277de52aa478a3a49"
+    },
+    "sources/retained/Komorniki_population.json": {
+      "url": null,
+      "retrieved_at": null,
+      "status": null,
+      "size": 397,
+      "sha256": "1055171e99c5550906d1dc24353f96b61e2b18f150df2a0070ab661e3411833e"
+    },
+    "sources/retained/a83f8b13f4baee60_simc2026.zip": {
+      "url": "https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx",
+      "retrieved_at": "2026-10-20T07:58:56.328885+00:00",
+      "status": null,
+      "size": 3349779,
+      "sha256": "a83f8b13f4baee60933e78d7911ada7c4dc19eaef686d68dac7187da3d70a0ee"
+    },
+    "sources/retained/ab1e1c5d6f8e4f49_Q5004546.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5004546.json",
+      "retrieved_at": "2026-12-13T07:33:20.551984+00:00",
+      "status": 200,
+      "size": 23382,
+      "sha256": "ab1e1c5d6f8e4f49dac8d15cab807f34d6f434107b8d0c315635b8d1db359e84"
+    },
+    "sources/retained/b27afe4d145533cd_A02_Granice_powiatow.shx": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:21.047811+00:00",
+      "status": null,
+      "size": 3140,
+      "sha256": "b27afe4d145533cd7bff3a55d8ef0ce811a231fb495c6772842511da13faffe0"
+    },
+    "sources/retained/b39239b7d4987671_A03_Granice_gmin.shx": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:21.444838+00:00",
+      "status": null,
+      "size": 19932,
+      "sha256": "b39239b7d4987671bee89f98422a078869e40fae6edbcf94754d7c9f6d4d43d2"
+    },
+    "sources/retained/b429d80d804cf31a_archive_wd_b7b99b13f6a9693676f1.json": {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q629429%7CQ630572%7CQ630967%7CQ6318668%7CQ6320930%7CQ6320938%7CQ6320943%7CQ6320951%7CQ6320954%7CQ6320957%7CQ6320960%7CQ6320964%7CQ6320967%7CQ6320972%7CQ6320976%7CQ6320984%7CQ6320993%7CQ6321003%7CQ6321016%7CQ6321021%7CQ6322121%7CQ633387%7CQ634275%7CQ6343955%7CQ6344894%7CQ6353146%7CQ6353150%7CQ6357437%7CQ6358284%7CQ6358290%7CQ6358372%7CQ6358425%7CQ636409%7CQ6364882%7CQ6369055%7CQ6372951%7CQ6372955%7CQ6373899%7CQ637708%7CQ6380112%7CQ6381909%7CQ638725%7CQ639212%7CQ639224%7CQ639241%7CQ640109%7CQ640223%7CQ640355%7CQ640368%7CQ640453&props=claims%7Clabels%7Caliases%7Cdescriptions&format=json&maxlag=10&redirects=yes&maxage=0&smaxage=0",
+      "retrieved_at": "2026-10-08T10:04:40.599988+00:00",
+      "status": null,
+      "size": 901809,
+      "sha256": "b429d80d804cf31afe6eeeb2bdd067fb56d9c951989cabd120fd86f82070127d"
+    },
+    "sources/retained/b717b3715fd8f1da_A02_Granice_powiatow.dbf": {
+      "url": "https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip",
+      "retrieved_at": "2026-10-09T05:11:20.888440+00:00",
+      "status": null,
+      "size": 478210,
+      "sha256": "b717b3715fd8f1da47de099c8bc9ce3380af9f39ef1111a4e13e4f6c78656530"
+    },
+    "sources/retained/bee14e41af381bd4_terc2026.zip": {
+      "url": "https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx",
+      "retrieved_at": "2026-10-20T07:58:58.011467+00:00",
+      "status": null,
+      "size": 132057,
+      "sha256": "bee14e41af381bd49a2f8ca8e0de9a857de389b637cbf5052d0ec94422aadd72"
+    },
+    "sources/retained/c59ae9bebe53af1e_Q554290.json": {
+      "url": null,
+      "retrieved_at": null,
+      "status": null,
+      "size": 17893,
+      "sha256": "c59ae9bebe53af1e3fae639399c0c739d97a87d7d3ecb8001ed98579fead8a41"
+    },
+    "sources/retained/cities1000.zip": {
+      "url": "https://download.geonames.org/export/dump/cities1000.zip",
+      "retrieved_at": "2026-11-14T08:12:04.457147+00:00",
+      "status": null,
+      "size": 11095530,
+      "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+    },
+    "sources/retained/d7937e4118325bda_archive_wd_58e217a08aa51523ac77.json": {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q931135%7CQ9311866%7CQ9311984%7CQ931553%7CQ9323733%7CQ9323875%7CQ9324104%7CQ9324306%7CQ9325912%7CQ93323%7CQ9336321%7CQ9336384%7CQ9337662%7CQ9339212%7CQ9339216%7CQ9339725%7CQ9343639%7CQ9343640%7CQ9343646%7CQ934534%7CQ934785%7CQ934815%7CQ935111%7CQ935120%7CQ9352560%7CQ9352757%7CQ9353544%7CQ9357396%7CQ935744%7CQ935756%7CQ935784%7CQ935966%7CQ936097%7CQ936101%7CQ9362120%7CQ9362498%7CQ9364509%7CQ936933%7CQ937245%7CQ9372933%7CQ9373319%7CQ9373335%7CQ9373336%7CQ9374363%7CQ9374630%7CQ9375565%7CQ9377601%7CQ9380211%7CQ9380212%7CQ9381325&props=claims%7Clabels%7Caliases%7Cdescriptions&format=json&maxlag=10&redirects=yes&maxage=0&smaxage=0",
+      "retrieved_at": "2026-10-08T10:06:43.557918+00:00",
+      "status": null,
+      "size": 916051,
+      "sha256": "d7937e4118325bda8b683be10d29c2e77371eb2773163f2199e9c78d7e79fd44"
+    },
+    "sources/retained/dca432ec8615e262_Q4981461.json": {
+      "url": null,
+      "retrieved_at": null,
+      "status": null,
+      "size": 22832,
+      "sha256": "dca432ec8615e262711729bbeb703232c21e5aa5f373839aa9c136a3c9f430a4"
+    },
+    "sources/retained/e2e8e31c4e10f445_iana_zone.tab": {
+      "url": "https://data.iana.org/time-zones/tzdb/zone.tab",
+      "retrieved_at": "2026-12-13T07:33:54.162253+00:00",
+      "status": 200,
+      "size": 18809,
+      "sha256": "e2e8e31c4e10f44576c79345e76060591dbb3eef6ce14e006afc8a373caa9593"
+    },
+    "sources/retained/gus_centroids.html": {
+      "url": "https://stat.gov.pl/statystyki-eksperymentalne/obszary-funkcjonalne-oraz-dostepnosc-terytorialna/oszacowanie-czasu-przejazdu-i-odleglosci-pomiedzy-gminami-w-polsce-w-2021-roku,11,2.html",
+      "retrieved_at": "2026-12-14T14:53:48.031242+00:00",
+      "status": 200,
+      "size": 43076,
+      "sha256": "0208dd661926647d0356c9974cefb313ba0468514dd2f4122ee6e1f82224243d"
+    },
+    "sources/retained/macierz_dostepnosci_20210331.xlsx": {
+      "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/6338/11/2/1/macierz_dostepnosci_20210331.xlsx",
+      "retrieved_at": "2026-12-14T13:54:26.510091+00:00",
+      "status": 200,
+      "size": 274061073,
+      "sha256": "7df3db638959d8ceceba8c625374e0c91e5f5998ecb4dcce34b958d4975ee939"
+    },
+    "sources/retained/population2026.zip": {
+      "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5468/6/41/1/ludnosc_stan_i_struktura_30.06.2026.zip",
+      "retrieved_at": "2026-10-20T07:59:29.221834+00:00",
+      "status": null,
+      "size": 10358403,
+      "sha256": "e2dbf0869c9423f4986b8994eb39c8b45ead0fc09d025df8f570bd8563c03741"
+    },
+    "sources/wikidata/Q1168128.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1168128.json",
+      "retrieved_at": "2026-12-15T17:54:00.021790+00:00",
+      "status": 200,
+      "size": 6593,
+      "sha256": "7b02526bff735d1840196d3f09400523ea1a5c527474d183ce2a481579f97e3d"
+    },
+    "sources/wikidata/Q11716167.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11716167.json",
+      "retrieved_at": "2026-12-15T17:54:01.131388+00:00",
+      "status": 200,
+      "size": 5301,
+      "sha256": "700c08d86be1d388ab9768d051c3a5fb27124eae20b469c1831203609a032f09"
+    },
+    "sources/wikidata/Q11716168.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11716168.json",
+      "retrieved_at": "2026-12-15T17:54:02.233670+00:00",
+      "status": 200,
+      "size": 15043,
+      "sha256": "c358adc690a1b122df3a2b9a642dc7057e2af6fe52f2339742d16ef57a975218"
+    },
+    "sources/wikidata/Q11739920.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11739920.json",
+      "retrieved_at": "2026-12-15T17:54:03.343875+00:00",
+      "status": 200,
+      "size": 7901,
+      "sha256": "e0766e1e8fdd60b40a1a32c4313803128049855f51b79e18ed3dc39f68e9a86f"
+    },
+    "sources/wikidata/Q11744456.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11744456.json",
+      "retrieved_at": "2026-12-15T17:54:04.453939+00:00",
+      "status": 200,
+      "size": 7374,
+      "sha256": "2b4d2bb799ba025bb9bc39a891aae49a73292a4a6488e2a4f659edd190d099e3"
+    },
+    "sources/wikidata/Q11751513.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11751513.json",
+      "retrieved_at": "2026-12-15T17:54:05.558374+00:00",
+      "status": 200,
+      "size": 11782,
+      "sha256": "2b35b8f0f6b003cd17b89d06785eb285b73b3fa298e772391597733c3223f556"
+    },
+    "sources/wikidata/Q11751514.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11751514.json",
+      "retrieved_at": "2026-12-15T17:54:06.668436+00:00",
+      "status": 200,
+      "size": 7776,
+      "sha256": "70360825bffabba57d949da6d14f77f1bb2850ec833a79dc1407a2be731dcb35"
+    },
+    "sources/wikidata/Q11757648.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11757648.json",
+      "retrieved_at": "2026-12-15T17:54:07.776679+00:00",
+      "status": 200,
+      "size": 6047,
+      "sha256": "c6aa86b5ada51236f1aab0fbdcf1b2285cf047ff2397dad794076bd604c4e9fb"
+    },
+    "sources/wikidata/Q11772669.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11772669.json",
+      "retrieved_at": "2026-12-15T17:54:08.877603+00:00",
+      "status": 200,
+      "size": 6139,
+      "sha256": "8239fb97631bd5fb455c2c121624079a2f1ca8c8088bca2e640c1d32e1230543"
+    },
+    "sources/wikidata/Q11786468.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11786468.json",
+      "retrieved_at": "2026-12-15T17:54:09.983637+00:00",
+      "status": 200,
+      "size": 7038,
+      "sha256": "ff9803d9075932744e3a4e267106654141663e542683cfeb7d4179dbb7bdafd8"
+    },
+    "sources/wikidata/Q11786470.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11786470.json",
+      "retrieved_at": "2026-12-15T17:54:11.093925+00:00",
+      "status": 200,
+      "size": 7111,
+      "sha256": "d68b775fbac111b4ac4376ff407e836469b62939f6aa9e89d7b0542ab3043b67"
+    },
+    "sources/wikidata/Q11793834.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11793834.json",
+      "retrieved_at": "2026-12-15T17:54:12.204308+00:00",
+      "status": 200,
+      "size": 5334,
+      "sha256": "c0e2401d063373baa652ebf653536d9c8d7a41ad8b677f44660be243726d4d6b"
+    },
+    "sources/wikidata/Q11801546.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11801546.json",
+      "retrieved_at": "2026-12-15T17:54:13.313512+00:00",
+      "status": 200,
+      "size": 8797,
+      "sha256": "90fb0ea932bc42a0407cc61070f9c674fa78413a05e0cfd8be5410b9fae1e989"
+    },
+    "sources/wikidata/Q167657.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q167657.json",
+      "retrieved_at": "2026-12-15T17:54:14.423571+00:00",
+      "status": 200,
+      "size": 22571,
+      "sha256": "3695543b0371fe59dc58cdc442926fc2d65c0e12002b40e21027e9a6c7ac710c"
+    },
+    "sources/wikidata/Q20818566.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20818566.json",
+      "retrieved_at": "2026-12-15T17:54:15.531341+00:00",
+      "status": 200,
+      "size": 14291,
+      "sha256": "7bcbda7e94cfa041c098fb88d02a9711178ff45d63d86a87af8f9eef441da470"
+    },
+    "sources/wikidata/Q243689.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q243689.json",
+      "retrieved_at": "2026-12-15T17:54:16.639719+00:00",
+      "status": 200,
+      "size": 15321,
+      "sha256": "ce6ac7f136a290b630a8eca2e70faf521ddd748d2818487e46cfdfad35580511"
+    },
+    "sources/wikidata/Q249806.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q249806.json",
+      "retrieved_at": "2026-12-15T17:54:17.747558+00:00",
+      "status": 200,
+      "size": 22066,
+      "sha256": "96c7ccb229f5c24211fe395cfcf22fd135fac573d6e2037b4aa3dab281189157"
+    },
+    "sources/wikidata/Q2838447.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2838447.json",
+      "retrieved_at": "2026-12-15T17:54:18.853416+00:00",
+      "status": 200,
+      "size": 15708,
+      "sha256": "9fb66ee48033094f7b14c3b13b2ca45387a4fc77f3ac91628d65872fd302afb9"
+    },
+    "sources/wikidata/Q2910808.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2910808.json",
+      "retrieved_at": "2026-12-15T17:54:19.963848+00:00",
+      "status": 200,
+      "size": 12050,
+      "sha256": "4dc924ed293fc2c24bd0a4f5c5a5b237db73aa00a656b84b7641183952b7e603"
+    },
+    "sources/wikidata/Q3389843.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3389843.json",
+      "retrieved_at": "2026-12-15T17:54:21.064690+00:00",
+      "status": 200,
+      "size": 11451,
+      "sha256": "893acf53ef0a3116376e327471c762e56bf34d0435df563b6cd8e62b42905dd3"
+    },
+    "sources/wikidata/Q3488794.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3488794.json",
+      "retrieved_at": "2026-12-15T17:54:22.167107+00:00",
+      "status": 200,
+      "size": 17391,
+      "sha256": "86bb264a692972bcfe7ea4ef833c3a287936261f96a9d20587c3055d46975b3c"
+    },
+    "sources/wikidata/Q3489086.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3489086.json",
+      "retrieved_at": "2026-12-15T17:54:23.269321+00:00",
+      "status": 200,
+      "size": 16413,
+      "sha256": "d726e752d43d0ea93549a87c3dbe8119202473b8e89f4caf7de2febc280a4836"
+    },
+    "sources/wikidata/Q393763.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q393763.json",
+      "retrieved_at": "2026-12-15T17:54:24.375378+00:00",
+      "status": 200,
+      "size": 15617,
+      "sha256": "71915f01b4d5c4aac064d613c2ae1e98f7150a721ea04aabc8811519acc6c374"
+    },
+    "sources/wikidata/Q412998.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q412998.json",
+      "retrieved_at": "2026-12-15T17:54:25.485458+00:00",
+      "status": 200,
+      "size": 15146,
+      "sha256": "89b43dc5c8216aab39ac955b09f7448bffc90247aa162b0cc571d1b8921f181f"
+    },
+    "sources/wikidata/Q445260.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q445260.json",
+      "retrieved_at": "2026-12-15T17:54:26.590983+00:00",
+      "status": 200,
+      "size": 14486,
+      "sha256": "e04bd9ee91139a31105af5125238efa174994c49920527991a40484b546f6bc9"
+    },
+    "sources/wikidata/Q4904693.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4904693.json",
+      "retrieved_at": "2026-12-15T17:54:27.860303+00:00",
+      "status": 200,
+      "size": 11169,
+      "sha256": "fd4ab8005253c5a0fba00286c3dd24100b829f84c0263a87b9747e461d427a03"
+    },
+    "sources/wikidata/Q4981447.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4981447.json",
+      "retrieved_at": "2026-12-15T17:54:28.970182+00:00",
+      "status": 200,
+      "size": 19612,
+      "sha256": "08fab4859cdac2eebc93abbc35307bfcb4be258ee6aeb1d9ac71cbcae3f234bd"
+    },
+    "sources/wikidata/Q5004544.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5004544.json",
+      "retrieved_at": "2026-12-15T17:54:30.077392+00:00",
+      "status": 200,
+      "size": 20604,
+      "sha256": "54d6d49d5432725af5c7af9825f9042a6fe060289b4aba7536508107f9b7daa0"
+    },
+    "sources/wikidata/Q554290.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q554290.json",
+      "retrieved_at": "2026-12-15T17:54:31.181692+00:00",
+      "status": 200,
+      "size": 17893,
+      "sha256": "c59ae9bebe53af1e3fae639399c0c739d97a87d7d3ecb8001ed98579fead8a41"
+    },
+    "sources/wikidata/Q5612590.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5612590.json",
+      "retrieved_at": "2026-12-15T17:54:32.284395+00:00",
+      "status": 200,
+      "size": 11639,
+      "sha256": "57edb38ed92b3fb653242d65203c4927dddcc827bad14b0665f22ab56794868e"
+    },
+    "sources/wikidata/Q7075292.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7075292.json",
+      "retrieved_at": "2026-12-15T17:54:33.390804+00:00",
+      "status": 200,
+      "size": 21869,
+      "sha256": "57a22b3a5dd980d7c4b4936b2433c5e1d05136bf45287ff1b31323a4e97e7335"
+    },
+    "sources/wikidata/Q9171472.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9171472.json",
+      "retrieved_at": "2026-12-15T18:53:49.028011+00:00",
+      "status": 200,
+      "size": 5511,
+      "sha256": "102315c3f58b8730ec05e6d66f1b919ca94162fbe183e9e3c966f5ba77608140"
+    },
+    "sources/wikidata/Q9265297.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9265297.json",
+      "retrieved_at": "2026-12-15T17:54:34.500401+00:00",
+      "status": 200,
+      "size": 7883,
+      "sha256": "8afe2871ca9b01cb82c9c526fb45e10a4a2349b7bbfbcdbab9c0a0e49ea117b5"
+    },
+    "sources/wikidata/Q9282236.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9282236.json",
+      "retrieved_at": "2026-12-15T18:53:50.132294+00:00",
+      "status": 200,
+      "size": 5158,
+      "sha256": "113c21388678033333e6c24ec50c5eb1050df9da3ab9dd10c3f12f2d5f6f07e0"
+    },
+    "sources/wikidata/Q9294650.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9294650.json",
+      "retrieved_at": "2026-12-15T17:54:35.608637+00:00",
+      "status": 200,
+      "size": 8016,
+      "sha256": "7b3a320edf13f39bc344b4ab72c11a9c8a1a032db3fe3b687949ff9522db7f0a"
+    },
+    "sources/wikidata/Q9294653.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9294653.json",
+      "retrieved_at": "2026-12-15T17:54:36.714419+00:00",
+      "status": 200,
+      "size": 16577,
+      "sha256": "c83a7298730334c0d8d7db316c982a5ac2b458deaa201319101bdf653e1cc306"
+    },
+    "sources/wikidata/Q9355713.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9355713.json",
+      "retrieved_at": "2026-12-15T17:54:37.824831+00:00",
+      "status": 200,
+      "size": 5754,
+      "sha256": "57af8b7028861244521d23cecf0566e7dc8c25508bfe9e58e2e1be01120d4c25"
+    },
+    "sources/wikidata/Q9397436.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9397436.json",
+      "retrieved_at": "2026-12-15T17:54:38.927321+00:00",
+      "status": 200,
+      "size": 7322,
+      "sha256": "407450833c6e5cdf3e923c4358338ad408e1a140a75c49742492f99a9a848075"
+    },
+    "sources/wikidata_fix2/Q11739920.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11739920.json",
+      "retrieved_at": "2026-12-15T18:57:20.733121+00:00",
+      "status": 200,
+      "size": 7901,
+      "sha256": "e0766e1e8fdd60b40a1a32c4313803128049855f51b79e18ed3dc39f68e9a86f"
+    },
+    "sources/wikidata_fix2/Q11744456.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11744456.json",
+      "retrieved_at": "2026-12-15T18:57:25.573441+00:00",
+      "status": 200,
+      "size": 7374,
+      "sha256": "2b4d2bb799ba025bb9bc39a891aae49a73292a4a6488e2a4f659edd190d099e3"
+    },
+    "sources/wikidata_fix2/Q11751514.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11751514.json",
+      "retrieved_at": "2026-12-15T18:57:11.086260+00:00",
+      "status": 200,
+      "size": 7776,
+      "sha256": "70360825bffabba57d949da6d14f77f1bb2850ec833a79dc1407a2be731dcb35"
+    },
+    "sources/wikidata_fix2/Q11757648.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11757648.json",
+      "retrieved_at": "2026-12-15T18:57:09.885025+00:00",
+      "status": 200,
+      "size": 6047,
+      "sha256": "c6aa86b5ada51236f1aab0fbdcf1b2285cf047ff2397dad794076bd604c4e9fb"
+    },
+    "sources/wikidata_fix2/Q11772669.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11772669.json",
+      "retrieved_at": "2026-12-15T18:57:06.264124+00:00",
+      "status": 200,
+      "size": 6139,
+      "sha256": "8239fb97631bd5fb455c2c121624079a2f1ca8c8088bca2e640c1d32e1230543"
+    },
+    "sources/wikidata_fix2/Q11772671.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11772671.json",
+      "retrieved_at": "2026-12-15T18:57:08.684414+00:00",
+      "status": 200,
+      "size": 1458,
+      "sha256": "e09c7be8925f359ca3f876362568e422baf0c7d807e308f901cfb7a1af1c33d5"
+    },
+    "sources/wikidata_fix2/Q11772672.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11772672.json",
+      "retrieved_at": "2026-12-15T18:57:07.474248+00:00",
+      "status": 200,
+      "size": 1173,
+      "sha256": "58fe28cc9942ec8a51e25e4d8eee14d561b5861956ad58f5a7a2ab21581f4d5f"
+    },
+    "sources/wikidata_fix2/Q11786468.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11786468.json",
+      "retrieved_at": "2026-12-15T18:57:12.290624+00:00",
+      "status": 200,
+      "size": 7038,
+      "sha256": "ff9803d9075932744e3a4e267106654141663e542683cfeb7d4179dbb7bdafd8"
+    },
+    "sources/wikidata_fix2/Q11786470.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11786470.json",
+      "retrieved_at": "2026-12-15T18:57:13.491630+00:00",
+      "status": 200,
+      "size": 7111,
+      "sha256": "d68b775fbac111b4ac4376ff407e836469b62939f6aa9e89d7b0542ab3043b67"
+    },
+    "sources/wikidata_fix2/Q11793834.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11793834.json",
+      "retrieved_at": "2026-12-15T18:57:14.699396+00:00",
+      "status": 200,
+      "size": 5334,
+      "sha256": "c0e2401d063373baa652ebf653536d9c8d7a41ad8b677f44660be243726d4d6b"
+    },
+    "sources/wikidata_fix2/Q11800358.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11800358.json",
+      "retrieved_at": "2026-12-15T18:57:19.529280+00:00",
+      "status": 200,
+      "size": 4375,
+      "sha256": "053755697fb6aaf434f433dbd3906e8ebcca14da61c6b853c92309289bed7b61"
+    },
+    "sources/wikidata_fix2/Q11801546.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11801546.json",
+      "retrieved_at": "2026-12-15T18:57:05.057355+00:00",
+      "status": 200,
+      "size": 8797,
+      "sha256": "90fb0ea932bc42a0407cc61070f9c674fa78413a05e0cfd8be5410b9fae1e989"
+    },
+    "sources/wikidata_fix2/Q20818566.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20818566.json",
+      "retrieved_at": "2026-12-15T18:57:24.362892+00:00",
+      "status": 200,
+      "size": 14291,
+      "sha256": "7bcbda7e94cfa041c098fb88d02a9711178ff45d63d86a87af8f9eef441da470"
+    },
+    "sources/wikidata_fix2/Q2910808.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2910808.json",
+      "retrieved_at": "2026-12-15T18:57:15.907048+00:00",
+      "status": 200,
+      "size": 12050,
+      "sha256": "4dc924ed293fc2c24bd0a4f5c5a5b237db73aa00a656b84b7641183952b7e603"
+    },
+    "sources/wikidata_fix2/Q30910520.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q30910520.json",
+      "retrieved_at": "2026-12-15T18:57:21.943394+00:00",
+      "status": 200,
+      "size": 8245,
+      "sha256": "df13ed286fcbc1989df502cb1f9427eee1a1c4bba8730a8401af1ce199b60bd7"
+    },
+    "sources/wikidata_fix2/Q3389843.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3389843.json",
+      "retrieved_at": "2026-12-15T18:57:23.153207+00:00",
+      "status": 200,
+      "size": 11451,
+      "sha256": "893acf53ef0a3116376e327471c762e56bf34d0435df563b6cd8e62b42905dd3"
+    },
+    "sources/wikidata_fix2/Q9265297.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9265297.json",
+      "retrieved_at": "2026-12-15T18:57:17.116856+00:00",
+      "status": 200,
+      "size": 7883,
+      "sha256": "8afe2871ca9b01cb82c9c526fb45e10a4a2349b7bbfbcdbab9c0a0e49ea117b5"
+    },
+    "sources/wikidata_fix2/Q9355713.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9355713.json",
+      "retrieved_at": "2026-12-15T18:57:18.324077+00:00",
+      "status": 200,
+      "size": 5754,
+      "sha256": "57af8b7028861244521d23cecf0566e7dc8c25508bfe9e58e2e1be01120d4c25"
+    },
+    "sources/wikidata_fix2/Q9397436.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9397436.json",
+      "retrieved_at": "2026-12-15T18:57:03.852330+00:00",
+      "status": 200,
+      "size": 7322,
+      "sha256": "407450833c6e5cdf3e923c4358338ad408e1a140a75c49742492f99a9a848075"
+    },
+    "inputs/.github/fixes-docs/FIX_1643_SUMMARY.md": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/.github/fixes-docs/FIX_1643_SUMMARY.md",
+      "retrieved_at": "2026-12-15T18:05:41.245730+00:00",
+      "status": null,
+      "size": 4938089,
+      "sha256": "98fc15fdfcc9751f201cc2da827440c96189deb144ea7165ce65a21c4b41041e"
+    },
+    "inputs/.github/licenses/SOURCES.txt": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/.github/licenses/SOURCES.txt",
+      "retrieved_at": "2026-12-15T18:05:41.249352+00:00",
+      "status": null,
+      "size": 308386,
+      "sha256": "91f58014bdc1bcf4126f5fb113340086271f27ba74192a7e9af05c9db229bf44"
+    },
+    "inputs/TYPE_FIELD.md": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/TYPE_FIELD.md",
+      "retrieved_at": "2026-12-15T18:05:41.249867+00:00",
+      "status": null,
+      "size": 50843,
+      "sha256": "3f52cad7e09d09576ce233f8fac48d846327bb7afd0cab37fa68d0ebb754afb5"
+    },
+    "inputs/contributions/cities/PL.json": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/contributions/cities/PL.json",
+      "retrieved_at": "2026-12-15T18:05:41.251011+00:00",
+      "status": null,
+      "size": 4978549,
+      "sha256": "c7caa35b1dc8736d6c3d65fb3d3d3206577b157bfb19e9a8c97bac2a39d6699c"
+    },
+    "inputs/contributions/counties/PL.json": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/contributions/counties/PL.json",
+      "retrieved_at": "2026-12-15T18:05:41.253735+00:00",
+      "status": null,
+      "size": 195848,
+      "sha256": "ef4a7682c542d5afc327183ce74ca4f99e1254e10594d11d3727e869def03d9f"
+    },
+    "inputs/migrations/events.jsonl": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/90194d586116ed654ebfc0aea6c345fcc6d8267f/migrations/events.jsonl",
+      "retrieved_at": "2026-12-15T18:57:41.363055+00:00",
+      "status": null,
+      "size": 50166151,
+      "sha256": "7ce8eef2b038be8be526971d0812dd0dd7a891901eb412237545126bd81ec189"
+    },
+    "inputs/migrations/events_v2.jsonl": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/migrations/events.jsonl",
+      "retrieved_at": "2026-12-15T18:05:41.261725+00:00",
+      "status": null,
+      "size": 50163800,
+      "sha256": "297a877dbe2c376f93f0642017da826d1c6ac0c2f15b5f90e7c0c18072c2e7b9"
+    },
+    "inputs/migrations/reserved_ids.jsonl": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/migrations/reserved_ids.jsonl",
+      "retrieved_at": "2026-12-15T18:05:41.283972+00:00",
+      "status": null,
+      "size": 152338,
+      "sha256": "424d492f49830e87aa8f27c81a6eeb949a3b0d7ba1a2055c6567e6d51e9f43d9"
+    }
+  },
+  "gates": {
+    "before": {
+      "W": {
+        "n": 4930,
+        "d": 4995,
+        "share": 0.986986986986987,
+        "target": 0.95,
+        "pass": true
+      },
+      "P": {
+        "n": 4394,
+        "d": 4590,
+        "raw": {
+          "n": 4394,
+          "d": 4995
+        },
+        "adjusted": {
+          "n": 4394,
+          "d": 4590,
+          "exception_rows": 405
+        },
+        "share": 0.9572984749455338,
+        "target": 0.95,
+        "pass": true
+      },
+      "T": {
+        "n": 4995,
+        "d": 4995,
+        "share": 1.0,
+        "target": 0.99,
+        "pass": true
+      },
+      "L": {
+        "n": 4884,
+        "d": 4925,
+        "raw": {
+          "n": 4884,
+          "d": 4995
+        },
+        "adjusted": {
+          "n": 4884,
+          "d": 4925,
+          "exception_rows": 70
+        },
+        "share": 0.9916751269035533,
+        "target": 0.99,
+        "pass": true
+      },
+      "D": {
+        "n": 4884,
+        "d": 4925,
+        "raw": {
+          "n": 4884,
+          "d": 4995
+        },
+        "adjusted": {
+          "n": 4884,
+          "d": 4925,
+          "exception_rows": 70
+        },
+        "share": 0.9916751269035533,
+        "target": 0.99,
+        "pass": true
+      },
+      "C": {
+        "n": 4817,
+        "d": 4817,
+        "invalid_stored": [],
+        "stored": 4884,
+        "share": 1.0,
+        "target": 0.99,
+        "pass": true
+      },
+      "H": {
+        "n": 2586,
+        "d": 2673,
+        "invalid_stored": [],
+        "stored": 2586,
+        "share": 0.9674523007856342,
+        "target": 0.99,
+        "pass": false
+      },
+      "R": {
+        "n": 2437,
+        "d": 2509,
+        "share": 0.9713033080908728,
+        "target": 0.99,
+        "pass": false
+      },
+      "Z": {
+        "n": 2437,
+        "d": 2437,
+        "iana": 4995,
+        "all_rows": 4995,
+        "share": 1.0,
+        "target": 0.999,
+        "pass": true
+      },
+      "S": {
+        "n": 60,
+        "d": 60,
+        "wrong_values": 0,
+        "unchanged_sample_ids": [
+          86447,
+          202433,
+          172308,
+          202533,
+          87006,
+          87415,
+          172421,
+          172974,
+          173029,
+          173051,
+          88814,
+          87125,
+          88301,
+          87988,
+          86088,
+          173300,
+          202366,
+          202527,
+          87051,
+          172435,
+          172927,
+          86867,
+          87432,
+          172665,
+          172204,
+          202443,
+          88592,
+          88893,
+          172934,
+          86877,
+          88196,
+          87096,
+          202349,
+          87138,
+          86369,
+          86573,
+          86805,
+          88750,
+          202302,
+          88837,
+          86821,
+          86193,
+          173241,
+          86014,
+          86552,
+          87094,
+          86027,
+          86492,
+          172663,
+          88675,
+          85811,
+          172064,
+          87295,
+          172967,
+          173153,
+          88766,
+          173194,
+          86475,
+          87056,
+          86969
+        ],
+        "share": 1.0,
+        "target": 1,
+        "pass": true
+      }
+    },
+    "after": {
+      "W": {
+        "n": 4937,
+        "d": 5016,
+        "share": 0.9842503987240829,
+        "target": 0.95,
+        "pass": true
+      },
+      "P": {
+        "n": 4394,
+        "d": 4611,
+        "raw": {
+          "n": 4394,
+          "d": 5016
+        },
+        "adjusted": {
+          "n": 4394,
+          "d": 4611,
+          "exception_rows": 405
+        },
+        "share": 0.9529386250271091,
+        "target": 0.95,
+        "pass": true
+      },
+      "T": {
+        "n": 5016,
+        "d": 5016,
+        "share": 1.0,
+        "target": 0.99,
+        "pass": true
+      },
+      "L": {
+        "n": 4905,
+        "d": 4946,
+        "raw": {
+          "n": 4905,
+          "d": 5016
+        },
+        "adjusted": {
+          "n": 4905,
+          "d": 4946,
+          "exception_rows": 70
+        },
+        "share": 0.9917104731095835,
+        "target": 0.99,
+        "pass": true
+      },
+      "D": {
+        "n": 4905,
+        "d": 4946,
+        "raw": {
+          "n": 4905,
+          "d": 5016
+        },
+        "adjusted": {
+          "n": 4905,
+          "d": 4946,
+          "exception_rows": 70
+        },
+        "share": 0.9917104731095835,
+        "target": 0.99,
+        "pass": true
+      },
+      "C": {
+        "n": 4838,
+        "d": 4838,
+        "invalid_stored": [],
+        "stored": 4905,
+        "share": 1.0,
+        "target": 0.99,
+        "pass": true
+      },
+      "H": {
+        "n": 2607,
+        "d": 2694,
+        "invalid_stored": [],
+        "stored": 2607,
+        "share": 0.967706013363029,
+        "target": 0.99,
+        "pass": false
+      },
+      "R": {
+        "n": 2458,
+        "d": 2509,
+        "share": 0.9796731765643683,
+        "target": 0.99,
+        "pass": false
+      },
+      "Z": {
+        "n": 2458,
+        "d": 2458,
+        "iana": 5016,
+        "all_rows": 5016,
+        "share": 1.0,
+        "target": 0.999,
+        "pass": true
+      },
+      "S": {
+        "n": 60,
+        "d": 60,
+        "wrong_values": 0,
+        "unchanged_sample_ids": [
+          86447,
+          202433,
+          172308,
+          202533,
+          87006,
+          87415,
+          172421,
+          172974,
+          173029,
+          173051,
+          88814,
+          87125,
+          88301,
+          87988,
+          86088,
+          173300,
+          202366,
+          202527,
+          87051,
+          172435,
+          172927,
+          86867,
+          87432,
+          172665,
+          172204,
+          202443,
+          88592,
+          88893,
+          172934,
+          86877,
+          88196,
+          87096,
+          202349,
+          87138,
+          86369,
+          86573,
+          86805,
+          88750,
+          202302,
+          88837,
+          86821,
+          86193,
+          173241,
+          86014,
+          86552,
+          87094,
+          86027,
+          86492,
+          172663,
+          88675,
+          85811,
+          172064,
+          87295,
+          172967,
+          173153,
+          88766,
+          173194,
+          86475,
+          87056,
+          86969
+        ],
+        "share": 1.0,
+        "target": 1,
+        "pass": true
+      }
+    },
+    "gates_lowered": [],
+    "percentage_declines": [
+      "W",
+      "P"
+    ],
+    "LD_exception": "Exactly 70 pre-existing guarded rows; no new row excluded",
+    "P_exception": "Exactly 405 pre-existing rows; no new row excluded"
+  },
+  "population_exception_rows": 405,
+  "LD_exception_rows": 70,
+  "new_rows_excepted": 0,
+  "source_credit_decision": {
+    "append": false,
+    "reason": "All admitted suppliers and datasets are already credited in .github/licenses/SOURCES.txt. Catalogue metadata proves the licence of the same credited datasets; no new data supplier introduced."
+  },
+  "migration_events": {
+    "event_pr_placeholder": 0,
+    "events": 0,
+    "reason": "New additions and parent-only changes require no identity/classification event; no existing row changes.",
+    "historical_events_unchanged": true
+  },
+  "limitations": [
+    "Komorniki gmina and its two links held for the exact point workbook licence.",
+    "Fourteen new rows have unproved own items; all twenty-one own populations remain null.",
+    "W and P percentages decrease; no passing gate becomes failing. Raw and adjusted figures are separate.",
+    "The local MySQL server is down; no retry or start. Its database integration round trip is unrun.",
+    "No Brave browser in this headless run; CODEX_BRAVE_CDP unset."
+  ],
+  "archived_sources": {
+    "sources/TERYT_licence.json": {
+      "catalogue": 58,
+      "scope": "2010–2015 statistical-area and census-district boundaries in Shapefile/GML via INSPIRE ATOM",
+      "reason": "Retained only because the preserved v1 registry cites it; not evidence for imported TERC, SIMC or WMRODZ registers."
+    }
+  },
+  "own_item_recheck": "own_item_review_fix2.json",
+  "open_pull_requests_check": "open_pr_check.json"
+}

@@ -1,0 +1,729 @@
+{
+  "base_commit": "ce89cd064fefa2078962b5397b3f3fec7a7be3bc",
+  "task": "ec_2197_1",
+  "data_licences": {
+    "Wikidata": "CC0 1.0; names, items and four points",
+    "GeoNames": "CC BY 4.0; two points; corroborating populated-place codes",
+    "INEC": "Official 2024 division list used only to verify names and seat relationships; no population or coordinates imported",
+    "geoBoundaries": "CC0 1.0 ECU ADM1 2011 geometry; containment evidence only, no row coordinates derived"
+  },
+  "acquisitions": [
+    {
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+      "retrieved_at": "2026-12-04T13:34:09.253484+00:00",
+      "status": 200,
+      "size": 975391,
+      "sha256": "a3b40f3a0227d70fbd9259bd54590d2c626b197363d6175e62c2cf7902179574"
+    },
+    {
+      "url": "https://download.geonames.org/export/dump/EC.zip",
+      "retrieved_at": "2026-12-04T13:32:13.636719+00:00",
+      "status": 200,
+      "size": 633393,
+      "sha256": "8ed00df3840dbbb500ee07b6e943c36874687166d7c92f9ca9870c4d4aa4ad35"
+    },
+    {
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ECU/ADM1/",
+      "retrieved_at": "2026-12-04T13:32:15.246403+00:00",
+      "status": 200,
+      "size": 2120,
+      "sha256": "251c094ae5e4564712fee464930b5c752b7d9feaf2175825398f11ad3286b33e"
+    },
+    {
+      "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ECU/ADM1/geoBoundaries-ECU-ADM1.geojson",
+      "retrieved_at": "2026-12-04T13:32:53.203266+00:00",
+      "status": 200,
+      "size": 598917,
+      "sha256": "a2027fd0b56cfe45d556257b877a3a2bb7a93e4e98d8d78336134d9859d29a9b"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q112004702.json",
+      "retrieved_at": "2026-12-04T13:30:57.756095+00:00",
+      "status": 200,
+      "size": 4126,
+      "sha256": "3ffef829d9ed86dfdb9a47bdb53537371ac08015a07e9ccd45c766d964a92609"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13189168.json",
+      "retrieved_at": "2026-12-04T13:31:45.059133+00:00",
+      "status": 200,
+      "size": 7681,
+      "sha256": "dadbe478d83d193e86b119e291a5097d7b10435f624e6540326368b2a180a8e9"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13189358.json",
+      "retrieved_at": "2026-12-04T13:32:28.521333+00:00",
+      "status": 200,
+      "size": 2454,
+      "sha256": "f51ac29c2355cd3b64f8b8f7ac5a1bac4718fbf5bf8ee7c7929d52155266f2c6"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13190037.json",
+      "retrieved_at": "2026-12-04T13:31:47.168522+00:00",
+      "status": 200,
+      "size": 2446,
+      "sha256": "258c3b735e1643eecee0f068c058f92eef77b6246b70edce8ea7a90e4d673f09"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13190191.json",
+      "retrieved_at": "2026-12-04T13:31:46.113249+00:00",
+      "status": 200,
+      "size": 3295,
+      "sha256": "0fb7ab4349b0ea73711ede204cc7c46f8d74aca1462f9411f44aadc71179aa98"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1988800.json",
+      "retrieved_at": "2026-12-04T13:35:31.389747+00:00",
+      "status": 200,
+      "size": 45109,
+      "sha256": "4ae1eb437f91400c576ebff3362f37f1fc978a3bf53d1ba3c4aff1da5a887476"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1989281.json",
+      "retrieved_at": "2026-12-04T13:35:30.334715+00:00",
+      "status": 200,
+      "size": 49630,
+      "sha256": "315b5c7f46928d31c0faadbcc30a94489a3670171a8ba61259e35942a8ca9190"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2448322.json",
+      "retrieved_at": "2026-12-04T13:35:28.229872+00:00",
+      "status": 200,
+      "size": 50012,
+      "sha256": "d4f39659f55922b7dc86fcc9b3150f65d9e7e3061d12ce1999fe769029ba71bf"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2448730.json",
+      "retrieved_at": "2026-12-04T13:31:48.221272+00:00",
+      "status": 200,
+      "size": 53107,
+      "sha256": "4193e4ffffd7566739cd456d2338c0f703eb79ceb661055fc3d4966aa581fd77"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2448742.json",
+      "retrieved_at": "2026-12-04T13:35:29.284583+00:00",
+      "status": 200,
+      "size": 48965,
+      "sha256": "3dad0738e1d140dfa39b21befa2edd6326234b1112dfd9e891d649ca5f4864f1"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2448877.json",
+      "retrieved_at": "2026-12-04T13:35:26.123328+00:00",
+      "status": 200,
+      "size": 60554,
+      "sha256": "a9aff2c72d55372519a9a0f8e80dd6913ad244f10331adc2a711313a92b32f31"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q466019.json",
+      "retrieved_at": "2026-12-04T13:35:32.440254+00:00",
+      "status": 200,
+      "size": 83584,
+      "sha256": "f94438b10b27df6ceecccb8649cbc133859242f9987fdb6974c73a82a3d0e775"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4852560.json",
+      "retrieved_at": "2026-12-04T13:30:55.652262+00:00",
+      "status": 200,
+      "size": 9283,
+      "sha256": "637615c4e6d314be930789064dfc521774637709a29c691a47fc80abb626ec57"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5351356.json",
+      "retrieved_at": "2026-12-04T13:30:53.548323+00:00",
+      "status": 200,
+      "size": 13076,
+      "sha256": "7641a78e2b48945325f4bb451eabe3ad45ce379361403a77245e9fa28b10eee6"
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q614857.json",
+      "retrieved_at": "2026-12-04T13:35:27.177875+00:00",
+      "status": 200,
+      "size": 50305,
+      "sha256": "7157732c1e2b21c5c59fd2d18d8d6a83409dd881d30a40ce6027713703290802"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/inec_cge2024.zip",
+      "sha256": "a3b40f3a0227d70fbd9259bd54590d2c626b197363d6175e62c2cf7902179574",
+      "size": 975391
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/geonames_EC.zip",
+      "sha256": "8ed00df3840dbbb500ee07b6e943c36874687166d7c92f9ca9870c4d4aa4ad35",
+      "size": 633393
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/geoboundaries_ECU_ADM1.json",
+      "sha256": "251c094ae5e4564712fee464930b5c752b7d9feaf2175825398f11ad3286b33e",
+      "size": 2120
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/eloro_boundaries.geojson",
+      "sha256": "a2027fd0b56cfe45d556257b877a3a2bb7a93e4e98d8d78336134d9859d29a9b",
+      "size": 598917
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q112004702.json",
+      "sha256": "3ffef829d9ed86dfdb9a47bdb53537371ac08015a07e9ccd45c766d964a92609",
+      "size": 4126
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q13189168.json",
+      "sha256": "dadbe478d83d193e86b119e291a5097d7b10435f624e6540326368b2a180a8e9",
+      "size": 7681
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q13189358.json",
+      "sha256": "f51ac29c2355cd3b64f8b8f7ac5a1bac4718fbf5bf8ee7c7929d52155266f2c6",
+      "size": 2454
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q13190037.json",
+      "sha256": "258c3b735e1643eecee0f068c058f92eef77b6246b70edce8ea7a90e4d673f09",
+      "size": 2446
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q13190191.json",
+      "sha256": "0fb7ab4349b0ea73711ede204cc7c46f8d74aca1462f9411f44aadc71179aa98",
+      "size": 3295
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q1988800.json",
+      "sha256": "4ae1eb437f91400c576ebff3362f37f1fc978a3bf53d1ba3c4aff1da5a887476",
+      "size": 45109
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q1989281.json",
+      "sha256": "315b5c7f46928d31c0faadbcc30a94489a3670171a8ba61259e35942a8ca9190",
+      "size": 49630
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q2448322.json",
+      "sha256": "d4f39659f55922b7dc86fcc9b3150f65d9e7e3061d12ce1999fe769029ba71bf",
+      "size": 50012
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q2448730.json",
+      "sha256": "4193e4ffffd7566739cd456d2338c0f703eb79ceb661055fc3d4966aa581fd77",
+      "size": 53107
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q2448742.json",
+      "sha256": "3dad0738e1d140dfa39b21befa2edd6326234b1112dfd9e891d649ca5f4864f1",
+      "size": 48965
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q2448877.json",
+      "sha256": "a9aff2c72d55372519a9a0f8e80dd6913ad244f10331adc2a711313a92b32f31",
+      "size": 60554
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q466019.json",
+      "sha256": "f94438b10b27df6ceecccb8649cbc133859242f9987fdb6974c73a82a3d0e775",
+      "size": 83584
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q4852560.json",
+      "sha256": "637615c4e6d314be930789064dfc521774637709a29c691a47fc80abb626ec57",
+      "size": 9283
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q5351356.json",
+      "sha256": "7641a78e2b48945325f4bb451eabe3ad45ce379361403a77245e9fa28b10eee6",
+      "size": 13076
+    },
+    {
+      "path": "runs/specs/ec_2197/work1/evidence/Q614857.json",
+      "sha256": "7157732c1e2b21c5c59fd2d18d8d6a83409dd881d30a40ce6027713703290802",
+      "size": 50305
+    }
+  ],
+  "new_rows": [
+    {
+      "id": 203868,
+      "name": "Arenillas",
+      "native": "Arenillas",
+      "own_item": "Q13189168",
+      "item_revision": 2574106915,
+      "item_scope": "town / same-name urban parish; separate from canton Q2448877",
+      "english_wikipedia_title": null,
+      "name_basis": "own Wikidata English/international label; Spanish name where English label absent",
+      "official": {
+        "source": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+        "province": "07 El Oro",
+        "canton": "Q2448877",
+        "seat_code": "070250",
+        "pdf_page": 12,
+        "attestation": "07   02   50    ARENILLAS, CABECERA CANTONAL"
+      },
+      "point": {
+        "latitude": "-3.55399000",
+        "longitude": "-80.06682000",
+        "source": "https://download.geonames.org/export/dump/EC.zip",
+        "source_field": "GeoNames 3660559 latitude/longitude",
+        "licence": "CC BY 4.0",
+        "inside_El_Oro": true,
+        "geometry": "geoBoundaries ECU ADM1 780006, EC-O, WGS84; exact polygon contains, no buffer",
+        "issue_distance_km": 0.521866,
+        "corroborating_GeoNames_places": [
+          {
+            "id": "3660559",
+            "feature_code": "PPL",
+            "latitude": "-3.55399",
+            "longitude": "-80.06682",
+            "distance_km": 0.0
+          }
+        ]
+      },
+      "absence": {
+        "rows_scanned": 133,
+        "matches": {
+          "name": [],
+          "native": [],
+          "wikiDataId": [],
+          "exact_point": []
+        },
+        "nearest_existing": [
+          {
+            "id": 31576,
+            "name": "Santa Rosa",
+            "native": "Santa Rosa",
+            "wikiDataId": "Q7419863",
+            "state_id": 2924,
+            "latitude": "-3.44882000",
+            "longitude": "-79.95952000",
+            "distance_km": 16.690775
+          },
+          {
+            "id": 31512,
+            "name": "Huaquillas",
+            "native": "Huaquillas",
+            "wikiDataId": "Q3322678",
+            "state_id": 2924,
+            "latitude": "-3.47523000",
+            "longitude": "-80.23084000",
+            "distance_km": 20.200995
+          },
+          {
+            "id": 31553,
+            "name": "Puerto Bolívar",
+            "native": "Puerto Bolívar",
+            "wikiDataId": "Q1026239",
+            "state_id": 2924,
+            "latitude": "-3.26649000",
+            "longitude": "-79.99749000",
+            "distance_km": 32.881775
+          }
+        ]
+      },
+      "population": "omitted: no exact-place INEC census count/year verified"
+    },
+    {
+      "id": 203869,
+      "name": "Paccha",
+      "native": "Paccha",
+      "own_item": "Q13190191",
+      "item_revision": 2574114111,
+      "item_scope": "town / same-name urban parish; separate from canton Q614857",
+      "english_wikipedia_title": null,
+      "name_basis": "own Wikidata English/international label; Spanish name where English label absent",
+      "official": {
+        "source": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+        "province": "07 El Oro",
+        "canton": "Q614857",
+        "seat_code": "070350",
+        "pdf_page": 12,
+        "attestation": "07   03   50    PACCHA, CABECERA CANTONAL"
+      },
+      "point": {
+        "latitude": "-3.58861000",
+        "longitude": "-79.66602000",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q13190191.json",
+        "source_field": "P625",
+        "licence": "CC0 1.0",
+        "inside_El_Oro": true,
+        "geometry": "geoBoundaries ECU ADM1 780006, EC-O, WGS84; exact polygon contains, no buffer",
+        "issue_distance_km": 3.099426,
+        "corroborating_GeoNames_places": [
+          {
+            "id": "3653664",
+            "feature_code": "PPLA2",
+            "latitude": "-3.58811",
+            "longitude": "-79.66553",
+            "distance_km": 0.07777
+          }
+        ]
+      },
+      "absence": {
+        "rows_scanned": 133,
+        "matches": {
+          "name": [],
+          "native": [],
+          "wikiDataId": [],
+          "exact_point": []
+        },
+        "nearest_existing": [
+          {
+            "id": 31547,
+            "name": "Piñas",
+            "native": "Piñas",
+            "wikiDataId": "Q7883868",
+            "state_id": 2924,
+            "latitude": "-3.68107000",
+            "longitude": "-79.68083000",
+            "distance_km": 10.411628
+          },
+          {
+            "id": 31592,
+            "name": "Zaruma",
+            "native": "Zaruma",
+            "wikiDataId": "Q148121",
+            "state_id": 2924,
+            "latitude": "-3.69132000",
+            "longitude": "-79.61174000",
+            "distance_km": 12.91194
+          },
+          {
+            "id": 31549,
+            "name": "Portovelo",
+            "native": "Portovelo",
+            "wikiDataId": "Q7232216",
+            "state_id": 2924,
+            "latitude": "-3.72145000",
+            "longitude": "-79.62187000",
+            "distance_km": 15.562452
+          }
+        ]
+      },
+      "population": "omitted: no exact-place INEC census count/year verified"
+    },
+    {
+      "id": 203870,
+      "name": "Balsas",
+      "native": "Balsas",
+      "own_item": "Q4852560",
+      "item_revision": 2577048771,
+      "item_scope": "town / same-name urban parish; separate from canton Q2448322",
+      "english_wikipedia_title": "Balsas, Ecuador",
+      "name_basis": "unqualified English Wikipedia title",
+      "official": {
+        "source": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+        "province": "07 El Oro",
+        "canton": "Q2448322",
+        "seat_code": "070450",
+        "pdf_page": 12,
+        "attestation": "07   04   50    BALSAS, CABECERA CANTONAL"
+      },
+      "point": {
+        "latitude": "-3.76087000",
+        "longitude": "-79.82363000",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q4852560.json",
+        "source_field": "P625",
+        "licence": "CC0 1.0",
+        "inside_El_Oro": true,
+        "geometry": "geoBoundaries ECU ADM1 780006, EC-O, WGS84; exact polygon contains, no buffer",
+        "issue_distance_km": 1.905357,
+        "corroborating_GeoNames_places": [
+          {
+            "id": "3660356",
+            "feature_code": "PPLA2",
+            "latitude": "-3.76146",
+            "longitude": "-79.82422",
+            "distance_km": 0.09268
+          }
+        ]
+      },
+      "absence": {
+        "rows_scanned": 133,
+        "matches": {
+          "name": [],
+          "native": [],
+          "wikiDataId": [],
+          "exact_point": []
+        },
+        "nearest_existing": [
+          {
+            "id": 31547,
+            "name": "Piñas",
+            "native": "Piñas",
+            "wikiDataId": "Q7883868",
+            "state_id": 2924,
+            "latitude": "-3.68107000",
+            "longitude": "-79.68083000",
+            "distance_km": 18.160575
+          },
+          {
+            "id": 31549,
+            "name": "Portovelo",
+            "native": "Portovelo",
+            "wikiDataId": "Q7232216",
+            "state_id": 2924,
+            "latitude": "-3.72145000",
+            "longitude": "-79.62187000",
+            "distance_km": 22.811996
+          },
+          {
+            "id": 31592,
+            "name": "Zaruma",
+            "native": "Zaruma",
+            "wikiDataId": "Q148121",
+            "state_id": 2924,
+            "latitude": "-3.69132000",
+            "longitude": "-79.61174000",
+            "distance_km": 24.750575
+          }
+        ]
+      },
+      "population": "omitted: no exact-place INEC census count/year verified"
+    },
+    {
+      "id": 203871,
+      "name": "Chilla",
+      "native": "Chilla",
+      "own_item": "Q13189358",
+      "item_revision": 2577051619,
+      "item_scope": "town / same-name urban parish; separate from canton Q2448742",
+      "english_wikipedia_title": null,
+      "name_basis": "own Wikidata English/international label; Spanish name where English label absent",
+      "official": {
+        "source": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+        "province": "07 El Oro",
+        "canton": "Q2448742",
+        "seat_code": "070550",
+        "pdf_page": 13,
+        "attestation": "07   05   50    CHILLA, CABECERA CANTONAL"
+      },
+      "point": {
+        "latitude": "-3.45820000",
+        "longitude": "-79.58090000",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q13189358.json",
+        "source_field": "P625",
+        "licence": "CC0 1.0",
+        "inside_El_Oro": true,
+        "geometry": "geoBoundaries ECU ADM1 780006, EC-O, WGS84; exact polygon contains, no buffer",
+        "issue_distance_km": 5.814566,
+        "corroborating_GeoNames_places": [
+          {
+            "id": "3659259",
+            "feature_code": "PPLA2",
+            "latitude": "-3.4581",
+            "longitude": "-79.58122",
+            "distance_km": 0.037218
+          }
+        ]
+      },
+      "absence": {
+        "rows_scanned": 133,
+        "matches": {
+          "name": [],
+          "native": [],
+          "wikiDataId": [],
+          "exact_point": []
+        },
+        "nearest_existing": [
+          {
+            "id": 31592,
+            "name": "Zaruma",
+            "native": "Zaruma",
+            "wikiDataId": "Q148121",
+            "state_id": 2924,
+            "latitude": "-3.69132000",
+            "longitude": "-79.61174000",
+            "distance_km": 26.146771
+          },
+          {
+            "id": 31547,
+            "name": "Piñas",
+            "native": "Piñas",
+            "wikiDataId": "Q7883868",
+            "state_id": 2924,
+            "latitude": "-3.68107000",
+            "longitude": "-79.68083000",
+            "distance_km": 27.15035
+          },
+          {
+            "id": 31542,
+            "name": "Pasaje",
+            "native": "Pasaje",
+            "wikiDataId": "Q3367230",
+            "state_id": 2924,
+            "latitude": "-3.32561000",
+            "longitude": "-79.80697000",
+            "distance_km": 29.104412
+          }
+        ]
+      },
+      "population": "omitted: no exact-place INEC census count/year verified"
+    },
+    {
+      "id": 203872,
+      "name": "La Victoria",
+      "native": "La Victoria",
+      "own_item": "Q112004702",
+      "item_revision": 2577426063,
+      "item_scope": "town / same-name urban parish; separate from canton Q1989281",
+      "english_wikipedia_title": null,
+      "name_basis": "own Wikidata English/international label; Spanish name where English label absent",
+      "official": {
+        "source": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+        "province": "07 El Oro",
+        "canton": "Q1989281",
+        "seat_code": "071450",
+        "pdf_page": 14,
+        "attestation": "07   14   50   LA VICTORIA, CABECERA CANTONAL"
+      },
+      "point": {
+        "latitude": "-3.78536000",
+        "longitude": "-80.06366000",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q112004702.json",
+        "source_field": "P625",
+        "licence": "CC0 1.0",
+        "inside_El_Oro": true,
+        "geometry": "geoBoundaries ECU ADM1 780006, EC-O, WGS84; exact polygon contains, no buffer",
+        "issue_distance_km": 0.051581,
+        "corroborating_GeoNames_places": []
+      },
+      "absence": {
+        "rows_scanned": 133,
+        "matches": {
+          "name": [],
+          "native": [],
+          "wikiDataId": [],
+          "exact_point": []
+        },
+        "nearest_existing": [
+          {
+            "id": 31512,
+            "name": "Huaquillas",
+            "native": "Huaquillas",
+            "wikiDataId": "Q3322678",
+            "state_id": 2924,
+            "latitude": "-3.47523000",
+            "longitude": "-80.23084000",
+            "distance_km": 39.158614
+          },
+          {
+            "id": 31576,
+            "name": "Santa Rosa",
+            "native": "Santa Rosa",
+            "wikiDataId": "Q7419863",
+            "state_id": 2924,
+            "latitude": "-3.44882000",
+            "longitude": "-79.95952000",
+            "distance_km": 39.165476
+          },
+          {
+            "id": 31547,
+            "name": "Piñas",
+            "native": "Piñas",
+            "wikiDataId": "Q7883868",
+            "state_id": 2924,
+            "latitude": "-3.68107000",
+            "longitude": "-79.68083000",
+            "distance_km": 44.032949
+          }
+        ]
+      },
+      "population": "omitted: no exact-place INEC census count/year verified"
+    },
+    {
+      "id": 203873,
+      "name": "Marcabelí",
+      "native": "Marcabelí",
+      "own_item": "Q13190037",
+      "item_revision": 2324604196,
+      "item_scope": "town / same-name urban parish; separate from canton Q1988800",
+      "english_wikipedia_title": null,
+      "name_basis": "own Wikidata English/international label; Spanish name where English label absent",
+      "official": {
+        "source": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+        "province": "07 El Oro",
+        "canton": "Q1988800",
+        "seat_code": "070850",
+        "pdf_page": 13,
+        "attestation": "07   08   50    MARCABELÍ, CABECERA CANTONAL"
+      },
+      "point": {
+        "latitude": "-3.78390000",
+        "longitude": "-79.91227000",
+        "source": "https://download.geonames.org/export/dump/EC.zip",
+        "source_field": "GeoNames 3654367 latitude/longitude",
+        "licence": "CC BY 4.0",
+        "inside_El_Oro": true,
+        "geometry": "geoBoundaries ECU ADM1 780006, EC-O, WGS84; exact polygon contains, no buffer",
+        "issue_distance_km": 0.117682,
+        "corroborating_GeoNames_places": [
+          {
+            "id": "3654367",
+            "feature_code": "PPLA2",
+            "latitude": "-3.7839",
+            "longitude": "-79.91227",
+            "distance_km": 0.0
+          }
+        ]
+      },
+      "absence": {
+        "rows_scanned": 133,
+        "matches": {
+          "name": [],
+          "native": [],
+          "wikiDataId": [],
+          "exact_point": []
+        },
+        "nearest_existing": [
+          {
+            "id": 31547,
+            "name": "Piñas",
+            "native": "Piñas",
+            "wikiDataId": "Q7883868",
+            "state_id": 2924,
+            "latitude": "-3.68107000",
+            "longitude": "-79.68083000",
+            "distance_km": 28.110916
+          },
+          {
+            "id": 31549,
+            "name": "Portovelo",
+            "native": "Portovelo",
+            "wikiDataId": "Q7232216",
+            "state_id": 2924,
+            "latitude": "-3.72145000",
+            "longitude": "-79.62187000",
+            "distance_km": 32.961587
+          },
+          {
+            "id": 31592,
+            "name": "Zaruma",
+            "native": "Zaruma",
+            "wikiDataId": "Q148121",
+            "state_id": 2924,
+            "latitude": "-3.69132000",
+            "longitude": "-79.61174000",
+            "distance_km": 34.899231
+          }
+        ]
+      },
+      "population": "omitted: no exact-place INEC census count/year verified"
+    }
+  ],
+  "rename": {
+    "id": 164619,
+    "own_item": "Q5351356",
+    "item_revision": 2577415947,
+    "english_wikipedia_title": "El Guabo, Ecuador",
+    "source_point_exact_GeoNames_id": "3657722",
+    "point_unchanged": true,
+    "inside_El_Oro": true,
+    "official_source": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip",
+    "pdf_page": 13,
+    "seat_code": "070650",
+    "wikidata_spanish_description_error": "Description wrongly mentions Pasaje; rejected in favour of P131 El Guabo Canton, P1566 exact point and official INEC code."
+  },
+  "migrations": {
+    "event_pr": 2337,
+    "new_events": 0,
+    "reason": "Six fresh nonreserved IDs and a same-entity name/native correction; additions and changed fields are generated from Git; no category/depth/meaning change or unresolved baseline entry."
+  },
+  "browser": "No Brave CDP supplied; fetched sources and local PDF renders only."
+}

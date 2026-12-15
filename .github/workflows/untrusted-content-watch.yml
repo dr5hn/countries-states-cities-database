@@ -3,11 +3,41 @@
 # invisible or direction-changing Unicode, instructions aimed at AI agents, or known data-exfiltration endpoints.
 # A match gets the `security-review` label and a Slack alert; nothing is posted publicly.
 #
+# Issues and comments are scanned as they arrive. Pull request titles and descriptions are scanned every 30 minutes
+# (and on a manual run): GitHub blocks pull_request_target on public repositories by default (enforced 2 December
+# 2026), which stopped the scan of every fork pull request, and this workflow does not need that trigger. Every 30
+# minutes rather than 15 halves the scheduled runs (48 a day instead of 96). Incremental history reads also look for
+# text edited away between scans, subject to the history and cache limits below.
+#
+# Every run checks the current title and description of each open outside pull request before history reads or retry
+# lookups. A current match alerts unless the live security-review label is present and memory holds that exact
+# title-plus-description hash from an alert Slack accepted. An unlabelled pull request always alerts, even if paused.
+# Several accepted hashes are kept, so reverting to an already-alerted text stays quiet while labelled.
+# Each pull request keeps its last scanned title and description version in a default-branch Actions cache.
+# Only newer history is read, including text edited away and pull requests closed since discovery. A failed history,
+# label or Slack alert retries only that pull request, up to three consecutive tries for the same text versions.
+# The third failure attempts one Slack alert (when configured) and pauses history retries until new text appears.
+# Current-text checks and failed current alerts remain active during that pause. Other pull requests keep their progress.
+# Discovery failures retain the discovery position. Three consecutive failed discoveries attempt one Slack alert and
+# fail the run; further failed discoveries stay failed without repeating that alert. Successful discovery resets it.
+# Failure to save the scan memory also marks a scheduled/manual run failed.
+# A small metadata check detects new versions on paused pull requests, including an edit followed by a revert.
+# Missing cache memory falls back to the previous successful run for discovery and reads open histories in full.
+# Cache entries contain only version identifiers, timestamps, hashes and retry counts, never contributor text or secrets.
+# Restored cache memory is untrusted: other master workflows share its scope. Shape and timestamp checks reject invalid
+# state but do not authenticate its producer. Forged valid memory can skip older history, shift closed-PR discovery or
+# delay a history retry, and can alter the one-shot discovery notice count. Forged alert hashes can silence a repeat
+# current-text alert only on an already-labelled pull request, including changed text; an unlabelled one always alerts.
+# This is best-effort memory: current open text always gets analysed, and discovery at its cap always fails the run.
+# Cache loss or an unclear Slack delivery can repeat an alert. Cache loss can also lose a closed PR retry; this is not
+# a complete historical audit. A missing webhook or failed Slack delivery never records an accepted alert hash.
+# Manual scans are restricted to master. No pull request code runs here.
+# Text still stands for up to one scan interval before anyone is alerted; only a pull request event closes that gap.
+#
 # Safety rules for this file (it reads attacker-controlled text):
-# - Event text is read only as a JavaScript value inside github-script. Never put event fields inside ${{ }} in this
-#   file, and never pass them to a shell.
-# - pull_request_target runs this file from the base branch so fork PRs can be labelled. It must never check out,
-#   build or run the pull request's code.
+# - Event and pull request text is read only as a JavaScript value inside github-script. Never put event fields inside
+#   ${{ }} in this file, and never pass them to a shell.
+# - This workflow never checks out, builds or runs a pull request's code.
 name: Untrusted content watch
 
 on:
@@ -15,48 +45,58 @@ on:
     types: [opened, edited, reopened]
   issue_comment:
     types: [created, edited]
-  pull_request_target:
-    types: [opened, edited, reopened]
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+# One pull request scan at a time, so overlapping scheduled and manual runs cannot alert twice for one pull request.
+# Issue and comment events each get their own group and run at once.
+concurrency:
+  group: untrusted-content-watch-${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && 'pr-scan' || github.run_id }}
+  cancel-in-progress: false
+
 jobs:
   scan:
+    # Only master scans restore or publish memory; this guard does not authenticate shared cache contents.
+    if: (github.event_name != 'schedule' && github.event_name != 'workflow_dispatch') || github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    # Well under the 30-minute schedule, with room for reading many edit histories.
+    timeout-minutes: 14
     permissions:
+      actions: read          # bootstraps discovery and verifies the saved cache
       issues: write
       pull-requests: write
+    env:
+      SCAN_MEMORY: untrusted-content-watch-state.json
+      SCAN_CACHE_KEY: untrusted-content-watch-v1-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
+      - name: Restore scan memory
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: untrusted-content-watch-state.json
+          key: ${{ env.SCAN_CACHE_KEY }}
+          restore-keys: untrusted-content-watch-v1-
       - name: Scan the text for injection signs
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         with:
+          # Retry a failed GitHub API request up to three times, so a passing server error (such as the 502 on the
+          # last-scan lookup on 6 Dec) does not fail the run. This pinned version retries every failed request, including
+          # 400, 401, 403, 404 and 422 (it does not apply its exemption list), so a permanent error costs up to three extra
+          # quick requests and changes nothing else.
+          retries: 3
           script: |
             const p = context.payload;
-            let item, text, author, association, url, kind;
-            if (context.eventName === 'issue_comment') {
-              item = p.issue; kind = p.issue.pull_request ? 'pull request comment' : 'issue comment';
-              text = p.comment.body || ''; author = p.comment.user.login;
-              association = p.comment.author_association; url = p.comment.html_url;
-            } else if (context.eventName === 'pull_request_target') {
-              item = p.pull_request; kind = 'pull request';
-              text = `${item.title || ''}\n${item.body || ''}`; author = item.user.login;
-              association = item.author_association; url = item.html_url;
-            } else {
-              item = p.issue; kind = 'issue';
-              text = `${item.title || ''}\n${item.body || ''}`; author = item.user.login;
-              association = item.author_association; url = item.html_url;
-            }
+            const label = 'security-review';
             // Maintainers' own text often quotes workflow syntax; outside contributors are the threat model.
-            if (['OWNER', 'MEMBER', 'COLLABORATOR'].includes(association)) {
-              core.info(`Skipped: ${association} ${author}`);
-              return;
-            }
+            const isMaintainer = (association) => ['OWNER', 'MEMBER', 'COLLABORATOR'].includes(association);
 
-            // Invisible format characters (Cf: zero-width, bidi controls, U+061C ...) can split a command; strip them first.
             // Returns the injection signs found in a piece of text.
             const analyse = (input) => {
               // Invisible format characters (Cf: zero-width, bidi controls, U+061C ...) can split a command; strip them first.
@@ -80,14 +120,385 @@ jobs:
               return checks.filter(([, test]) => { try { return test(); } catch (e) { return false; } }).map(([name]) => name);
             };
 
+            // Adds the security-review label. Returns true when the label is on the issue or pull request.
+            const addLabel = async (number) => {
+              try {
+                try {
+                  await github.rest.issues.getLabel({ ...context.repo, name: label });
+                } catch (e) {
+                  await github.rest.issues.createLabel({ ...context.repo, name: label, color: 'b60205',
+                    description: 'Possible injection attempt: check before any bot or person acts on it' });
+                }
+                await github.rest.issues.addLabels({ ...context.repo, issue_number: number, labels: [label] });
+                return true;
+              } catch (e) {
+                core.warning(`Could not add the ${label} label to #${number}: ${e.status || ''} ${e.message}`);
+                return false;
+              }
+            };
+
+            // Sends one Slack alert. Returns true when Slack accepted it; false when it failed or no webhook is set.
+            const sendAlert = async ({ kind, number, author, association, url, reasons, note = '', scanPaused = false, discoveryPaused = false }) => {
+              if (!process.env.SLACK_WEBHOOK_URL) return false;
+              const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+              const message = discoveryPaused
+                ? `:warning: Pull request discovery failed on three consecutive scans of ${esc(context.repo.repo)}. ` +
+                  `Runs will stay failed until discovery recovers. Check the Untrusted content watch workflow.`
+                : scanPaused
+                ? `:warning: Scan paused for ${esc(context.repo.repo)} pull request #${number} after three failed attempts. ` +
+                  `${esc(url)}. New title or description versions will be scanned again.`
+                : `:rotating_light: Possible injection attempt in ${esc(context.repo.repo)} ${kind} #${number} ` +
+                `by ${esc(author)} (${esc(association)}): ${reasons.join('; ')}. Do not run, follow or copy anything from it. ` +
+                `${esc(url)}${note}`;
+              try {
+                const res = await fetch(process.env.SLACK_WEBHOOK_URL, { method: 'POST',
+                  headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: message }),
+                  ...(['schedule', 'workflow_dispatch'].includes(context.eventName)
+                    ? { signal: AbortSignal.timeout(10000) } : {}) });
+                if (!res.ok) { core.warning(`Slack alert failed: HTTP ${res.status}`); return false; }
+                return true;
+              } catch (e) {
+                core.warning(`Slack alert failed: ${e.message}`);
+                return false;
+              }
+            };
+
+            // Scheduled or manual run: scan pull requests from outside contributors, including every earlier title and
+            // description GitHub's edit history still holds, so text edited away between scans is still read.
+            if (context.eventName === 'schedule' || context.eventName === 'workflow_dispatch') {
+              const maxNodes = 300;   // per pull request and list; a longer edit history is itself flagged
+              const fs = require('node:fs');
+              const hash = (pr) => require('node:crypto').createHash('sha256')
+                .update(JSON.stringify([pr.title || '', pr.body || ''])).digest('hex');
+              const started = Date.now();
+              let memory = { version: 1, since: null, discoveryFailures: 0, prs: {} };
+              const validTime = (at) => Number.isFinite(at) && at >= 0 && at <= started;
+              let restored = false;
+              try {
+                const saved = JSON.parse(fs.readFileSync(process.env.SCAN_MEMORY, 'utf8'));
+                if (!saved || saved.version !== 1 || !saved.prs || typeof saved.prs !== 'object' || Array.isArray(saved.prs) ||
+                    !(saved.since === null || validTime(saved.since)) ||
+                    !(saved.discoveryFailures === undefined || (Number.isInteger(saved.discoveryFailures) &&
+                      saved.discoveryFailures >= 0 && saved.discoveryFailures <= 3))) throw new Error('Invalid scan memory');
+                for (const [number, entry] of Object.entries(saved.prs)) {
+                  if (!/^[1-9]\d*$/.test(number) || !Number.isSafeInteger(Number(number)) || !entry || !Number.isInteger(entry.failures) ||
+                      entry.failures < 0 || entry.failures > 3 || !validTime(entry.scannedAt) ||
+                      !(entry.pausedAt === null || validTime(entry.pausedAt)) ||
+                      ![entry.body, entry.title].every((v) => v === null ||
+                        (v && typeof v.id === 'string' && v.id.length > 0 &&
+                          typeof v.at === 'string' && validTime(Date.parse(v.at)))) ||
+                      !(entry.scannedHash === null || (typeof entry.scannedHash === 'string' && /^[a-f0-9]{64}$/.test(entry.scannedHash))) ||
+                      !(entry.alertedHashes === undefined || (Array.isArray(entry.alertedHashes) &&
+                        entry.alertedHashes.every((v) => typeof v === 'string' && /^[a-f0-9]{64}$/.test(v)))) ||
+                      !(entry.attempt === null || typeof entry.attempt === 'string')) throw new Error('Invalid PR memory');
+                  entry.alertedHashes = [...new Set(entry.alertedHashes || [])];
+                  if (entry.attempt !== null) {
+                    const attempt = JSON.parse(entry.attempt);
+                    if (!Array.isArray(attempt) || ![1, 3].includes(attempt.length) ||
+                        !(typeof attempt[0] === 'string' && /^[a-f0-9]{64}$/.test(attempt[0])) ||
+                        !attempt.slice(1).every((v) => v === null || typeof v === 'string')) throw new Error('Invalid attempt');
+                  }
+                }
+                memory = { ...saved, discoveryFailures: saved.discoveryFailures ?? 0 };
+                restored = true;
+              } catch (e) {
+                core.warning(`Scan memory unavailable; open histories will be read in full: ${e.message}`);
+              }
+
+              // Bootstrap only: find recent closed pull requests when there is no cache. Open histories are read in full.
+              const lastScan = async () => {
+                const branch = String(context.ref || '').replace(/^refs\/heads\//, '');
+                let latest = null;
+                for (const event of ['schedule', 'workflow_dispatch']) {
+                  const { data } = await github.rest.actions.listWorkflowRuns({ ...context.repo,
+                    workflow_id: 'untrusted-content-watch.yml', ...(branch ? { branch } : {}), event, status: 'success',
+                    per_page: 1 });
+                  const run = (data.workflow_runs || [])[0];
+                  const started = run ? Date.parse(run.run_started_at || run.created_at) : NaN;
+                  if (!Number.isNaN(started) && (latest === null || started > latest)) latest = started;
+                }
+                return latest;
+              };
+
+              // Reads, newest first, the nodes of one paged connection of a pull request that `isNew` accepts, and stops
+              // at the first one it does not: the edit history lists the newest first, and the timeline is read from
+              // its newest end. Returns them, and whether more than maxNodes new ones exist. The query is built only
+              // from the fixed strings passed in this script, never from pull request text.
+              const readNew = async (number, field, args, selection, fromEnd, isNew) => {
+                const nodes = [];
+                let cursor = null;
+                const page = fromEnd ? 'last: 100, before: $cursor' : 'first: 100, after: $cursor';
+                const info = fromEnd ? 'hasPreviousPage startCursor' : 'hasNextPage endCursor';
+                for (;;) {
+                  const res = await github.graphql(`query($owner: String!, $repo: String!, $number: Int!, $cursor: String) {
+                    repository(owner: $owner, name: $repo) { pullRequest(number: $number) {
+                      ${field}(${args}${page}) { pageInfo { ${info} } nodes { ${selection} } }
+                    } } }`, { ...context.repo, number, cursor });
+                  const conn = res.repository.pullRequest[field];
+                  const batch = fromEnd ? [...(conn.nodes || [])].reverse() : (conn.nodes || []);
+                  for (const n of batch) {
+                    if (!isNew(n)) return { nodes, truncated: false };
+                    if (nodes.length >= maxNodes) return { nodes, truncated: true };
+                    nodes.push(n);
+                  }
+                  const more = fromEnd ? conn.pageInfo.hasPreviousPage : conn.pageInfo.hasNextPage;
+                  if (!more) return { nodes, truncated: false };
+                  cursor = fromEnd ? conn.pageInfo.startCursor : conn.pageInfo.endCursor;
+                }
+              };
+
+              // Reads versions after this pull request's last completed scan. An absent checkpoint reads the
+              // connection in full once; deleted and overlong histories remain flagged as before.
+              const history = async (pr, entry) => {
+                const opened = entry.scannedHash === null;
+                // IDs stop exactly at the scanned version, including edits sharing a timestamp. With no saved ID,
+                // read the entire connection once. The metadata query below never fetches old version text.
+                const after = (marker) => (n) => !marker || (n.id !== marker.id &&
+                  Date.parse(n.editedAt || n.createdAt) >= Date.parse(marker.at));
+                // On the first scan include the current text and the original title; an unedited body has no history.
+                const texts = opened ? [pr.title || '', pr.body || ''] : [];
+                const edits = await readNew(pr.number, 'userContentEdits', '', 'id editedAt deletedAt diff', false, after(entry.body));
+                const renames = await readNew(pr.number, 'timelineItems', 'itemTypes: [RENAMED_TITLE_EVENT], ',
+                  '... on RenamedTitleEvent { id createdAt previousTitle currentTitle }', true, after(entry.title));
+                let deleted = false;
+                for (const e of edits.nodes) {
+                  if (e.deletedAt) deleted = true;
+                  else texts.push(e.diff || '');
+                }
+                // After the initial scan, each previous title was already read as an earlier rename's current title.
+                for (const r of renames.nodes) texts.push(r.currentTitle || '', ...(opened ? [r.previousTitle || ''] : []));
+                return { texts, deleted, truncated: edits.truncated || renames.truncated,
+                  body: edits.nodes[0] ? { id: edits.nodes[0].id, at: edits.nodes[0].editedAt } : entry.body,
+                  title: renames.nodes[0] ? { id: renames.nodes[0].id, at: renames.nodes[0].createdAt } : entry.title };
+              };
+
+              let since = memory.since;
+              let discoveryComplete = true;
+              if (!restored || since === null) {
+                try { since = await lastScan(); }
+                catch (e) {
+                  discoveryComplete = false;
+                  core.warning(`Could not bootstrap discovery: ${e.message}`);
+                }
+              }
+              memory.since = since;
+              let open = [], changed = [];
+              try {
+                open = await github.paginate(github.rest.pulls.list, { ...context.repo, state: 'open', per_page: 100 });
+                changed = since === null ? open : await github.paginate(github.rest.pulls.list,
+                  { ...context.repo, state: 'all', sort: 'updated', direction: 'desc', per_page: 100 },
+                  (res, done) => {
+                    const recent = res.data.filter((pr) => Date.parse(pr.updated_at) >= since);
+                    if (recent.length < res.data.length) done();
+                    return recent;
+                  });
+              } catch (e) {
+                discoveryComplete = false;
+                core.warning(`Could not list pull requests; retaining discovery position: ${e.message}`);
+              }
+
+              const norm = (s) => String(s || '').replace(/\r\n/g, '\n');
+              const hasLabel = (pr) => (pr.labels || []).some((l) => l.name === label);
+              const fromOutside = (pr) => !isMaintainer(pr.author_association);
+              let flagged = 0;
+
+              // A pull request opened after this run started gets its creation time as its checkpoint, so the next run
+              // does not discard its memory as older than the pull request. The fast path below still re-reads any
+              // version updated after creation, so no text edited during this run is skipped.
+              const checkpoint = (pr) => Math.max(started, Date.parse(pr.created_at) || 0);
+
+              // Validates PR-relative checkpoint times before either pass uses memory. Old memory has no alert record.
+              const entryFor = (pr) => {
+                let entry = memory.prs[pr.number];
+                if (entry && !pr.unavailable) {
+                  const created = Date.parse(pr.created_at);
+                  const times = [entry.scannedAt || null, entry.pausedAt,
+                    entry.body && Date.parse(entry.body.at), entry.title && Date.parse(entry.title.at)];
+                  if (!Number.isFinite(created) || times.some((at) => at !== null && at < created)) {
+                    core.warning(`Ignoring scan memory predating pull request #${pr.number}`);
+                    entry = null;
+                  }
+                }
+                entry ||= { body: null, title: null, scannedHash: null, alertedHashes: [],
+                  attempt: null, failures: 0, scannedAt: 0, pausedAt: null };
+                memory.prs[pr.number] = entry;
+                return entry;
+              };
+
+              // Records an accepted current-text alert before labelling or history can fail. History checkpoints
+              // still move only after all side effects succeed. Historical-only alerts do not certify current text.
+              const report = async (pr, reasons, currentHash = null) => {
+                flagged++;
+                const info = { kind: pr.state === 'closed' ? 'closed pull request' : 'pull request', number: pr.number,
+                  author: pr.user.login, association: pr.author_association, url: pr.html_url, reasons };
+                core.warning(`pull request #${pr.number} by ${info.author} (${info.association}): ${reasons.join('; ')}`);
+                const sent = await sendAlert({ ...info, note: hasLabel(pr)
+                  ? ` (already labelled ${label}; check the current text and any earlier versions)` : '' });
+                if (sent && currentHash) {
+                  const entry = entryFor(pr);
+                  if (!entry.alertedHashes.includes(currentHash)) entry.alertedHashes.push(currentHash);
+                }
+                if (!sent && process.env.SLACK_WEBHOOK_URL) throw new Error('Slack alert failed');
+                if (!hasLabel(pr) && !(await addLabel(pr.number))) throw new Error('Adding label failed');
+              };
+
+              const candidates = new Map([...open, ...changed].filter(fromOutside).map((pr) => [pr.number, pr]));
+              // Analyse every current text before a restored retry entry can trigger extra API requests. Only the
+              // live label together with its exact accepted-alert hash may silence a repeat. Never use scannedHash.
+              const early = new Map();
+              for (const pr of new Map(open.filter(fromOutside).map((pr) => [pr.number, pr])).values()) {
+                const reasons = analyse(`${pr.title || ''}\n${pr.body || ''}`);
+                if (reasons.length === 0) continue;
+                const currentHash = hash(pr);
+                const entry = entryFor(pr);
+                try {
+                  if (!(hasLabel(pr) && entry.alertedHashes.includes(currentHash))) await report(pr, reasons, currentHash);
+                  early.set(pr.number, { hash: currentHash, error: null });
+                } catch (e) { early.set(pr.number, { hash: currentHash, error: e }); }
+              }
+
+              // A failed closed PR may no longer be in the discovery window. Keep it reachable, including after its cap.
+              for (const [number, entry] of Object.entries(memory.prs)) {
+                if (!entry.failures || candidates.has(Number(number))) continue;
+                try {
+                  const { data: pr } = await github.rest.pulls.get({ ...context.repo, pull_number: Number(number) });
+                  if (fromOutside(pr)) candidates.set(pr.number, pr);
+                } catch (e) {
+                  // A missing/inaccessible PR also gets a finite retry budget. No contributor text is needed to name it.
+                  candidates.set(Number(number), { number: Number(number), unavailable: true });
+                }
+              }
+
+              for (const pr of candidates.values()) {
+                const entry = entryFor(pr);
+                // Comment/label changes do not reset retries. A metadata probe, with no diff text, detects edit/revert.
+                let attempt = entry.attempt;
+                try {
+                  if (pr.unavailable) throw new Error('Pull request is unavailable');
+                  const currentHash = hash(pr);
+                  // REST updated_at also changes on comments, but never stays old when title/body versions change.
+                  // Leave one second of overlap for GitHub's timestamp precision and edits racing the last scan.
+                  if (entry.failures === 0 && entry.scannedHash === currentHash &&
+                      Date.parse(pr.updated_at) + 1000 < entry.scannedAt) continue;
+                  attempt = JSON.stringify([currentHash]);
+                  const meta = await github.graphql(`query($owner: String!, $repo: String!, $number: Int!) {
+                    repository(owner: $owner, name: $repo) { pullRequest(number: $number) {
+                      userContentEdits(first: 1) { nodes { id editedAt } }
+                      timelineItems(itemTypes: [RENAMED_TITLE_EVENT], last: 1) {
+                        nodes { ... on RenamedTitleEvent { id createdAt } }
+                      }
+                    } } }`, { ...context.repo, number: pr.number });
+                  const latest = meta.repository.pullRequest;
+                  const body = latest.userContentEdits.nodes[0];
+                  const title = latest.timelineItems.nodes[0];
+                  attempt = JSON.stringify([currentHash, body?.id || null, title?.id || null]);
+                  const previous = JSON.parse(entry.attempt || '[]');
+                  const newlyVisible = previous.length === 1 && entry.failures >= 3 &&
+                    [body?.editedAt, title?.createdAt].some((at) => Date.parse(at) >= Math.floor(entry.pausedAt / 1000) * 1000);
+                  if (previous[0] !== currentHash || (previous.length === 3 && attempt !== entry.attempt) || newlyVisible) {
+                    entry.failures = 0;
+                    entry.pausedAt = null;
+                  }
+                  entry.attempt = attempt;
+                  if (entry.failures >= 3) continue;
+                  if (entry.failures === 0 && entry.scannedHash === currentHash &&
+                      (body?.id || null) === (entry.body?.id || null) &&
+                      (title?.id || null) === (entry.title?.id || null)) {
+                    entry.scannedAt = checkpoint(pr);
+                    continue;
+                  }
+
+                  const currentPass = early.get(pr.number);
+                  if (currentPass?.hash === currentHash && currentPass.error) throw currentPass.error;
+                  const currentHandled = currentPass?.hash === currentHash ||
+                    (hasLabel(pr) && entry.alertedHashes.includes(currentHash));
+                  const found = new Map();
+                  const add = (reasons, where) => { for (const r of reasons) if (!found.has(r)) found.set(r, where); };
+                  const currentReasons = currentHandled ? [] : analyse(`${pr.title || ''}\n${pr.body || ''}`);
+                  add(currentReasons, '');
+                  const h = await history(pr, entry);
+                  const current = new Set([norm(pr.title), norm(pr.body)]);
+                  for (const text of h.texts) {
+                    const isCurrent = current.has(norm(text));
+                    if (!(isCurrent && currentHandled)) {
+                      add(analyse(text), isCurrent ? '' : ' (in an earlier version, since edited away)');
+                    }
+                  }
+                  if (h.deleted) add(['a version deleted from the edit history'], '');
+                  if (h.truncated) add([`more than ${maxNodes} changes since the last scan, too many to read in full`], '');
+                  if (found.size > 0) await report(pr, [...found].map(([r, where]) => r + where),
+                    currentReasons.length ? currentHash : null);
+                  entry.body = h.body;
+                  entry.title = h.title;
+                  entry.scannedHash = currentHash;
+                  entry.scannedAt = checkpoint(pr);
+                  entry.failures = 0;
+                  entry.pausedAt = null;
+                } catch (e) {
+                  // If metadata itself fails, a changed current title/body still starts a new retry budget. Keep a
+                  // previous complete fingerprint when current text is unchanged, so transient probe failures cannot
+                  // reset a capped history/label/Slack failure.
+                  if (attempt && entry.attempt && JSON.parse(attempt)[0] !== JSON.parse(entry.attempt)[0]) {
+                    entry.failures = 0;
+                    entry.pausedAt = null;
+                    entry.attempt = attempt;
+                  } else if (entry.attempt === null) entry.attempt = attempt;
+                  if (entry.failures >= 3) continue;
+                  entry.failures++;
+                  core.warning(`Pull request #${pr.number} scan failed (${entry.failures}/3): ${e.message}`);
+                  if (entry.failures === 3) {
+                    entry.pausedAt = Date.now();
+                    await sendAlert({ kind: 'pull request', scanPaused: true, number: pr.number,
+                      author: pr.user?.login || 'unknown', association: pr.author_association || 'unknown',
+                      url: `https://github.com/${context.repo.owner}/${context.repo.repo}/pull/${pr.number}`,
+                      reasons: ['scan failed three times; retries paused until a new title or description version appears'] });
+                  }
+                }
+              }
+              if (discoveryComplete) {
+                memory.since = started;
+                memory.discoveryFailures = 0;
+              } else {
+                const previous = memory.discoveryFailures;
+                memory.discoveryFailures = Math.min(previous + 1, 3);
+                if (memory.discoveryFailures === 3) {
+                  if (previous < 3) await sendAlert({ discoveryPaused: true });
+                  core.setFailed('Pull request discovery failed on at least three consecutive scans');
+                }
+              }
+              try {
+                fs.writeFileSync(`${process.env.SCAN_MEMORY}.tmp`, JSON.stringify(memory));
+                fs.renameSync(`${process.env.SCAN_MEMORY}.tmp`, process.env.SCAN_MEMORY);
+              }
+              catch (e) { core.setFailed(`Could not save scan memory: ${e.message}`); }
+              core.info(`Scanned ${candidates.size} pull request candidates; flagged ${flagged}`);
+              return;
+            }
+
+            // Issue or comment event.
+            let item, text, author, association, url, kind;
+            if (context.eventName === 'issue_comment') {
+              item = p.issue; kind = p.issue.pull_request ? 'pull request comment' : 'issue comment';
+              text = p.comment.body || ''; author = p.comment.user.login;
+              association = p.comment.author_association; url = p.comment.html_url;
+            } else {
+              item = p.issue; kind = 'issue';
+              text = `${item.title || ''}\n${item.body || ''}`; author = item.user.login;
+              association = item.author_association; url = item.html_url;
+            }
+            if (isMaintainer(association)) {
+              core.info(`Skipped: ${association} ${author}`);
+              return;
+            }
+
             const reasons = analyse(text);
             if (reasons.length === 0) {
               core.info(`Clean: ${kind} #${item.number} by ${author}`);
               return;
             }
-            // Dedupe on content, not on the item: new issues, comments and PRs always alert. An edit alerts only when it
-            // adds a sign the previous version (sent by GitHub in payload.changes) did not have, so repeat edits of the
-            // same text stay quiet while a new payload slipped in by editing still alerts.
+            // Dedupe on content, not on the item: new issues and comments always alert. An edit alerts only when it adds
+            // a sign the previous version (sent by GitHub in payload.changes) did not have, so repeat edits of the same text
+            // stay quiet while a new payload slipped in by editing still alerts.
             if (p.action === 'edited') {
               const ch = p.changes || {};
               const prevText = context.eventName === 'issue_comment'
@@ -100,29 +511,31 @@ jobs:
                 return;
               }
             }
-
             core.warning(`${kind} #${item.number} by ${author} (${association}): ${reasons.join('; ')}`);
-            const label = 'security-review';
-            let labelled = true;
-            try {
-              try {
-                await github.rest.issues.getLabel({ ...context.repo, name: label });
-              } catch (e) {
-                await github.rest.issues.createLabel({ ...context.repo, name: label, color: 'b60205',
-                  description: 'Possible injection attempt: check before any bot or person acts on it' });
-              }
-              await github.rest.issues.addLabels({ ...context.repo, issue_number: item.number, labels: [label] });
-            } catch (e) {
-              labelled = false;
-              core.warning(`Could not add the ${label} label: ${e.status || ''} ${e.message}`);
-            }
+            const labelled = await addLabel(item.number);
+            await sendAlert({ kind, number: item.number, author, association, url, reasons,
+              note: labelled ? '' : ' (labelling failed: add security-review by hand)' });
 
-            if (process.env.SLACK_WEBHOOK_URL) {
-              const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-              const message = `:rotating_light: Possible injection attempt in ${esc(context.repo.repo)} ${kind} #${item.number} ` +
-                `by ${esc(author)} (${esc(association)}): ${reasons.join('; ')}. Do not run, follow or copy anything from it. ` +
-                `${esc(url)}${labelled ? '' : ' (labelling failed: add security-review by hand)'}`;
-              const res = await fetch(process.env.SLACK_WEBHOOK_URL, { method: 'POST',
-                headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: message }) });
-              if (!res.ok) core.warning(`Slack alert failed: HTTP ${res.status}`);
+      - name: Save scan memory
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: untrusted-content-watch-state.json
+          key: ${{ env.SCAN_CACHE_KEY }}
+
+      # cache/save only warns on upload failures. Require the exact per-attempt key to exist before declaring success.
+      - name: Verify saved scan memory
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          retries: 3
+          script: |
+            try {
+              const { data } = await github.rest.actions.getActionsCacheList({ ...context.repo,
+                ref: context.ref, key: process.env.SCAN_CACHE_KEY, per_page: 100 });
+              if (!(data.actions_caches || []).some((c) => c.key === process.env.SCAN_CACHE_KEY && c.ref === context.ref)) {
+                core.setFailed('Could not save scan memory: the exact cache key was not found');
+              }
+            } catch (e) {
+              core.setFailed(`Could not verify saved scan memory: ${e.message}`);
             }

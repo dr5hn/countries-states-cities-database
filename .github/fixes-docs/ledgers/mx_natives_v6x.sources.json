@@ -1,0 +1,945 @@
+{
+  "schema_version": 1,
+  "title": "top15_mx_natives",
+  "base_commit": "1a66a30f761320bfdce7a60a80105dd350e5a5f3",
+  "ledger_sha256": "46f77dc6f9decf472e73cb529856a01ac56cce8b656cfa7375bb44bc75364648",
+  "counts": {
+    "changed": 29,
+    "held": 1
+  },
+  "sources": {
+    "runs/specs/top15/mx_recall/sources/official_localidades.csv": {
+      "path": "runs/specs/top15/mx_recall/sources/official_localidades.csv",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/app/api/cateml/catuniAPI/EXPLOCAGEML/?nquery=1&entidad=00&busqueda=cve_ent%3D00&fecha=01%2F10%2F2026&forNom=3&ri=0&rf=600000&orden=0+asc&union=1&type_=2&encodingType=1",
+        "retrieved_at": "2026-12-12T13:09:46.482538+00:00",
+        "status": 200,
+        "size": 70148763,
+        "sha256": "1d53de7acaa13b9b0490372c60b4289da99f568ae6de9009414ccd06df928de4"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/dates_localidades.json": {
+      "path": "runs/specs/top15/mx_recall/sources/dates_localidades.json",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/app/api/cateml/catuniAPI/ObtenerFecCorLoc/",
+        "retrieved_at": "2026-12-12T13:08:53.951178+00:00",
+        "status": 200,
+        "size": 55085,
+        "sha256": "c4fa245f99f886262707c313aba5478f9b833f66975f65d7a05cdaf59d7b36b9"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/official_terms.html": {
+      "path": "runs/specs/top15/mx_recall/sources/official_terms.html",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/inegi/terminos.html",
+        "retrieved_at": "2026-12-12T13:08:53.951468+00:00",
+        "status": 200,
+        "size": 10442,
+        "sha256": "97e97599169f75f455877e85edffcf941d512f56c5c00197ebfec783d802c67a"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14l.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14l.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:26.637263+00:00",
+        "status": 206,
+        "size": 3112356,
+        "sha256": "2ae9e717226de9cd1a3086ec7428c615838b783faa4b791d939369605339276a"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14l.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14l.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:26.637263+00:00",
+        "status": 206,
+        "size": 15892,
+        "sha256": "1432ff6885a39950e8a9edd41bf1a2ac343df06c476b67970a08e7535500b0ac"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14l.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14l.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:26.637263+00:00",
+        "status": 206,
+        "size": 286456,
+        "sha256": "0105572976b21b3a1d48d895dc4e09f45859670ab0b288879d9a8fb1ccaa155d"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14l.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14l.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:26.637263+00:00",
+        "status": 206,
+        "size": 453,
+        "sha256": "198631fa0ed03cd26b498b11f4d4a640a524c05b2d2da0ffde71f5280f8826e4"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14lpr.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14lpr.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:28.775747+00:00",
+        "status": 206,
+        "size": 529496,
+        "sha256": "df4cedbad3a37740acd7c341fd9c5962960d761706b5aa2bf660dd5e2b3bc077"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14lpr.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14lpr.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:28.775747+00:00",
+        "status": 206,
+        "size": 151356,
+        "sha256": "0320ddae54c697e6fd72fc3c8aa33943c4edfc42e185f6da1715882bd5eba5af"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14lpr.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14lpr.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:28.775747+00:00",
+        "status": 206,
+        "size": 2893061,
+        "sha256": "2ee0f8013fa172ec9cbf36e499bb190e7b13647f017382a80e135f535abaa34f"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14lpr.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14lpr.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:28.775747+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14mun.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14mun.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": 206,
+        "size": 5111644,
+        "sha256": "18e34b6e0545d604ed081c494ed6ee77509c3788e4a0e17b3b321334dd0ffba0"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14mun.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14mun.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": 206,
+        "size": 1100,
+        "sha256": "d84198fbb5ad793d87b5c6f62d2a75392f3ec7aeb2e5f64dede85a1edb3828d2"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14mun.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14mun.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": 206,
+        "size": 11536,
+        "sha256": "49d1a02d4e43c42365986596efc65286a9fcec491d47b12a7c3d0c4269c8fe8a"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/14mun.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/14mun.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/14_jalisco.zip",
+        "retrieved_at": "2026-10-09T01:58:35.693979+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16l.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16l.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:48.481685+00:00",
+        "status": 206,
+        "size": 4693744,
+        "sha256": "9265eec6062a922d3300e34565091033eda40982a39806ae83494f8f5f5f02d9"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16l.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16l.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:48.481685+00:00",
+        "status": 206,
+        "size": 21844,
+        "sha256": "b48cb55be27a8026f6753b001bc88e656acfc7f326b347b2ca2a640833cbeaa8"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16l.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16l.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:48.481685+00:00",
+        "status": 206,
+        "size": 394336,
+        "sha256": "43f0bf7c5f4020f4607c087ba7fce8064192560dfe199e4287013785af8ed3b1"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16l.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16l.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:48.481685+00:00",
+        "status": 206,
+        "size": 453,
+        "sha256": "198631fa0ed03cd26b498b11f4d4a640a524c05b2d2da0ffde71f5280f8826e4"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16lpr.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16lpr.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:50.654582+00:00",
+        "status": 206,
+        "size": 304236,
+        "sha256": "1633142bf2545940e9945e539f683658aa26722c0c381e3a6e198c0743a9f4d6"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16lpr.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16lpr.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:50.654582+00:00",
+        "status": 206,
+        "size": 86996,
+        "sha256": "062f8f3e7bdc2741c64a6b00e3b6b5eee013a85ef6110f14128a3d3cb7555991"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16lpr.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16lpr.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:50.654582+00:00",
+        "status": 206,
+        "size": 1662176,
+        "sha256": "9c1acb9fead8b175f6b33a70b458076c446773476addf1357a6f11d17bbaf3b4"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16lpr.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16lpr.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:50.654582+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16mun.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16mun.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": 206,
+        "size": 3372564,
+        "sha256": "7568307188238e3dd3bd474166e5c97d44b2c73d09bf6f2232e130d709c5de56"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16mun.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16mun.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": 206,
+        "size": 1004,
+        "sha256": "180ae9906631dc821cc9f7d51b4d9c1cc02c283fe954fc5d3708a9776edd3412"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16mun.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16mun.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": 206,
+        "size": 10444,
+        "sha256": "8bc7c97ef32fa0030b0f3959c3cb8854178e2058ecc6a10543228d72480d5382"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/16mun.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/16mun.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/16_michoacandeocampo.zip",
+        "retrieved_at": "2026-10-09T01:58:55.057529+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19l.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19l.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:34.374912+00:00",
+        "status": 206,
+        "size": 2286936,
+        "sha256": "f6214ff9febbabc7be2c7fcd08a722f0132ea637d4926751625ee5f796645339"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19l.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19l.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:34.374912+00:00",
+        "status": 206,
+        "size": 8972,
+        "sha256": "8725ef9984b9b31d2e4d8faf54698b776c8040590c631492f8256182240d9b7f"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19l.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19l.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:34.374912+00:00",
+        "status": 206,
+        "size": 161031,
+        "sha256": "f690bb6d2179cecbfa556f38f59c8173f60d5bd0c8030e1f63e8030e4bca552d"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19l.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19l.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:34.374912+00:00",
+        "status": 206,
+        "size": 453,
+        "sha256": "198631fa0ed03cd26b498b11f4d4a640a524c05b2d2da0ffde71f5280f8826e4"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19lpr.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19lpr.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:36.130023+00:00",
+        "status": 206,
+        "size": 299868,
+        "sha256": "c7535c5c1a0282d0ae0afe048b138925a9e15f9219432ce550bd00adf3d2477e"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19lpr.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19lpr.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:36.130023+00:00",
+        "status": 206,
+        "size": 85748,
+        "sha256": "cb7100ecef9c0caf723f2148cde5e5515978d832d6583875991c6b056e43583e"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19lpr.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19lpr.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:36.130023+00:00",
+        "status": 206,
+        "size": 1638308,
+        "sha256": "739b4d0ca310917a1c3fe1ca4b51ebf018d9e2b1baf2e6193dcb2ea66a7d2e26"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19lpr.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19lpr.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:36.130023+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19mun.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19mun.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:38.476195+00:00",
+        "status": 206,
+        "size": 1327280,
+        "sha256": "bcccdbde3502d3d5648388c629f18db945e3bb9bcf2d311927acac83f1f72c95"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19mun.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19mun.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:38.476195+00:00",
+        "status": 206,
+        "size": 508,
+        "sha256": "55c5b297e43e06f069a9200f9a35fe999ef2e9a51a102666826acfdfbe4247a4"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19mun.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19mun.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:38.476195+00:00",
+        "status": 206,
+        "size": 4802,
+        "sha256": "cacb6c396feef3518b6214ce82142c53dad22db85458d8e46e01302a7595393d"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/19mun.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/19mun.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/19_nuevoleon.zip",
+        "retrieved_at": "2026-10-09T01:59:38.476195+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29l.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29l.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:27.411301+00:00",
+        "status": 206,
+        "size": 1112984,
+        "sha256": "fa341af5548f76fef5ae3032f86d4e1fd626223e52f1787209743f96e6410839"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29l.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29l.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:27.411301+00:00",
+        "status": 206,
+        "size": 3036,
+        "sha256": "04d9a46be5fde49d4bc9c468b39f6e8a18baed8a8edba4d25794018b88c13547"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29l.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29l.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:27.411301+00:00",
+        "status": 206,
+        "size": 53441,
+        "sha256": "d10c2f6925ca117033877a244a9945aaf9552d43ff1fa5b8407e587e2658f975"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29l.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29l.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:27.411301+00:00",
+        "status": 206,
+        "size": 453,
+        "sha256": "198631fa0ed03cd26b498b11f4d4a640a524c05b2d2da0ffde71f5280f8826e4"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29lpr.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29lpr.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:29.379607+00:00",
+        "status": 206,
+        "size": 45180,
+        "sha256": "b49a2ecdf68f758128e8b5772daffc9a519a45c69e15398383ea52ffce47ee9d"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29lpr.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29lpr.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:29.379607+00:00",
+        "status": 206,
+        "size": 12980,
+        "sha256": "429c7864bafd62b4c25512bef8b83c8c8bd835d15aa7d265c4fee0f4d5772687"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29lpr.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29lpr.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:29.379607+00:00",
+        "status": 206,
+        "size": 246620,
+        "sha256": "386e5bf594da4d0dbb8b3a0ae5c345ff95ba144e385540aa583bcd5cf2e04661"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29lpr.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29lpr.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:29.379607+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29mun.shp": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29mun.shp",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:31.453132+00:00",
+        "status": 206,
+        "size": 1091628,
+        "sha256": "2a65a12ac8008621679b012a6fe5a5b3391403016f6370768c109635d7815663"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29mun.shx": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29mun.shx",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:31.453132+00:00",
+        "status": 206,
+        "size": 580,
+        "sha256": "ddd7d6c97e89639bbb477450e63335579bfa1811768835094a38f0062f343e83"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29mun.dbf": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29mun.dbf",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:31.453132+00:00",
+        "status": 206,
+        "size": 5621,
+        "sha256": "bf1d606a8427746c31e26298deaa663a04ed807f02d68ea4054d168caa12226f"
+      }
+    },
+    "runs/specs/top15/mx_recall/sources/geometry/29mun.prj": {
+      "path": "runs/specs/top15/mx_recall/sources/geometry/29mun.prj",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/29_tlaxcala.zip",
+        "retrieved_at": "2026-10-09T02:01:31.453132+00:00",
+        "status": 206,
+        "size": 648,
+        "sha256": "df540d82c2de443ed11b28d813dd5631d81b9d5b1c5615d65106a597874bfb31"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20224898.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20224898.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20224898.json",
+        "retrieved_at": "2026-12-15T05:44:42.024565+00:00",
+        "status": 200,
+        "size": 14814,
+        "sha256": "bf980ac747abe45a5bfd2ed35b071e9b32886b611d9df39d1b5a058bebb9c869"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q765472.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q765472.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q765472.json",
+        "retrieved_at": "2026-12-15T05:44:43.134343+00:00",
+        "status": 200,
+        "size": 23191,
+        "sha256": "b11b3ee1d7d2d5cdd2c4b74b8747af128402f31b26f0354e8e8f9f67b07fa6fc"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q2972384.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q2972384.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2972384.json",
+        "retrieved_at": "2026-12-15T05:44:44.244967+00:00",
+        "status": 200,
+        "size": 29311,
+        "sha256": "d8f42b9165aa0bf3358a02521bed7045a4e9bb48684b4134caae0287edf00e9d"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20289604.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20289604.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20289604.json",
+        "retrieved_at": "2026-12-15T05:44:45.352540+00:00",
+        "status": 200,
+        "size": 26492,
+        "sha256": "71e63c110884642514d0b4d3ba43cb1a8112b8aeb27ae0d6f111a3bbd8dc2827"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20287875.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20287875.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20287875.json",
+        "retrieved_at": "2026-12-15T05:44:46.462695+00:00",
+        "status": 200,
+        "size": 23738,
+        "sha256": "6351a0dab62ec61236eee8777773b029139e88140c0fc67beddde945c0f00e24"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q7680990.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q7680990.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7680990.json",
+        "retrieved_at": "2026-12-15T05:44:47.572273+00:00",
+        "status": 200,
+        "size": 10242,
+        "sha256": "8b6724087ac2b85698360cde58c8a6cceb560f602deef8e5ebae7726c9cf9158"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q50008334.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q50008334.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q50008334.json",
+        "retrieved_at": "2026-12-15T05:44:48.684063+00:00",
+        "status": 200,
+        "size": 6217,
+        "sha256": "f13a9c4cb1dcb85df51ef63ec2b2076ad6520fbba8b4c8a33aabe80f875b977a"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q6120379.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q6120379.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6120379.json",
+        "retrieved_at": "2026-12-15T05:44:49.790495+00:00",
+        "status": 200,
+        "size": 14046,
+        "sha256": "8fd04934f48bb162c0fd8e1ef05eb73e43eab1d008240be2598510d3b8e371eb"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q7415085.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q7415085.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7415085.json",
+        "retrieved_at": "2026-12-15T05:44:50.899146+00:00",
+        "status": 200,
+        "size": 20023,
+        "sha256": "2c1f5445c46c68930793b979dc24446647b57d516b10b94af7ce6c8218903967"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20143836.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20143836.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20143836.json",
+        "retrieved_at": "2026-12-15T05:44:52.008529+00:00",
+        "status": 200,
+        "size": 9979,
+        "sha256": "5d1effac94999e4851aa70901ffbccb3a6e19031a83882a125023719d84ee158"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q7414503.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q7414503.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7414503.json",
+        "retrieved_at": "2026-12-15T05:44:53.118476+00:00",
+        "status": 200,
+        "size": 12690,
+        "sha256": "4d470bce29d52ae08089796a6edfc00e547f6276e68e16ee9b2e8a890560f2ae"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q6048498.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q6048498.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6048498.json",
+        "retrieved_at": "2026-12-15T05:44:54.222335+00:00",
+        "status": 200,
+        "size": 9130,
+        "sha256": "8f63822e87183ab1e6c660a1f2165a1572be3d4cbbdc12eef5fe8b5786258920"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q6462721.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q6462721.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6462721.json",
+        "retrieved_at": "2026-12-15T05:44:55.332928+00:00",
+        "status": 200,
+        "size": 11879,
+        "sha256": "401eced6d9859fe3cdb51c9b6512890256091ae2d2368ead8a55b7569a291bc4"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q5371731.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q5371731.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5371731.json",
+        "retrieved_at": "2026-12-15T05:44:56.438891+00:00",
+        "status": 200,
+        "size": 10109,
+        "sha256": "128bcf591e3c447030089e0bd270e67f50856e9d85c41abfad6c3509f9931de4"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20004026.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20004026.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20004026.json",
+        "retrieved_at": "2026-12-15T05:44:57.547931+00:00",
+        "status": 200,
+        "size": 12211,
+        "sha256": "c48480cc660dfa344ce98c3a9d9f1297893dc358d18462a46ad30b2604cf790f"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20241820.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20241820.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20241820.json",
+        "retrieved_at": "2026-12-15T05:44:58.659366+00:00",
+        "status": 200,
+        "size": 9488,
+        "sha256": "b079ce3e280a2c9ed456b3b71e71f71431d101563d71647e019abd0922ed3c5d"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20236109.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20236109.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20236109.json",
+        "retrieved_at": "2026-12-15T05:44:59.764864+00:00",
+        "status": 200,
+        "size": 18291,
+        "sha256": "3a6c6eada93d5ddc8b5c73c1690a652bc97f17eccb458e0c47990f4ab7eee6f3"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20241727.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20241727.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20241727.json",
+        "retrieved_at": "2026-12-15T05:45:00.876301+00:00",
+        "status": 200,
+        "size": 9909,
+        "sha256": "935e4cf0f59ece858699a4525f4835dd4149744822b159d80d35e6dc0f5c43dc"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20284602.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20284602.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20284602.json",
+        "retrieved_at": "2026-12-15T05:45:01.984945+00:00",
+        "status": 200,
+        "size": 11491,
+        "sha256": "580a63906c2ccc7e6e561e6c728ef835dddbdb7d34a8bd7c4e08d241b22f283c"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20241651.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20241651.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20241651.json",
+        "retrieved_at": "2026-12-15T05:45:03.103055+00:00",
+        "status": 200,
+        "size": 5656,
+        "sha256": "abce27f062782bc8f0323ae08c92b8613cfc2c02cd64ba53bdf8592cd191c18b"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20280793.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20280793.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20280793.json",
+        "retrieved_at": "2026-12-15T05:45:04.200977+00:00",
+        "status": 200,
+        "size": 10827,
+        "sha256": "469138bd757912132060f5cae833712078cc0577e3db32dd6078520deee1e1a6"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20234582.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20234582.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20234582.json",
+        "retrieved_at": "2026-12-15T05:45:05.312081+00:00",
+        "status": 200,
+        "size": 9361,
+        "sha256": "e9aed4abd82472c6455f3445c2ac4b8acdc82d0bbcbaf8c4c1f1a72ac7f3b715"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20283134.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20283134.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20283134.json",
+        "retrieved_at": "2026-12-15T05:45:06.418403+00:00",
+        "status": 200,
+        "size": 11401,
+        "sha256": "03fd6ae37a37edfcf09ce5bd3e9b8b110644e3b3173075706deb2b856705d219"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20244176.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20244176.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20244176.json",
+        "retrieved_at": "2026-12-15T05:45:07.528115+00:00",
+        "status": 200,
+        "size": 9984,
+        "sha256": "5bcaf4e451fdb80c8f104c7f292b45a0478c93dcb3f445418967cc991a8c120f"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20244719.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20244719.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20244719.json",
+        "retrieved_at": "2026-12-15T05:45:08.637081+00:00",
+        "status": 200,
+        "size": 10792,
+        "sha256": "c020ba278b2f54175ad15901f54ba257ff27b579dd27a4ae69c9792e5c35a244"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20282471.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20282471.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20282471.json",
+        "retrieved_at": "2026-12-15T05:45:09.750031+00:00",
+        "status": 200,
+        "size": 5599,
+        "sha256": "b8d0e7fb1529eb261a9c7f3017075c98c69eec2f850b0e5b75fb453bfe1d8c2a"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20244208.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20244208.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20244208.json",
+        "retrieved_at": "2026-12-15T05:45:10.857301+00:00",
+        "status": 200,
+        "size": 10324,
+        "sha256": "998b18d911372b1a60e1e46de76005cc51cb33b836f2128500ef7aec45b2b32b"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q4863226.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q4863226.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4863226.json",
+        "retrieved_at": "2026-12-15T05:45:11.968565+00:00",
+        "status": 200,
+        "size": 13859,
+        "sha256": "f0bf3ed770d3d2ec4d27458c76e1241de2abd37c263ce522e00032270514a134"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20149445.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20149445.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20149445.json",
+        "retrieved_at": "2026-12-15T05:45:13.225996+00:00",
+        "status": 200,
+        "size": 9957,
+        "sha256": "67d4273944e35b180e958b4874f834c2206ec4a63b64c80c186a71311a679c0c"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/Q20145195.json": {
+      "path": "runs/specs/top15/mx_natives/sources/Q20145195.json",
+      "licence": "Wikidata CC0, identity check only",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20145195.json",
+        "retrieved_at": "2026-12-15T05:45:14.343487+00:00",
+        "status": 200,
+        "size": 10491,
+        "sha256": "e20e04ace0541623f7e91ef14d97b54b45af97a5abb73cc3edc189fcd342a8f5"
+      }
+    },
+    "runs/specs/top15/mx_natives/sources/dates_localidades_proxy.json": {
+      "path": "runs/specs/top15/mx_natives/sources/dates_localidades_proxy.json",
+      "licence": "INEGI Términos de Libre Uso",
+      "receipt": {
+        "url": "https://www.inegi.org.mx/app/api/cateml/catuniAPI/ObtenerFecCorLoc/",
+        "retrieved_at": "2026-12-15T05:50:25.042671+00:00",
+        "status": 200,
+        "size": 55085,
+        "sha256": "c4fa245f99f886262707c313aba5478f9b833f66975f65d7a05cdaf59d7b36b9"
+      }
+    }
+  },
+  "methods": "Own historical record/item or exact earlier committed MX binding; original unsimplified own locality geometry. Point-only rural <=1 km only with literal own nine-digit code and v4 item continuity, as the earlier MX tld3 package. Exact active NOM_LOC from AGEEML cutoff 1 October 2026, archived national all-status catalogue. Wikidata CC0 checks identity only. GeoNames is used only by the separate unchanged frozen comparison. All redistributed values come from INEGI, already credited.",
+  "catalogue_live_cutoff_receipt": {
+    "url": "https://www.inegi.org.mx/app/api/cateml/catuniAPI/ObtenerFecCorLoc/",
+    "retrieved_at": "2026-12-15T05:50:25.042671+00:00",
+    "status": 200,
+    "size": 55085,
+    "sha256": "c4fa245f99f886262707c313aba5478f9b833f66975f65d7a05cdaf59d7b36b9"
+  },
+  "history": {
+    "path": "runs/specs/top15/mx_natives/history.json",
+    "sha256": "0876a50ab89730283da105089008e265390576782c98869206f1392af6b3932d"
+  },
+  "threshold_reference": {
+    "path": "runs/specs/top15_mx/work_tld3/build.py",
+    "sha256": "667f4f73b2aa72936719d20937d3c96d53e9e03c3a2d1061dd6b6cee5ca792ac"
+  },
+  "catalogue_latest_cutoff": {
+    "fecha": "",
+    "entidad": "",
+    "fechaIni": "",
+    "fechaFin": "",
+    "campo": "",
+    "formato": 3,
+    "codificacion": 0,
+    "ordenar": "",
+    "union": 0,
+    "contador": "293",
+    "nombre": "01/10/2026 12:00:00 a. m.",
+    "valor": "296643"
+  },
+  "catalogue_cutoff_confirmed_current": true
+}

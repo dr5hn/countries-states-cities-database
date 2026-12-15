@@ -42,7 +42,7 @@ contributions/
 }
 ```
 
-**⚠️ Important: Do NOT include an `id` field for new cities!** A maintainer gives each new row its id before merging. Until then the Ledger migrations check fails on the new row; that's expected.
+**⚠️ Important: Do NOT include an `id` field for new cities!** A maintainer gives each new row its id before merging. Until then the Ledger migrations check fails on the new row; that's expected. Leave out any field you have no value for instead of writing `null`, so the new row passes the MySQL round trip check.
 
 ### Editing an Existing City
 
@@ -74,7 +74,7 @@ Edit `contributions/countries/countries.json` and add your country:
 }
 ```
 
-**Note:** Omit the `id` field for new countries - a maintainer adds it before merging (the Ledger migrations check fails until then; that's expected).
+**Note:** Omit the `id` field for new countries - a maintainer adds it before merging (the Ledger migrations check fails until then; that's expected). Leave out any field you have no value for instead of writing `null`.
 
 ### Adding a New State/Province
 
@@ -90,7 +90,7 @@ Edit `contributions/states/states.json` and add your state:
 }
 ```
 
-**Note:** Omit the `id` field for new states - a maintainer adds it before merging (the Ledger migrations check fails until then; that's expected).
+**Note:** Omit the `id` field for new states - a maintainer adds it before merging (the Ledger migrations check fails until then; that's expected). Leave out any field you have no value for instead of writing `null`.
 
 ### Adding a New Region
 

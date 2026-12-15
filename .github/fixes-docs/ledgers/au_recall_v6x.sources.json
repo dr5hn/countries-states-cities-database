@@ -1,0 +1,3320 @@
+{
+  "schema_version": 1,
+  "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+  "ledger_path": ".github/fixes-docs/ledgers/au_recall_v6x.jsonl",
+  "ledger_sha256": "6dc9f05083156311078a7d2c28b509008b0589d0a211418f3268848dd6092579",
+  "decisions": 101,
+  "sources": {
+    "2021_GCP_SAL_for_AUS_short-header.zip": {
+      "source_id": "2021_GCP_SAL_for_AUS_short-header.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/2021_GCP_SAL_for_AUS_short-header.zip",
+      "receipt": {
+        "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SAL_for_AUS_short-header.zip",
+        "retrieved_at": "2026-10-19T15:47:37.630946+00:00",
+        "status": 200,
+        "size": 102626503,
+        "sha256": "940c57082442cad68e7399ab7c5eab6fd690ec8e8b68ce9799b02d69b9b7bdba"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "2021_GCP_UCL_for_AUS_short-header.zip": {
+      "source_id": "2021_GCP_UCL_for_AUS_short-header.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/2021_GCP_UCL_for_AUS_short-header.zip",
+      "receipt": {
+        "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_UCL_for_AUS_short-header.zip",
+        "retrieved_at": "2026-10-19T15:46:35.529804+00:00",
+        "status": 200,
+        "size": 21054536,
+        "sha256": "050da3ced884e0a94fb7d6938fce5000096f58954f90320cbd3b139486a63f8c"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "LGA_2021.zip": {
+      "source_id": "LGA_2021.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/LGA_2021.zip",
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/LGA_2021_AUST_GDA2020_SHP.zip",
+        "retrieved_at": "2026-11-18T08:08:33.386755+00:00",
+        "status": 200,
+        "size": 39858973,
+        "sha256": "3b42e527d3fb946fec937ed6f76b8cad9882047b46188295988c3bcaab90b99a"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "SAL_2021.zip": {
+      "source_id": "SAL_2021.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/SAL_2021.zip",
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SAL_2021_AUST_GDA2020_SHP.zip",
+        "retrieved_at": "2026-10-09T06:32:08.595402+00:00",
+        "status": 200,
+        "size": 104064114,
+        "sha256": "1284f6aa4a5eedbe6d0b8c71099494f634d59f1500532c1944b8227b4d1474ca"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "UCL_2021.zip": {
+      "source_id": "UCL_2021.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/UCL_2021.zip",
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/UCL_2021_AUST_GDA2020_SHP.zip",
+        "retrieved_at": "2026-10-19T15:47:01.991884+00:00",
+        "status": 200,
+        "size": 30116599,
+        "sha256": "dd913e44591b947f0cd9796210cc7ad7095028ccab2494e68cdbc78056e8b26e"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "abs_copyright.html": {
+      "source_id": "abs_copyright.html",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/abs_copyright.html",
+      "receipt": {
+        "url": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+        "retrieved_at": "2026-10-19T15:48:12.135521+00:00",
+        "status": 200,
+        "size": 99485,
+        "sha256": "753d54830d1262dea34692f99a8266700f55d54706a345fa9b7676380f899d36"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "abs_sal.html": {
+      "source_id": "abs_sal.html",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/abs_sal.html",
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/non-abs-structures/suburbs-and-localities",
+        "retrieved_at": "2026-10-19T15:48:12.113156+00:00",
+        "status": 200,
+        "size": 109681,
+        "sha256": "70a843ae7af9b500c3353997e002f3b9e6a42ce0575fabd4e8f9ad7b5e1de195"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "abs_ucl.html": {
+      "source_id": "abs_ucl.html",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/abs_ucl.html",
+      "receipt": {
+        "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/significant-urban-areas-urban-centres-and-localities-section-state/urban-centres-and-localities",
+        "retrieved_at": "2026-10-19T15:48:12.106521+00:00",
+        "status": 200,
+        "size": 134792,
+        "sha256": "82b51b68b534bfb3f447e39a4e199cad8c5d514d13bdc63abd94ee19d46806dc"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "cities1000.zip": {
+      "source_id": "cities1000.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/cities1000.zip",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/cities1000.zip",
+        "retrieved_at": "2026-11-14T08:12:04.457147+00:00",
+        "status": 200,
+        "size": 11095530,
+        "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "ga_composite_layer.json": {
+      "source_id": "ga_composite_layer.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_composite_layer.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0?f=pjson",
+        "retrieved_at": "2026-12-08T06:41:04.053923+00:00",
+        "status": 200,
+        "size": 7094,
+        "sha256": "be664c49a2523689b00019dbc0b10b805731e351bed2511af47811cd77546efb"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "ga_composite_service.json": {
+      "source_id": "ga_composite_service.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_composite_service.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer?f=pjson",
+        "retrieved_at": "2026-12-08T06:41:02.830543+00:00",
+        "status": 200,
+        "size": 8508,
+        "sha256": "f3d4dd43373e73970a46820f581abe59400d9125b1e04074e8f07d28aac8cae7"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "ga_names_00.json": {
+      "source_id": "ga_names_00.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_names_00.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=UPPER%28name%29+IN+%28%27WAGIN%27%2C%27VICTOR+HARBOR%27%2C%27TUMBY+BAY%27%2C%27TOODYAY%27%2C%27STREAKY+BAY%27%2C%27ROBE%27%2C%27PORT+HEDLAND%27%2C%27PORT+AUGUSTA%27%2C%27PETERBOROUGH%27%2C%27NORTHAM%27%2C%27MURRAY+BRIDGE%27%2C%27MOORA%27%2C%27MERREDIN%27%2C%27MANJIMUP%27%2C%27LEONORA%27%2C%27LAVERTON%27%2C%27KOJONUP%27%2C%27KATHERINE%27%2C%27KATANNING%27%2C%27HARVEY%27%29&outFields=%2A&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-08T06:41:22.066661+00:00",
+        "status": 200,
+        "size": 17742,
+        "sha256": "6c10446c0c543647573171ed9fc6434d52ba9b9c2629c165d09812ce371b66bf"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "geonames_readme.txt": {
+      "source_id": "geonames_readme.txt",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geonames_readme.txt",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/readme.txt",
+        "retrieved_at": "2026-12-04T15:12:17.330653+00:00",
+        "status": 200,
+        "size": 8843,
+        "sha256": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_wa_lga.zip": {
+      "source_id": "geoscape_wa_lga.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_wa_lga.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/8a8e0037-e474-422f-8026-241c7c88551f/resource/4d2422e2-9b15-4932-89f8-f6e756fb5b82/download/wa_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:30.809998+00:00",
+        "status": 200,
+        "size": 4057678,
+        "sha256": "c4e99470add80bdf2392e6a5ab7274fbefba0c2e1863a9ee519aa54b0e1cb2dd"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_wa_localities.zip": {
+      "source_id": "geoscape_wa_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_wa_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/6a0ec945-c880-4882-8a81-4dbcb85e74e5/resource/d88e0e12-a74c-4085-b7e8-31bb2aee080a/download/wa_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:41.146212+00:00",
+        "status": 200,
+        "size": 21059438,
+        "sha256": "f5200b312dcb03b5aa67756859f183d8d007844c54b802dabf5839c06ec045c6"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q1342501.json": {
+      "source_id": "live/Q1342501.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1342501.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1342501.json",
+        "retrieved_at": "2026-12-08T06:40:41.001270+00:00",
+        "status": 200,
+        "size": 20649,
+        "sha256": "c194063b2b21f346243e350b65f036dc36f3ef5619590779b3067f61faf73c80"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2480616439
+    },
+    "live/Q2539195.json": {
+      "source_id": "live/Q2539195.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2539195.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2539195.json",
+        "retrieved_at": "2026-12-08T06:43:28.860143+00:00",
+        "status": 200,
+        "size": 39884,
+        "sha256": "04f49fc710c77cbadc1bb021f97e3537552d54d4a4eb3926354678ff837b25e8"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569847702
+    },
+    "geoscape_sa_lga.zip": {
+      "source_id": "geoscape_sa_lga.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_sa_lga.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/b71223e0-2235-4973-90e9-d279687b7ef8/resource/730e2557-0b90-4068-83bc-0b95bbebe570/download/sa_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:33.701115+00:00",
+        "status": 200,
+        "size": 10390420,
+        "sha256": "265eca49de8276c3fc6c5c22a10b4a1dc9cb0364d60ca2b227c97d77f652a601"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_sa_localities.zip": {
+      "source_id": "geoscape_sa_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_sa_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/bcfcfc9a-7c8d-479a-9bdf-b95ca66ad29a/resource/cb118876-5e7a-497f-86f3-8fd820292016/download/sa_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:40.147858+00:00",
+        "status": 200,
+        "size": 12567382,
+        "sha256": "0ea80b18d996fd4f473b55cd4ac159fc44bb3cc51a3b61c6ffb39166f4786f21"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q1015796.json": {
+      "source_id": "live/Q1015796.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1015796.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1015796.json",
+        "retrieved_at": "2026-12-08T06:42:41.407992+00:00",
+        "status": 200,
+        "size": 48368,
+        "sha256": "18136c6eed647eaa6d2c18a6340f95d1aa1068ba48d1abdbb800c67dbe291a5f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563908631
+    },
+    "live/Q912566.json": {
+      "source_id": "live/Q912566.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q912566.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q912566.json",
+        "retrieved_at": "2026-12-08T06:42:08.380544+00:00",
+        "status": 200,
+        "size": 24856,
+        "sha256": "42ce1bb227c44bc57038ce5e9c6d8012f2678cb54e641c35deaf7f7cd78d164b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2550093753
+    },
+    "live/Q1538562.json": {
+      "source_id": "live/Q1538562.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1538562.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1538562.json",
+        "retrieved_at": "2026-12-08T06:40:55.596803+00:00",
+        "status": 200,
+        "size": 19510,
+        "sha256": "4c4f0ee3da9785463378e6d8270be53a1f49febbe8ca22a54e8d01e9d70b162c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2483942092
+    },
+    "live/Q2219899.json": {
+      "source_id": "live/Q2219899.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2219899.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2219899.json",
+        "retrieved_at": "2026-12-08T06:43:21.999190+00:00",
+        "status": 200,
+        "size": 31534,
+        "sha256": "25de445e6c35ed5ae647b0c3b28d3bcde696abb5a5a64450163c57e28748116a"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2567953317
+    },
+    "live/Q1573309.json": {
+      "source_id": "live/Q1573309.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1573309.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1573309.json",
+        "retrieved_at": "2026-12-08T06:40:58.931109+00:00",
+        "status": 200,
+        "size": 21097,
+        "sha256": "674ce32c02e501dc6fdfd3af85e0a36498f538f8143454121bce21f9c7c9cb09"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2388818089
+    },
+    "live/Q3531970.json": {
+      "source_id": "live/Q3531970.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3531970.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3531970.json",
+        "retrieved_at": "2026-12-08T06:43:36.901321+00:00",
+        "status": 200,
+        "size": 33008,
+        "sha256": "629c0c43cc152a97ea5b47505e9667680124852452dadbef8d70eeb330f879ce"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569669161
+    },
+    "live/Q1538971.json": {
+      "source_id": "live/Q1538971.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1538971.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1538971.json",
+        "retrieved_at": "2026-12-08T06:40:56.709582+00:00",
+        "status": 200,
+        "size": 20270,
+        "sha256": "d18e116820a86c0779b933bc78eb8e82be1a001df231903a98e74750220ac0c1"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2259201760
+    },
+    "live/Q918732.json": {
+      "source_id": "live/Q918732.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q918732.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q918732.json",
+        "retrieved_at": "2026-12-08T06:44:07.731473+00:00",
+        "status": 200,
+        "size": 37287,
+        "sha256": "086b9d2dda295b165c6221e6271504bf1df0ace6ca24b03fc1f55fac6cf98fee"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569230542
+    },
+    "live/Q2156191.json": {
+      "source_id": "live/Q2156191.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2156191.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2156191.json",
+        "retrieved_at": "2026-12-08T06:41:13.550620+00:00",
+        "status": 200,
+        "size": 20158,
+        "sha256": "5c0b3cb504fc5257ff4e76ba35a60541b344333d49d456360c716b92428b6e8f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2508571585
+    },
+    "live/Q3938189.json": {
+      "source_id": "live/Q3938189.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3938189.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3938189.json",
+        "retrieved_at": "2026-12-08T06:43:41.347428+00:00",
+        "status": 200,
+        "size": 28020,
+        "sha256": "b93dc7e57abd9693a32e02002637524a0db0fe10c5c129277623371403630962"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2570239262
+    },
+    "live/Q1854731.json": {
+      "source_id": "live/Q1854731.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1854731.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1854731.json",
+        "retrieved_at": "2026-12-08T06:41:12.439768+00:00",
+        "status": 200,
+        "size": 20280,
+        "sha256": "54957f7d55316599a3b429f6ed65f696d4193d9c493c5912a03b87044aa45558"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2480616434
+    },
+    "live/Q550465.json": {
+      "source_id": "live/Q550465.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q550465.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q550465.json",
+        "retrieved_at": "2026-12-08T06:43:48.095593+00:00",
+        "status": 200,
+        "size": 44938,
+        "sha256": "81f300822223676a4a6d6f5ae0ea79869465677e2a47117b8248efbbee9d8ca3"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575425565
+    },
+    "live/Q1538187.json": {
+      "source_id": "live/Q1538187.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1538187.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1538187.json",
+        "retrieved_at": "2026-12-08T06:40:53.225300+00:00",
+        "status": 200,
+        "size": 21888,
+        "sha256": "9d133830c8981ada9579ec66869a36d121dc7edd81ff3f0456a7fb42dabece6d"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2508417844
+    },
+    "live/Q606288.json": {
+      "source_id": "live/Q606288.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q606288.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q606288.json",
+        "retrieved_at": "2026-12-08T06:43:51.921641+00:00",
+        "status": 200,
+        "size": 56390,
+        "sha256": "7a591021274e07911763005932d9b3e4e44a57ee2b6214ef47d00a9c44827fc4"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563901402
+    },
+    "live/Q3900971.json": {
+      "source_id": "live/Q3900971.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3900971.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3900971.json",
+        "retrieved_at": "2026-12-08T06:43:40.236616+00:00",
+        "status": 200,
+        "size": 28791,
+        "sha256": "580dfac7fb1322336e408908f6f60564c316a133b17c7afe430611365dbf571b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2570317920
+    },
+    "live/Q610601.json": {
+      "source_id": "live/Q610601.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q610601.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q610601.json",
+        "retrieved_at": "2026-12-08T06:41:29.249997+00:00",
+        "status": 200,
+        "size": 19496,
+        "sha256": "6b8613a94cc08b0d07d9904786ab06c36af9eb53718824bdd46fdb4b0b4d59ce"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2508465281
+    },
+    "live/Q478147.json": {
+      "source_id": "live/Q478147.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q478147.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q478147.json",
+        "retrieved_at": "2026-12-08T06:43:44.762425+00:00",
+        "status": 200,
+        "size": 37565,
+        "sha256": "a4eff60de6e592ca182ac5f674d3a116200bec537fecf1a9351486a7ebe378e2"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575405811
+    },
+    "live/Q931111.json": {
+      "source_id": "live/Q931111.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q931111.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q931111.json",
+        "retrieved_at": "2026-12-08T06:42:10.599918+00:00",
+        "status": 200,
+        "size": 22957,
+        "sha256": "4fb02abfcd08abb16ec28246bbeed7f1bb35156606b7c614d9d78be1bec1c0ed"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386462703
+    },
+    "live/Q1641083.json": {
+      "source_id": "live/Q1641083.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1641083.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1641083.json",
+        "retrieved_at": "2026-12-08T06:43:04.965732+00:00",
+        "status": 200,
+        "size": 56160,
+        "sha256": "38623034aca7c7e8ee9c2f5e44b9bbba7b8a0bd9f2bb61db3de8089f11f5ecb8"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575322977
+    },
+    "live/Q736750.json": {
+      "source_id": "live/Q736750.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q736750.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q736750.json",
+        "retrieved_at": "2026-12-08T06:41:37.032101+00:00",
+        "status": 200,
+        "size": 22426,
+        "sha256": "e86c6de7fa6a18f735e136ae10628fe99a534721dafc296c30738ccd4952f4c8"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2508442275
+    },
+    "live/Q1009636.json": {
+      "source_id": "live/Q1009636.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1009636.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1009636.json",
+        "retrieved_at": "2026-12-08T06:42:39.186906+00:00",
+        "status": 200,
+        "size": 30469,
+        "sha256": "2dafc801d33e4ddab5ecbe8889ece62fe71b6f65d4f5f7d3d402f517c80b95aa"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569592927
+    },
+    "live/Q1752376.json": {
+      "source_id": "live/Q1752376.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1752376.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1752376.json",
+        "retrieved_at": "2026-12-08T06:41:05.598662+00:00",
+        "status": 200,
+        "size": 20210,
+        "sha256": "4c983a33001571c69da8a8b2162c39ecc672fa0ddc2d4f148dea92980a6782cd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2480616429
+    },
+    "live/Q240092.json": {
+      "source_id": "live/Q240092.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q240092.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q240092.json",
+        "retrieved_at": "2026-12-08T06:43:25.332887+00:00",
+        "status": 200,
+        "size": 31611,
+        "sha256": "386a55056376b529015c0ee2a4aa7c0350ad7ad11ca4ea4b3bc74b2229f2b637"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569134043
+    },
+    "live/Q594167.json": {
+      "source_id": "live/Q594167.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q594167.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q594167.json",
+        "retrieved_at": "2026-12-08T06:41:27.024771+00:00",
+        "status": 200,
+        "size": 20461,
+        "sha256": "d2ec714ce0987fce89b31ae657475904a6857779bbfd542ae1880165fd6264f9"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2376978652
+    },
+    "live/Q1516885.json": {
+      "source_id": "live/Q1516885.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1516885.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1516885.json",
+        "retrieved_at": "2026-12-08T06:40:49.889826+00:00",
+        "status": 200,
+        "size": 24948,
+        "sha256": "c692bc4cdca9c8b1bec6f020804fb94e65a3a68ef3a434d4a5cd7ffd1adfdc65"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386511736
+    },
+    "live/Q1890499.json": {
+      "source_id": "live/Q1890499.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1890499.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1890499.json",
+        "retrieved_at": "2026-12-08T06:43:15.253098+00:00",
+        "status": 200,
+        "size": 39147,
+        "sha256": "29fd5ff5839e4aba643f9c727ad104f18f56d96ed84550c14c8eb0fbcc43bbaf"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569457540
+    },
+    "live/Q684243.json": {
+      "source_id": "live/Q684243.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q684243.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q684243.json",
+        "retrieved_at": "2026-12-08T06:41:35.916543+00:00",
+        "status": 200,
+        "size": 20030,
+        "sha256": "abd0cea4b98ed144939a09b73d6ae781127fd51c07d258cb61862fb15240c70e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386511272
+    },
+    "live/Q985161.json": {
+      "source_id": "live/Q985161.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q985161.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q985161.json",
+        "retrieved_at": "2026-12-08T06:44:12.651314+00:00",
+        "status": 200,
+        "size": 35663,
+        "sha256": "6c3abe6e09dd35d68ae12c33c075b6ce76f4245e29baea8deff9cabe25baa519"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575449877
+    },
+    "live/Q1002750.json": {
+      "source_id": "live/Q1002750.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1002750.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1002750.json",
+        "retrieved_at": "2026-12-08T06:42:34.240035+00:00",
+        "status": 200,
+        "size": 40202,
+        "sha256": "d17083f5075d86dbbd0ba597cbc7b79616b214830261b31dbea3b0263849a9a5"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569479130
+    },
+    "live/Q1808916.json": {
+      "source_id": "live/Q1808916.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1808916.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1808916.json",
+        "retrieved_at": "2026-12-08T06:41:10.226111+00:00",
+        "status": 200,
+        "size": 20197,
+        "sha256": "c6aa4e0229b5f4771e831fd0b8b1f0d55e76321d806d56cd3e062df1955a1900"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386511554
+    },
+    "live/Q1778908.json": {
+      "source_id": "live/Q1778908.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1778908.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1778908.json",
+        "retrieved_at": "2026-12-08T06:41:06.710045+00:00",
+        "status": 200,
+        "size": 22668,
+        "sha256": "839e71bddfa922fdfd0c157d84b6c9cfa2578007e88ec04fe72ca44dcfd7efc3"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2374292031
+    },
+    "live/Q984152.json": {
+      "source_id": "live/Q984152.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q984152.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q984152.json",
+        "retrieved_at": "2026-12-08T06:44:11.295691+00:00",
+        "status": 200,
+        "size": 33341,
+        "sha256": "04944f9b759b5724f10a753c799b25c47d6efb60634e7ca13af23d56a23e09d4"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569297715
+    },
+    "geoscape_nt_lga.zip": {
+      "source_id": "geoscape_nt_lga.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_nt_lga.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/225a1af2-9b93-4162-9fe6-11e165255942/resource/34aad2f7-1fac-4a58-8d97-c6cd837e142e/download/nt_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:30.253945+00:00",
+        "status": 200,
+        "size": 1392845,
+        "sha256": "9d48da8a314cbaf9b0e07b299509ae980a9d17b98b1500879084a1717ff799c7"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_nt_localities.zip": {
+      "source_id": "geoscape_nt_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_nt_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/12eca357-6bad-4130-9c47-eaaf4c11e039/resource/06e660a5-bdc7-4777-bb79-3ae3c0ee3d3b/download/nt_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:42.505036+00:00",
+        "status": 200,
+        "size": 1135376,
+        "sha256": "961a9a668a23509117342b3ad06560f2542e68175c9e60b5a2c696806659fbc7"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q17980.json": {
+      "source_id": "live/Q17980.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q17980.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17980.json",
+        "retrieved_at": "2026-12-08T06:43:09.635969+00:00",
+        "status": 200,
+        "size": 49498,
+        "sha256": "5c21238bef305d91b4ce3f92861da26ccf4f9d41f57b8a1f0c5b9aa9fec3e9ce"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575331293
+    },
+    "live/Q3678526.json": {
+      "source_id": "live/Q3678526.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3678526.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3678526.json",
+        "retrieved_at": "2026-12-08T06:41:22.592003+00:00",
+        "status": 200,
+        "size": 20572,
+        "sha256": "f97205c3cc5b79caec54a50c87c9b944396fb549ffa16c2f023a3a0814af8f0b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2484140664
+    },
+    "live/Q1641887.json": {
+      "source_id": "live/Q1641887.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1641887.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1641887.json",
+        "retrieved_at": "2026-12-08T06:41:02.268728+00:00",
+        "status": 200,
+        "size": 21302,
+        "sha256": "ab8d912c86de220f8ee5b09535d02eaf3b09c7f3de915cc986424127e1d9f304"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386511807
+    },
+    "live/Q984146.json": {
+      "source_id": "live/Q984146.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q984146.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q984146.json",
+        "retrieved_at": "2026-12-08T06:44:09.958943+00:00",
+        "status": 200,
+        "size": 40647,
+        "sha256": "8635a837beab525f717b37c213d52959f559755e375d4f58561e91f18038ca34"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569297705
+    },
+    "live/Q130624.json": {
+      "source_id": "live/Q130624.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q130624.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q130624.json",
+        "retrieved_at": "2026-12-08T06:42:52.599436+00:00",
+        "status": 200,
+        "size": 37868,
+        "sha256": "beca20ad7d721763ab81c45e74bc977bd1949800ba70e94a83fbbb74d01fb8d4"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569170542
+    },
+    "live/Q968490.json": {
+      "source_id": "live/Q968490.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q968490.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q968490.json",
+        "retrieved_at": "2026-12-08T06:42:13.919345+00:00",
+        "status": 200,
+        "size": 19609,
+        "sha256": "90de7981d3b22ac6b67c4ac1c6cbc4e5b3b8ce0d2491357fa6fd9afd394cd7eb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386512835
+    },
+    "ga_names_01.json": {
+      "source_id": "ga_names_01.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_names_01.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=UPPER%28name%29+IN+%28%27HALLS+CREEK%27%2C%27COLLIE%27%2C%27CLEVE%27%2C%27CEDUNA%27%2C%27CAPEL%27%2C%27BROOME%27%2C%27BODDINGTON%27%2C%27ALBANY%27%2C%27EXMOUTH%27%2C%27WINTON%27%2C%27WENTWORTH%27%2C%27WANGARATTA%27%2C%27WALGETT%27%2C%27WALCHA%27%2C%27URALLA%27%2C%27TUGGERANONG%27%2C%27TOOWOOMBA%27%2C%27TOONGABBIE+WEST%27%2C%27SWAN+HILL%27%2C%27SINGLETON%27%29&outFields=%2A&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-08T06:41:22.917904+00:00",
+        "status": 200,
+        "size": 29234,
+        "sha256": "7d3ecb01f9f19afe103acb8186970689152db29dda1cd97046184e87d359335e"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "live/Q1571907.json": {
+      "source_id": "live/Q1571907.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1571907.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1571907.json",
+        "retrieved_at": "2026-12-08T06:40:57.820301+00:00",
+        "status": 200,
+        "size": 23353,
+        "sha256": "b02b75aa09ac651700f850d580f94b04913b8a155d326382a019b2ab4d2299db"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2480616417
+    },
+    "live/Q992686.json": {
+      "source_id": "live/Q992686.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q992686.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q992686.json",
+        "retrieved_at": "2026-12-08T06:44:13.762173+00:00",
+        "status": 200,
+        "size": 34058,
+        "sha256": "e8d3c0e6e79063466bf877485f36dddcb75bd34f6ab2b19326fa707288a36639"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569348436
+    },
+    "live/Q1109445.json": {
+      "source_id": "live/Q1109445.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1109445.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1109445.json",
+        "retrieved_at": "2026-12-08T06:40:38.776794+00:00",
+        "status": 200,
+        "size": 21230,
+        "sha256": "45cdafb20bf4b27a239948695bdbbdafdf389e4a63f99e6562605a95e2d40b28"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386511688
+    },
+    "live/Q130685.json": {
+      "source_id": "live/Q130685.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q130685.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q130685.json",
+        "retrieved_at": "2026-12-08T06:42:53.737255+00:00",
+        "status": 200,
+        "size": 37818,
+        "sha256": "d4d812939f0bc190abbe476c110501e18acf7d343cca37058955ea7917171559"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569170573
+    },
+    "live/Q2030490.json": {
+      "source_id": "live/Q2030490.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2030490.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2030490.json",
+        "retrieved_at": "2026-12-08T06:43:18.582376+00:00",
+        "status": 200,
+        "size": 35872,
+        "sha256": "d5ada29f297a1a8aac0e5fc1a60d745a683eb04a8859a57b4200fd97986e4819"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569361430
+    },
+    "live/Q278050.json": {
+      "source_id": "live/Q278050.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q278050.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q278050.json",
+        "retrieved_at": "2026-12-08T06:41:18.153237+00:00",
+        "status": 200,
+        "size": 18667,
+        "sha256": "69ce03d073cb0640aea014733713d9f93a95eea5cd27b60862c5ed63db916d84"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2538676068
+    },
+    "live/Q179717.json": {
+      "source_id": "live/Q179717.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q179717.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179717.json",
+        "retrieved_at": "2026-12-08T06:41:09.114848+00:00",
+        "status": 200,
+        "size": 19475,
+        "sha256": "4d6cad642b9cbe3ef4c45af6b601d3e8b0dbbc2155acd61ec2b3c03bc286da23"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2497227917
+    },
+    "live/Q200777.json": {
+      "source_id": "live/Q200777.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q200777.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q200777.json",
+        "retrieved_at": "2026-12-08T06:43:16.364961+00:00",
+        "status": 200,
+        "size": 49484,
+        "sha256": "8c65bac689406a3da04b5c69e1968fc0a3323d711ab030f28022d1ee2bbfc22a"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569198812
+    },
+    "live/Q1034526.json": {
+      "source_id": "live/Q1034526.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1034526.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1034526.json",
+        "retrieved_at": "2026-12-08T06:40:29.897190+00:00",
+        "status": 200,
+        "size": 21029,
+        "sha256": "79252a04db6a0629313108f2e416b75e510ee9b2bc8373c77df3f8f603bf5563"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2347643030
+    },
+    "live/Q1441026.json": {
+      "source_id": "live/Q1441026.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1441026.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1441026.json",
+        "retrieved_at": "2026-12-08T06:43:00.493295+00:00",
+        "status": 200,
+        "size": 33548,
+        "sha256": "b4a36dfcb0fecfa379202fbcfbd86306e403709d001d295e32b08586db5c2dfd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569419621
+    },
+    "live/Q606294.json": {
+      "source_id": "live/Q606294.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q606294.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q606294.json",
+        "retrieved_at": "2026-12-08T06:43:53.107113+00:00",
+        "status": 200,
+        "size": 38458,
+        "sha256": "17859a631470469783dd315deebed0d7879885eb15c5557227d62f98b2b9ae13"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569265659
+    },
+    "live/Q990636.json": {
+      "source_id": "live/Q990636.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q990636.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q990636.json",
+        "retrieved_at": "2026-12-08T06:42:15.024660+00:00",
+        "status": 200,
+        "size": 23501,
+        "sha256": "514b011841d6a47b9f9879459befb5a019e2bd1372ade8fcfee192204c83eea9"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2496786127
+    },
+    "live/Q603898.json": {
+      "source_id": "live/Q603898.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q603898.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q603898.json",
+        "retrieved_at": "2026-12-08T06:41:28.138043+00:00",
+        "status": 200,
+        "size": 22977,
+        "sha256": "9fd1ff31a4a53f777110a43e6fd2ae22ba0a80775c513a02737131126d2e396f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386514278
+    },
+    "live/Q889385.json": {
+      "source_id": "live/Q889385.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q889385.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q889385.json",
+        "retrieved_at": "2026-12-08T06:44:04.398241+00:00",
+        "status": 200,
+        "size": 29010,
+        "sha256": "3172d1e23ba82528ac5a351022bc96084d13af602ac22fbac46fe4c1681c8e88"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569506064
+    },
+    "live/Q1527935.json": {
+      "source_id": "live/Q1527935.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1527935.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1527935.json",
+        "retrieved_at": "2026-12-08T06:40:52.111944+00:00",
+        "status": 200,
+        "size": 26091,
+        "sha256": "6dbc57d373e549e82e4a98f4b514abd05179344a46b84ddf84bf8eff9e686e46"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2386511227
+    },
+    "live/Q704257.json": {
+      "source_id": "live/Q704257.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q704257.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q704257.json",
+        "retrieved_at": "2026-12-08T06:43:58.656072+00:00",
+        "status": 200,
+        "size": 50674,
+        "sha256": "861af285c5232f641ee8987a8c6b87dc346e56a4afd32b83ddc793bc2e386cc8"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575398150
+    },
+    "live/Q1383990.json": {
+      "source_id": "live/Q1383990.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1383990.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1383990.json",
+        "retrieved_at": "2026-12-08T06:42:57.161152+00:00",
+        "status": 200,
+        "size": 28994,
+        "sha256": "5b7ff62175cb83667223ff9b23024b2771f29b32cdc94756acd050b1be50b167"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575306101
+    },
+    "live/Q1383997.json": {
+      "source_id": "live/Q1383997.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1383997.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1383997.json",
+        "retrieved_at": "2026-12-08T06:40:42.106824+00:00",
+        "status": 200,
+        "size": 21084,
+        "sha256": "104b6cc1384d0cfbf52c7a95cfa263bb91250647999636e92aaf4d9b15230d57"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2455101668
+    },
+    "geoscape_qld_lga.zip": {
+      "source_id": "geoscape_qld_lga.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_qld_lga.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/16803f0b-6934-41ae-bf82-d16265784c7f/resource/5b2212a5-eefc-46b6-88ed-4daae5e6904e/download/qld_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:33.100252+00:00",
+        "status": 200,
+        "size": 3954943,
+        "sha256": "6471b525192a91118aafc8049182e380f34a5465ac603b596a10951edd9febca"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_qld_localities.zip": {
+      "source_id": "geoscape_qld_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_qld_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/6bedcb55-1b1f-457b-b092-58e88952e9f0/resource/f49bb1ab-13d1-4ba8-b759-5a99f433bfa3/download/qld_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:36.811942+00:00",
+        "status": 200,
+        "size": 16850674,
+        "sha256": "2714a1cb64b472d2223700b207bc3bf382dfae89692c4e3c5bf9e911a8c84584"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q1026409.json": {
+      "source_id": "live/Q1026409.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1026409.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1026409.json",
+        "retrieved_at": "2026-12-08T06:42:48.171249+00:00",
+        "status": 200,
+        "size": 30746,
+        "sha256": "5c9dd0654da38cbf310d40a525dcc650a1a8fc3239637994193c6e9d948ac191"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569489852
+    },
+    "live/Q1067032.json": {
+      "source_id": "live/Q1067032.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1067032.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1067032.json",
+        "retrieved_at": "2026-12-08T06:40:37.668959+00:00",
+        "status": 200,
+        "size": 21902,
+        "sha256": "59899551db262166612f78a8fca11792fea36dbfddec43e5251eb1494e7ed833"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573008120
+    },
+    "geoscape_nsw_lga.zip": {
+      "source_id": "geoscape_nsw_lga.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_nsw_lga.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/f6a00643-1842-48cd-9c2f-df23a3a1dc1e/resource/243eaaa7-83eb-4d55-9567-7849ce0298e3/download/nsw_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:35.282501+00:00",
+        "status": 200,
+        "size": 20053872,
+        "sha256": "faeef580c7185c1630043a3df4f23abb340800117c0a5dae2b01fe0c0bccdf5c"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_nsw_localities.zip": {
+      "source_id": "geoscape_nsw_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_nsw_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/91e70237-d9d1-4719-a82f-e71b811154c6/resource/28165339-450a-4863-959f-8ab683611331/download/nsw_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:39.714891+00:00",
+        "status": 200,
+        "size": 66587487,
+        "sha256": "ea4b90cdea2895708cd4ddf22a91093f3b564271ba06c93dd610aa0fade98e98"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q3107680.json": {
+      "source_id": "live/Q3107680.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3107680.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3107680.json",
+        "retrieved_at": "2026-12-08T06:43:33.564397+00:00",
+        "status": 200,
+        "size": 50877,
+        "sha256": "ec2c4639adb5d9778c7947d16ada40bc64fd9d1af7c96da212ab6091fcdac1ae"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569790824
+    },
+    "live/Q820695.json": {
+      "source_id": "live/Q820695.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q820695.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820695.json",
+        "retrieved_at": "2026-12-08T06:42:06.164977+00:00",
+        "status": 200,
+        "size": 26865,
+        "sha256": "c0a561214d1f8b70a5276839f5d57b0272073015bc6551b08f9845db2e15d159"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2517482214
+    },
+    "geoscape_vic_lga.zip": {
+      "source_id": "geoscape_vic_lga.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_vic_lga.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/bdf92691-c6fe-42b9-a0e2-a4cd716fa811/resource/0d633f4a-6664-4ccc-ac41-1d2bf5c52231/download/vic_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:31.805931+00:00",
+        "status": 200,
+        "size": 7857631,
+        "sha256": "713f7103cd0c8682cd5e8b0a7a9ae3f1365c3dc67288123ce3949037d0e40239"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_vic_localities.zip": {
+      "source_id": "geoscape_vic_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_vic_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/af33dd8c-0534-4e18-9245-fc64440f742e/resource/1266e841-89fb-4005-95cd-54113212378b/download/vic_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:37.309676+00:00",
+        "status": 200,
+        "size": 23132666,
+        "sha256": "1ac91f520b2001feb3f2f052e016bca5a330fa439298171f2c26548038734341"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q1024728.json": {
+      "source_id": "live/Q1024728.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1024728.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1024728.json",
+        "retrieved_at": "2026-12-08T06:42:47.060333+00:00",
+        "status": 200,
+        "size": 51844,
+        "sha256": "f9db27dfc770f31a779fbdb8675e21b7667504170fb97b4ccc6e576923b4e15f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563909479
+    },
+    "live/Q1477083.json": {
+      "source_id": "live/Q1477083.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1477083.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1477083.json",
+        "retrieved_at": "2026-12-08T06:40:46.554815+00:00",
+        "status": 200,
+        "size": 28511,
+        "sha256": "fa6fd58c81fd3f31570db7373af8ea8ddc28851aef86cfceb5af3378defabccd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2484753872
+    },
+    "live/Q265390.json": {
+      "source_id": "live/Q265390.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q265390.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q265390.json",
+        "retrieved_at": "2026-12-08T06:41:15.764754+00:00",
+        "status": 200,
+        "size": 30951,
+        "sha256": "55519a0c19356d16d243a9c26548e0c81f428216e8f1072f1c23e8b8c99ef447"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2514273552
+    },
+    "live/Q458299.json": {
+      "source_id": "live/Q458299.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q458299.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q458299.json",
+        "retrieved_at": "2026-12-08T06:43:43.572896+00:00",
+        "status": 200,
+        "size": 44645,
+        "sha256": "4eb8a7be50496e73aea75226b0a44b8a0410ee086f8cfad51d99f600142aa592"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569116597
+    },
+    "live/Q1010562.json": {
+      "source_id": "live/Q1010562.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1010562.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1010562.json",
+        "retrieved_at": "2026-12-08T06:42:40.297884+00:00",
+        "status": 200,
+        "size": 50792,
+        "sha256": "54c9619800c29ec5dfbf2c48cba63ec6e8c5a5638f793988f332e62a9968267e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569278781
+    },
+    "live/Q820180.json": {
+      "source_id": "live/Q820180.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q820180.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820180.json",
+        "retrieved_at": "2026-12-08T06:42:01.725581+00:00",
+        "status": 200,
+        "size": 25248,
+        "sha256": "ba94cded43f61412e6697654008cf90fe4fc5ec560574af98cc32d7a7e078776"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2514272310
+    },
+    "live/Q2483917.json": {
+      "source_id": "live/Q2483917.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2483917.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2483917.json",
+        "retrieved_at": "2026-12-08T06:43:27.621163+00:00",
+        "status": 200,
+        "size": 41564,
+        "sha256": "8a519d4fec1ae78f99b77753d65b33734f4dea4b70930696cdfa998ff65b48ab"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569987567
+    },
+    "live/Q820188.json": {
+      "source_id": "live/Q820188.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q820188.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820188.json",
+        "retrieved_at": "2026-12-08T06:42:02.839534+00:00",
+        "status": 200,
+        "size": 26775,
+        "sha256": "e8c6bd419db83db12882a30483ba336ca880f66874e7d6c1714f7b78adc36a03"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2538677208
+    },
+    "geoscape_act_localities.zip": {
+      "source_id": "geoscape_act_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_act_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/0257a9da-b558-4d86-a987-535c775cf8d8/resource/741054e7-d74e-4ea8-89e7-0027f449e57b/download/act_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:34.961470+00:00",
+        "status": 200,
+        "size": 340673,
+        "sha256": "2b5b2c0a5d9429a0352dff0366071461dbf1bd1ffac672285253c5d71836b49e"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q279146.json": {
+      "source_id": "live/Q279146.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q279146.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q279146.json",
+        "retrieved_at": "2026-12-08T06:44:46.875142+00:00",
+        "status": 200,
+        "size": 18606,
+        "sha256": "eaac1507f15ca341450fc322f4f2e5010bcd5b5b5d713003843ee8616fcc6789"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2486333802
+    },
+    "live/Q1067014.json": {
+      "source_id": "live/Q1067014.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1067014.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1067014.json",
+        "retrieved_at": "2026-12-08T06:40:36.561335+00:00",
+        "status": 200,
+        "size": 22775,
+        "sha256": "dc232194d3810883a799ebf4ebad440da8d18d122b90869aa069823497091b69"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573007396
+    },
+    "live/Q478302.json": {
+      "source_id": "live/Q478302.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q478302.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q478302.json",
+        "retrieved_at": "2026-12-08T06:43:45.871033+00:00",
+        "status": 200,
+        "size": 45564,
+        "sha256": "97a686c8156d35991f66c9b6f46bda5ef65ee12ef439e97f724cb1c682c2fde4"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563898833
+    },
+    "live/Q1476725.json": {
+      "source_id": "live/Q1476725.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1476725.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1476725.json",
+        "retrieved_at": "2026-12-08T06:40:45.473111+00:00",
+        "status": 200,
+        "size": 22573,
+        "sha256": "0d396cef25318cf82718b6ecefa16785780e75cfdc1e9dcf88f043f9b0021b26"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2484754161
+    },
+    "live/Q2305836.json": {
+      "source_id": "live/Q2305836.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2305836.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2305836.json",
+        "retrieved_at": "2026-12-08T06:43:23.106157+00:00",
+        "status": 200,
+        "size": 49406,
+        "sha256": "7cfedfab6ef25c63243ed7d25c5ad567c5ce6e624e8ee2731287a366febc1854"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569977538
+    },
+    "live/Q667610.json": {
+      "source_id": "live/Q667610.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q667610.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q667610.json",
+        "retrieved_at": "2026-12-08T06:43:57.542271+00:00",
+        "status": 200,
+        "size": 43795,
+        "sha256": "72f129516db8778157bf370e7a1e92084308f52723820dd5121c8706d7e45d39"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569578093
+    },
+    "live/Q769649.json": {
+      "source_id": "live/Q769649.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q769649.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q769649.json",
+        "retrieved_at": "2026-12-08T06:41:59.507812+00:00",
+        "status": 200,
+        "size": 26862,
+        "sha256": "ade25ce5eb919f54948f096f9f67911898cf13db3533df7aea508b3a05e99743"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2508943226
+    },
+    "ga_names_02.json": {
+      "source_id": "ga_names_02.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_names_02.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=UPPER%28name%29+IN+%28%27POREPUNKAH%27%2C%27PARKES%27%2C%27OBERON%27%2C%27NARROMINE%27%2C%27NARRANDERA%27%2C%27NARRABRI%27%2C%27MUSWELLBROOK%27%2C%27MANSFIELD%27%2C%27MACKAY%27%2C%27LONGREACH%27%2C%27LOCKHART%27%2C%27LITHGOW%27%2C%27LEETON%27%2C%27KYOGLE%27%2C%27KINGSTON%27%2C%27KEMPSEY%27%2C%27IPSWICH%27%2C%27INVERELL%27%2C%27HORSHAM%27%2C%27GUNNEDAH%27%29&outFields=%2A&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-08T06:41:23.811184+00:00",
+        "status": 200,
+        "size": 25796,
+        "sha256": "afa78c91d8bac4c136d82766d2c682f576615b4bbedd2efc0e1c2e04445ec5a1"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "live/Q1419674.json": {
+      "source_id": "live/Q1419674.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1419674.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1419674.json",
+        "retrieved_at": "2026-12-08T06:48:37.254249+00:00",
+        "status": 200,
+        "size": 35671,
+        "sha256": "48734bb1e15334346df5a148c85386087317ad539e6a134568da4efb51335843"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2578156538
+    },
+    "live/Q2126329.json": {
+      "source_id": "live/Q2126329.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2126329.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2126329.json",
+        "retrieved_at": "2026-12-08T06:44:37.878242+00:00",
+        "status": 200,
+        "size": 30753,
+        "sha256": "f4540889d2ac8ab12964d9dc7b468ce0aa6f549fb29dbb29d2167209f751f60c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569948188
+    },
+    "live/Q1517703.json": {
+      "source_id": "live/Q1517703.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1517703.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1517703.json",
+        "retrieved_at": "2026-12-08T06:40:51.002269+00:00",
+        "status": 200,
+        "size": 26245,
+        "sha256": "2ab053aac238947edafec7d79024b01bb03974f36ce9bab948eaf8f19b005b82"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2494844951
+    },
+    "live/Q605513.json": {
+      "source_id": "live/Q605513.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q605513.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q605513.json",
+        "retrieved_at": "2026-12-08T06:43:50.310967+00:00",
+        "status": 200,
+        "size": 59070,
+        "sha256": "af9ea2f1109692ca110744ac1c0e8125cac26533419763ff4618c6902ab589e3"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575386486
+    },
+    "live/Q3348059.json": {
+      "source_id": "live/Q3348059.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3348059.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3348059.json",
+        "retrieved_at": "2026-12-08T06:43:35.790748+00:00",
+        "status": 200,
+        "size": 46068,
+        "sha256": "1bcf551a496e0dbc4e023d4c76dacfa4513a7dab4de33e449c8d3e51438cf11a"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2570013174
+    },
+    "live/Q820717.json": {
+      "source_id": "live/Q820717.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q820717.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820717.json",
+        "retrieved_at": "2026-12-08T06:42:07.267724+00:00",
+        "status": 200,
+        "size": 25579,
+        "sha256": "c621f3785a82248b111777a739a56fce94f5d0e772a9570d35658f87f0b3acdd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2494826670
+    },
+    "live/Q3336126.json": {
+      "source_id": "live/Q3336126.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3336126.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3336126.json",
+        "retrieved_at": "2026-12-08T06:43:34.679568+00:00",
+        "status": 200,
+        "size": 38815,
+        "sha256": "3c9a85a2459dc8bafadde4def47fe27577b5d18613ae605d27a5b54e4949928d"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569840892
+    },
+    "live/Q610975.json": {
+      "source_id": "live/Q610975.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q610975.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q610975.json",
+        "retrieved_at": "2026-12-08T06:41:30.359936+00:00",
+        "status": 200,
+        "size": 26275,
+        "sha256": "44757a58d4596b80e0ab005d3824070c79492f0a8e82febd8c64e51c930fb163"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2488301887
+    },
+    "live/Q2218166.json": {
+      "source_id": "live/Q2218166.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2218166.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2218166.json",
+        "retrieved_at": "2026-12-08T06:43:20.890642+00:00",
+        "status": 200,
+        "size": 38736,
+        "sha256": "bbd984028227cff1ffefb2ebe2648d46f2b03ca569e5af6e43a7f6a608f04b10"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569641261
+    },
+    "live/Q820304.json": {
+      "source_id": "live/Q820304.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q820304.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820304.json",
+        "retrieved_at": "2026-12-08T06:42:03.949809+00:00",
+        "status": 200,
+        "size": 26992,
+        "sha256": "a22897c7fc330599d9860e7f8f702bc423ccf664f76fb8b4dffddf1afd75d026"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2488294186
+    },
+    "live/Q175095.json": {
+      "source_id": "live/Q175095.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q175095.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q175095.json",
+        "retrieved_at": "2026-12-08T06:41:04.492883+00:00",
+        "status": 200,
+        "size": 25859,
+        "sha256": "08075a70eeeab6bb83fd6c4c1b7f98f3834b9577e59fc7f44a72f6ebca35ba35"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2488286619
+    },
+    "live/Q181766.json": {
+      "source_id": "live/Q181766.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q181766.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q181766.json",
+        "retrieved_at": "2026-12-08T06:43:10.747639+00:00",
+        "status": 200,
+        "size": 47358,
+        "sha256": "beaff8cb86a38c59ca9135abd36b372a590618c7b60036048d9d38adac5c5c00"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569001338
+    },
+    "live/Q1008383.json": {
+      "source_id": "live/Q1008383.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1008383.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1008383.json",
+        "retrieved_at": "2026-12-08T06:42:35.353790+00:00",
+        "status": 200,
+        "size": 56783,
+        "sha256": "222980130fb064167d33e6f3d394ea7344e00af91f785032db744a019a5066c0"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2577852862
+    },
+    "live/Q820368.json": {
+      "source_id": "live/Q820368.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q820368.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820368.json",
+        "retrieved_at": "2026-12-08T06:42:05.054422+00:00",
+        "status": 200,
+        "size": 27996,
+        "sha256": "961c6fd73474dd56c38680b258c53411c385bcd5c239648c743e0291d280bce9"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2577848719
+    },
+    "live/Q3286541.json": {
+      "source_id": "live/Q3286541.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3286541.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3286541.json",
+        "retrieved_at": "2026-12-08T06:44:39.068917+00:00",
+        "status": 200,
+        "size": 37282,
+        "sha256": "311c2068e7f0e46fc212372fa8001ae9a81a6c42bd19ac9ec3a104370597bd09"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569879212
+    },
+    "live/Q647929.json": {
+      "source_id": "live/Q647929.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q647929.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q647929.json",
+        "retrieved_at": "2026-12-08T06:41:33.694307+00:00",
+        "status": 200,
+        "size": 32348,
+        "sha256": "f7b67ea72573b8df42ccc2100280955dc73506f883dc06f8c90f90275004073e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2536869241
+    },
+    "live/Q704371.json": {
+      "source_id": "live/Q704371.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q704371.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q704371.json",
+        "retrieved_at": "2026-12-08T06:43:59.763890+00:00",
+        "status": 200,
+        "size": 42520,
+        "sha256": "7a12ca4a77c33c79a2be1b3d5174f6c388bca6df23708ec39aceba346e8143bb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563902123
+    },
+    "live/Q951713.json": {
+      "source_id": "live/Q951713.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q951713.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q951713.json",
+        "retrieved_at": "2026-12-08T06:42:12.814680+00:00",
+        "status": 200,
+        "size": 19922,
+        "sha256": "8004b5f934c418c09c059174d3cc209297073d07f72f6dda9be8f06c91c7ef94"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573005260
+    },
+    "live/Q1066794.json": {
+      "source_id": "live/Q1066794.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1066794.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1066794.json",
+        "retrieved_at": "2026-12-08T06:40:34.331052+00:00",
+        "status": 200,
+        "size": 21284,
+        "sha256": "96819302ad2c709705f43b27d305eb69358c4ccc44a9cbd9cbd5c36250dd5df5"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573005123
+    },
+    "live/Q1721825.json": {
+      "source_id": "live/Q1721825.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1721825.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1721825.json",
+        "retrieved_at": "2026-12-08T06:43:06.080257+00:00",
+        "status": 200,
+        "size": 44928,
+        "sha256": "4367146662ace327ef0e841e0d88535c9481afabf50e05bfdeb6bcd618712e7f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575326362
+    },
+    "live/Q2422416.json": {
+      "source_id": "live/Q2422416.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2422416.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2422416.json",
+        "retrieved_at": "2026-12-08T06:43:26.514838+00:00",
+        "status": 200,
+        "size": 41583,
+        "sha256": "470fc65474bcf7d9c3f797ba5b28c139e956c7890a94a35db98fa23a6ee847cb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569975736
+    },
+    "live/Q753594.json": {
+      "source_id": "live/Q753594.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753594.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753594.json",
+        "retrieved_at": "2026-12-08T06:41:58.394571+00:00",
+        "status": 200,
+        "size": 22902,
+        "sha256": "0a58f0423df28ff58efa75301394c94d880e852a0974e7d0d06d378ed82febfb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2485199638
+    },
+    "live/Q1789805.json": {
+      "source_id": "live/Q1789805.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1789805.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1789805.json",
+        "retrieved_at": "2026-12-08T06:43:07.197854+00:00",
+        "status": 200,
+        "size": 66232,
+        "sha256": "7ecc062b31dfb8be0ad1bfe9bd00f26c90a85dc5cc32225f73d2626ee292f18a"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575330613
+    },
+    "live/Q586012.json": {
+      "source_id": "live/Q586012.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q586012.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q586012.json",
+        "retrieved_at": "2026-12-08T06:41:25.912599+00:00",
+        "status": 200,
+        "size": 22382,
+        "sha256": "4db71b6c0694ac3c5016c068e823927d9ea15e1cf250b4a16035a215e8d800bc"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2484266466
+    },
+    "live/Q753103.json": {
+      "source_id": "live/Q753103.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753103.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753103.json",
+        "retrieved_at": "2026-12-08T06:41:46.180817+00:00",
+        "status": 200,
+        "size": 25914,
+        "sha256": "4ed9afd7d89537ad061c9db45b16d11e5a7f5f0da9f73e6c58257e63fc36a324"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2497863633
+    },
+    "live/Q956807.json": {
+      "source_id": "live/Q956807.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q956807.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q956807.json",
+        "retrieved_at": "2026-12-08T06:44:08.844831+00:00",
+        "status": 200,
+        "size": 43607,
+        "sha256": "f6d26ee8fba04d3890c626507c2dc02f703e9c4a366d87511d269c094986af5c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2568384872
+    },
+    "live/Q1795127.json": {
+      "source_id": "live/Q1795127.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1795127.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1795127.json",
+        "retrieved_at": "2026-12-08T06:43:08.323828+00:00",
+        "status": 200,
+        "size": 36298,
+        "sha256": "dc82cce2a80b7d622f66417227b18aa5e334db5092db93ff283b569115e7c3bd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569224964
+    },
+    "live/Q753455.json": {
+      "source_id": "live/Q753455.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753455.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753455.json",
+        "retrieved_at": "2026-12-08T06:41:53.964111+00:00",
+        "status": 200,
+        "size": 26852,
+        "sha256": "73cb5ea4912be4dacb8d675ee0d5aabbc9d25c92d01416ef3c100463f439f98b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2483906652
+    },
+    "ga_residual_variants.json": {
+      "source_id": "ga_residual_variants.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_residual_variants.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=UPPER%28name%29+LIKE+%27KINGSTON%25%27+OR+UPPER%28name%29+LIKE+%27TOONGABBIE%25%27+OR+UPPER%28name%29+LIKE+%27LOGAN%25%27+OR+UPPER%28name%29+LIKE+%27ADELAIDE+HILLS%25%27&outFields=%2A&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-08T06:48:43.016004+00:00",
+        "status": 200,
+        "size": 43305,
+        "sha256": "d44f2511bc0fd9bb84c930051fd60fa8830ee6b9185748964df41400544235d8"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "live/Q1028160.json": {
+      "source_id": "live/Q1028160.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1028160.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1028160.json",
+        "retrieved_at": "2026-12-08T06:42:49.284716+00:00",
+        "status": 200,
+        "size": 33696,
+        "sha256": "7781cfc5fdb573c8cfe50bb390c44d395bf438ff4b889d17ee5c5f38f48232fc"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569229701
+    },
+    "live/Q1609730.json": {
+      "source_id": "live/Q1609730.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1609730.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1609730.json",
+        "retrieved_at": "2026-12-08T06:49:54.355414+00:00",
+        "status": 200,
+        "size": 27640,
+        "sha256": "64f21060f1bc5fd9d311d5d09305eb18df8215f92b4af24e3a4286dc0ea785bd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569456164
+    },
+    "live/Q3197125.json": {
+      "source_id": "live/Q3197125.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3197125.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3197125.json",
+        "retrieved_at": "2026-12-08T06:41:19.264049+00:00",
+        "status": 200,
+        "size": 30490,
+        "sha256": "a2a8cd1639c080b12b4527c7bb7e7b29cbf272321e19cdb2268ea27204dfbb3f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2499934027
+    },
+    "live/Q3197126.json": {
+      "source_id": "live/Q3197126.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3197126.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3197126.json",
+        "retrieved_at": "2026-12-08T06:41:20.375201+00:00",
+        "status": 200,
+        "size": 27149,
+        "sha256": "d5d90dad612be99aedad5c8ea8f4a630ee1d0f760686a9e343f1457b68b0ed59"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2550677877
+    },
+    "live/Q3197128.json": {
+      "source_id": "live/Q3197128.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3197128.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3197128.json",
+        "retrieved_at": "2026-12-08T06:44:47.989049+00:00",
+        "status": 200,
+        "size": 33502,
+        "sha256": "fbecc1656b87f52edd30b05b3931d561d7ec6d6c142b45b1b98a84086d7bbe52"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569870971
+    },
+    "live/Q5090177.json": {
+      "source_id": "live/Q5090177.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q5090177.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5090177.json",
+        "retrieved_at": "2026-12-08T06:43:46.980946+00:00",
+        "status": 200,
+        "size": 32611,
+        "sha256": "3034f3f601819d71695693869c2b52c0d50c4fa94eb4ddcfb8e3107fb3b450e8"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2506322283
+    },
+    "live/Q911495.json": {
+      "source_id": "live/Q911495.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q911495.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q911495.json",
+        "retrieved_at": "2026-12-08T06:51:55.656451+00:00",
+        "status": 200,
+        "size": 19908,
+        "sha256": "78699faa58b0b3a4b48797494c3731a3345b570e65c400f25e739a25e33d3e35"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2497192172
+    },
+    "live/Q942696.json": {
+      "source_id": "live/Q942696.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q942696.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q942696.json",
+        "retrieved_at": "2026-12-08T06:42:11.708067+00:00",
+        "status": 200,
+        "size": 39469,
+        "sha256": "3b2c94f60f39edf91995486d5e975310ce641f9e6fde01c67f89b1e7c9b81c5c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569511167
+    },
+    "live/Q1619596.json": {
+      "source_id": "live/Q1619596.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1619596.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1619596.json",
+        "retrieved_at": "2026-12-08T06:43:02.722401+00:00",
+        "status": 200,
+        "size": 48183,
+        "sha256": "872c9464928d0a6f238710bd3eda5b357c4d4ec0afc172e886170e7f0c9e8c7e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569334786
+    },
+    "live/Q753463.json": {
+      "source_id": "live/Q753463.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753463.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753463.json",
+        "retrieved_at": "2026-12-08T06:41:56.180610+00:00",
+        "status": 200,
+        "size": 26564,
+        "sha256": "ecf0b73785c4bf3916e58e006fee832ec294fcaa4c860114089be30552f360e9"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2483787813
+    },
+    "live/Q1009253.json": {
+      "source_id": "live/Q1009253.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1009253.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1009253.json",
+        "retrieved_at": "2026-12-08T06:42:36.975938+00:00",
+        "status": 200,
+        "size": 44862,
+        "sha256": "7d6d48ad0178a906b0182aefaec89e023cf189496a84dd9da8fda447b3e791a3"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2564318227
+    },
+    "live/Q1631867.json": {
+      "source_id": "live/Q1631867.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1631867.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1631867.json",
+        "retrieved_at": "2026-12-08T06:41:01.155780+00:00",
+        "status": 200,
+        "size": 28362,
+        "sha256": "9500b27dca198fe742ce8ab81e51b8b8495c55f1034ebeca3fb1f2e33050cf60"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2555442502
+    },
+    "live/Q1009627.json": {
+      "source_id": "live/Q1009627.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1009627.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1009627.json",
+        "retrieved_at": "2026-12-08T06:42:38.073834+00:00",
+        "status": 200,
+        "size": 51920,
+        "sha256": "296d36a0d8d78ca03e17e283fa28fdf9652201c49c28e0fdf87155980d54e783"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569592916
+    },
+    "live/Q753404.json": {
+      "source_id": "live/Q753404.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753404.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753404.json",
+        "retrieved_at": "2026-12-08T06:41:51.740736+00:00",
+        "status": 200,
+        "size": 22299,
+        "sha256": "0148ca1e6fb2cda8bf4f815ee7b22465c1060635c6847a939ec4b762431d4f62"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2448840912
+    },
+    "live/Q1476336.json": {
+      "source_id": "live/Q1476336.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1476336.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1476336.json",
+        "retrieved_at": "2026-12-08T06:40:44.334092+00:00",
+        "status": 200,
+        "size": 26634,
+        "sha256": "628a6e7dc38af46eac463e8dab3b1b03f18de974e43ef6df1e517f8f599af7ac"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2484569473
+    },
+    "live/Q1629019.json": {
+      "source_id": "live/Q1629019.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1629019.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1629019.json",
+        "retrieved_at": "2026-12-08T06:43:03.858360+00:00",
+        "status": 200,
+        "size": 47380,
+        "sha256": "11f2373a145146800901dd4a700555f3bf3bdbafe1eebee0a8f11907b96565f4"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575322187
+    },
+    "live/Q1554825.json": {
+      "source_id": "live/Q1554825.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1554825.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1554825.json",
+        "retrieved_at": "2026-12-08T06:43:01.608985+00:00",
+        "status": 200,
+        "size": 45600,
+        "sha256": "239278a7c25c266db5b4027936abf7f1500b2a68997e8ce1a95cb7f3bb6aebe8"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569346031
+    },
+    "live/Q753458.json": {
+      "source_id": "live/Q753458.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753458.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753458.json",
+        "retrieved_at": "2026-12-08T06:41:55.075015+00:00",
+        "status": 200,
+        "size": 20684,
+        "sha256": "01b8ebb7b9f21ac911cb5e73c536cb60ea9e707e02480374bfc2c5a0c08ce6a3"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2443088732
+    },
+    "ga_names_03.json": {
+      "source_id": "ga_names_03.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_names_03.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=UPPER%28name%29+IN+%28%27GUNDAGAI%27%2C%27GRIFFITH%27%2C%27GOONDIWINDI%27%2C%27GLADSTONE%27%2C%27GILGANDRA%27%2C%27GEORGE+TOWN%27%2C%27FORBES%27%2C%27DUNGOG%27%2C%27COWRA%27%2C%27COONAMBLE%27%2C%27COOLAMON%27%2C%27COFFS+HARBOUR%27%2C%27COBAR%27%2C%27CLONCURRY%27%2C%27CHARTERS+TOWERS%27%2C%27CESSNOCK%27%2C%27BURNIE%27%2C%27BUNDABERG%27%2C%27BREWARRINA%27%2C%27BOURKE%27%29&outFields=%2A&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-08T06:41:24.632279+00:00",
+        "status": 200,
+        "size": 26178,
+        "sha256": "f31cd13a9e7b4bdf9474c430128563890476438129ea0c07a31579be156bdc70"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "live/Q2733575.json": {
+      "source_id": "live/Q2733575.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2733575.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2733575.json",
+        "retrieved_at": "2026-12-08T06:41:16.875019+00:00",
+        "status": 200,
+        "size": 38248,
+        "sha256": "8978b4b484edc6b64151ab50c0dae6bcb83517a41ae04a71e8761521fa240172"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569764163
+    },
+    "live/Q14217100.json": {
+      "source_id": "live/Q14217100.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q14217100.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q14217100.json",
+        "retrieved_at": "2026-12-08T06:42:59.379933+00:00",
+        "status": 200,
+        "size": 52844,
+        "sha256": "2c315e1f8f014f0e62dc566c1b40da851d7153f967e59fdcc718bfe26d5acf7e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575308162
+    },
+    "live/Q753590.json": {
+      "source_id": "live/Q753590.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753590.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753590.json",
+        "retrieved_at": "2026-12-08T06:41:57.289059+00:00",
+        "status": 200,
+        "size": 20285,
+        "sha256": "fe128dc7d91c8b71e57c753ded66823a7fddb9aaf520b226b777b81c0b2a1f1d"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2443087904
+    },
+    "live/Q1021725.json": {
+      "source_id": "live/Q1021725.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1021725.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1021725.json",
+        "retrieved_at": "2026-12-08T06:42:45.947755+00:00",
+        "status": 200,
+        "size": 41773,
+        "sha256": "fd9143935368a33d27e6dca34e48236551f7a188fb90c3cad397a423eaac7c1c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569423186
+    },
+    "live/Q162021.json": {
+      "source_id": "live/Q162021.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q162021.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q162021.json",
+        "retrieved_at": "2026-12-08T06:41:00.042204+00:00",
+        "status": 200,
+        "size": 20004,
+        "sha256": "df49a73cd262064e64f13874c2e6b656fed91824caaeaf9ca93dad560a9a746e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573004268
+    },
+    "live/Q705699.json": {
+      "source_id": "live/Q705699.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q705699.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q705699.json",
+        "retrieved_at": "2026-12-08T06:44:00.874222+00:00",
+        "status": 200,
+        "size": 36547,
+        "sha256": "5e0c0bfdd48e408b560f544a92d4395e045e4cba2f703d77015dafbacfa16303"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575398242
+    },
+    "live/Q925987.json": {
+      "source_id": "live/Q925987.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q925987.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q925987.json",
+        "retrieved_at": "2026-12-08T06:42:09.491144+00:00",
+        "status": 200,
+        "size": 21572,
+        "sha256": "09a9ff1f2ad21681e0eeee1c001156d3a34f411f3527b4e8e26cb7c4a82b5e25"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2554682176
+    },
+    "live/Q1016256.json": {
+      "source_id": "live/Q1016256.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1016256.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1016256.json",
+        "retrieved_at": "2026-12-08T06:42:42.565131+00:00",
+        "status": 200,
+        "size": 41318,
+        "sha256": "5da2a95313ed3eb3398fc6df926d44e14c8eabc5be82b0b98d7a4c15505d94f8"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569334412
+    },
+    "live/Q753112.json": {
+      "source_id": "live/Q753112.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753112.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753112.json",
+        "retrieved_at": "2026-12-08T06:41:47.295827+00:00",
+        "status": 200,
+        "size": 18033,
+        "sha256": "5ab3b6cb936b1280ac7272561f3492aaee9bd82551a5337b2a6767bf3b7b3a96"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2443052230
+    },
+    "geoscape_tas_lga.zip": {
+      "source_id": "geoscape_tas_lga.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_tas_lga.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/02565094-6b52-4d51-8a35-2273c711d60d/resource/476e9fcf-0205-4c77-8b43-2815f2c89094/download/tas_lga_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:31.583957+00:00",
+        "status": 200,
+        "size": 20954787,
+        "sha256": "3340c3c7dc57f527b82d8025c485efd10e1b8b6864a9f4fbede1cf34a46cffac"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "geoscape_tas_localities.zip": {
+      "source_id": "geoscape_tas_localities.zip",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/geoscape_tas_localities.zip",
+      "receipt": {
+        "url": "https://data.gov.au/data/dataset/8bd7b6c1-1258-4df5-a98f-b6706e87de1e/resource/27571a36-2afd-47c9-ac5a-1f87179b7b35/download/tas_loc_gda2020.zip",
+        "retrieved_at": "2026-10-09T06:36:43.750382+00:00",
+        "status": 200,
+        "size": 24727399,
+        "sha256": "1eab4b0d180358d0159389f3b7b430f9b647b77b320a582a04097f10c3c85e94"
+      },
+      "licence": "CC BY 4.0"
+    },
+    "live/Q1508377.json": {
+      "source_id": "live/Q1508377.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1508377.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1508377.json",
+        "retrieved_at": "2026-12-08T06:40:48.775940+00:00",
+        "status": 200,
+        "size": 18345,
+        "sha256": "1c34123e6e5747a93a4dd6c99995958350034a4df5452b4a0ed13ae2ad64f6fc"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2156459957
+    },
+    "live/Q382100.json": {
+      "source_id": "live/Q382100.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q382100.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q382100.json",
+        "retrieved_at": "2026-12-08T06:43:39.130605+00:00",
+        "status": 200,
+        "size": 39933,
+        "sha256": "98b9ca2ec91400d103c7e95fee7140c82f4de6d2ccb0f3b364afec58791c8d2e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2568931712
+    },
+    "live/Q2107368.json": {
+      "source_id": "live/Q2107368.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2107368.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2107368.json",
+        "retrieved_at": "2026-12-08T06:43:19.695477+00:00",
+        "status": 200,
+        "size": 56640,
+        "sha256": "5ce805cde2543b738187e00e04aacc5b1af61d38ec9e627a869d65e684c83aeb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2570054631
+    },
+    "live/Q664896.json": {
+      "source_id": "live/Q664896.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q664896.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q664896.json",
+        "retrieved_at": "2026-12-08T06:41:34.803340+00:00",
+        "status": 200,
+        "size": 21220,
+        "sha256": "03bd1d92c9d4a92e023f176c3b807f7de1a1b68075650df70ebbde8614118bfd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2554222474
+    },
+    "live/Q3041334.json": {
+      "source_id": "live/Q3041334.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3041334.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3041334.json",
+        "retrieved_at": "2026-12-08T06:43:32.456774+00:00",
+        "status": 200,
+        "size": 35111,
+        "sha256": "ee432dc0f17a169b91c1d88842d04e73fa93b29ab30d1d676f74216b997132cf"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2570062466
+    },
+    "live/Q753131.json": {
+      "source_id": "live/Q753131.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753131.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753131.json",
+        "retrieved_at": "2026-12-08T06:41:50.630666+00:00",
+        "status": 200,
+        "size": 21143,
+        "sha256": "8d47e6024d7044f757c167f252969cfbbbd8c5b56f920fa3298b72d6ee76f8ae"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2442382410
+    },
+    "live/Q1138239.json": {
+      "source_id": "live/Q1138239.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1138239.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1138239.json",
+        "retrieved_at": "2026-12-08T06:42:51.493329+00:00",
+        "status": 200,
+        "size": 49250,
+        "sha256": "cf8f37b36f7f8b846555855d0458a2b1bf74324b8cd5ac47142b7661b8de5443"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575286703
+    },
+    "live/Q753124.json": {
+      "source_id": "live/Q753124.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753124.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753124.json",
+        "retrieved_at": "2026-12-08T06:41:48.410507+00:00",
+        "status": 200,
+        "size": 21045,
+        "sha256": "cc0b34b31e04ed44858c584d193c0f03d232c3b2ede2e159fd9acb4e805dac38"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2442364448
+    },
+    "live/Q1016277.json": {
+      "source_id": "live/Q1016277.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1016277.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1016277.json",
+        "retrieved_at": "2026-12-08T06:42:43.678895+00:00",
+        "status": 200,
+        "size": 43474,
+        "sha256": "554df1e0f8819325a92b3028bbd257b54744efd86fd48725354c8f373e3399c9"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569334426
+    },
+    "live/Q752632.json": {
+      "source_id": "live/Q752632.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q752632.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752632.json",
+        "retrieved_at": "2026-12-08T06:41:42.847208+00:00",
+        "status": 200,
+        "size": 21248,
+        "sha256": "0e52b57f587337e00bc088c5e01c405eb48e07a4e3a9a8e56cfff2911236cb3c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2481833674
+    },
+    "live/Q2330128.json": {
+      "source_id": "live/Q2330128.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2330128.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2330128.json",
+        "retrieved_at": "2026-12-08T06:43:24.216348+00:00",
+        "status": 200,
+        "size": 35791,
+        "sha256": "86e1c436dff01a54817c0ac492ca67583999824fd4efd6665ebd245e09f4f4fb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2570057931
+    },
+    "live/Q753435.json": {
+      "source_id": "live/Q753435.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753435.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753435.json",
+        "retrieved_at": "2026-12-08T06:41:52.850482+00:00",
+        "status": 200,
+        "size": 18477,
+        "sha256": "9d01c749ddee95f304d7f306cfa8b0b8cc46adc42929286f878d9c269c30bfec"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2442326024
+    },
+    "live/Q182671.json": {
+      "source_id": "live/Q182671.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q182671.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q182671.json",
+        "retrieved_at": "2026-12-08T06:41:11.335417+00:00",
+        "status": 200,
+        "size": 19710,
+        "sha256": "18a190f77b0a325f90729304e80fb8142bec410e0a6c59d0a8fe01f63149b740"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2442322689
+    },
+    "live/Q604283.json": {
+      "source_id": "live/Q604283.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q604283.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q604283.json",
+        "retrieved_at": "2026-12-08T06:43:49.199215+00:00",
+        "status": 200,
+        "size": 57264,
+        "sha256": "d3eba52fba94c445a74c6acfaf7cc9305fe2658a44c06015de7d73a05802df37"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563901043
+    },
+    "live/Q1104537.json": {
+      "source_id": "live/Q1104537.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1104537.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1104537.json",
+        "retrieved_at": "2026-12-08T06:42:50.388650+00:00",
+        "status": 200,
+        "size": 43986,
+        "sha256": "04af5ca8d3788edbb4f1fb66a0491d456ef92cfec37bfef64b9621c00ca3530b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569419098
+    },
+    "live/Q753128.json": {
+      "source_id": "live/Q753128.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q753128.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q753128.json",
+        "retrieved_at": "2026-12-08T06:41:49.518568+00:00",
+        "status": 200,
+        "size": 20774,
+        "sha256": "f66d7a1af07f9ed888b5d87416f7e1ecbc3a3e783be7fdff284e45b448e51def"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2425585991
+    },
+    "live/Q664060.json": {
+      "source_id": "live/Q664060.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q664060.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q664060.json",
+        "retrieved_at": "2026-12-08T06:43:56.435029+00:00",
+        "status": 200,
+        "size": 44210,
+        "sha256": "bd0e914859e8cbc13fb66cc0804d0ca3612615792475a43e5b1860015604fced"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569488748
+    },
+    "live/Q740289.json": {
+      "source_id": "live/Q740289.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q740289.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q740289.json",
+        "retrieved_at": "2026-12-08T06:41:38.145396+00:00",
+        "status": 200,
+        "size": 27075,
+        "sha256": "6d898b20aaf7d40c6aa8a8aa6023d6dbc5abf1459979277529807c32b475cd60"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573003307
+    },
+    "live/Q1020266.json": {
+      "source_id": "live/Q1020266.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1020266.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1020266.json",
+        "retrieved_at": "2026-12-08T06:42:44.832175+00:00",
+        "status": 200,
+        "size": 35312,
+        "sha256": "aded50fc6d84c88eed920ea4cc824b779114002b534cc381c81a8ed54ae5ca71"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563909044
+    },
+    "live/Q1066838.json": {
+      "source_id": "live/Q1066838.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1066838.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1066838.json",
+        "retrieved_at": "2026-12-08T06:40:35.445303+00:00",
+        "status": 200,
+        "size": 21575,
+        "sha256": "0037089df4ae4125ad25e1cb635d99fe2a53f0b5daf6fd223dd51381900be068"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573003039
+    },
+    "live/Q1057393.json": {
+      "source_id": "live/Q1057393.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1057393.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1057393.json",
+        "retrieved_at": "2026-12-08T06:40:32.114569+00:00",
+        "status": 200,
+        "size": 21497,
+        "sha256": "c5886b7bec1265e0cf9eb6c65d4c7a7c5740169c810037edc1bf74e62250d5d4"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2486513449
+    },
+    "live/Q606357.json": {
+      "source_id": "live/Q606357.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q606357.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q606357.json",
+        "retrieved_at": "2026-12-08T06:43:54.219972+00:00",
+        "status": 200,
+        "size": 62267,
+        "sha256": "9dc85829fcef1818106cce121a8b89037746e87d3698d1958d44e4e24300eb23"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575386509
+    },
+    "live/Q1016792.json": {
+      "source_id": "live/Q1016792.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1016792.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1016792.json",
+        "retrieved_at": "2026-12-08T06:40:28.782379+00:00",
+        "status": 200,
+        "size": 18856,
+        "sha256": "c77cb8113e84662bfef49cdd41c115851b6603d3b45611f1b2799ada40bade39"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2029845298
+    },
+    "live/Q175262.json": {
+      "source_id": "live/Q175262.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q175262.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q175262.json",
+        "retrieved_at": "2026-12-08T06:44:40.180865+00:00",
+        "status": 200,
+        "size": 32415,
+        "sha256": "f76c361da4d51b3d78767bb31f18a5447b4b9b1aec8e93820ecb2b1afd3cb13e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563898225
+    },
+    "live/Q1005343.json": {
+      "source_id": "live/Q1005343.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1005343.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1005343.json",
+        "retrieved_at": "2026-12-08T06:40:27.669166+00:00",
+        "status": 200,
+        "size": 23871,
+        "sha256": "dfaa3eab41a4cb0bc6ecdb18fbd09401c47c6305ffee3bc1e6e66980379f8e3b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573002484
+    },
+    "live/Q185404.json": {
+      "source_id": "live/Q185404.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q185404.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q185404.json",
+        "retrieved_at": "2026-12-08T06:43:13.005530+00:00",
+        "status": 200,
+        "size": 49337,
+        "sha256": "9830699120e7a12ad7c68ea8e6ffde7150bcf5ca49f41ec7d4d509caf3c753fc"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2563896072
+    },
+    "live/Q752514.json": {
+      "source_id": "live/Q752514.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q752514.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752514.json",
+        "retrieved_at": "2026-12-08T06:41:40.368403+00:00",
+        "status": 200,
+        "size": 21699,
+        "sha256": "8fdade52257fb93d6a7794bebc81ed3689ed9a616916fd5e1bdac995b0596e44"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2420206343
+    },
+    "live/Q911376.json": {
+      "source_id": "live/Q911376.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q911376.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q911376.json",
+        "retrieved_at": "2026-12-08T06:44:06.620568+00:00",
+        "status": 200,
+        "size": 43742,
+        "sha256": "0f8b67d6f4a3aef95d9a08a8a1ee7e5289b937242698533a302db8c38490fa3f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569554089
+    },
+    "live/Q573910.json": {
+      "source_id": "live/Q573910.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q573910.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q573910.json",
+        "retrieved_at": "2026-12-08T06:41:24.800469+00:00",
+        "status": 200,
+        "size": 23890,
+        "sha256": "1f73d29a38b9aa0dee61e185e4cbc854d01704322108a9f4bb2cac4c3bb68c26"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2443527101
+    },
+    "live/Q895237.json": {
+      "source_id": "live/Q895237.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q895237.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q895237.json",
+        "retrieved_at": "2026-12-08T06:44:05.513457+00:00",
+        "status": 200,
+        "size": 42872,
+        "sha256": "b795770380a8e8931c700ed7adb9fd82cdc4d4cefb36607bce1dfdf58bddeb19"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573265195
+    },
+    "ga_names_04.json": {
+      "source_id": "ga_names_04.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_names_04.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=UPPER%28name%29+IN+%28%27BLAYNEY%27%2C%27BERRIGAN%27%2C%27BENALLA%27%2C%27BELLINGEN%27%2C%27BARCALDINE%27%2C%27AURUKUN%27%2C%27ARARAT%27%2C%27JOLIMONT%27%2C%27LOGAN+CITY%27%2C%27ADELAIDE+HILLS%27%2C%27HOPE+VALE%27%2C%27CENTRAL+COAST%27%2C%27DOOMADGEE%27%2C%27SUNSHINE+COAST%27%2C%27KALAMUNDA%27%2C%27FIGTREE%27%2C%27AINTREE%27%2C%27WEIR+VIEWS%27%2C%27COBBLEBANK%27%2C%27KURRAJONG%27%29&outFields=%2A&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-08T06:41:25.663746+00:00",
+        "status": 200,
+        "size": 13503,
+        "sha256": "26021dc64554d5c231a0505b62214a46c1c9bf30006c5700c6d3838715bb1510"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "live/Q1821710.json": {
+      "source_id": "live/Q1821710.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1821710.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1821710.json",
+        "retrieved_at": "2026-12-08T06:43:11.894831+00:00",
+        "status": 200,
+        "size": 47500,
+        "sha256": "989bc98a28fa4aa04969bc2f3d96bcf25230d34f30f842a60717c4d10496b2cd"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569447482
+    },
+    "live/Q752517.json": {
+      "source_id": "live/Q752517.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q752517.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752517.json",
+        "retrieved_at": "2026-12-08T06:41:41.739026+00:00",
+        "status": 200,
+        "size": 20312,
+        "sha256": "2ce6af89101e603bdb7451a7f38fef4eec795fd2db1c05eda98d02980c188f2b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2419990044
+    },
+    "live/Q2596449.json": {
+      "source_id": "live/Q2596449.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2596449.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2596449.json",
+        "retrieved_at": "2026-12-08T06:43:29.965324+00:00",
+        "status": 200,
+        "size": 45681,
+        "sha256": "8571b036b6fe2ad9177bfc85ca0e412dd89fabe4175a0fe3a447ddb98138ec5e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569860240
+    },
+    "live/Q752639.json": {
+      "source_id": "live/Q752639.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q752639.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752639.json",
+        "retrieved_at": "2026-12-08T06:41:45.075030+00:00",
+        "status": 200,
+        "size": 39500,
+        "sha256": "b8b8e679f4701a45e9cbacb2f3792353b4fce3552e3a9546105dc2ffbb3a520d"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2417174221
+    },
+    "live/Q745220.json": {
+      "source_id": "live/Q745220.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q745220.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q745220.json",
+        "retrieved_at": "2026-12-08T06:41:39.261080+00:00",
+        "status": 200,
+        "size": 26047,
+        "sha256": "18e339ce910abd855d88081587017cffa9fe7a62807bff9da8323d7fcf973c12"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2484740840
+    },
+    "live/Q816673.json": {
+      "source_id": "live/Q816673.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q816673.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q816673.json",
+        "retrieved_at": "2026-12-08T06:44:03.103176+00:00",
+        "status": 200,
+        "size": 56378,
+        "sha256": "d61653453f4bfc0728170233da5a63fca19ad1362fb104cee3f8cfdcc879d4c4"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569298921
+    },
+    "live/Q14206163.json": {
+      "source_id": "live/Q14206163.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q14206163.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q14206163.json",
+        "retrieved_at": "2026-12-08T06:42:58.267381+00:00",
+        "status": 200,
+        "size": 39284,
+        "sha256": "50042c2fdac14bdc16848010b7e3acc035aa16600c8128732c495859ab1777b0"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2571414467
+    },
+    "live/Q752634.json": {
+      "source_id": "live/Q752634.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q752634.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752634.json",
+        "retrieved_at": "2026-12-08T06:41:43.961322+00:00",
+        "status": 200,
+        "size": 21391,
+        "sha256": "98f9af2b5865035611c23b1c6e28b56732416e00fa658d6ce78c46570f913573"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2497505060
+    },
+    "live/Q807895.json": {
+      "source_id": "live/Q807895.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q807895.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q807895.json",
+        "retrieved_at": "2026-12-08T06:44:01.992265+00:00",
+        "status": 200,
+        "size": 37343,
+        "sha256": "4c1527d4c7d9c185c7a694d9cf24ae8111fbc512643228e5c0661b3e6fde7817"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569592298
+    },
+    "live/Q807896.json": {
+      "source_id": "live/Q807896.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q807896.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q807896.json",
+        "retrieved_at": "2026-12-08T06:42:00.616530+00:00",
+        "status": 200,
+        "size": 20817,
+        "sha256": "9bacd12c91a67fb5318e3a14b3936e1ec4e94d5de9f210b8cc32f768b2f452fc"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573002015
+    },
+    "live/Q1879882.json": {
+      "source_id": "live/Q1879882.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1879882.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1879882.json",
+        "retrieved_at": "2026-12-08T06:43:14.114553+00:00",
+        "status": 200,
+        "size": 27458,
+        "sha256": "74d5df4b8adebec56305e87c5490f9a2c0eab340172d481a706066bd31a02b53"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573027248
+    },
+    "live/Q264641.json": {
+      "source_id": "live/Q264641.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q264641.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q264641.json",
+        "retrieved_at": "2026-12-08T06:41:14.658919+00:00",
+        "status": 200,
+        "size": 33100,
+        "sha256": "956d7c5b29ff7d4a5c40eeb7f720a4daf057698580edb65d906d1990e49db859"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2565162188
+    },
+    "live/Q626295.json": {
+      "source_id": "live/Q626295.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q626295.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q626295.json",
+        "retrieved_at": "2026-12-08T06:43:55.328777+00:00",
+        "status": 200,
+        "size": 56294,
+        "sha256": "3819672c00329ad97613a8f2fdf43f919220bdd11c4df6d604299b7d1dee8962"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575388584
+    },
+    "live/Q626313.json": {
+      "source_id": "live/Q626313.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q626313.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q626313.json",
+        "retrieved_at": "2026-12-08T06:41:31.466389+00:00",
+        "status": 200,
+        "size": 35155,
+        "sha256": "ef22db32e87697dd15e958171b3c3b2cff4fd31bd6d91e264f846a469e0b456e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2578176701
+    },
+    "live/Q1919098.json": {
+      "source_id": "live/Q1919098.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1919098.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1919098.json",
+        "retrieved_at": "2026-12-08T06:51:56.765002+00:00",
+        "status": 200,
+        "size": 71728,
+        "sha256": "07bb7ce5e186ff164e75415425581b4bfd2fdb341aa1c5acd8ea9d1c5073a547"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2526809958
+    },
+    "live/Q3141.json": {
+      "source_id": "live/Q3141.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3141.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3141.json",
+        "retrieved_at": "2026-12-08T06:55:04.027533+00:00",
+        "status": 200,
+        "size": 233082,
+        "sha256": "35b8629b4ee6e5adf6fd2c90a5e0fb72d398a616bf15c041b6ce34990696d634"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2576847159
+    },
+    "live/Q6270019.json": {
+      "source_id": "live/Q6270019.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q6270019.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6270019.json",
+        "retrieved_at": "2026-12-08T06:49:52.287584+00:00",
+        "status": 200,
+        "size": 5470,
+        "sha256": "98755584f5d59436cc477ed2c5b06f3610afa82aa3f63fa7da337140dafe8adf"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2164362363
+    },
+    "live/Q6270023.json": {
+      "source_id": "live/Q6270023.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q6270023.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6270023.json",
+        "retrieved_at": "2026-12-08T06:41:32.581873+00:00",
+        "status": 200,
+        "size": 23363,
+        "sha256": "4247ce06fae076a6c03908d29af418ee7de7f3316bbfe4a35d6d6a631ea2d0fb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2497848564
+    },
+    "live/Q1782552.json": {
+      "source_id": "live/Q1782552.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1782552.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1782552.json",
+        "retrieved_at": "2026-12-08T06:41:08.010024+00:00",
+        "status": 200,
+        "size": 31769,
+        "sha256": "5edd9a228ae5e42c3a3bdaa577450636f7b0b56289ba8acb1fab41db7841b25b"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2555844686
+    },
+    "live/Q2772631.json": {
+      "source_id": "live/Q2772631.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2772631.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2772631.json",
+        "retrieved_at": "2026-12-08T06:43:31.341615+00:00",
+        "status": 200,
+        "size": 28788,
+        "sha256": "fcf7dd80388426fa44ef812589c7b03a977cc3310523d5e5dd63f2c599e4feaa"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2324308938
+    },
+    "live/Q353992.json": {
+      "source_id": "live/Q353992.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q353992.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q353992.json",
+        "retrieved_at": "2026-12-08T06:55:07.238862+00:00",
+        "status": 200,
+        "size": 11420,
+        "sha256": "9d52b12acc6aa979ed120e9eedebb9971b736bd6ea18eeb0aff996ad09f676aa"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2502429069
+    },
+    "live/Q353997.json": {
+      "source_id": "live/Q353997.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q353997.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q353997.json",
+        "retrieved_at": "2026-12-08T06:41:21.479845+00:00",
+        "status": 200,
+        "size": 21226,
+        "sha256": "691f02023494d5c77d55da1461c516ec8feebbaa674c64269f86dd9f8c71d427"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2497184968
+    },
+    "live/Q4020792.json": {
+      "source_id": "live/Q4020792.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q4020792.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4020792.json",
+        "retrieved_at": "2026-12-08T06:43:42.459957+00:00",
+        "status": 200,
+        "size": 33999,
+        "sha256": "4b7dd654273a45a3e18121bf25f5e4b148c94563dac209dc7742317154644097"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2570441304
+    },
+    "live/Q13365007.json": {
+      "source_id": "live/Q13365007.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q13365007.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13365007.json",
+        "retrieved_at": "2026-12-08T06:42:54.823278+00:00",
+        "status": 200,
+        "size": 21942,
+        "sha256": "6f40c27c0e9046d7fdf596dfc2a673a056f8fd825a418cafd54fd6cb278540ef"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2571473519
+    },
+    "live/Q14320095.json": {
+      "source_id": "live/Q14320095.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q14320095.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q14320095.json",
+        "retrieved_at": "2026-12-08T06:40:43.219054+00:00",
+        "status": 200,
+        "size": 21956,
+        "sha256": "5055df47f7ab6494009243cf0320bfbc940d20fea94a5246496109b4592c8c9c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573004595
+    },
+    "live/Q2944411.json": {
+      "source_id": "live/Q2944411.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2944411.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2944411.json",
+        "retrieved_at": "2026-12-08T06:49:55.821920+00:00",
+        "status": 200,
+        "size": 18976,
+        "sha256": "65b718edbb064052e60eb023aa94a28c0f26e30ba1fe94de8e3b59b2b15188f5"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2564823260
+    },
+    "live/Q1221662.json": {
+      "source_id": "live/Q1221662.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1221662.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1221662.json",
+        "retrieved_at": "2026-12-08T06:40:39.888977+00:00",
+        "status": 200,
+        "size": 21726,
+        "sha256": "f42b60fbc7be8314e1de5889bec1ad75c37ceb212b8ea4b8c85b96084f67318e"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573003701
+    },
+    "live/Q2022784.json": {
+      "source_id": "live/Q2022784.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q2022784.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2022784.json",
+        "retrieved_at": "2026-12-08T06:43:17.472717+00:00",
+        "status": 200,
+        "size": 22153,
+        "sha256": "ec32f4d77cb74561e1bb1434ccab041cb81dc8efd15fcd385b716a28ab6cf881"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569239684
+    },
+    "live/Q1065035.json": {
+      "source_id": "live/Q1065035.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1065035.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1065035.json",
+        "retrieved_at": "2026-12-08T06:40:33.228375+00:00",
+        "status": 200,
+        "size": 27125,
+        "sha256": "829fb3094ff6e22bc76d068c08b90ac5524f110c6d0ae50ee829c545705d59eb"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2573007200
+    },
+    "live/Q1343166.json": {
+      "source_id": "live/Q1343166.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1343166.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1343166.json",
+        "retrieved_at": "2026-12-08T06:42:55.937457+00:00",
+        "status": 200,
+        "size": 47546,
+        "sha256": "d138e997c96526bea4c82cb7182f3fa811ed38a39a87ef4db1fdd024f6f00bcf"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2569625608
+    },
+    "live/Q828357.json": {
+      "source_id": "live/Q828357.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q828357.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q828357.json",
+        "retrieved_at": "2026-12-08T06:49:57.456535+00:00",
+        "status": 200,
+        "size": 38448,
+        "sha256": "5347491f22bc4983c4acf0af5de82e880779c88aa250ee2dafaf6706f7c1df78"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2575418332
+    },
+    "live/Q1721949.json": {
+      "source_id": "live/Q1721949.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1721949.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1721949.json",
+        "retrieved_at": "2026-12-08T06:41:03.382204+00:00",
+        "status": 200,
+        "size": 22853,
+        "sha256": "52766b8203436fe911db7dd4e2973df0a354ea1283a399f323f0ce23452464e2"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2541294559
+    },
+    "live/Q3812562.json": {
+      "source_id": "live/Q3812562.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q3812562.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3812562.json",
+        "retrieved_at": "2026-12-08T06:43:38.014908+00:00",
+        "status": 200,
+        "size": 28231,
+        "sha256": "283b2f8036c0c53a6f4710923c4c978e64c82574b75e8ba2486b59f297d566de"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2564823116
+    },
+    "live/Q5447970.json": {
+      "source_id": "live/Q5447970.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q5447970.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5447970.json",
+        "retrieved_at": "2026-12-08T06:41:23.697854+00:00",
+        "status": 200,
+        "size": 31883,
+        "sha256": "0f71eaf9d76890168cf8f071403158c0fdc5b91e5c24f7f01a885d97dbc1cc97"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2568572463
+    },
+    "live/Q28942236.json": {
+      "source_id": "live/Q28942236.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q28942236.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28942236.json",
+        "retrieved_at": "2026-12-08T06:44:41.315302+00:00",
+        "status": 200,
+        "size": 9690,
+        "sha256": "04f56387af21c212e705761e1a13ba1ea782b94de7af44e1df90dfec4e881dfc"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2446580477
+    },
+    "live/Q979561.json": {
+      "source_id": "live/Q979561.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q979561.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q979561.json",
+        "retrieved_at": "2026-12-08T06:48:38.359616+00:00",
+        "status": 200,
+        "size": 31310,
+        "sha256": "2a3a7907546f927bc92854acc602026fe51ebc0d47d49aa4ab29a05e66ce082f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2484300947
+    },
+    "live/Q28942253.json": {
+      "source_id": "live/Q28942253.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q28942253.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28942253.json",
+        "retrieved_at": "2026-12-08T06:44:42.430609+00:00",
+        "status": 200,
+        "size": 18900,
+        "sha256": "31a2bc7a36028228c27e2776266e9d6147ca9864dfb155da6cf0f42416ea4d8f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2499021792
+    },
+    "live/Q28942239.json": {
+      "source_id": "live/Q28942239.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q28942239.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28942239.json",
+        "retrieved_at": "2026-12-08T06:44:43.536560+00:00",
+        "status": 200,
+        "size": 17715,
+        "sha256": "a6bc53d8dd3857b72690ca7cdaf23f323fc3a0b81bb8559d00c642e697040dfe"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2446580834
+    },
+    "live/Q1539297.json": {
+      "source_id": "live/Q1539297.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q1539297.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1539297.json",
+        "retrieved_at": "2026-12-08T06:48:39.463114+00:00",
+        "status": 200,
+        "size": 28257,
+        "sha256": "f91b8c2f28c3a5d97274b32eeafc2acbb1791b66448ebc6543bb36469581ed7c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2549820277
+    },
+    "live/Q6446481.json": {
+      "source_id": "live/Q6446481.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q6446481.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6446481.json",
+        "retrieved_at": "2026-12-08T06:44:44.647572+00:00",
+        "status": 200,
+        "size": 32290,
+        "sha256": "308ad4d69b8380ea7ec02e88f650112568dd441777d6be1ccc4ba73984f7a85f"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2550670699
+    },
+    "ga_names_05.json": {
+      "source_id": "ga_names_05.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/sources/ga_names_05.json",
+      "receipt": {
+        "url": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=UPPER%28name%29+IN+%28%27CHISHOLM%27%29&outFields=%2A&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-08T06:41:26.437107+00:00",
+        "status": 200,
+        "size": 1634,
+        "sha256": "d4645c621531d39255312af01d86a45b9492b3f3a2c68cfcc8e6c3a8ffc6e931"
+      },
+      "licence": "Catalogue licence not specified; factual identity/class/code corroboration only. No GA point or creative prose copied into contribution rows."
+    },
+    "live/Q24521775.json": {
+      "source_id": "live/Q24521775.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q24521775.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q24521775.json",
+        "retrieved_at": "2026-12-08T06:44:45.761797+00:00",
+        "status": 200,
+        "size": 30597,
+        "sha256": "cfa06ce61eeeebceca27568ab931f4bf9357d30f32778efc47c90437777353a2"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2491456015
+    },
+    "live/Q820280.json": {
+      "source_id": "live/Q820280.json",
+      "base_commit": "366faca82c766826bb32a88a12d645ed69d8f273",
+      "archive": "csc-data-audit/runs/specs/top15/au_recall/live/Q820280.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q820280.json",
+        "retrieved_at": "2026-12-08T06:48:40.572586+00:00",
+        "status": 200,
+        "size": 24407,
+        "sha256": "a54f27eadbaf1900a21bcb344ecf1951c651db9730b236622a4d3152cc5d0a9c"
+      },
+      "licence": "CC0 1.0",
+      "revision_id": 2514271468
+    }
+  },
+  "attribution": {
+    "ABS": "Australian Bureau of Statistics, ASGS Edition 3 SAL/UCL/LGA 2021 and Census 2021 G01, CC BY 4.0. Own-unit counts and official names copied where proved.",
+    "Geoscape": "Incorporates or developed using Administrative Boundaries copyright Geoscape Australia licensed by the Commonwealth of Australia under CC BY 4.0. AUG26 native locality and LGA identity/containment checks.",
+    "GeoNames": "GeoNames geographical database, frozen cities1000.txt downloaded 14 November 2026, CC BY 4.0. Exact own feature points copied; benchmark populations never imported.",
+    "Wikidata": "Wikidata structured data CC0 1.0. Literal single-item own identities and direct links; at least 1 second between request starts.",
+    "GA": "Geoscience Australia Composite Gazetteer of Australia. Approved official feature identifiers/classification as factual corroboration. Licence unspecified in the catalogue; no CGA coordinates or creative prose imported."
+  },
+  "rules": [
+    "All original rows are byte-semantically unchanged and guarded by the exact input blob and full canonical row hashes.",
+    "New rows omit ids and never contain explicit null county_id. Official codes and their exact scopes are retained in each decision.",
+    "No share-alike source supplies contribution data. Wikipedia discovery pages are not published evidence or field sources.",
+    "Pure additions and unchanged match/exclusion reviews create no identity transition or removal requiring migrations/events.jsonl entries. Existing events are unchanged."
+  ]
+}

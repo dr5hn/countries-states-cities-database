@@ -105,6 +105,23 @@ class MySQLToJSONSync:
 
         return result
 
+    @staticmethod
+    def held_rows(path: str) -> Dict[Any, Dict[str, Any]]:
+        """The rows a contribution file already holds, by id; empty when the file does not exist yet."""
+        if not os.path.exists(path):
+            return {}
+        with open(path, encoding='utf-8') as f:
+            return {r['id']: r for r in json.load(f) if r.get('id') is not None}
+
+    @staticmethod
+    def row_columns(row: Dict[str, Any], columns: List[str], held: Dict[Any, Dict[str, Any]]) -> List[str]:
+        """For a row the file holds, its stored fields in their stored order plus any column that has gained a value;
+        for a row it does not hold yet (such as a contributed one without an id), only the non-null columns. Either way
+        a row comes back as it was written, plus its new id, and a second sync changes nothing (as sync_cities does)."""
+        old = held.get(row.get('id'))
+        fields = [c for c in old if c in columns] if old else []
+        return fields + [c for c in columns if c not in fields and row.get(c) is not None]
+
     def sync_countries(self):
         """Sync countries table to contributions/countries/countries.json"""
         print("\n📦 Syncing countries...")
@@ -115,11 +132,12 @@ class MySQLToJSONSync:
         self.cursor.execute("SELECT * FROM countries ORDER BY id")
         rows = self.cursor.fetchall()
 
+        output_file = os.path.join('contributions', 'countries', 'countries.json')
+        held = self.held_rows(output_file)
         countries = []
         for row in rows:
-            countries.append(self.process_row(row, columns, excluded))
+            countries.append(self.process_row(row, self.row_columns(row, columns, held), excluded))
 
-        output_file = os.path.join('contributions', 'countries', 'countries.json')
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(countries, f, ensure_ascii=False, indent=2)
 
@@ -136,11 +154,12 @@ class MySQLToJSONSync:
         self.cursor.execute("SELECT * FROM states ORDER BY id")
         rows = self.cursor.fetchall()
 
+        output_file = os.path.join('contributions', 'states', 'states.json')
+        held = self.held_rows(output_file)
         states = []
         for row in rows:
-            states.append(self.process_row(row, columns, excluded))
+            states.append(self.process_row(row, self.row_columns(row, columns, held), excluded))
 
-        output_file = os.path.join('contributions', 'states', 'states.json')
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(states, f, ensure_ascii=False, indent=2)
 
@@ -181,9 +200,11 @@ class MySQLToJSONSync:
                 existing = {r['id']: r for r in json.loads(original_text) if r.get('id') is not None}
             cities = []
             for row in rows:
-                # Preserve contribution field order and omitted null fields on round trips.
+                # Preserve contribution field order and omitted null fields on round trips. A row the file does not
+                # hold yet (such as a contributed city without an id) gets only its non-null fields, so it comes back
+                # as it was written plus its new id.
                 old = existing.get(row['id'])
-                fields = [c for c in old if c in columns] if old else list(columns)
+                fields = [c for c in old if c in columns] if old else []
                 fields += [c for c in columns if c not in fields and row[c] is not None]
                 fields += [c for c in ('state_id', 'state_code') if c in columns and c not in fields]   # required, even when null (v5)
                 city = self.process_row(row, fields, excluded)

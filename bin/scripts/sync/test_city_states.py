@@ -235,9 +235,9 @@ class SyncTest(unittest.TestCase):
         self.sync = MySQLToJSONSync.__new__(MySQLToJSONSync)
         self.sync.cursor = Mock()
 
-    def run_sync(self, rows):
+    def run_sync(self, rows, extra_columns=()):
         """Serve the cities rows (grouped by country), countries and states, then sync."""
-        columns = ['id', 'name', 'state_id', 'state_code', 'country_id', 'country_code']
+        columns = ['id', 'name', 'state_id', 'state_code', 'country_id', 'country_code', *extra_columns]
         answers = {'SHOW COLUMNS': [{'Field': c} for c in columns], 'DISTINCT': [{'country_code': c} for c in sorted({r['country_code'] for r in rows})],
                    'FROM countries': COUNTRIES, 'FROM states': STATES}
         state = {}
@@ -262,6 +262,54 @@ class SyncTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'no city file was written'):
             self.run_sync([city(), dict(US_CITY, state_id=None, state_code=None)])
         self.assertEqual(list(Path('contributions/cities').iterdir()), [])
+
+    def test_new_row_without_id_round_trips(self):
+        """A contributed city with no id comes back with only its new id added, not with every empty column."""
+        from check_round_trip import compare
+        contributed = {k: v for k, v in US_CITY.items() if k != 'id'}
+        kept = city(id=5, name='Y', country_id=233, country_code='US', state_id=1457, state_code='LA', type='city')
+        Path('contributions/cities').mkdir(parents=True)
+        before = json.dumps([kept, contributed], indent=2) + '\n'
+        Path('contributions/cities/US.json').write_text(before)
+        rows = [dict(kept, translations=None), dict(US_CITY, id=7, type=None, translations=None)]
+        self.run_sync(rows, extra_columns=('type', 'translations'))
+        after = json.loads(Path('contributions/cities/US.json').read_text())
+        self.assertEqual(after[1], {'id': 7, **contributed})
+        self.assertEqual(compare('contributions/cities/US.json', json.loads(before), after), [])
+
+    def test_new_state_and_country_without_id_round_trip(self):
+        """A contributed state or country comes back as written, before and after a maintainer gives it an id: a row
+        the file holds keeps exactly its stored fields (nulls included where stored), a row it does not hold yet gets
+        only its non-null fields, and a second sync changes nothing."""
+        from check_round_trip import compare
+        for table, path in (('states', 'contributions/states/states.json'),
+                            ('countries', 'contributions/countries/countries.json')):
+            with self.subTest(table=table):
+                columns = ['id', 'name', 'iso2', 'type', 'population']
+                full = {'id': 1, 'name': 'Held', 'iso2': 'HE', 'type': None, 'population': None}
+                given_id = {'id': 3, 'name': 'Given', 'iso2': 'GI'}   # contributed earlier, id added by a maintainer
+                contributed = {'name': 'New', 'iso2': 'NE'}
+                Path(path).parent.mkdir(parents=True, exist_ok=True)
+                before = [full, given_id, contributed]
+                Path(path).write_text(json.dumps(before, indent=2) + '\n')
+                rows = [full, dict(given_id, type=None, population=None), dict(contributed, id=2, type=None, population=None)]
+                answers = {'SHOW COLUMNS': [{'Field': c} for c in columns], f'FROM {table}': rows}
+                state = {}
+
+                def execute(query, params=None, answers=answers, state=state):
+                    """Remember which rows the next fetchall returns."""
+                    state['rows'] = answers[next(k for k in answers if k in query)]
+
+                self.sync.cursor.execute.side_effect = execute
+                self.sync.cursor.fetchall.side_effect = lambda state=state: state['rows']
+                with contextlib.redirect_stdout(io.StringIO()):
+                    getattr(self.sync, f'sync_{table}')()
+                after = json.loads(Path(path).read_text())
+                self.assertEqual(after, [full, given_id, {'id': 2, **contributed}])
+                self.assertEqual(compare(path, before, after), [])
+                with contextlib.redirect_stdout(io.StringIO()):
+                    getattr(self.sync, f'sync_{table}')()
+                self.assertEqual(json.loads(Path(path).read_text()), after)
 
 
 if __name__ == '__main__':
