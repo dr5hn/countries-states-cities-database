@@ -1,0 +1,2385 @@
+{
+  "schema_version": 1,
+  "base_commit": "9cd1025ec2514b852ba8568895c44cf52ec8cd9a",
+  "ledger_path": ".github/fixes-docs/ledgers/us_recall6_v6x.jsonl",
+  "ledger_sha256": "f8ee70474d868e748461d8aad7685212e5dd21131d5238c9f4e2d331cd1776fd",
+  "decisions": 59,
+  "sources": {
+    "2020_Gaz_place_national.zip": {
+      "source_id": "2020_Gaz_place_national.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/2020_Gaz_place_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_place_national.zip",
+        "retrieved_at": "2026-10-27T10:06:06.843072+00:00",
+        "status": 200,
+        "size": 1206088,
+        "sha256": "6e5745b3e1adf7a1e024a988301d484697e2a0f25b3cf10114eef676f09d5c18"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "2024_Gaz_counties_national.zip": {
+      "source_id": "2024_Gaz_counties_national.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/2024_Gaz_counties_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
+        "retrieved_at": "2026-12-12T12:57:01.905753+00:00",
+        "status": 200,
+        "size": 141679,
+        "sha256": "3c337402b5c6e8d5aa26b4278ccf4edc8989f2683765b3ffbf22296cdb2df3a0"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "2024_Gaz_place_national.zip": {
+      "source_id": "2024_Gaz_place_national.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/2024_Gaz_place_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+        "retrieved_at": "2026-12-12T12:56:59.365076+00:00",
+        "status": 200,
+        "size": 1221402,
+        "sha256": "cf262fc92b2326f7a8c62a89d156a60eb17d64d6d35f7a62310c43bb08972c06"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "PopulatedPlaces_National_Text.zip": {
+      "source_id": "PopulatedPlaces_National_Text.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/PopulatedPlaces_National_Text.zip",
+      "receipt": {
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/PopulatedPlaces_National_Text.zip",
+        "retrieved_at": "2026-12-12T15:08:29.712689+00:00",
+        "status": 200,
+        "size": 7307224,
+        "sha256": "31c835c0512e4f1079f5ae6218aefa948743c61832dc5a21c656c9d2b71e9599"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "cities1000.zip": {
+      "source_id": "cities1000.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/cities1000.zip",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/cities1000.zip",
+        "retrieved_at": "2026-11-14T08:12:04.457147+00:00",
+        "status": 200,
+        "size": 11095530,
+        "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+      },
+      "licence": "GeoNames CC BY 4.0; frozen benchmark only. No contribution name, point or population copied.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Baltimore_layer.json": {
+      "source_id": "municipal/Baltimore_layer.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Baltimore_layer.json",
+      "receipt": {
+        "url": "https://baltegis.baltimorecity.gov/server/rest/services/CityView/Neighborhoods/FeatureServer/0?f=pjson",
+        "retrieved_at": "2026-12-15T11:37:50.131498+00:00",
+        "status": 200,
+        "size": 22755,
+        "sha256": "172e6da516db3a303a0c6914bfe9d2a3f97cf01fcc949ce06f7fe08a0877fa75"
+      },
+      "licence": "City of Baltimore Department of Planning; open-data evidence under City Code Article 1 section 9-8(b), already credited in SOURCES.txt. No source geometry or municipal coordinates imported.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Baltimore_metadata.json": {
+      "source_id": "municipal/Baltimore_metadata.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Baltimore_metadata.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/8112521d3e284518b9fa497a188bfb45?f=pjson",
+        "retrieved_at": "2026-12-15T11:37:50.133061+00:00",
+        "status": 200,
+        "size": 61517,
+        "sha256": "4378a00b40b9ee1d6546b0654ce4a472a2fbe4a244454204ab1daabb96ed6994"
+      },
+      "licence": "City of Baltimore Department of Planning; open-data evidence under City Code Article 1 section 9-8(b), already credited in SOURCES.txt. No source geometry or municipal coordinates imported.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Baltimore_polygons.json": {
+      "source_id": "municipal/Baltimore_polygons.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Baltimore_polygons.json",
+      "receipt": {
+        "url": "https://baltegis.baltimorecity.gov/server/rest/services/CityView/Neighborhoods/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+        "retrieved_at": "2026-12-15T11:37:50.132918+00:00",
+        "status": 200,
+        "size": 5656675,
+        "sha256": "6b4caddf89d7ed58c7ca263de28add08bdc88bd0b44af8c7c9e60f49f0566ec1"
+      },
+      "licence": "City of Baltimore Department of Planning; open-data evidence under City Code Article 1 section 9-8(b), already credited in SOURCES.txt. No source geometry or municipal coordinates imported.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_Brighton.html": {
+      "source_id": "municipal/Boston_Brighton.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_Brighton.html",
+      "receipt": {
+        "url": "https://www.boston.gov/neighborhood/brighton",
+        "retrieved_at": "2026-12-15T11:42:30.768208+00:00",
+        "status": 200,
+        "size": 86211,
+        "sha256": "ffe186edd786987b4f954c50e9087bc7043ac860bba694d5125478a652f9477f"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_DorchesterMattapan.pdf": {
+      "source_id": "municipal/Boston_DorchesterMattapan.pdf",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_DorchesterMattapan.pdf",
+      "receipt": {
+        "url": "https://www.cityofboston.gov/images_documents/Dorchester_Mattapan_brochure_tcm3-19116.pdf",
+        "retrieved_at": "2026-12-15T11:42:30.429661+00:00",
+        "status": 200,
+        "size": 1307534,
+        "sha256": "876e69a090765927c39439c99e3ccc42819596b5b76af9e8d1822c2088d2abfb"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_EastBoston.pdf": {
+      "source_id": "municipal/Boston_EastBoston.pdf",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_EastBoston.pdf",
+      "receipt": {
+        "url": "https://www.cityofboston.gov/parks/pdfs/os3f.pdf",
+        "retrieved_at": "2026-12-15T11:42:28.002222+00:00",
+        "status": 200,
+        "size": 1149274,
+        "sha256": "97285965df5ded9ac1fcf58f7cb74e6188fe8e7d6944d9db79310aef43fbdff3"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_HydePark.pdf": {
+      "source_id": "municipal/Boston_HydePark.pdf",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_HydePark.pdf",
+      "receipt": {
+        "url": "https://www.cityofboston.gov/Images_Documents/Hyde_Park_brochure_tcm3-19119.pdf",
+        "retrieved_at": "2026-12-15T11:42:28.002044+00:00",
+        "status": 200,
+        "size": 1336369,
+        "sha256": "19730ce4babab03f535f3ae58af8fbbf0afd52f9b12b21cb44ef00b858b0bbfb"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_ISD_metadata.json": {
+      "source_id": "municipal/Boston_ISD_metadata.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_ISD_metadata.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/b836904f6a5141a0a962717a207764ea?f=pjson",
+        "retrieved_at": "2026-12-15T11:41:37.783113+00:00",
+        "status": 200,
+        "size": 127,
+        "sha256": "9ef7b281588428373c764295a351a81daff8cef8301ebec1961231b205d1d4f3"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_Mattapan.html": {
+      "source_id": "municipal/Boston_Mattapan.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_Mattapan.html",
+      "receipt": {
+        "url": "https://www.boston.gov/neighborhood/mattapan",
+        "retrieved_at": "2026-12-15T11:38:52.920830+00:00",
+        "status": 200,
+        "size": 96314,
+        "sha256": "74045c35a1067958a676781814d5565db97492c52494d8510d241e3b934ab22a"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_Uphams.pdf": {
+      "source_id": "municipal/Boston_Uphams.pdf",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_Uphams.pdf",
+      "receipt": {
+        "url": "https://www.cityofboston.gov/images_documents/Uphams_tcm3-25315.pdf",
+        "retrieved_at": "2026-12-15T11:42:28.002105+00:00",
+        "status": 200,
+        "size": 168619,
+        "sha256": "ce80b4d5c90365563ed04129008d261b2c0ceab11785b0acf553e7a970423142"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_maps.json": {
+      "source_id": "municipal/Boston_maps.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_maps.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/0e10d28391964b3fabf3c10297a91b43/data?f=json",
+        "retrieved_at": "2026-12-15T11:40:37.396105+00:00",
+        "status": 200,
+        "size": 629,
+        "sha256": "e2b22c3a3c53be0fda8240b6015a2f6b69fe35765adb84267f0c91a71a316d58"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_metadata.json": {
+      "source_id": "municipal/Boston_metadata.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_metadata.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/fefd5fb156d9419e80a3944a62bd64ab?f=pjson",
+        "retrieved_at": "2026-12-15T11:37:51.150795+00:00",
+        "status": 200,
+        "size": 2722,
+        "sha256": "aef1aa167bf63c56aa622a94543f96aafa8577334765fb4ec237b98ae341c381"
+      },
+      "licence": "Boston Planning Department, Boston Neighborhood Boundaries; PDDL 1.0, already credited in SOURCES.txt. Checking only; no geometry imported.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_neighborhoods.html": {
+      "source_id": "municipal/Boston_neighborhoods.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_neighborhoods.html",
+      "receipt": {
+        "url": "https://www.boston.gov/neighborhoods",
+        "retrieved_at": "2026-12-15T11:38:52.764349+00:00",
+        "status": 200,
+        "size": 167283,
+        "sha256": "37820498440a8c143d49f78738433ce4bfa22bfbe4c297d8ccdf9be5c39133c4"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_open_space.json": {
+      "source_id": "municipal/Boston_open_space.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_open_space.json",
+      "receipt": {
+        "url": "https://gisportal.boston.gov/arcgis/rest/services/EnvironmentEnergy/OpenData/MapServer/8/query?where=1%3D1&outFields=*&returnGeometry=false&f=json",
+        "retrieved_at": "2026-12-15T11:40:15.622804+00:00",
+        "status": 200,
+        "size": 3497,
+        "sha256": "fba2a7419441f7c3505b6c5a3f6af34f0d006f14a349a3ceccdf842aa3688e25"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_polygons.json": {
+      "source_id": "municipal/Boston_polygons.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_polygons.json",
+      "receipt": {
+        "url": "https://gis.bostonplans.org/hosting/rest/services/Hosted/Boston_Neighborhood_Boundaries/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+        "retrieved_at": "2026-12-15T11:37:51.409987+00:00",
+        "status": 404,
+        "size": 684,
+        "sha256": "7b1a78f2a95c1d034bd8475c6ce70eca78e95d113d1ddc5cc740e3532a5448d6"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/Boston_polygons5.json": {
+      "source_id": "municipal/Boston_polygons5.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_polygons5.json",
+      "receipt": {
+        "url": "https://gis.bostonplans.org/hosting/rest/services/Hosted/Boston_Neighborhood_Boundaries/FeatureServer/5/query?where=1%3D1&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+        "retrieved_at": "2026-12-15T11:40:14.243354+00:00",
+        "status": 200,
+        "size": 1261185,
+        "sha256": "1cf752bf06e22e89dad4e3518cc2dec546b9e5a6f229819ff0e279978acec87c"
+      },
+      "licence": "Boston Planning Department, Boston Neighborhood Boundaries; PDDL 1.0, already credited in SOURCES.txt. Checking only; no geometry imported.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_search.json": {
+      "source_id": "municipal/Boston_search.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_search.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?q=owner%3ABostonGIS+neighborhoods&f=json&num=100",
+        "retrieved_at": "2026-12-15T11:38:53.475000+00:00",
+        "status": 200,
+        "size": 186354,
+        "sha256": "fe7ad4595fb65424c820b1610afe737f98db24df665be1a5519e680d025cf4dc"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_search_Clarendon.html": {
+      "source_id": "municipal/Boston_search_Clarendon.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_search_Clarendon.html",
+      "receipt": {
+        "url": "https://www.boston.gov/search?search_api_fulltext=Clarendon+Hills",
+        "retrieved_at": "2026-12-15T11:41:37.858949+00:00",
+        "status": 410,
+        "size": 414,
+        "sha256": "77868e2fb8b59f2cac42cab33467a046eb9c10d93b9201b955de5c8a4de7b573"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/Boston_search_GroveHall.html": {
+      "source_id": "municipal/Boston_search_GroveHall.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_search_GroveHall.html",
+      "receipt": {
+        "url": "https://www.boston.gov/search?search_api_fulltext=Grove+Hall",
+        "retrieved_at": "2026-12-15T11:41:38.123036+00:00",
+        "status": 410,
+        "size": 282,
+        "sha256": "ee72a4b38447822a3a5f7a38bcfb2e3fc65f04ad397d013225280cf624cae61d"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/Boston_service.json": {
+      "source_id": "municipal/Boston_service.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_service.json",
+      "receipt": {
+        "url": "https://gis.bostonplans.org/hosting/rest/services/Hosted/Boston_Neighborhood_Boundaries/FeatureServer?f=pjson",
+        "retrieved_at": "2026-12-15T11:38:52.335833+00:00",
+        "status": 200,
+        "size": 3335,
+        "sha256": "32653328a408cf89a17182e6b70d095385c2bfaed40f006101edd53be8afa126"
+      },
+      "licence": "Boston Planning Department, Boston Neighborhood Boundaries; PDDL 1.0, already credited in SOURCES.txt. Checking only; no geometry imported.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Boston_tour_data.json": {
+      "source_id": "municipal/Boston_tour_data.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Boston_tour_data.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/e5e37d36d8484cb2a8273205468d482e/data?f=json",
+        "retrieved_at": "2026-12-15T11:40:15.479072+00:00",
+        "status": 200,
+        "size": 1484,
+        "sha256": "a0c45eb2f8e1b69b3cb9e679d7f6867f44e5748857f6c9ca939b2f44614951e7"
+      },
+      "licence": "City of Boston publication or service; factual membership checking only. No prose, municipal coordinates, geometry or generated point imported. Exact GNIS primary names or coherent own English article metadata supply stored names.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/DC_BarryFarm.html": {
+      "source_id": "municipal/DC_BarryFarm.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_BarryFarm.html",
+      "receipt": {
+        "url": "https://planning.dc.gov/page/barry-farm",
+        "retrieved_at": "2026-12-15T11:40:14.601009+00:00",
+        "status": 403,
+        "size": 61158,
+        "sha256": "c55261e418e308f17080aba5470d92c80646d3547234c9693c8ff352fad20c0f"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/DC_BarryFarm_DMPED.html": {
+      "source_id": "municipal/DC_BarryFarm_DMPED.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_BarryFarm_DMPED.html",
+      "receipt": {
+        "url": "https://dmped.dc.gov/page/barry-farm",
+        "retrieved_at": "2026-12-15T11:40:37.710674+00:00",
+        "status": 200,
+        "size": 67192,
+        "sha256": "0f08f278482c0ad77d82db917d857ff8ca488e9f43566cdc9151c81f9f66bfa2"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/DC_LincolnHeights.html": {
+      "source_id": "municipal/DC_LincolnHeights.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_LincolnHeights.html",
+      "receipt": {
+        "url": "https://planning.dc.gov/page/lincoln-heights-and-richardson-dwellings",
+        "retrieved_at": "2026-12-15T11:40:14.577760+00:00",
+        "status": 404,
+        "size": 61164,
+        "sha256": "c716f7550d635f8b29dbc7051928a0185e273aaa4b77d03609ce5c14eb3ce35e"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/DC_Lincoln_DMPED.html": {
+      "source_id": "municipal/DC_Lincoln_DMPED.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_Lincoln_DMPED.html",
+      "receipt": {
+        "url": "https://dmped.dc.gov/page/lincoln-heights-richardson-dwellings",
+        "retrieved_at": "2026-12-15T11:40:37.710878+00:00",
+        "status": 200,
+        "size": 61685,
+        "sha256": "81426dc56e4ff26ac3df148255b528609b45d6babc6f2c487eca84b21b523695"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/DC_MountPleasant.html": {
+      "source_id": "municipal/DC_MountPleasant.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_MountPleasant.html",
+      "receipt": {
+        "url": "https://planning.dc.gov/page/mount-pleasant",
+        "retrieved_at": "2026-12-15T11:40:14.244552+00:00",
+        "status": 404,
+        "size": 61164,
+        "sha256": "8fa81ed7c4d8ad964619ebcf304b88fcab9a0de428be64190af9089e45b1f206"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/DC_MountPleasant.pdf": {
+      "source_id": "municipal/DC_MountPleasant.pdf",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_MountPleasant.pdf",
+      "receipt": {
+        "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/Mount_Pleasant_Brochure_0.pdf",
+        "retrieved_at": "2026-12-15T11:42:28.001047+00:00",
+        "status": 200,
+        "size": 4122079,
+        "sha256": "4ef504b05915e094e6872729d782f50befbddb9c85ab52b8de9f6d46f9d1a9de"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/DC_MountPleasant_History.html": {
+      "source_id": "municipal/DC_MountPleasant_History.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_MountPleasant_History.html",
+      "receipt": {
+        "url": "https://planning.dc.gov/page/mount-pleasant-historic-district",
+        "retrieved_at": "2026-12-15T11:41:37.783203+00:00",
+        "status": 404,
+        "size": 61164,
+        "sha256": "305a00edbd0faa13e1e32b81fe82169749b4e4552b97effd624ff1594ab1f38a"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/DC_labels.json": {
+      "source_id": "municipal/DC_labels.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_labels.json",
+      "receipt": {
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Administrative_Other_Boundaries_WebMercator/MapServer/35/query?where=1%3D1&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+        "retrieved_at": "2026-12-15T11:37:50.995084+00:00",
+        "status": 200,
+        "size": 49543,
+        "sha256": "e96c5e7b2779e2817e0e6e6de1062d8187af48c574bf31ed7b96b0c6c913e096"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/DC_labels_metadata.json": {
+      "source_id": "municipal/DC_labels_metadata.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_labels_metadata.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/c4b0cd43d50949e98e57de9f22b455fc?f=pjson",
+        "retrieved_at": "2026-12-15T11:37:50.891778+00:00",
+        "status": 200,
+        "size": 4559,
+        "sha256": "6556534ff942b4975783f2a167c81e5dfb58fe154de8be886c9d6642623c5095"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/DC_planning.html": {
+      "source_id": "municipal/DC_planning.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/DC_planning.html",
+      "receipt": {
+        "url": "https://planning.dc.gov/page/neighborhood-planning",
+        "retrieved_at": "2026-12-15T11:38:52.736660+00:00",
+        "status": 200,
+        "size": 78039,
+        "sha256": "153880da676f16c1d437f797506c1b0c531e72e0b75a289ca86c5daef097fe99"
+      },
+      "licence": "Government of the District of Columbia, Office of Planning / DMPED; publication used to check factual membership and continuity only, no prose, image, geometry or municipal point imported. DC label-layer metadata declares CC BY 4.0 but its informal draft geometry is not used to admit a row.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_about.html": {
+      "source_id": "municipal/Newton_about.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_about.html",
+      "receipt": {
+        "url": "https://www.newtonma.gov/about",
+        "retrieved_at": "2026-12-15T11:42:32.928727+00:00",
+        "status": 403,
+        "size": 373,
+        "sha256": "528d6e9f5259bef5fa85d7dc61e662cc1d5659779ee3647da576d13fca9beace"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/Newton_about_alt.html": {
+      "source_id": "municipal/Newton_about_alt.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_about_alt.html",
+      "receipt": {
+        "url": "https://newtonma.gov/about",
+        "retrieved_at": "2026-12-15T11:42:33.320552+00:00",
+        "status": 403,
+        "size": 373,
+        "sha256": "2b5e855039b0dbcf29e44390c74f2f3dde86d31c82738242e89599af300750b2"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/Newton_arcgis_villages.json": {
+      "source_id": "municipal/Newton_arcgis_villages.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_arcgis_villages.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/search?q=owner%3ANewtonGIS+village&f=json&num=100",
+        "retrieved_at": "2026-12-15T11:40:14.244363+00:00",
+        "status": 200,
+        "size": 10369,
+        "sha256": "9d01f0283a2605f1aab95d3ff6c3cfa804cf308f80fa026e3d96c3b95ad32926"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_history.html": {
+      "source_id": "municipal/Newton_history.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_history.html",
+      "receipt": {
+        "url": "https://www.newtonma.gov/government/historic-newton/research/newton-history",
+        "retrieved_at": "2026-12-15T11:38:52.338235+00:00",
+        "status": 403,
+        "size": 440,
+        "sha256": "f8e447fd4c9b10171c89096afe3446829827f898fa6164e9ebe3544506747858"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "municipal/Newton_item_data.json": {
+      "source_id": "municipal/Newton_item_data.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_item_data.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/e0416e0ed0a74135a84ccf155deb8988/data?f=json",
+        "retrieved_at": "2026-12-15T11:38:52.337964+00:00",
+        "status": 200,
+        "size": 1133,
+        "sha256": "e7c1f7dee5094626f317b5b902aa5596a683db9dfd701dfde6de5749d2e48771"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_metadata.json": {
+      "source_id": "municipal/Newton_metadata.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_metadata.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/e0416e0ed0a74135a84ccf155deb8988?f=pjson",
+        "retrieved_at": "2026-12-15T11:37:50.133016+00:00",
+        "status": 200,
+        "size": 2498,
+        "sha256": "6af8c8d846b30935f2b4e62db07ca39136911ddfa2b58c7ffdf13e5d12755d28"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_quarter_metadata.json": {
+      "source_id": "municipal/Newton_quarter_metadata.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_quarter_metadata.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/a1be298bf33d416cb618564fc65f4796?f=json",
+        "retrieved_at": "2026-12-15T11:40:37.396220+00:00",
+        "status": 200,
+        "size": 1698,
+        "sha256": "e526cf8484c0804d5610bc6392fd9bcde1da7034b8ad74645f79b7390d03ee1b"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_quarter_polygons.json": {
+      "source_id": "municipal/Newton_quarter_polygons.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_quarter_polygons.json",
+      "receipt": {
+        "url": "https://services2.arcgis.com/tzEm6xoZwL8UEMn8/arcgis/rest/services/Quarter%20Mile%20to%20Villages/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+        "retrieved_at": "2026-12-15T11:41:37.781303+00:00",
+        "status": 200,
+        "size": 54475,
+        "sha256": "da4d95df8c01181c98c111a7ab0570241962b484b5a8c05fa8196d4157cb52a0"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_quarter_service.json": {
+      "source_id": "municipal/Newton_quarter_service.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_quarter_service.json",
+      "receipt": {
+        "url": "https://services2.arcgis.com/tzEm6xoZwL8UEMn8/arcgis/rest/services/Quarter%20Mile%20to%20Villages/FeatureServer?f=json",
+        "retrieved_at": "2026-12-15T11:40:37.393961+00:00",
+        "status": 200,
+        "size": 3167,
+        "sha256": "4090dcc6ac1f3971e285a589ff753b16c834b8efb0e8ea864012f7bb5da382cf"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_village_overlays.json": {
+      "source_id": "municipal/Newton_village_overlays.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_village_overlays.json",
+      "receipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/94e8ee8177104252b1d6c2454ffd613c?f=json",
+        "retrieved_at": "2026-12-15T11:40:37.395971+00:00",
+        "status": 200,
+        "size": 2236,
+        "sha256": "4bba07eb33f820e94b336a6e173c26379f742dc36322605cb5038820c0db8ad7"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "municipal/Newton_villages.html": {
+      "source_id": "municipal/Newton_villages.html",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/municipal/Newton_villages.html",
+      "receipt": {
+        "url": "https://www.newtonma.gov/government/planning/village-centers",
+        "retrieved_at": "2026-12-15T11:37:51.533371+00:00",
+        "status": 403,
+        "size": 417,
+        "sha256": "a615872214006693036b19e88bccc90daa8b83acb6aae590dbaa37f6c7cecd4c"
+      },
+      "licence": "City of Newton GIS / municipal publication; factual membership checking only. Metadata supplies warranty disclaimer, no affirmative redistribution licence. No municipal point, buffer or geometry imported; GNIS supplies stored points and Wikidata own article metadata supplies Newton Centre spelling.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "pl2020_DC.deflate": {
+      "source_id": "pl2020_DC.deflate",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/pl2020_DC.deflate",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/District_of_Columbia/dc2020.pl.zip",
+        "retrieved_at": "2026-10-19T09:01:10.726243+00:00",
+        "status": "retained-archive",
+        "size": 374035,
+        "sha256": "ce426e42b24856644287359beafa11e26010a35ea718e20fd6b176f17487068b"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "pl2020_MA.deflate": {
+      "source_id": "pl2020_MA.deflate",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/pl2020_MA.deflate",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Massachusetts/ma2020.pl.zip",
+        "retrieved_at": "2026-10-19T09:01:08.141309+00:00",
+        "status": "retained-archive",
+        "size": 6736704,
+        "sha256": "eeebdc5d671943eee764d13c7284637c5294370d9b26b71492fa02fef32e5b32"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "pl2020_MD.deflate": {
+      "source_id": "pl2020_MD.deflate",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/pl2020_MD.deflate",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Maryland/md2020.pl.zip",
+        "retrieved_at": "2026-10-19T09:00:40.398338+00:00",
+        "status": "retained-archive",
+        "size": 5880912,
+        "sha256": "45d42bf01d885e531b3413e1142311ccdf7338c2d50bc6c3e39b4eca57eecd11"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tbb-DATA_LICENSE": {
+      "source_id": "tbb-DATA_LICENSE",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tbb-DATA_LICENSE",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/evansiroky/timezone-boundary-builder/master/DATA_LICENSE",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 26030,
+        "sha256": "064dbcd9fdd0ffdf36742c40718a23596be8a51838cb43b397f45d383ba42440"
+      },
+      "licence": "Evan Siroky, timezone-boundary-builder contributors, and OpenStreetMap contributors; ODbL 1.0. Original geometry retained as evidence. Derived own-point zone bindings are available in this ledger; retain attribution, share-alike and access obligations.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tbb-release.json": {
+      "source_id": "tbb-release.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tbb-release.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/evansiroky/timezone-boundary-builder/releases/latest",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 31761,
+        "sha256": "740b3b46fd7e8bece1f44335a7e1509f8d5a51684a3ce96c5da04e3e19d7feb0"
+      },
+      "licence": "Evan Siroky, timezone-boundary-builder contributors, and OpenStreetMap contributors; ODbL 1.0. Original geometry retained as evidence. Derived own-point zone bindings are available in this ledger; retain attribution, share-alike and access obligations.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tiger24_DC_28.json": {
+      "source_id": "tiger24_DC_28.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tiger24_DC_28.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/28/query?where=STATE%3D%2711%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:33:25.572598+00:00",
+        "status": "retained-archive",
+        "size": 168356,
+        "sha256": "92aa61001fff3de3735b5ea75b4f338bdd87b14b97ef4a1f7b37cd8074a11db2"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tiger24_DC_82.json": {
+      "source_id": "tiger24_DC_82.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tiger24_DC_82.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/82/query?where=STATE%3D%2711%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:41:01.838181+00:00",
+        "status": "retained-archive",
+        "size": 168326,
+        "sha256": "0d3814c27f982875f24a10bf8677b6e2c287844f2a26072ebd64b744fbe08494"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tiger24_MA_28.json": {
+      "source_id": "tiger24_MA_28.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tiger24_MA_28.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/28/query?where=STATE%3D%2725%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T09:48:56.078771+00:00",
+        "status": "retained-archive",
+        "size": 780339,
+        "sha256": "5db45b80e65be2f502d382e86d5b5a79fa079f2425fb6d8eb46f58c4462a19e6"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tiger24_MA_82.json": {
+      "source_id": "tiger24_MA_82.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tiger24_MA_82.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/82/query?where=STATE%3D%2725%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:41:52.708916+00:00",
+        "status": "retained-archive",
+        "size": 836116,
+        "sha256": "737d01b7f21e1a4502beca20b3e5dd758c47947ce86fc9e6762946a9af3fd63f"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tiger24_MD_28.json": {
+      "source_id": "tiger24_MD_28.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tiger24_MD_28.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/28/query?where=STATE%3D%2724%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:35:58.596899+00:00",
+        "status": "retained-archive",
+        "size": 1956723,
+        "sha256": "b90cd697f7a2779de54fa6677b3cc34233dfb93eebb8d21df146a28e3d7b6bac"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tiger24_MD_82.json": {
+      "source_id": "tiger24_MD_82.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tiger24_MD_82.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/82/query?where=STATE%3D%2724%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:42:00.290616+00:00",
+        "status": "retained-archive",
+        "size": 1990082,
+        "sha256": "b9b9ac3163842a3b6d417180ad686239c45f4639f7399945bc755ff6412176c6"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "timezones.geojson.zip": {
+      "source_id": "timezones.geojson.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/timezones.geojson.zip",
+      "receipt": {
+        "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 51940158,
+        "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01"
+      },
+      "licence": "Evan Siroky, timezone-boundary-builder contributors, and OpenStreetMap contributors; ODbL 1.0. Original geometry retained as evidence. Derived own-point zone bindings are available in this ledger; retain attribution, share-alike and access obligations.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "tl_2020_01_place.zip": {
+      "source_id": "tl_2020_01_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_01_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_01_place.zip",
+        "retrieved_at": "2026-11-16T05:02:32.482805+00:00",
+        "status": 200,
+        "size": 4954870,
+        "sha256": "6441f037cf4740e070a1bf4734336ca5296da208c01c166c5a76b119fd6dfa36"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_11_place.zip": {
+      "source_id": "tl_2020_11_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_11_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_11_place.zip",
+        "retrieved_at": "2026-11-16T06:29:47.115378+00:00",
+        "status": 200,
+        "size": 84312,
+        "sha256": "fdf452248609a770aa41447b4be5d7e9e498fda4335309d050c7f396d22f6479"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_12_place.zip": {
+      "source_id": "tl_2020_12_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_12_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_12_place.zip",
+        "retrieved_at": "2026-11-16T05:02:44.404728+00:00",
+        "status": 200,
+        "size": 6427388,
+        "sha256": "ed71ffb09326a6ce28d2b7201b6fedc09ca202874638e7971f4ab877902cea54"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_13_place.zip": {
+      "source_id": "tl_2020_13_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_13_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_13_place.zip",
+        "retrieved_at": "2026-11-16T05:02:46.337824+00:00",
+        "status": 200,
+        "size": 4662496,
+        "sha256": "dc5bade835855dcc531e2793820b4924fbec177388ee367a92e2fb63519cae43"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_15_place.zip": {
+      "source_id": "tl_2020_15_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_15_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_15_place.zip",
+        "retrieved_at": "2026-11-16T05:02:47.662153+00:00",
+        "status": 200,
+        "size": 750984,
+        "sha256": "93fc21bf4fe2080ec587678fa9a8f3009cfb8d5fc293263a30256cbd1b0b3e68"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_17_place.zip": {
+      "source_id": "tl_2020_17_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_17_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_17_place.zip",
+        "retrieved_at": "2026-11-16T05:02:49.653422+00:00",
+        "status": 200,
+        "size": 5887654,
+        "sha256": "2ebeb9eeb1800bd72dcd70c2f90a4b5af0114b0b250dbb96e429ff0108456db6"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_24_place.zip": {
+      "source_id": "tl_2020_24_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_24_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_24_place.zip",
+        "retrieved_at": "2026-11-16T05:02:58.547361+00:00",
+        "status": 200,
+        "size": 2563783,
+        "sha256": "0b0dc8d1769136e0dd8c82a684a4948ff959c430b26db464c216a825a764ff90"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_25_place.zip": {
+      "source_id": "tl_2020_25_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_25_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_25_place.zip",
+        "retrieved_at": "2026-11-16T05:03:00.120058+00:00",
+        "status": 200,
+        "size": 1158393,
+        "sha256": "e28199498c856c1478bf33605da6aa8b5f333bbfbb55e9be07e07ec2a904373e"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_36_place.zip": {
+      "source_id": "tl_2020_36_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_36_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_36_place.zip",
+        "retrieved_at": "2026-11-16T05:03:10.790419+00:00",
+        "status": 200,
+        "size": 3249998,
+        "sha256": "53e18de521985dbd69c2ad1c62aa5143dec0411ca122f4eaa395ff61f40b10b5"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2020_42_place.zip": {
+      "source_id": "tl_2020_42_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2020_42_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_42_place.zip",
+        "retrieved_at": "2026-11-16T05:03:18.236653+00:00",
+        "status": 200,
+        "size": 4284751,
+        "sha256": "3a9b5e14ae96bb6201795b1c18bdec7cf8f2a797f7b34b322ccb4f0dd11efa1d"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2024_01_place.zip": {
+      "source_id": "tl_2024_01_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2024_01_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_01_place.zip",
+        "retrieved_at": "2026-12-15T11:11:09.948072+00:00",
+        "status": 200,
+        "size": 5216042,
+        "sha256": "5a6787d4caf39dc103a254879ad07e0fce047a93c0ea2f68c25432cb78ec3f4b"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2024_12_place.zip": {
+      "source_id": "tl_2024_12_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2024_12_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_12_place.zip",
+        "retrieved_at": "2026-12-15T11:12:29.508038+00:00",
+        "status": 200,
+        "size": 6969907,
+        "sha256": "30d57de7fd40faaf3208bef7bc00f706f70a038aacd2feb1ff1681f68216869e"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2024_13_place.zip": {
+      "source_id": "tl_2024_13_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2024_13_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_13_place.zip",
+        "retrieved_at": "2026-12-15T11:12:32.104502+00:00",
+        "status": 200,
+        "size": 5123599,
+        "sha256": "f56648317615c8063854086ea5112156009a146b433b7e1f442c7ef6e132763c"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2024_15_place.zip": {
+      "source_id": "tl_2024_15_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2024_15_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_15_place.zip",
+        "retrieved_at": "2026-12-15T11:12:36.616914+00:00",
+        "status": 200,
+        "size": 758835,
+        "sha256": "6419aca7b17c7195a9205ff9d518ca93db524e71477ced4066e31d41065529b2"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2024_17_place.zip": {
+      "source_id": "tl_2024_17_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2024_17_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_17_place.zip",
+        "retrieved_at": "2026-12-15T11:12:34.261884+00:00",
+        "status": 200,
+        "size": 6125722,
+        "sha256": "237f9f4b492e67414699fe6ceeb2175b6db4f2dd84d3ed67bd88f38458da7524"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2024_36_place.zip": {
+      "source_id": "tl_2024_36_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2024_36_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_36_place.zip",
+        "retrieved_at": "2026-12-15T11:11:14.330946+00:00",
+        "status": 200,
+        "size": 3379741,
+        "sha256": "2dbe5718443425dc454034ada84cec7ef936beed286289a5110c99c31d634424"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tl_2024_42_place.zip": {
+      "source_id": "tl_2024_42_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tl_2024_42_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_42_place.zip",
+        "retrieved_at": "2026-12-15T11:11:12.289808+00:00",
+        "status": 200,
+        "size": 4571180,
+        "sha256": "d6312bfcbffadeb20ac1843cf3ca3246a4e106a8e0fa9b3ac992a07beebf8350"
+      },
+      "licence": "US federal public domain under 17 USC 105 (USGS GNIS / US Census Bureau).",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "tzdata2026e.tar.gz": {
+      "source_id": "tzdata2026e.tar.gz",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/tzdata2026e.tar.gz",
+      "receipt": {
+        "url": "https://data.iana.org/time-zones/tzdata-latest.tar.gz",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 481989,
+        "sha256": "b26882805f26aac59d5b222978e6580484b834ccdc98be89df2f05a6dc53a652"
+      },
+      "licence": "IANA tzdata2026e public domain, subject to accompanying LICENSE.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikidata/Q100.json": {
+      "source_id": "wikidata/Q100.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q100.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q100.json",
+        "retrieved_at": "2026-12-15T11:44:12.636352+00:00",
+        "status": 200,
+        "size": 317204,
+        "sha256": "92a19bfa7c9d1fc21826f34c8e7b4f4222b0570b3b9a4bd8c0dc6c6368daa394"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q10336616.json": {
+      "source_id": "wikidata/Q10336616.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q10336616.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10336616.json",
+        "retrieved_at": "2026-12-15T11:44:14.599245+00:00",
+        "status": 200,
+        "size": 14186,
+        "sha256": "64f06858d825a907608d992bcc6ffd73ba909cfda47bc67e11f3b8ddfc133e48"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q109975678.json": {
+      "source_id": "wikidata/Q109975678.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q109975678.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q109975678.json",
+        "retrieved_at": "2026-12-15T11:44:16.460440+00:00",
+        "status": 200,
+        "size": 16330,
+        "sha256": "45c51cbdbc8726587000647fdd6cb2bf2b80449b1c3156d5248027c588d3307b"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q111926770.json": {
+      "source_id": "wikidata/Q111926770.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q111926770.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q111926770.json",
+        "retrieved_at": "2026-12-15T11:44:18.097324+00:00",
+        "status": 200,
+        "size": 17088,
+        "sha256": "223c30e1d98b85ee18b81de9776d44a9c4e07058e78c735d3f7854681f78203c"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q112689525.json": {
+      "source_id": "wikidata/Q112689525.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q112689525.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q112689525.json",
+        "retrieved_at": "2026-12-15T11:44:19.744582+00:00",
+        "status": 200,
+        "size": 9871,
+        "sha256": "4daf3ef4d0b59e852af59472ad6aba72260986765755a0da38fd4e1383fd1b1d"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q12064016.json": {
+      "source_id": "wikidata/Q12064016.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q12064016.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12064016.json",
+        "retrieved_at": "2026-12-15T11:44:21.367022+00:00",
+        "status": 200,
+        "size": 13556,
+        "sha256": "d267e5d88bd234da803859732e35680ebf3536eb7e0ff12c2b6058d87a049334"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q1499193.json": {
+      "source_id": "wikidata/Q1499193.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q1499193.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1499193.json",
+        "retrieved_at": "2026-12-15T11:44:23.717056+00:00",
+        "status": 200,
+        "size": 11734,
+        "sha256": "1d839c75692e5f32e7aa873f800c0a8b135ef36f9420495d4c0df2a30f47a082"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q16900366.json": {
+      "source_id": "wikidata/Q16900366.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q16900366.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16900366.json",
+        "retrieved_at": "2026-12-15T11:44:25.839844+00:00",
+        "status": 200,
+        "size": 23595,
+        "sha256": "6442eaf33f6a14a19e16be232f6bee4abad3e274cff65c15c4a461fefa3351a4"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q1950651.json": {
+      "source_id": "wikidata/Q1950651.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q1950651.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1950651.json",
+        "retrieved_at": "2026-12-15T11:44:27.522554+00:00",
+        "status": 200,
+        "size": 39344,
+        "sha256": "3650ef943fc2f658229fb79f49b04efacbb722a3577648de300d8a7c212c7688"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q2134571.json": {
+      "source_id": "wikidata/Q2134571.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q2134571.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2134571.json",
+        "retrieved_at": "2026-12-15T11:44:29.476396+00:00",
+        "status": 200,
+        "size": 9207,
+        "sha256": "6192bcd891a2bf08ec1d6182581e353646b097d47bf5ad8badba2dd476cb5b66"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q3304036.json": {
+      "source_id": "wikidata/Q3304036.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q3304036.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3304036.json",
+        "retrieved_at": "2026-12-15T11:44:31.082883+00:00",
+        "status": 200,
+        "size": 10306,
+        "sha256": "e534596a5335ca35ea6970ba30a23b735963c7b40afa892053f1a9dbdc9581e2"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q4793596.json": {
+      "source_id": "wikidata/Q4793596.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q4793596.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4793596.json",
+        "retrieved_at": "2026-12-15T11:44:32.724730+00:00",
+        "status": 200,
+        "size": 20754,
+        "sha256": "1d07f18a9d0068dfa59be63d950cd83718ebd93b51465f05d7da56e962416c76"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q4864219.json": {
+      "source_id": "wikidata/Q4864219.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q4864219.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4864219.json",
+        "retrieved_at": "2026-12-15T11:44:34.634086+00:00",
+        "status": 200,
+        "size": 18914,
+        "sha256": "625763973b00efab43850dcd67d2eb6c4666b559f27e3b16ecf56776bf1ddb36"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q4879649.json": {
+      "source_id": "wikidata/Q4879649.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q4879649.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4879649.json",
+        "retrieved_at": "2026-12-15T11:44:36.530214+00:00",
+        "status": 200,
+        "size": 17289,
+        "sha256": "905d18afcb8a7d4920e4f4151b55471e73154b4ef35bf8532eb5b24c73a3e3f1"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q49156.json": {
+      "source_id": "wikidata/Q49156.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q49156.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q49156.json",
+        "retrieved_at": "2026-12-15T11:44:38.425902+00:00",
+        "status": 200,
+        "size": 69958,
+        "sha256": "0030b445bf6e38e5ade937850d3fe485c814d49d75b542ed7602c9bff0e900ce"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q49196.json": {
+      "source_id": "wikidata/Q49196.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q49196.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q49196.json",
+        "retrieved_at": "2026-12-15T11:46:54.525838+00:00",
+        "status": 200,
+        "size": 85393,
+        "sha256": "d76538d72b13f11eeacbee114094fb06840be97debd8d8df6fed52f9256e578f"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5057055.json": {
+      "source_id": "wikidata/Q5057055.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5057055.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5057055.json",
+        "retrieved_at": "2026-12-15T11:44:41.149833+00:00",
+        "status": 200,
+        "size": 18021,
+        "sha256": "e60a149f4f8e3c3d5cb3709710e6aa324045e6b94f5742655f614d8acf9436ac"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5092.json": {
+      "source_id": "wikidata/Q5092.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5092.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5092.json",
+        "retrieved_at": "2026-12-15T11:44:42.805166+00:00",
+        "status": 200,
+        "size": 376218,
+        "sha256": "5aa4efbc3de06e800e8a445306c9041acb7d1e107f29c7f3d8a50ec2d91a9399"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5092363.json": {
+      "source_id": "wikidata/Q5092363.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5092363.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5092363.json",
+        "retrieved_at": "2026-12-15T11:44:45.084735+00:00",
+        "status": 200,
+        "size": 23542,
+        "sha256": "f98a46bf7e002ea7f1dc558e3e85a58f763e58deb8845bcbdd5f3be473c4ad60"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5094038.json": {
+      "source_id": "wikidata/Q5094038.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5094038.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5094038.json",
+        "retrieved_at": "2026-12-15T11:44:47.042845+00:00",
+        "status": 200,
+        "size": 19369,
+        "sha256": "3763e920cfe29198b8a74310886f9589c9f723b4fa8756b1dddba113a6107d8b"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5338962.json": {
+      "source_id": "wikidata/Q5338962.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5338962.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5338962.json",
+        "retrieved_at": "2026-12-15T11:44:48.938072+00:00",
+        "status": 200,
+        "size": 21780,
+        "sha256": "ccb420e883e50760a0f2e845bdd46f61e23f78ed913787286a6ecd23da186929"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5615899.json": {
+      "source_id": "wikidata/Q5615899.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5615899.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5615899.json",
+        "retrieved_at": "2026-12-15T11:44:50.840491+00:00",
+        "status": 200,
+        "size": 27783,
+        "sha256": "85bb26b98f0cb117bb34f6db0cb6eb2561eda2646d1feeeba2cbc84cb42cc7d0"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5889472.json": {
+      "source_id": "wikidata/Q5889472.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5889472.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5889472.json",
+        "retrieved_at": "2026-12-15T11:44:52.790447+00:00",
+        "status": 200,
+        "size": 25671,
+        "sha256": "d6f91f5b21cea6a7b963ac29fda5b03214d7fb2e55c687d57fe516cd689fff59"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q5906766.json": {
+      "source_id": "wikidata/Q5906766.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q5906766.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5906766.json",
+        "retrieved_at": "2026-12-15T11:44:54.738548+00:00",
+        "status": 200,
+        "size": 7952,
+        "sha256": "73a6e358dd1b90a3be30c9008112c5995ce699c2919be3fb60fb4087e4e97ce7"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q61.json": {
+      "source_id": "wikidata/Q61.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q61.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q61.json",
+        "retrieved_at": "2026-12-15T11:44:56.405991+00:00",
+        "status": 200,
+        "size": 594256,
+        "sha256": "78a7ba1bd3f08f6e74bd9be18f9e3689ead3f8e2a437ac6c6de22cff6a02aebc"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q6478748.json": {
+      "source_id": "wikidata/Q6478748.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q6478748.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6478748.json",
+        "retrieved_at": "2026-12-15T11:44:58.656450+00:00",
+        "status": 200,
+        "size": 17805,
+        "sha256": "ac43d77149915489a1afb5de9bc3eeef38552cc9bb4c88327decb0bcee3e476f"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q6484400.json": {
+      "source_id": "wikidata/Q6484400.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q6484400.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6484400.json",
+        "retrieved_at": "2026-12-15T11:45:00.544434+00:00",
+        "status": 200,
+        "size": 8165,
+        "sha256": "8fc1e1c481bbdb246e4cd58517eb7409e9923b3ebde853e10b9f1a440d549222"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q65082532.json": {
+      "source_id": "wikidata/Q65082532.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q65082532.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q65082532.json",
+        "retrieved_at": "2026-12-15T11:45:02.165347+00:00",
+        "status": 200,
+        "size": 4600,
+        "sha256": "7f83d687a6eae1b68e481be1014edacbc3c921c8ccefd8d05981242aca06d778"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q6550702.json": {
+      "source_id": "wikidata/Q6550702.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q6550702.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6550702.json",
+        "retrieved_at": "2026-12-15T11:45:03.784562+00:00",
+        "status": 200,
+        "size": 8803,
+        "sha256": "f376494c52f8fe05dbf4331423169925d2248750e41b32ce8b4006ab7bb9061a"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q6898600.json": {
+      "source_id": "wikidata/Q6898600.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q6898600.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6898600.json",
+        "retrieved_at": "2026-12-15T11:45:05.414612+00:00",
+        "status": 200,
+        "size": 22206,
+        "sha256": "253c4f33eb82c48ccdbf3db627eeb6c45442bc4c10374fce9b3fe2ccf4d96a41"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q6913495.json": {
+      "source_id": "wikidata/Q6913495.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q6913495.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6913495.json",
+        "retrieved_at": "2026-12-15T11:45:07.793218+00:00",
+        "status": 200,
+        "size": 17296,
+        "sha256": "590067b0aec3339aad30e7f0ef9405ae6bfd5248cfae971ebbb33d4754dee162"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q6924492.json": {
+      "source_id": "wikidata/Q6924492.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q6924492.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6924492.json",
+        "retrieved_at": "2026-12-15T11:45:09.483750+00:00",
+        "status": 200,
+        "size": 23883,
+        "sha256": "6d7ced9c3cee94ed3153f492b1c82966ccad7cc8e7386f0bb1c2c63a0d13639a"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7020181.json": {
+      "source_id": "wikidata/Q7020181.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7020181.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7020181.json",
+        "retrieved_at": "2026-12-15T11:45:11.184770+00:00",
+        "status": 200,
+        "size": 11415,
+        "sha256": "3bb0769a18c179a220a57fae64c30d64d63dd6d8f90c88947ea9567e55ceb785"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7020256.json": {
+      "source_id": "wikidata/Q7020256.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7020256.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7020256.json",
+        "retrieved_at": "2026-12-15T11:45:12.811346+00:00",
+        "status": 200,
+        "size": 12923,
+        "sha256": "3f1b0f597f58e25c80b64746031a79f9b56aa8ef6ffbf128a05fd9d107816b47"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7020446.json": {
+      "source_id": "wikidata/Q7020446.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7020446.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7020446.json",
+        "retrieved_at": "2026-12-15T11:45:14.433806+00:00",
+        "status": 200,
+        "size": 11881,
+        "sha256": "1c9caf23bdf9cfeb23a79abea98e3d340a6aa7403b4bb6f3677ada688c63794b"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7073586.json": {
+      "source_id": "wikidata/Q7073586.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7073586.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7073586.json",
+        "retrieved_at": "2026-12-15T11:45:16.100562+00:00",
+        "status": 200,
+        "size": 7326,
+        "sha256": "66602d814b3e9cfcedbe99bc81efc4bfb6a7bafaf2bcc8f6c1eb785e5f400c4d"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7102296.json": {
+      "source_id": "wikidata/Q7102296.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7102296.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7102296.json",
+        "retrieved_at": "2026-12-15T11:45:17.717238+00:00",
+        "status": 200,
+        "size": 5685,
+        "sha256": "43434f733081af57d7c2a1fdfb644991f5d5a80b9b51540117c2052688e7374b"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7289221.json": {
+      "source_id": "wikidata/Q7289221.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7289221.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7289221.json",
+        "retrieved_at": "2026-12-15T11:45:19.360474+00:00",
+        "status": 200,
+        "size": 18683,
+        "sha256": "2d370f6432a1a29d092cc998ec95617c04a62d7329070e4648e6816d7b126109"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q764664.json": {
+      "source_id": "wikidata/Q764664.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q764664.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q764664.json",
+        "retrieved_at": "2026-12-15T11:45:21.043978+00:00",
+        "status": 200,
+        "size": 52900,
+        "sha256": "069d3246ca0ee526c7a4b0ec806a06562be54ac212bcbb11db0a997227940f37"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7898299.json": {
+      "source_id": "wikidata/Q7898299.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7898299.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7898299.json",
+        "retrieved_at": "2026-12-15T11:45:23.337902+00:00",
+        "status": 200,
+        "size": 5702,
+        "sha256": "a052509ba468eacdffc8a009315c41d12e5d7cba83b28fcc27f5a956c87c792d"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7933334.json": {
+      "source_id": "wikidata/Q7933334.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7933334.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7933334.json",
+        "retrieved_at": "2026-12-15T11:45:24.948542+00:00",
+        "status": 200,
+        "size": 18387,
+        "sha256": "3fb50f8e6167aeca573e5f2ed2c5b66057c8aa312fd97ee3b75c113b68069b7c"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7961310.json": {
+      "source_id": "wikidata/Q7961310.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7961310.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7961310.json",
+        "retrieved_at": "2026-12-15T11:45:26.609854+00:00",
+        "status": 200,
+        "size": 19776,
+        "sha256": "821f5cfe289d2b9a284047ffc33af05fb774248a74a76754d9dc6e6888398f1d"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7966687.json": {
+      "source_id": "wikidata/Q7966687.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7966687.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7966687.json",
+        "retrieved_at": "2026-12-15T11:45:28.509279+00:00",
+        "status": 200,
+        "size": 19460,
+        "sha256": "53e5e8fb62eb72e1b5f0c0a97830c31d36cfa9fa834d82b855e01af07d9ffd25"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikidata/Q7989571.json": {
+      "source_id": "wikidata/Q7989571.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikidata/Q7989571.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7989571.json",
+        "retrieved_at": "2026-12-15T11:45:30.406785+00:00",
+        "status": 200,
+        "size": 23599,
+        "sha256": "ff5ca9f99080b4d1f7a9ba3fb392e17c0b01ebb7622c832ee8f545fa289678f2"
+      },
+      "licence": "Wikidata structured data CC0 1.0; own name/article metadata and identifier checks.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4068226.json": {
+      "source_id": "wikipedia/4068226.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4068226.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Horton+Alabama&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:55.993453+00:00",
+        "status": 200,
+        "size": 1107,
+        "sha256": "ffabb160a50b68758611375a4358e2be880275e5281777a3bcfbe8cbcdb02568"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4137672.json": {
+      "source_id": "wikipedia/4137672.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4137672.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Barry+Farms+Washington+D.C.&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:55.993708+00:00",
+        "status": 200,
+        "size": 2669,
+        "sha256": "45aaaebe5215239e2cfcb998ed84efc0b0dcd96fecfaa0627b9247758bfb9565"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4137801.json": {
+      "source_id": "wikipedia/4137801.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4137801.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Brentwood+Village+Washington+D.C.&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:55.993164+00:00",
+        "status": 200,
+        "size": 2554,
+        "sha256": "d2956022f4478908c5513a419cc1054234a6e1f16ae11d411fdeea6d0de8e1c4"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4139396.json": {
+      "source_id": "wikipedia/4139396.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4139396.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Lincoln+Heights+Washington+D.C.&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:56.643845+00:00",
+        "status": 200,
+        "size": 2000,
+        "sha256": "6d7524b0afc1b601deaef400b175163469b7ef0e00b7a3cc330a244c3cd01c18"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4139673.json": {
+      "source_id": "wikipedia/4139673.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4139673.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Mount+Pleasant+Washington+D.C.&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:56.767355+00:00",
+        "status": 200,
+        "size": 1798,
+        "sha256": "413c7fd0b70640acbf18ba1688efac828bbc160a8fbb331d3ccc7f59a982ca42"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4154396.json": {
+      "source_id": "wikipedia/4154396.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4154396.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Eloise+Florida&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:56.780260+00:00",
+        "status": 200,
+        "size": 1456,
+        "sha256": "f03551c6caae6832000ad01d3f26ce32bcccd7affe0fcbfc0ac339c6b09a4f87"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4206830.json": {
+      "source_id": "wikipedia/4206830.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4206830.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Lost+Mountain+Georgia&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:57.493083+00:00",
+        "status": 200,
+        "size": 1778,
+        "sha256": "e9b814ad57af7a0647ba7818ae4565afe58417e111ba26dd986bf43367705277"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4347420.json": {
+      "source_id": "wikipedia/4347420.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4347420.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Armistead+Gardens+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:57.551500+00:00",
+        "status": 200,
+        "size": 2857,
+        "sha256": "e1a63370d4443d84f5cdfa839872dc308f16e831f1de6717a6a80dd5b1de9f3d"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4348224.json": {
+      "source_id": "wikipedia/4348224.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4348224.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Beechfield+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:57.617369+00:00",
+        "status": 200,
+        "size": 2149,
+        "sha256": "36d0c4b7262146ba2a6bab967f02da3168f68b8f0097cc7ed5ea9432fab4750d"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4350831.json": {
+      "source_id": "wikipedia/4350831.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4350831.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Cedonia+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:58.169103+00:00",
+        "status": 200,
+        "size": 1669,
+        "sha256": "47e0169ef2832f72f20f1212752a5096d35f25a5464ebd50103a6c4aa798ffd5"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4351127.json": {
+      "source_id": "wikipedia/4351127.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4351127.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Cherry+Hill+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:58.240644+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "1db1e49b0b30a417bfe8f14e3f823d145b90056801a8957935df042e9200a9c8"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4351325.json": {
+      "source_id": "wikipedia/4351325.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4351325.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Cheswolde+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:58.310250+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "cf7c3527588645de3daf3f26abaf3fb06081aa04b5601e5eecda48c0331bc818"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4354118.json": {
+      "source_id": "wikipedia/4354118.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4354118.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Edmondson+Village+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:58.715662+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "027796435200cbc8686e619f2cce68c6c70ff52e87f4b9d8942354c380d9e295"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4354705.json": {
+      "source_id": "wikipedia/4354705.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4354705.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Fallstaff+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:58.787636+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "9eefe122ee747dea7fb03d09abd947927e547baeb3331539fa176834826646dd"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4354797.json": {
+      "source_id": "wikipedia/4354797.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4354797.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Fells+Point+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:58.824967+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "e980d27fff76bbd6f8a7bd20e7252b77d50ed14b3ae5c65f746360c4504995fd"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4355255.json": {
+      "source_id": "wikipedia/4355255.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4355255.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Forest+Park+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:59.186516+00:00",
+        "status": 200,
+        "size": 2581,
+        "sha256": "dddd8b00dea052ed60ce6e98263cdb949a56ca8b9a7a250776cf14130454fc01"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4357042.json": {
+      "source_id": "wikipedia/4357042.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4357042.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Guilford+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:59.253480+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "66da2eb450912bd47ab1d2fcbf9960771de67865bb23c2a6b6db87510ae7bb28"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4358425.json": {
+      "source_id": "wikipedia/4358425.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4358425.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Homeland+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:59.291798+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "7f02663d6745a1be0796e80200f86a8fd2a9d9127cc48a91f0d75132bedd6da5"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4358749.json": {
+      "source_id": "wikipedia/4358749.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4358749.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Hunting+Ridge+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:59.736904+00:00",
+        "status": 200,
+        "size": 2281,
+        "sha256": "b1e09d177cda17f1db68f3e36d586e5165ba8b57fe8cb15b0516a817ae555c8b"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4358851.json": {
+      "source_id": "wikipedia/4358851.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4358851.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Idlewood+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:38:59.766617+00:00",
+        "status": 200,
+        "size": 2028,
+        "sha256": "2f40b682b6612187c700e0b17c6c4a5271ed16f654a998724a54dae6b39872c1"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4360226.json": {
+      "source_id": "wikipedia/4360226.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4360226.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Lakeland+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:00.419630+00:00",
+        "status": 200,
+        "size": 1424,
+        "sha256": "12bf7e838b0ba3f9fbaeefd08a89032f2f8c6b841a04534f17b4ba4217d0c438"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4362638.json": {
+      "source_id": "wikipedia/4362638.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4362638.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Mondawmin+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:00.469202+00:00",
+        "status": 200,
+        "size": 2168,
+        "sha256": "9a547a7b69b82b4039db12e369cc3edd7eafa77f9eed1fe3a02539c625192e42"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4362840.json": {
+      "source_id": "wikipedia/4362840.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4362840.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Morrell+Park+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:00.499367+00:00",
+        "status": 200,
+        "size": 1366,
+        "sha256": "b14fe24f053299609eb47d0ad9a026a19bc9e6b49701d791e610105f8c7e3dbd"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4363190.json": {
+      "source_id": "wikipedia/4363190.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4363190.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Mount+Washington+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:01.051100+00:00",
+        "status": 200,
+        "size": 2030,
+        "sha256": "74c9a21c940b8dbf31b24e63a7f7f8653f1b4f54e934c94a988a6451a7c0e406"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4366461.json": {
+      "source_id": "wikipedia/4366461.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4366461.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Ramblewood+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:01.098358+00:00",
+        "status": 200,
+        "size": 1574,
+        "sha256": "d377358fe2d329ae215147124eb23eb795a61e16ed8ba3a02bf2978d4230290e"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4367262.json": {
+      "source_id": "wikipedia/4367262.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4367262.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Rognel+Heights+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:01.181462+00:00",
+        "status": 200,
+        "size": 2194,
+        "sha256": "6f2dc381c8cd21c39b51d35c269a8d83cd7d3b62be44fa4ef6e42e2c320c02cf"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4369922.json": {
+      "source_id": "wikipedia/4369922.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4369922.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=South+Baltimore+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:01.778575+00:00",
+        "status": 200,
+        "size": 2135,
+        "sha256": "8adfe932dd57f5fa80ab25128b630cb3fbbf2a0a732584ec525c37033d537fb7"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/4371071.json": {
+      "source_id": "wikipedia/4371071.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4371071.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Ten+Hills+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:01.847794+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "64cceb8c6212688477547b44be740c64e01acf756441a2807b59fa0589b254a8"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4372398.json": {
+      "source_id": "wikipedia/4372398.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4372398.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Violetville+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:02.307634+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "8de7c87471e3f06a2418b2d8f42280ec38857662eb57192ad26b6b8b90579e75"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4372575.json": {
+      "source_id": "wikipedia/4372575.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4372575.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Wakefield+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:02.324626+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "69c6a054537d72cd8668dc6e23efe28fda30809f6284aa4cb93e3948ed4eac78"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4372590.json": {
+      "source_id": "wikipedia/4372590.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4372590.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Walbrook+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:02.572405+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "7e9dd21c5ff54a2833e9e97251657f9a19893c2160144318d3c35f8d516062b9"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4372698.json": {
+      "source_id": "wikipedia/4372698.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4372698.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Waltherson+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:02.770925+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "a7a655c9b18e233bf972547f5819d4a9f21fd64e0a7b35ac7633d84512558d4d"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4373112.json": {
+      "source_id": "wikipedia/4373112.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4373112.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=West+Forest+Park+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:02.807430+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "6221e342a98266c605f4ad5b0bd12ab5d0916d948b20913669ef7261f0607e20"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4373281.json": {
+      "source_id": "wikipedia/4373281.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4373281.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Westport+Baltimore&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:03.040123+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "982ccecebcb8e2686b729c153bb173428bc26fd17f5c6efe92a3e88633bc7692"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4559070.json": {
+      "source_id": "wikipedia/4559070.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4559070.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Landenberg+Pennsylvania&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:03.237477+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "16f0fac639d6584af3309f060abbd81e6d02e4c4991088abd49b42c973eac44c"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4901839.json": {
+      "source_id": "wikipedia/4901839.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4901839.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Medinah+Illinois&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:03.281449+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "004677120a6507eaf2111f5828b534e2faaf86718000e2cd35edd4a2b8dfcafa"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4928654.json": {
+      "source_id": "wikipedia/4928654.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4928654.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Aberdeen+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:03.518504+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "e199c245cdef37405c9bf390d4655689db3deb79bf2ae7add6c86e3de382946c"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4930258.json": {
+      "source_id": "wikipedia/4930258.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4930258.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Bellevue+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:03.703268+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "9d73dbd03e658a5be72373e8bb1b0884723525f2255fc47adf44d2ac56927dc8"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4933314.json": {
+      "source_id": "wikipedia/4933314.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4933314.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Clarendon+Hills+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:03.755714+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "1b388c6d6a53837cee6beca0230d567f7f1fcd1935f368f197e85803c444d9e4"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4936100.json": {
+      "source_id": "wikipedia/4936100.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4936100.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Fairmount+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:03.984225+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "ca1d6725f567f172aec5237f5f5e35fb8f6c5bf74ad9ec133be2b39c74cfdefe"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4936196.json": {
+      "source_id": "wikipedia/4936196.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4936196.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Faneuil+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:04.171422+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "6917e7039480ea4d368c3c1883c285334fd6bd6ac43bcc06d1be835909600674"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4938495.json": {
+      "source_id": "wikipedia/4938495.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4938495.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Grove+Hall+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:04.223434+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "32a423106196476633d12812228b3df820c46fe41e75ffb095392941aed61070"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4939417.json": {
+      "source_id": "wikipedia/4939417.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4939417.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Highland+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:04.462515+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "68fc8c2b83c8ca5c50821f2800638d4c42ba0781db0ddfd6ed285908b7c89541"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4940828.json": {
+      "source_id": "wikipedia/4940828.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4940828.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Jeffries+Point+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:04.648057+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "f3ba067750d36ab65c5318f72b1bdeedd977cc670e325f8aa8dcaceca2f45242"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4943426.json": {
+      "source_id": "wikipedia/4943426.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4943426.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Mattapan+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:04.702591+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "53b8435a9560370c9a190bed795ac1fef468f8e0ffeb0bf2253d522f659406e2"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4945289.json": {
+      "source_id": "wikipedia/4945289.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4945289.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Newton+Center+Newton&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:04.945200+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "db76e5643ef340a19de469405328a55a33d2b6e4c9ddbdb9c4e1ced5e790c4d2"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4945298.json": {
+      "source_id": "wikipedia/4945298.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4945298.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Newton+Corner+Newton&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:05.132703+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "414c8b3d8ae101e10b50c4de5fa64087f45a9605472e2641ae3b1ac085d0cb5c"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4945304.json": {
+      "source_id": "wikipedia/4945304.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4945304.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Newton+Highlands+Newton&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:05.169333+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "bc98b978b0b9079b141421a5551974bb6677072dbeda86ea3fcbdcc7429efffe"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4945327.json": {
+      "source_id": "wikipedia/4945327.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4945327.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Newton+Upper+Falls+Newton&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:05.424518+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "c57008c720f146e5897f7bbd0bd9686cdb3ba6e49011bf1a44bf2f6eac8efb93"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4945333.json": {
+      "source_id": "wikipedia/4945333.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4945333.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Newtonville+Newton&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:05.617489+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "17de6131a0bfcff179151f79944c5eb3746b1a6a4dc1d23869ba41d5d42d8783"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4945542.json": {
+      "source_id": "wikipedia/4945542.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4945542.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=North+Brighton+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:05.637645+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "b92a5952200683b612880cc4ea16a03de50d151d19be3f7d752d60070fd1fe3d"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4946102.json": {
+      "source_id": "wikipedia/4946102.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4946102.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Oak+Hill+Park+Newton&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:05.904198+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "cb9649ece3741dda2ed56687456ac78cf283824f255a5513d51ecf8be9a9f8e5"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4946402.json": {
+      "source_id": "wikipedia/4946402.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4946402.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Orient+Heights+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:06.086241+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "7d54527b9615624aa07f2ed75801b00b4e55ef054a2abff71a132f393878fecf"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4948470.json": {
+      "source_id": "wikipedia/4948470.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4948470.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Readville+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:06.105067+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "537968d0a83db49ea02d711e35de2f196bf587409b04d256bcb6be3643636130"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4949152.json": {
+      "source_id": "wikipedia/4949152.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4949152.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Roxbury+Crossing+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:06.368325+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "2a457ad849e496113387f43b5e8541214762026e355b3ab1c6c51d4a7a7215f3"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/4953724.json": {
+      "source_id": "wikipedia/4953724.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/4953724.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Uphams+Corner+Boston&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:06.557803+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "892b6afae203071f6a1b75492fa8388bf16bd8ee7b38f226215362be2291a959"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/5109973.json": {
+      "source_id": "wikipedia/5109973.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/5109973.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Braman+Corners+New+York&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:06.562842+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "a4948fa4d8552f75d7f74057a94563b22cc485934cbe6f02cccd2ad707418ba7"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/5856418.json": {
+      "source_id": "wikipedia/5856418.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/5856418.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Huelo+Hawaii&gsrlimit=3&prop=extracts%7Cpageprops%7Ccoordinates&exintro=1&explaintext=1&exsentences=3&format=json",
+        "retrieved_at": "2026-12-15T11:39:06.833108+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "08a2744588089a2180f8ecc17e0f49f5cbc4f0e7d7ebc751e591ba7b1af745a1"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "failed lookup retained, no admission evidence"
+    },
+    "wikipedia/titles0.json": {
+      "source_id": "wikipedia/titles0.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/titles0.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Horton%2C+Alabama%7CBarry+Farms+%28Washington%2C+D.C.%29%7CBrentwood+Village+%28Washington%2C+D.C.%29%7CLincoln+Heights+%28Washington%2C+D.C.%29%7CMount+Pleasant+%28Washington%2C+D.C.%29%7CEloise%2C+Florida%7CLost+Mountain%2C+Georgia%7CArmistead+Gardens%2C+Baltimore%7CBeechfield%2C+Baltimore%7CCedonia%2C+Baltimore%7CCherry+Hill%2C+Baltimore%7CCheswolde%2C+Baltimore%7CEdmondson+Village%2C+Baltimore%7CFallstaff%2C+Baltimore%7CFells+Point%2C+Baltimore%7CForest+Park%2C+Baltimore%7CGuilford%2C+Baltimore%7CHomeland%2C+Baltimore%7CHunting+Ridge%2C+Baltimore%7CIdlewood%2C+Baltimore%7CLakeland%2C+Baltimore%7CMondawmin%2C+Baltimore%7CMorrell+Park%2C+Baltimore%7CMount+Washington%2C+Baltimore%7CRamblewood%2C+Baltimore%7CRognel+Heights%2C+Baltimore%7CSouth+Baltimore%2C+Baltimore%7CTen+Hills%2C+Baltimore%7CVioletville%2C+Baltimore%7CWakefield%2C+Baltimore%7CWalbrook%2C+Baltimore%7CWaltherson%2C+Baltimore%7CWest+Forest+Park%2C+Baltimore%7CWestport%2C+Baltimore%7CLandenberg%2C+Pennsylvania%7CMedinah%2C+Illinois%7CAberdeen%2C+Boston%7CBellevue%2C+Boston%7CClarendon+Hills%2C+Boston%7CFairmount%2C+Boston&redirects=1&prop=extracts%7Cpageprops%7Ccoordinates%7Cextlinks&exintro=1&explaintext=1&exsentences=3&ellimit=500&format=json",
+        "retrieved_at": "2026-12-15T11:41:04.799583+00:00",
+        "status": 200,
+        "size": 50925,
+        "sha256": "825c13dfd153a924495d7ff7310a6a5ad3d1cfb790af11667746e655a87ae17f"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/titles40.json": {
+      "source_id": "wikipedia/titles40.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/titles40.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Faneuil%2C+Boston%7CGrove+Hall%2C+Boston%7CHighland%2C+Boston%7CJeffries+Point%2C+Boston%7CMattapan%2C+Boston%7CNewton+Center%2C+Massachusetts%7CNewton+Corner%2C+Massachusetts%7CNewton+Highlands%2C+Massachusetts%7CNewton+Upper+Falls%2C+Massachusetts%7CNewtonville%2C+Massachusetts%7CNorth+Brighton%2C+Boston%7COak+Hill+Park%2C+Massachusetts%7COrient+Heights%2C+Boston%7CReadville%2C+Boston%7CRoxbury+Crossing%2C+Boston%7CUphams+Corner%2C+Boston%7CBraman+Corners%2C+New+York%7CSilver+Lake%2C+Wisconsin%7CHuelo%2C+Hawaii%7CBarry+Farm%7CFell%27s+Point%7CNewton+Centre%2C+Massachusetts%7CMattapan%7CGrove+Hall%7CUphams+Corner%7CUphams+Corner%2C+Boston%7CJeffries+Point%7CReadville%2C+Boston%7COrient+Heights%7CHunting+Ridge%2C+Baltimore%7CIdlewood%2C+Baltimore&redirects=1&prop=extracts%7Cpageprops%7Ccoordinates%7Cextlinks&exintro=1&explaintext=1&exsentences=3&ellimit=500&format=json",
+        "retrieved_at": "2026-12-15T11:41:06.010366+00:00",
+        "status": 200,
+        "size": 52288,
+        "sha256": "81370a292f752652dff08a2c1dfc5d139bf8d11b9a8c0c7dc9777988decb27ab"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    },
+    "wikipedia/titles_extra.json": {
+      "source_id": "wikipedia/titles_extra.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall6/sources/wikipedia/titles_extra.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Huelo%7CBraman+Corners%7CEloise%2C+Florida%7CAberdeen+%28Boston%29%7CBellevue+%28Boston%29%7CClarendon+Hills+%28Boston%29%7CFairmount+%28Boston%29%7CFaneuil+%28Boston%29%7CGrove+Hall+%28Boston%29%7CHighland+%28Boston%29%7CJeffries+Point%7CNorth+Brighton%7COak+Hill+Park%7CRoxbury+Crossing%7CWest+Forest+Park%2C+Baltimore%7CFallstaff%2C+Baltimore%7CTen+Hills%2C+Baltimore%7CVioletville%2C+Baltimore%7CWalbrook%2C+Baltimore%7CWaltherson%2C+Baltimore%7CUphams+Corner&redirects=1&prop=extracts%7Cpageprops%7Ccoordinates%7Cextlinks&exintro=1&explaintext=1&exsentences=3&ellimit=500&format=json",
+        "retrieved_at": "2026-12-15T11:42:57.704964+00:00",
+        "status": 200,
+        "size": 26814,
+        "sha256": "4c5fb0d1c734aad9e104ade21993edfc7a3f4de714f3bdfc761abea0a387dabd"
+      },
+      "licence": "Wikipedia contributors; article metadata and identity checking only. No article prose imported. Wikipedia content is CC BY-SA; stored place names are independently attested facts.",
+      "use": "source evidence; field decisions are individual in the ledger"
+    }
+  },
+  "licence_policy": {
+    "USGS": "USGS GNIS: US federal public domain under 17 USC 105. Own primary names, state identity and original points.",
+    "Census": "US Census Bureau: US federal public domain under 17 USC 105. Original place/county geometry and complete county-part rosters; whole-entity county proof only.",
+    "Wikidata": "CC0 1.0. Optional item fields are omitted; own article names and identifiers are checked.",
+    "GeoNames": "CC BY 4.0 frozen yardstick only; no imported point, count or manufactured alias.",
+    "TBB": "Evan Siroky, timezone-boundary-builder contributors and © OpenStreetMap contributors; ODbL 1.0. Retain attribution and comply with share-alike/access requirements. Original own-point bindings and source hashes supplied.",
+    "IANA": "tzdata2026e public-domain database; accompanying LICENSE retained.",
+    "municipal": "Factual checking evidence. No municipal geometry, point, population, article prose or image is published as a contribution field. Individual source terms above."
+  },
+  "migration_policy": "Exactly one event_pr: 0 addition journal record per new row is supplied in the audit package migration_events.jsonl. Current migrations/events.jsonl schema has no addition event and requires positive event_pr. It is left unchanged. Actual new-row migration output is verified by unmodified migrations.py from v4.0 in added_ids.jsonl. No identity event is fabricated for a previously absent row."
+}
