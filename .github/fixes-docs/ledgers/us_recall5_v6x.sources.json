@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_commit": "d0becfb607b8d7e3ee892515fb3d78bef1cf77eb",
   "ledger_path": ".github/fixes-docs/ledgers/us_recall5_v6x.jsonl",
-  "ledger_sha256": "9de63cccf8ff8131e41759b26fe452cc4f41c723ffee041571cfcca8d99eb543",
+  "ledger_sha256": "4b2f0fe88e1abfb4d3cfc452f59008423e1ad898aa5a9dae37de926a702c322e",
   "decisions": 72,
   "sources": {
     "live/Q100.json": {
@@ -1276,5 +1276,5 @@
     "GeoNames": "CC BY 4.0, frozen comparison only. No proposed name, native, point, population or hierarchy copied from GeoNames.",
     "CSC": "ODbL; existing guarded rows and foreign-key identifiers."
   },
-  "migration_policy": "The existing migration schema has no addition event type. As in earlier US recall packages, additions enter generated added_ids.jsonl. The sole existing-row name correction appends one identity/classification event with placeholder PR 9999915. Replace that placeholder with the eventual pull request number before submission."
+  "migration_policy": "The existing migration schema has no addition event type. As in earlier US recall packages, additions enter generated added_ids.jsonl. The sole existing-row name/native and translation correction appends one identity/classification event with event pull request 2437."
 }
