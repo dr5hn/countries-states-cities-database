@@ -615,3 +615,29 @@ Sources: [IBGE DTB 2025](https://geoftp.ibge.gov.br/organizacao_do_territorio/es
 [IBGE Malha Municipal 2025](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip),
 under the CC BY 4.0 compatible boundary licence stated in the [technical note, printed page 9](https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf),
 and Wikidata structured facts (CC0). The [source sidecar](.github/fixes-docs/ledgers/br_tld_v6x.sources.json) records licences and capture hashes.
+
+
+### Japan
+
+Current MIC municipalities map 市 to `city / 市 / 2`, 町 to `town / 町 / 2`,
+村 to `village / 村 / 2`, and Tokyo special wards to
+`municipality / 特別区 / 2`. Prefecture is level 1; gun is not an
+administrative tier. This restates
+[FIX_1643_SUMMARY.md, Japan: municipalities (type, local type, level)](.github/fixes-docs/FIX_1643_SUMMARY.md#japan-municipalities-type-local-type-level).
+
+### Indonesia
+
+Own kota units use `city / kota / 2`. A proved regency seat with no
+administrative category of its own uses `town / ibu kota kabupaten / 3`.
+Kabupaten and kota county records are level 2. A desa, kelurahan or
+kecamatan cannot borrow its containing unit's class. These are the mappings in
+[FIX_1643_SUMMARY.md, Indonesia: kabupaten and kota as counties, kota cities, seat towns](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-kabupaten-and-kota-as-counties-kota-cities-seat-towns),
+[Indonesia pass 2: regency rows by option (c)](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-pass-2-regency-rows-by-option-c),
+and [Indonesia pass 4: regency rows by the official seat register](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-pass-4-regency-rows-by-the-official-seat-register).
+
+### Nigeria
+
+Own LGAs use `municipality / local government area / 2` and FCT area councils
+use `municipality / area council / 2`, below their state. This restates
+[FIX_1643_SUMMARY.md, Nigeria: LGAs and places typed; Wikidata ids repaired](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-lgas-and-places-typed-wikidata-ids-repaired)
+and [Nigeria pass 2: LGAs, area councils, towns and settlements](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-pass-2-lgas-area-councils-towns-and-settlements).
