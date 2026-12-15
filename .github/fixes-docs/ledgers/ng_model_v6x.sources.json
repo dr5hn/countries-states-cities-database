@@ -1,0 +1,2464 @@
+{
+  "schema_version": 1,
+  "title": "top15_ng_model",
+  "base_commit": "82c0460aa00f1d351b6ebaf1d4a9bae75c14ac1c",
+  "ledger_sha256": "6ddb4f768c63bfe2a5181b84cf8358238f3fb1c4ce0cdcfa64514e0d91a50398",
+  "counts": {
+    "matched_population": 731,
+    "differing_left": 137,
+    "classes": 53,
+    "filled": 594,
+    "class_held": 29,
+    "seat_role_rows": 82,
+    "changed_rows": 622,
+    "added_rows": 0,
+    "removed_rows": 0,
+    "year_added": 0
+  },
+  "sources": {
+    "sources/NG_hdx.geojson.zip": {
+      "source_id": "sources/NG_hdx.geojson.zip",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/NG_hdx.geojson.zip",
+      "licence": "CC BY 3.0 IGO",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/81ac1d38-f603-4a98-804d-325c658599a3/resource/f585538a-34c4-4f75-8f4c-4e7f6dd32dca/download/nga_admin_boundaries.geojson.zip",
+        "retrieved_at": "2026-12-15T11:31:12.897117+00:00",
+        "status": 200,
+        "size": 6065186,
+        "sha256": "3454eda6164c448e89052e4565d36a6a87875ebb54eb194b1ec13d87143a5277"
+      }
+    },
+    "sources/cc_by_4_legalcode.html": {
+      "source_id": "sources/cc_by_4_legalcode.html",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/cc_by_4_legalcode.html",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+        "retrieved_at": "2026-12-15T15:24:13.861325+00:00",
+        "status": 200,
+        "size": 49500,
+        "sha256": "af85d252aa55c8ccc33d2a89f2e16b766a1868e634f1d0ba1d401ab69320eca2"
+      }
+    },
+    "sources/github/pr_2055.json": {
+      "source_id": "sources/github/pr_2055.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2055.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2055",
+        "retrieved_at": "2026-12-02T19:19:17.764044+00:00",
+        "status": 200,
+        "size": 22454,
+        "sha256": "1f05be51ddebf15b090f325a39d715fdb62bcafbb10e2f6347f9a51fbb42eb61"
+      }
+    },
+    "sources/github/pr_2057.json": {
+      "source_id": "sources/github/pr_2057.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2057.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2057",
+        "retrieved_at": "2026-12-02T19:19:17.770932+00:00",
+        "status": 200,
+        "size": 22027,
+        "sha256": "765448e680bbae21595c092075dbae764c563d90eff233ed0539c2a68f9aa889"
+      }
+    },
+    "sources/github/pr_2060.json": {
+      "source_id": "sources/github/pr_2060.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2060.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2060",
+        "retrieved_at": "2026-12-02T19:19:17.770817+00:00",
+        "status": 200,
+        "size": 23052,
+        "sha256": "6e273fcbee0f08b58ab0228e68c8370d81d83afdee20e3a458549dac24cc02c0"
+      }
+    },
+    "sources/github/pr_2063.json": {
+      "source_id": "sources/github/pr_2063.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2063.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2063",
+        "retrieved_at": "2026-12-02T19:19:17.765208+00:00",
+        "status": 200,
+        "size": 20996,
+        "sha256": "990a4f554d43dac2a55cef8c8dfa39c3ec60629e4f3a509945e03e4ae856f73a"
+      }
+    },
+    "sources/github/pr_2069.json": {
+      "source_id": "sources/github/pr_2069.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2069.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2069",
+        "retrieved_at": "2026-12-02T19:19:18.960321+00:00",
+        "status": 200,
+        "size": 22788,
+        "sha256": "9010a72bdf997dd592ca11a9879fc744eb0c8a5000041bed8163192dbc341c15"
+      }
+    },
+    "sources/github/pr_2075.json": {
+      "source_id": "sources/github/pr_2075.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2075.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2075",
+        "retrieved_at": "2026-12-02T19:19:19.016785+00:00",
+        "status": 200,
+        "size": 23329,
+        "sha256": "ac0497b08ef87026d1b4433b761a29949706ac015742873efc7de2624703265f"
+      }
+    },
+    "sources/github/pr_2079.json": {
+      "source_id": "sources/github/pr_2079.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2079.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2079",
+        "retrieved_at": "2026-12-02T19:19:19.178740+00:00",
+        "status": 200,
+        "size": 22643,
+        "sha256": "dc6ad96aeaf13c4a85fbf1f4c7dc1a45407b08b17bea528ba78718492ace7d0a"
+      }
+    },
+    "sources/github/pr_2088.json": {
+      "source_id": "sources/github/pr_2088.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2088.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2088",
+        "retrieved_at": "2026-12-02T19:19:20.424659+00:00",
+        "status": 200,
+        "size": 21853,
+        "sha256": "4da998d044087f586b0c7f9865eb391fd6f1fb73e86464d38c4dea9acb39ce5c"
+      }
+    },
+    "sources/github/pr_2089.json": {
+      "source_id": "sources/github/pr_2089.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2089.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2089",
+        "retrieved_at": "2026-12-02T19:19:20.740393+00:00",
+        "status": 200,
+        "size": 22665,
+        "sha256": "024718aac2a89c0b240bca714b35b477e3a729f2d413554babc68a20deeb7867"
+      }
+    },
+    "sources/github/pr_2098.json": {
+      "source_id": "sources/github/pr_2098.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2098.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2098",
+        "retrieved_at": "2026-12-02T19:19:20.850477+00:00",
+        "status": 200,
+        "size": 22208,
+        "sha256": "2f6a18ee7439a1fcc4e3b80c44ddb25f28cbb0dc7d163ebcee47c6823b79b7bb"
+      }
+    },
+    "sources/github/pr_2099.json": {
+      "source_id": "sources/github/pr_2099.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2099.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2099",
+        "retrieved_at": "2026-12-02T19:19:22.088227+00:00",
+        "status": 200,
+        "size": 22002,
+        "sha256": "988610d0585f8c624df1a50409e54c5e26b88f59363d41b149399f25d94ca191"
+      }
+    },
+    "sources/github/pr_2100.json": {
+      "source_id": "sources/github/pr_2100.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2100.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2100",
+        "retrieved_at": "2026-12-02T19:19:22.692810+00:00",
+        "status": 200,
+        "size": 21861,
+        "sha256": "e1793523368e61fea375cc600d0662f3152cb69e69e4360619063a87531f8503"
+      }
+    },
+    "sources/github/pr_2101.json": {
+      "source_id": "sources/github/pr_2101.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2101.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2101",
+        "retrieved_at": "2026-12-02T19:19:23.373082+00:00",
+        "status": 200,
+        "size": 21828,
+        "sha256": "5f0980164b285f863ca2464991247b2ae5805f42d610db990b1a5de0c1e3dd32"
+      }
+    },
+    "sources/github/pr_2102.json": {
+      "source_id": "sources/github/pr_2102.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2102.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2102",
+        "retrieved_at": "2026-12-02T19:19:24.609653+00:00",
+        "status": 200,
+        "size": 21728,
+        "sha256": "6c72d206df5f69b77b2ea190f0319c06d80d4ca86edcdc212baecd72caf1b159"
+      }
+    },
+    "sources/github/pr_2104.json": {
+      "source_id": "sources/github/pr_2104.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2104.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2104",
+        "retrieved_at": "2026-12-02T19:19:24.940774+00:00",
+        "status": 200,
+        "size": 22783,
+        "sha256": "194ae37bfc5c275fe761de57934ea2b109c5f25b9b512d4c915cfacc4ff4382c"
+      }
+    },
+    "sources/github/pr_2108.json": {
+      "source_id": "sources/github/pr_2108.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2108.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2108",
+        "retrieved_at": "2026-12-02T19:19:25.019951+00:00",
+        "status": 200,
+        "size": 28461,
+        "sha256": "642209f7a8d7616f0e90d62434ca86f96b24dcab7b986826e9d6393b955eb5f9"
+      }
+    },
+    "sources/github/pr_2109.json": {
+      "source_id": "sources/github/pr_2109.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2109.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2109",
+        "retrieved_at": "2026-12-02T19:19:25.740938+00:00",
+        "status": 200,
+        "size": 22417,
+        "sha256": "0c92a8b402b4f1f4ca54078e6c551de8066a1804407ab5742d69af82e422ee68"
+      }
+    },
+    "sources/github/pr_2111.json": {
+      "source_id": "sources/github/pr_2111.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2111.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2111",
+        "retrieved_at": "2026-12-02T19:19:25.852750+00:00",
+        "status": 200,
+        "size": 21809,
+        "sha256": "68e5e8d7ad70b0137f56c8d57105447c47dfab8478243b30438fc1ea84aefbad"
+      }
+    },
+    "sources/github/pr_2112.json": {
+      "source_id": "sources/github/pr_2112.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2112.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2112",
+        "retrieved_at": "2026-12-02T19:19:26.327012+00:00",
+        "status": 200,
+        "size": 21624,
+        "sha256": "a80acae862f452a0cf888e58acbcc4d964be0ea6cf44ac3907ee9510d483b6e3"
+      }
+    },
+    "sources/github/pr_2114.json": {
+      "source_id": "sources/github/pr_2114.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2114.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2114",
+        "retrieved_at": "2026-12-02T19:19:26.472546+00:00",
+        "status": 200,
+        "size": 21959,
+        "sha256": "f27295191fb970463cb2decf77e51368668889637e947e6f2da184b1fc41a35e"
+      }
+    },
+    "sources/github/pr_2115.json": {
+      "source_id": "sources/github/pr_2115.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2115.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2115",
+        "retrieved_at": "2026-12-02T19:19:27.287013+00:00",
+        "status": 200,
+        "size": 22047,
+        "sha256": "d5c6d89c0d344d5b94e27855d913639c549d4e8a15e1a61e376fe986d20a8c49"
+      }
+    },
+    "sources/github/pr_2116.json": {
+      "source_id": "sources/github/pr_2116.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2116.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2116",
+        "retrieved_at": "2026-12-02T19:19:27.421633+00:00",
+        "status": 200,
+        "size": 22163,
+        "sha256": "38f193a8108ad3d0752d1955e2a724dfc076c4811357066f0ee2a85773ade93b"
+      }
+    },
+    "sources/github/pr_2117.json": {
+      "source_id": "sources/github/pr_2117.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2117.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2117",
+        "retrieved_at": "2026-12-02T19:19:27.660155+00:00",
+        "status": 200,
+        "size": 22167,
+        "sha256": "51c773f7155041bcb4bcb192629df1c5aaeeeca3758e3d73a9c26dc18408792d"
+      }
+    },
+    "sources/github/pr_2120.json": {
+      "source_id": "sources/github/pr_2120.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2120.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2120",
+        "retrieved_at": "2026-12-02T19:19:27.770864+00:00",
+        "status": 200,
+        "size": 22093,
+        "sha256": "21ed20f2c71f23706afc807bb5d1e93017044763a0d9f6965442844038cb2774"
+      }
+    },
+    "sources/github/pr_2127.json": {
+      "source_id": "sources/github/pr_2127.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2127.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2127",
+        "retrieved_at": "2026-12-02T19:19:28.608077+00:00",
+        "status": 200,
+        "size": 21638,
+        "sha256": "bebd54dc1454f66740ce8835a9bfb9b3dd36e73843741e2337db2e3a15f4357b"
+      }
+    },
+    "sources/github/pr_2130.json": {
+      "source_id": "sources/github/pr_2130.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2130.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2130",
+        "retrieved_at": "2026-12-02T19:19:29.102520+00:00",
+        "status": 200,
+        "size": 21819,
+        "sha256": "5f3bdd2e364f4ca4ddce50e6e2010d87e9934debed3f1992248b3ac6f625cb18"
+      }
+    },
+    "sources/github/pr_2131.json": {
+      "source_id": "sources/github/pr_2131.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2131.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2131",
+        "retrieved_at": "2026-12-02T19:19:29.114710+00:00",
+        "status": 200,
+        "size": 21582,
+        "sha256": "2d1d451e5511d64bbb9627c413d72435794dfa04c797fe6cb5df89b6584a0b67"
+      }
+    },
+    "sources/github/pr_2134.json": {
+      "source_id": "sources/github/pr_2134.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2134.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2134",
+        "retrieved_at": "2026-12-02T19:19:30.009501+00:00",
+        "status": 200,
+        "size": 22056,
+        "sha256": "374e7df6c1fe0c978f4231dbb2e5c835ea8662c7efaaaee9b2a626d4d4bbdf6a"
+      }
+    },
+    "sources/github/pr_2143.json": {
+      "source_id": "sources/github/pr_2143.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2143.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2143",
+        "retrieved_at": "2026-12-02T19:19:30.155946+00:00",
+        "status": 200,
+        "size": 21050,
+        "sha256": "ae39488bb4338313b2882c3946a8cbfd1037b15bbd26df127cfb69ffbebbb788"
+      }
+    },
+    "sources/github/pr_2161.json": {
+      "source_id": "sources/github/pr_2161.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2161.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2161",
+        "retrieved_at": "2026-12-02T19:19:30.409545+00:00",
+        "status": 200,
+        "size": 21787,
+        "sha256": "d32969ff5f958b1514394e4b56538be4e723e0195af949d03faa8af4c22637a5"
+      }
+    },
+    "sources/github/pr_2164.json": {
+      "source_id": "sources/github/pr_2164.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2164.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2164",
+        "retrieved_at": "2026-12-02T19:19:30.917907+00:00",
+        "status": 200,
+        "size": 21535,
+        "sha256": "2cca4ec70b0d8d772226ee0ae1cf934f6978e4691aa99b0cca60ba1e1eafe827"
+      }
+    },
+    "sources/github/pr_2165.json": {
+      "source_id": "sources/github/pr_2165.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2165.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2165",
+        "retrieved_at": "2026-12-02T19:19:31.334523+00:00",
+        "status": 200,
+        "size": 21541,
+        "sha256": "cd28ce3e07ad7250218a7284d73bb844038282683f32aa5ad60727127a44c2d1"
+      }
+    },
+    "sources/github/pr_2167.json": {
+      "source_id": "sources/github/pr_2167.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2167.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2167",
+        "retrieved_at": "2026-12-02T19:19:31.433332+00:00",
+        "status": 200,
+        "size": 21924,
+        "sha256": "f3108fdadbc7467d76afd2457fa585f9fc704615b21f0497803241a125090c46"
+      }
+    },
+    "sources/github/pr_2168.json": {
+      "source_id": "sources/github/pr_2168.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2168.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2168",
+        "retrieved_at": "2026-12-02T19:19:31.717873+00:00",
+        "status": 200,
+        "size": 21221,
+        "sha256": "7fefc380ae5cdcb70a57a3e697d6c78d4c89811a655a9e5d215e174a64c48b86"
+      }
+    },
+    "sources/github/pr_2171.json": {
+      "source_id": "sources/github/pr_2171.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2171.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2171",
+        "retrieved_at": "2026-12-02T19:19:31.886844+00:00",
+        "status": 200,
+        "size": 33281,
+        "sha256": "57fab690a4eecca5955b9323e645f64e0a5b9b34c61932ac7d7788016bdd4c5c"
+      }
+    },
+    "sources/github/pr_2176.json": {
+      "source_id": "sources/github/pr_2176.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2176.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2176",
+        "retrieved_at": "2026-12-02T19:19:32.258378+00:00",
+        "status": 200,
+        "size": 22317,
+        "sha256": "51efdfa8e0bf9b98f5fabdd44f46711588163634cd433864a6354a3ecc001104"
+      }
+    },
+    "sources/github/pr_2179.json": {
+      "source_id": "sources/github/pr_2179.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2179.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2179",
+        "retrieved_at": "2026-12-02T19:19:32.258339+00:00",
+        "status": 200,
+        "size": 21437,
+        "sha256": "ed427f2ab08f5008d6cf87c1f17ad80060fecf6681ecc30ae69642324d904c82"
+      }
+    },
+    "sources/github/pr_2180.json": {
+      "source_id": "sources/github/pr_2180.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2180.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2180",
+        "retrieved_at": "2026-12-02T19:19:32.447522+00:00",
+        "status": 200,
+        "size": 21670,
+        "sha256": "b9a343b197b0c3a7bbbcf136d190de03d338d1d9eb3930bad0f550126d90e231"
+      }
+    },
+    "sources/github/pr_2190.json": {
+      "source_id": "sources/github/pr_2190.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2190.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2190",
+        "retrieved_at": "2026-12-02T19:19:32.608937+00:00",
+        "status": 200,
+        "size": 21840,
+        "sha256": "e1e385c05b897112ea226039a53e883c55a8e3513bb897bc738e790a77b29535"
+      }
+    },
+    "sources/github/pr_2193.json": {
+      "source_id": "sources/github/pr_2193.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2193.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2193",
+        "retrieved_at": "2026-12-02T19:19:32.836257+00:00",
+        "status": 200,
+        "size": 21187,
+        "sha256": "5e1f0fcbf9278bc29c70c63a6a5b313020d1032c966b067c70278cb641fac174"
+      }
+    },
+    "sources/github/pr_2208.json": {
+      "source_id": "sources/github/pr_2208.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2208.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2208",
+        "retrieved_at": "2026-12-02T19:19:33.152548+00:00",
+        "status": 200,
+        "size": 22074,
+        "sha256": "66194f77d982c36858134f158303e90e9e70463da7dc7ea1766a486ed3c2883b"
+      }
+    },
+    "sources/github/pr_2223.json": {
+      "source_id": "sources/github/pr_2223.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2223.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2223",
+        "retrieved_at": "2026-12-02T19:19:33.286141+00:00",
+        "status": 200,
+        "size": 21896,
+        "sha256": "c50042f6b95b36e0eeaa02ac72dd94e1db620914f73ec5b2d22ee4391b6c6f5f"
+      }
+    },
+    "sources/github/pr_2231.json": {
+      "source_id": "sources/github/pr_2231.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2231.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2231",
+        "retrieved_at": "2026-12-02T19:19:33.372508+00:00",
+        "status": 200,
+        "size": 21451,
+        "sha256": "faafd9f7a587bcf563276e8563e03e24e31b58ca1a0af1c4cb209ebb5f526514"
+      }
+    },
+    "sources/github/pr_2233.json": {
+      "source_id": "sources/github/pr_2233.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2233.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2233",
+        "retrieved_at": "2026-12-02T19:19:34.391673+00:00",
+        "status": 200,
+        "size": 22683,
+        "sha256": "40e2954099d62bb24d801dd22485caa0d49a3a1bb4dc991de6879dc9b3176cff"
+      }
+    },
+    "sources/github/pr_2236.json": {
+      "source_id": "sources/github/pr_2236.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2236.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2236",
+        "retrieved_at": "2026-12-02T19:19:35.002454+00:00",
+        "status": 200,
+        "size": 22498,
+        "sha256": "7c43e55bbe31e5e5d8bdcf38992d3822441dc05748f41888bf5743bbbd6419ac"
+      }
+    },
+    "sources/github/pr_2251.json": {
+      "source_id": "sources/github/pr_2251.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2251.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2251",
+        "retrieved_at": "2026-12-02T19:19:35.004798+00:00",
+        "status": 200,
+        "size": 22931,
+        "sha256": "d419507a3444fb148c485c397baab6378023942d1154a15efacddda95f204902"
+      }
+    },
+    "sources/github/pr_2253.json": {
+      "source_id": "sources/github/pr_2253.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2253.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2253",
+        "retrieved_at": "2026-12-02T19:19:35.531020+00:00",
+        "status": 200,
+        "size": 26172,
+        "sha256": "c0654e42c3ef7f2fb90adf0c769a97ae8e4920becd51903df5c05c172469c3c9"
+      }
+    },
+    "sources/github/pr_2254.json": {
+      "source_id": "sources/github/pr_2254.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2254.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2254",
+        "retrieved_at": "2026-12-02T19:19:35.654913+00:00",
+        "status": 200,
+        "size": 26358,
+        "sha256": "6ec7e1a5f5b11b0b4e57743d026dbd3185a8e36b212515c082fd096862b4ce9b"
+      }
+    },
+    "sources/github/pr_2256.json": {
+      "source_id": "sources/github/pr_2256.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2256.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2256",
+        "retrieved_at": "2026-12-02T19:19:35.673479+00:00",
+        "status": 200,
+        "size": 24459,
+        "sha256": "f7292c6e557bb326eef432702b07c507b91b4ccadedc4dd28a99c905faf0ff43"
+      }
+    },
+    "sources/github/pr_2257.json": {
+      "source_id": "sources/github/pr_2257.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2257.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2257",
+        "retrieved_at": "2026-12-02T19:19:36.032608+00:00",
+        "status": 200,
+        "size": 27433,
+        "sha256": "876efa650513d2346bf541daea284345c64e37ca7e5408d319fdb2ba51b9f69f"
+      }
+    },
+    "sources/github/pr_2258.json": {
+      "source_id": "sources/github/pr_2258.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2258.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2258",
+        "retrieved_at": "2026-12-02T19:19:37.102328+00:00",
+        "status": 200,
+        "size": 25789,
+        "sha256": "96ea9db6f5d076bd13eb11fc6717c12b6d90c430f55dd58fa4e0f0a825aca5a6"
+      }
+    },
+    "sources/github/pr_2260.json": {
+      "source_id": "sources/github/pr_2260.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2260.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2260",
+        "retrieved_at": "2026-12-02T19:19:37.298484+00:00",
+        "status": 200,
+        "size": 24779,
+        "sha256": "91bf8a35adaa655f2e7392137ca4ecfdf5654d86b5e97e4a1371c62daeec5432"
+      }
+    },
+    "sources/github/pr_2261.json": {
+      "source_id": "sources/github/pr_2261.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2261.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2261",
+        "retrieved_at": "2026-12-02T19:19:37.489766+00:00",
+        "status": 200,
+        "size": 25271,
+        "sha256": "5585f738ff162f864e83c0730ad1769b5fab00b381acd5a341eec8db038e930d"
+      }
+    },
+    "sources/github/pr_2263.json": {
+      "source_id": "sources/github/pr_2263.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2263.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2263",
+        "retrieved_at": "2026-12-02T19:19:37.713283+00:00",
+        "status": 200,
+        "size": 26080,
+        "sha256": "6106f9310494b16dee12c5514f1a4fff70835d112aa8cb4309bd5bf7f6af3ba7"
+      }
+    },
+    "sources/github/pr_2265.json": {
+      "source_id": "sources/github/pr_2265.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2265.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2265",
+        "retrieved_at": "2026-12-12T19:02:53.383953+00:00",
+        "status": 200,
+        "size": 24803,
+        "sha256": "e1c39fa7bf498f5661069ebf21dc464f04a33322e57ff624df52c612831fec5d"
+      }
+    },
+    "sources/github/pr_2268.json": {
+      "source_id": "sources/github/pr_2268.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2268.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2268",
+        "retrieved_at": "2026-12-02T19:19:38.139194+00:00",
+        "status": 200,
+        "size": 25766,
+        "sha256": "f3aba11c83478cedc84273b26c4f99fe38544c11f73c0709a78c0dea836e795b"
+      }
+    },
+    "sources/github/pr_2274.json": {
+      "source_id": "sources/github/pr_2274.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2274.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2274",
+        "retrieved_at": "2026-12-02T19:19:38.355384+00:00",
+        "status": 200,
+        "size": 24596,
+        "sha256": "1dc51fcb6ff88c6fe8e1cef0b5b3dfebc263c5e99eaed0fdd646268418c9a88a"
+      }
+    },
+    "sources/github/pr_2277.json": {
+      "source_id": "sources/github/pr_2277.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2277.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2277",
+        "retrieved_at": "2026-12-02T19:19:38.546146+00:00",
+        "status": 200,
+        "size": 25058,
+        "sha256": "92a8da0239db729facd5316a0ddc9abc43fdc9747e1e8da436474596a7fbcd59"
+      }
+    },
+    "sources/github/pr_2278.json": {
+      "source_id": "sources/github/pr_2278.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2278.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2278",
+        "retrieved_at": "2026-12-02T19:19:38.915531+00:00",
+        "status": 200,
+        "size": 24557,
+        "sha256": "bea5628d75285a6aa284f8a368d1f62b78633691bc44e5afd44613bea9751129"
+      }
+    },
+    "sources/github/pr_2283.json": {
+      "source_id": "sources/github/pr_2283.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2283.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2283",
+        "retrieved_at": "2026-12-02T19:19:39.075662+00:00",
+        "status": 200,
+        "size": 24211,
+        "sha256": "20c7aeed1fb43a7524ec6fe2d2936861a05eb9b45b9fc0de60e325443c032b5f"
+      }
+    },
+    "sources/github/pr_2289.json": {
+      "source_id": "sources/github/pr_2289.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2289.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2289",
+        "retrieved_at": "2026-12-02T19:19:39.237026+00:00",
+        "status": 200,
+        "size": 24580,
+        "sha256": "bb0f7b83958e45dd895220c23dec5503924761db8b5d35b10160599fa216c1ee"
+      }
+    },
+    "sources/github/pr_2294.json": {
+      "source_id": "sources/github/pr_2294.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2294.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2294",
+        "retrieved_at": "2026-12-02T19:19:39.299023+00:00",
+        "status": 200,
+        "size": 27591,
+        "sha256": "f95c86c05496a6d794a1d7a0fe9a214788eb5b33f95e76dead5da7f4c266e5c3"
+      }
+    },
+    "sources/github/pr_2298.json": {
+      "source_id": "sources/github/pr_2298.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2298.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2298",
+        "retrieved_at": "2026-12-02T19:19:39.795720+00:00",
+        "status": 200,
+        "size": 24755,
+        "sha256": "47dfc89a62036e2079f7dd0e2bb4eb32f2f83ef9c5f142f87d28b04b3c9a6737"
+      }
+    },
+    "sources/github/pr_2303.json": {
+      "source_id": "sources/github/pr_2303.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2303.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2303",
+        "retrieved_at": "2026-12-02T19:19:40.094128+00:00",
+        "status": 200,
+        "size": 25050,
+        "sha256": "61a35d033f88c1c1c51de0970489cc18a75c13ff31519f8ed698985615ac3681"
+      }
+    },
+    "sources/github/pr_2308.json": {
+      "source_id": "sources/github/pr_2308.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2308.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2308",
+        "retrieved_at": "2026-12-12T19:02:54.811792+00:00",
+        "status": 200,
+        "size": 28992,
+        "sha256": "2fbc0b270f2dfb650cd6b4d512786d9b7f29968b1ce44d080c5d68a4ff848082"
+      }
+    },
+    "sources/github/pr_2309.json": {
+      "source_id": "sources/github/pr_2309.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2309.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2309",
+        "retrieved_at": "2026-12-12T19:02:55.077558+00:00",
+        "status": 200,
+        "size": 30740,
+        "sha256": "a1a681a1bf4d63d95aed0ae2130cb60e741c53d277fbb4a27609aa9f2b354829"
+      }
+    },
+    "sources/github/pr_2311.json": {
+      "source_id": "sources/github/pr_2311.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2311.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2311",
+        "retrieved_at": "2026-12-12T19:02:55.097551+00:00",
+        "status": 200,
+        "size": 28901,
+        "sha256": "88d1715fb999fb2d3bd375702513c712974f76fdbf77242de0dd3c11d9b205a9"
+      }
+    },
+    "sources/github/pr_2316.json": {
+      "source_id": "sources/github/pr_2316.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2316.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2316",
+        "retrieved_at": "2026-12-02T19:19:40.260208+00:00",
+        "status": 200,
+        "size": 24740,
+        "sha256": "cc855d786c97bd94aa70b4774a04d0ff6412ccf89fc648318b60d50aebc3122a"
+      }
+    },
+    "sources/github/pr_2317.json": {
+      "source_id": "sources/github/pr_2317.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2317.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2317",
+        "retrieved_at": "2026-12-02T19:19:40.408285+00:00",
+        "status": 200,
+        "size": 24235,
+        "sha256": "11e76870d033a19ef10c03ed41b622152ac1459d6e9c86321ac1b2ced56ccae8"
+      }
+    },
+    "sources/github/pr_2319.json": {
+      "source_id": "sources/github/pr_2319.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2319.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2319",
+        "retrieved_at": "2026-12-02T19:19:40.810154+00:00",
+        "status": 200,
+        "size": 23253,
+        "sha256": "6780cccbc4fd58110ccd1d2f25e0400a14edea4e8576ca8f7e41c630bb5ea036"
+      }
+    },
+    "sources/github/pr_2324.json": {
+      "source_id": "sources/github/pr_2324.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2324.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2324",
+        "retrieved_at": "2026-12-02T19:19:40.911157+00:00",
+        "status": 200,
+        "size": 23782,
+        "sha256": "af178e178fe7444c0f150bd2fccb63dc399d691520b79cd1e8ec6196c9dc702e"
+      }
+    },
+    "sources/github/pr_2327.json": {
+      "source_id": "sources/github/pr_2327.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2327.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2327",
+        "retrieved_at": "2026-12-12T19:02:56.118031+00:00",
+        "status": 200,
+        "size": 26470,
+        "sha256": "ac29d645c6904ac9bf0b374e8c7a95f6a0dc3f8c8d24cdec0ac0e312ed8bfa75"
+      }
+    },
+    "sources/github/pr_2328.json": {
+      "source_id": "sources/github/pr_2328.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2328.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2328",
+        "retrieved_at": "2026-12-12T19:02:56.150928+00:00",
+        "status": 200,
+        "size": 29031,
+        "sha256": "720edd4c666ab7da1ed5a70fabb12247f4323d843c3545d8d3fb79d881d7a797"
+      }
+    },
+    "sources/github/pr_2341.json": {
+      "source_id": "sources/github/pr_2341.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2341.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2341",
+        "retrieved_at": "2026-12-12T19:02:56.314677+00:00",
+        "status": 200,
+        "size": 23274,
+        "sha256": "86b5021bac0505d47a45f320ab1206b5125c2ee61112e0f42d6d26ffd8b18d2f"
+      }
+    },
+    "sources/github/pr_2342.json": {
+      "source_id": "sources/github/pr_2342.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2342.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2342",
+        "retrieved_at": "2026-12-12T19:02:56.310213+00:00",
+        "status": 200,
+        "size": 22915,
+        "sha256": "eb89188bf2cafd7bc19caee54c17cb3cd0f96c8cd08120cf87327f92ef9acae0"
+      }
+    },
+    "sources/github/pr_2348.json": {
+      "source_id": "sources/github/pr_2348.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2348.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2348",
+        "retrieved_at": "2026-12-12T19:02:57.040209+00:00",
+        "status": 200,
+        "size": 24182,
+        "sha256": "294abf471bcd23566ccb575e0595d176959859f8946c36a51f5c3e177afce59f"
+      }
+    },
+    "sources/github/pr_2360.json": {
+      "source_id": "sources/github/pr_2360.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2360.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2360",
+        "retrieved_at": "2026-12-12T19:02:57.085723+00:00",
+        "status": 200,
+        "size": 23309,
+        "sha256": "59e5b365f7ebc933357084895a58aa44f81b807090aa6f4d1eec8a0418a6ddfb"
+      }
+    },
+    "sources/github/pr_2364.json": {
+      "source_id": "sources/github/pr_2364.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2364.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2364",
+        "retrieved_at": "2026-12-12T19:02:57.330478+00:00",
+        "status": 200,
+        "size": 23498,
+        "sha256": "5d430782b728e5f6c68a1c9ba6786cdf0e3bdb9ea22afe538cbb3be3eef10c2b"
+      }
+    },
+    "sources/github/pr_2373.json": {
+      "source_id": "sources/github/pr_2373.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2373.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2373",
+        "retrieved_at": "2026-12-12T19:02:57.430524+00:00",
+        "status": 200,
+        "size": 23299,
+        "sha256": "8cc7fca4bcb692101fc85de18d02641df735a47e0ac6cd7986849733930e112d"
+      }
+    },
+    "sources/github/pr_2374.json": {
+      "source_id": "sources/github/pr_2374.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2374.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2374",
+        "retrieved_at": "2026-12-12T19:02:57.762261+00:00",
+        "status": 200,
+        "size": 23811,
+        "sha256": "6ad8908c0e341bcff6ad1f3f2b93c4798f269bf00dd19e983ffecfcc02ec6cfb"
+      }
+    },
+    "sources/github/pr_2381.json": {
+      "source_id": "sources/github/pr_2381.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2381.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2381",
+        "retrieved_at": "2026-12-12T19:02:57.808334+00:00",
+        "status": 200,
+        "size": 22521,
+        "sha256": "329f1f88a81e62a1b65d7f6488a09afef7f0dc936b119e61a8febba3d265a611"
+      }
+    },
+    "sources/github/pr_2389.json": {
+      "source_id": "sources/github/pr_2389.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2389.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2389",
+        "retrieved_at": "2026-12-12T19:02:58.120656+00:00",
+        "status": 200,
+        "size": 23040,
+        "sha256": "49726ec3ceec442e9d023f6b43b26095960a76a6ebbcdcd11182bad79978035b"
+      }
+    },
+    "sources/github/pr_2392.json": {
+      "source_id": "sources/github/pr_2392.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2392.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2392",
+        "retrieved_at": "2026-12-14T19:53:21.889Z",
+        "status": 200,
+        "size": 23481,
+        "sha256": "1bb57b0d37a123dfb8f2900bfc731d4574a40f7922c7a20f4acabc67c7ac929a"
+      }
+    },
+    "sources/github/pr_2396.json": {
+      "source_id": "sources/github/pr_2396.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2396.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2396",
+        "retrieved_at": "2026-12-14T19:53:21.015Z",
+        "status": 200,
+        "size": 23314,
+        "sha256": "7ae33c95382e3209b491ade9044b1d96edb7a1544be1cc820ef1e651bb038f8f"
+      }
+    },
+    "sources/github/pr_2397.json": {
+      "source_id": "sources/github/pr_2397.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2397.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2397",
+        "retrieved_at": "2026-12-14T19:53:22.954Z",
+        "status": 200,
+        "size": 23206,
+        "sha256": "402d4b4a9f28dc3f9261568d7e039ec986196b2a791299979d9fff4de2da9c7a"
+      }
+    },
+    "sources/github/pr_2400.json": {
+      "source_id": "sources/github/pr_2400.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2400.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2400",
+        "retrieved_at": "2026-12-14T19:53:21.678Z",
+        "status": 200,
+        "size": 23646,
+        "sha256": "18ce6a16fb3324f0e8c08481c989b2b76e39261ef5f762599f8b211a870bc86b"
+      }
+    },
+    "sources/github/pr_2403.json": {
+      "source_id": "sources/github/pr_2403.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2403.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2403",
+        "retrieved_at": "2026-12-14T19:53:21.229Z",
+        "status": 200,
+        "size": 23900,
+        "sha256": "3f9b4d27428ca3479fa0c8865a8e9abe6fcef25ae6ba25c9c59504e2aca32093"
+      }
+    },
+    "sources/github/pr_2409.json": {
+      "source_id": "sources/github/pr_2409.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2409.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2409",
+        "retrieved_at": "2026-12-14T19:53:22.103Z",
+        "status": 200,
+        "size": 23875,
+        "sha256": "8c9ca8de09ddf02d9badb3fecf22786a0da77749de6778575df4739b8f549ed2"
+      }
+    },
+    "sources/github/pr_2418.json": {
+      "source_id": "sources/github/pr_2418.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2418.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2418",
+        "retrieved_at": "2026-12-14T19:53:21.449Z",
+        "status": 200,
+        "size": 23240,
+        "sha256": "56de8a51dfe3c80cc69776fc5fb50b86dd16ccf1ad50bb9fff6b5abf1e03ecdd"
+      }
+    },
+    "sources/github/pr_2419.json": {
+      "source_id": "sources/github/pr_2419.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2419.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2419",
+        "retrieved_at": "2026-12-14T19:53:22.316Z",
+        "status": 200,
+        "size": 23976,
+        "sha256": "c63836d460ad6dab77e4ed3a696482ac3771005d451b0f2bdd891424bab91744"
+      }
+    },
+    "sources/github/pr_2422.json": {
+      "source_id": "sources/github/pr_2422.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2422.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2422",
+        "retrieved_at": "2026-12-14T19:53:22.745Z",
+        "status": 200,
+        "size": 23038,
+        "sha256": "e02dcda8e78d4fbb2db27027ffa849943acc7f9c3f5b1421e91589096c826ccf"
+      }
+    },
+    "sources/github/pr_2425.json": {
+      "source_id": "sources/github/pr_2425.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2425.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2425",
+        "retrieved_at": "2026-12-14T19:53:22.529Z",
+        "status": 200,
+        "size": 22977,
+        "sha256": "859c29230dc434a2b5669f6867cf71afebc909af61fc4e522780d2001d1ce0af"
+      }
+    },
+    "sources/github/pr_2427.json": {
+      "source_id": "sources/github/pr_2427.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2427.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2427",
+        "retrieved_at": "2026-12-15T10:30:46.931160+00:00",
+        "status": 200,
+        "size": 23564,
+        "sha256": "b477b2bfac6ba0758d71fe7dfe3a4cc1346019bcc01f197b14e670e493e0747d"
+      }
+    },
+    "sources/github/pr_2428.json": {
+      "source_id": "sources/github/pr_2428.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2428.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2428",
+        "retrieved_at": "2026-12-15T10:30:47.678649+00:00",
+        "status": 200,
+        "size": 22826,
+        "sha256": "ac4a7d2cf8025435b61a447ed4cfd84b7dcb296c4b3e989860d9d46c2ebca7cf"
+      }
+    },
+    "sources/github/pr_2431.json": {
+      "source_id": "sources/github/pr_2431.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2431.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2431",
+        "retrieved_at": "2026-12-15T10:30:48.338552+00:00",
+        "status": 200,
+        "size": 23009,
+        "sha256": "9ef71b7c26f1af8346f635502643ffe1c73e6cbd138d8a630b305514a89c3f37"
+      }
+    },
+    "sources/github/pr_2432.json": {
+      "source_id": "sources/github/pr_2432.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2432.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2432",
+        "retrieved_at": "2026-12-15T10:30:48.808775+00:00",
+        "status": 200,
+        "size": 23685,
+        "sha256": "d50e29de69906957827cbd867ea0e1b6f3c1d5ae5e5f48cc5bb80e5693080a43"
+      }
+    },
+    "sources/github/pr_2434.json": {
+      "source_id": "sources/github/pr_2434.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2434.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2434",
+        "retrieved_at": "2026-12-15T10:30:49.312174+00:00",
+        "status": 200,
+        "size": 23382,
+        "sha256": "6e7b01822f69e34c84e425632c752c8d62141acfdd427018542e7fb76fd8cec7"
+      }
+    },
+    "sources/github/pr_2435.json": {
+      "source_id": "sources/github/pr_2435.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2435.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2435",
+        "retrieved_at": "2026-12-15T10:30:49.824442+00:00",
+        "status": 200,
+        "size": 22991,
+        "sha256": "8393635f5d07130ddd449a0716638b4295f1787292d2760384ab1482d978efaf"
+      }
+    },
+    "sources/github/pr_2436.json": {
+      "source_id": "sources/github/pr_2436.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2436.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2436",
+        "retrieved_at": "2026-12-15T10:30:50.357588+00:00",
+        "status": 200,
+        "size": 23393,
+        "sha256": "fff2db58b201f420e0c45cf259484801922bfca83b623d116f5cfecd2ff8e3a3"
+      }
+    },
+    "sources/github/pr_2437.json": {
+      "source_id": "sources/github/pr_2437.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2437.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://github.com/dr5hn/countries-states-cities-database/pull/2437",
+        "retrieved_at": "2026-12-15T14:24:57.097931+00:00",
+        "status": null,
+        "size": 2687,
+        "sha256": "68c5fdb495bcf8155c2d57f31bf2e08e564e9a30ab336457210390e1ca7e02e9"
+      }
+    },
+    "sources/github/pr_2439.json": {
+      "source_id": "sources/github/pr_2439.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2439.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://github.com/dr5hn/countries-states-cities-database/pull/2439",
+        "retrieved_at": "2026-12-15T14:24:57.176979+00:00",
+        "status": null,
+        "size": 2416,
+        "sha256": "18a2741c6859865b8d7bb47f25dd246eb5728668b036c03a879d09fd186e761c"
+      }
+    },
+    "sources/github/pr_2440.json": {
+      "source_id": "sources/github/pr_2440.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2440.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://github.com/dr5hn/countries-states-cities-database/pull/2440",
+        "retrieved_at": "2026-12-15T14:24:57.258762+00:00",
+        "status": null,
+        "size": 2118,
+        "sha256": "e447b74867597cbd51b275bafa54ff67e803fc536fa0eadec6b5d82b08b5b1f4"
+      }
+    },
+    "sources/github/pr_2442.json": {
+      "source_id": "sources/github/pr_2442.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2442.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://github.com/dr5hn/countries-states-cities-database/pull/2442",
+        "retrieved_at": "2026-12-15T14:24:57.357611+00:00",
+        "status": null,
+        "size": 2604,
+        "sha256": "47b6070e81ea046ddee7ae8464272555a6ab7e2a5d48fa174155975190862b92"
+      }
+    },
+    "sources/github/pr_2443.json": {
+      "source_id": "sources/github/pr_2443.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2443.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://github.com/dr5hn/countries-states-cities-database/pull/2443",
+        "retrieved_at": "2026-12-15T14:24:57.452086+00:00",
+        "status": null,
+        "size": 2622,
+        "sha256": "3ce63cbf3f234dc4e42cc7a65061234693eb06c6f7088da3dbb07e3e6640a5a2"
+      }
+    },
+    "sources/github/pr_2445.json": {
+      "source_id": "sources/github/pr_2445.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/github/pr_2445.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2445",
+        "retrieved_at": "2026-12-15T15:38:01.054837+00:00",
+        "status": 200,
+        "size": 23255,
+        "sha256": "e8794609b441ef9cb21fa35c466ea2d48f7e6812e542efdc5d2ead481f2a87ef"
+      }
+    },
+    "sources/hdx_cc_by.html": {
+      "source_id": "sources/hdx_cc_by.html",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/hdx_cc_by.html",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "http://www.opendefinition.org/licenses/cc-by",
+        "retrieved_at": "2026-12-15T15:24:13.096721+00:00",
+        "status": 200,
+        "size": 28666,
+        "sha256": "dbbac8be9d70e0eab97e825ff5201f3c9ee8341c754f43a97e7d84d9d47cac81"
+      }
+    },
+    "sources/hdx_dataset.html": {
+      "source_id": "sources/hdx_dataset.html",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/hdx_dataset.html",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/nigeria-subnational-boundaries-and-tabular-data",
+        "retrieved_at": "2026-12-15T15:24:48.958150+00:00",
+        "status": 202,
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "sources/hdx_edition.json": {
+      "source_id": "sources/hdx_edition.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/hdx_edition.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://data.humdata.org/api/3/action/package_show?id=nigeria-subnational-boundaries-and-tabular-data",
+        "retrieved_at": "2026-12-15T15:24:11.921174+00:00",
+        "status": 200,
+        "size": 7438,
+        "sha256": "dedea23d3f0c23ce89d7c43b86e03b3197486d027f970a9e55eb0a1a042adfd9"
+      }
+    },
+    "sources/hdx_licenses.json": {
+      "source_id": "sources/hdx_licenses.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/hdx_licenses.json",
+      "licence": "Licence or publisher metadata; check only",
+      "receipt": {
+        "url": "https://data.humdata.org/api/3/action/license_list",
+        "retrieved_at": "2026-12-15T15:24:13.809619+00:00",
+        "status": 200,
+        "size": 3167,
+        "sha256": "6532f0b0269a0073cb0e8a08956f097a388445f94002fa73378d206b7affe28a"
+      }
+    },
+    "sources/ng_all_lga.json": {
+      "source_id": "sources/ng_all_lga.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/ng_all_lga.json",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/open-admin-data/nigeria-administrative-divisions/master/data/all-lga.json",
+        "retrieved_at": "2026-12-15T11:31:08.715612+00:00",
+        "status": 200,
+        "size": 660520,
+        "sha256": "7526605df2c08c97256128d962e83d9acaff7f50f1b66431d609fdd30df5edc4"
+      }
+    },
+    "sources/ng_hdx.json": {
+      "source_id": "sources/ng_hdx.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/ng_hdx.json",
+      "licence": "CC BY 3.0 IGO",
+      "receipt": {
+        "url": "https://data.humdata.org/api/3/action/package_show?id=cod-ab-nga",
+        "retrieved_at": "2026-12-15T11:27:52.377550+00:00",
+        "status": 200,
+        "size": 21909,
+        "sha256": "202811ab0e26b1b6db31741b97d3570019f7846b91b113e6669ceb0f9bb096c0"
+      }
+    },
+    "sources/ng_open_admin_license": {
+      "source_id": "sources/ng_open_admin_license",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/ng_open_admin_license",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/open-admin-data/nigeria-administrative-divisions/master/LICENSE",
+        "retrieved_at": "2026-12-15T11:27:53.646975+00:00",
+        "status": 200,
+        "size": 673,
+        "sha256": "c3479e413d67b5e12c11d3917349e3f1cb418e167302b907722f189881cbc306"
+      }
+    },
+    "sources/uscb_NG.xlsx": {
+      "source_id": "sources/uscb_NG.xlsx",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/uscb_NG.xlsx",
+      "licence": "Creative Commons Attribution International (CC BY); HDX cc-by points to the CC BY 4.0 overview",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/1caa305c-2d52-4361-a1bc-ce9b850859c6/resource/6b9d8931-46b7-4a93-8d30-fa466e87b668/download/nigeria_uscb_202001.xlsx",
+        "retrieved_at": "2026-12-15T13:02:14.561367+00:00",
+        "status": 200,
+        "size": 1958906,
+        "sha256": "5d3cdf43fb7f2e0efedd3e2de58c2b111ca61bf60b90b249e549fc3720098d90"
+      }
+    },
+    "sources/uscb_NG_live.xlsx": {
+      "source_id": "sources/uscb_NG_live.xlsx",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/uscb_NG_live.xlsx",
+      "licence": "Creative Commons Attribution International (CC BY); HDX cc-by points to the CC BY 4.0 overview",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/1caa305c-2d52-4361-a1bc-ce9b850859c6/resource/6b9d8931-46b7-4a93-8d30-fa466e87b668/download/nigeria_uscb_202001.xlsx",
+        "retrieved_at": "2026-12-15T15:31:50.562761+00:00",
+        "status": 200,
+        "size": 1958906,
+        "sha256": "5d3cdf43fb7f2e0efedd3e2de58c2b111ca61bf60b90b249e549fc3720098d90"
+      }
+    },
+    "sources/uscb_NG_publisher.xlsx": {
+      "source_id": "sources/uscb_NG_publisher.xlsx",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/uscb_NG_publisher.xlsx",
+      "licence": "Creative Commons Attribution International (CC BY); HDX cc-by points to the CC BY 4.0 overview",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/international-programs/tables/time-series/pht/Nigeria_uscb_202001.xlsx",
+        "retrieved_at": "2026-12-15T13:07:11.678408+00:00",
+        "status": 200,
+        "size": 1958906,
+        "sha256": "5d3cdf43fb7f2e0efedd3e2de58c2b111ca61bf60b90b249e549fc3720098d90"
+      }
+    },
+    "sources/uscb_copyright.html": {
+      "source_id": "sources/uscb_copyright.html",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/uscb_copyright.html",
+      "licence": "US Government work, public domain",
+      "receipt": {
+        "url": "https://www.census.gov/about/policies/copyright.html",
+        "retrieved_at": "2026-12-15T13:03:58.748002+00:00",
+        "status": 404,
+        "size": 17503,
+        "sha256": "16136b4b5d8d2ada67b26a683ee3873ad7f1043a8670700c22478198ea16c179"
+      }
+    },
+    "sources/uscb_methods.pdf": {
+      "source_id": "sources/uscb_methods.pdf",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/uscb_methods.pdf",
+      "licence": "US Government work, public domain",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/international-programs/about/global-mapping/subntl-pop-est-methods-pgs-uscb-dec16.pdf",
+        "retrieved_at": "2026-12-15T13:07:11.677275+00:00",
+        "status": 200,
+        "size": 222167,
+        "sha256": "5c1053f9b21f67f419fd904291abef54378f5b2f099fb29e6519e2a0919ff55e"
+      }
+    },
+    "sources/uscb_subnational.html": {
+      "source_id": "sources/uscb_subnational.html",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/uscb_subnational.html",
+      "licence": "US Government work, public domain",
+      "receipt": {
+        "url": "https://www.census.gov/geographies/mapping-files/time-series/demo/international-programs/subnationalpopulation.html",
+        "retrieved_at": "2026-12-15T13:03:58.747958+00:00",
+        "status": 200,
+        "size": 561468,
+        "sha256": "dc6a43596206f6195abfe7154f815996af717dbed6ef1bf1159e7ac759f99847"
+      }
+    },
+    "sources/wikidata/Q1023722.json": {
+      "source_id": "sources/wikidata/Q1023722.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q1023722.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1023722.json",
+        "retrieved_at": "2026-12-15T15:24:34.481918+00:00",
+        "status": 200,
+        "size": 30731,
+        "sha256": "7ad4d6a1c2e03d48c23e90ab7c85c62d1a98f9ce2bfdb7a5ffd614edbd076fe9"
+      }
+    },
+    "sources/wikidata/Q11058133.json": {
+      "source_id": "sources/wikidata/Q11058133.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q11058133.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11058133.json",
+        "retrieved_at": "2026-12-15T15:26:09.258549+00:00",
+        "status": 200,
+        "size": 15969,
+        "sha256": "8c21bd3c7aaab296a6f30b999399bcf53116deada9c6a1536a6ea0c6639e5928"
+      }
+    },
+    "sources/wikidata/Q111673946.json": {
+      "source_id": "sources/wikidata/Q111673946.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q111673946.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q111673946.json",
+        "retrieved_at": "2026-12-15T15:26:24.318773+00:00",
+        "status": 200,
+        "size": 2514,
+        "sha256": "7a3a2f6439fd2bb4cd2f13d4110c0160eccabf7010d9a9c335ec1cbee1309e6e"
+      }
+    },
+    "sources/wikidata/Q13140466.json": {
+      "source_id": "sources/wikidata/Q13140466.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q13140466.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13140466.json",
+        "retrieved_at": "2026-12-15T15:26:11.620604+00:00",
+        "status": 200,
+        "size": 20251,
+        "sha256": "9eef81266edd67bbef6b7fa90ba02f2f22fd0cda63f310a6a030c5bac9512cb9"
+      }
+    },
+    "sources/wikidata/Q1639634.json": {
+      "source_id": "sources/wikidata/Q1639634.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q1639634.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1639634.json",
+        "retrieved_at": "2026-12-15T15:27:23.071695+00:00",
+        "status": 200,
+        "size": 13623,
+        "sha256": "400a716f3f870daf827e590d5117151316f618d1fcbea5840b24b4f6984ed9c5"
+      }
+    },
+    "sources/wikidata/Q1658159.json": {
+      "source_id": "sources/wikidata/Q1658159.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q1658159.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1658159.json",
+        "retrieved_at": "2026-12-15T15:24:36.860647+00:00",
+        "status": 200,
+        "size": 27948,
+        "sha256": "d5e468ff6a16f5cce8acbd56f99c7fe32cc62dc00dc78bdcdb17dfa250ab6b44"
+      }
+    },
+    "sources/wikidata/Q16733311.json": {
+      "source_id": "sources/wikidata/Q16733311.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q16733311.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16733311.json",
+        "retrieved_at": "2026-12-15T15:26:13.197601+00:00",
+        "status": 200,
+        "size": 4204,
+        "sha256": "beb4f23dc2d5d47681a5b793c90fd6da9e400a9663c5c70cd181a62f8f4c0d6b"
+      }
+    },
+    "sources/wikidata/Q1673881.json": {
+      "source_id": "sources/wikidata/Q1673881.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q1673881.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1673881.json",
+        "retrieved_at": "2026-12-15T15:24:38.745366+00:00",
+        "status": 200,
+        "size": 21333,
+        "sha256": "d68e1d05d486310a43d4dc6ee93aa76eb00e306e3c3ce866854f78e3ed315238"
+      }
+    },
+    "sources/wikidata/Q17139912.json": {
+      "source_id": "sources/wikidata/Q17139912.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q17139912.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17139912.json",
+        "retrieved_at": "2026-12-15T15:27:31.637548+00:00",
+        "status": 200,
+        "size": 15475,
+        "sha256": "187a178655d57210a1f942bfac0cab22ea9a414b4785ccb310747d04ad2cff96"
+      }
+    },
+    "sources/wikidata/Q1788128.json": {
+      "source_id": "sources/wikidata/Q1788128.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q1788128.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1788128.json",
+        "retrieved_at": "2026-12-15T15:24:40.672128+00:00",
+        "status": 200,
+        "size": 35034,
+        "sha256": "e71038f1f4c465ee606c04e9c7e254dad3f3c51dd334c85cb81a5c06cfbfcd70"
+      }
+    },
+    "sources/wikidata/Q180084.json": {
+      "source_id": "sources/wikidata/Q180084.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q180084.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q180084.json",
+        "retrieved_at": "2026-12-15T15:24:17.367492+00:00",
+        "status": 200,
+        "size": 39793,
+        "sha256": "f362bf23e881b98ada245be65459f28ee3d3d2cf75f2e057e19d9758e60f6abe"
+      }
+    },
+    "sources/wikidata/Q2017187.json": {
+      "source_id": "sources/wikidata/Q2017187.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q2017187.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2017187.json",
+        "retrieved_at": "2026-12-15T15:24:42.578028+00:00",
+        "status": 200,
+        "size": 27719,
+        "sha256": "d559353a4dce5de47bd1780313553550035cc195c5d96d2ae164d69e88e8303d"
+      }
+    },
+    "sources/wikidata/Q21294921.json": {
+      "source_id": "sources/wikidata/Q21294921.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q21294921.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21294921.json",
+        "retrieved_at": "2026-12-15T15:26:14.792640+00:00",
+        "status": 200,
+        "size": 4358,
+        "sha256": "169471bbaebd0bb1e248ca22eee6fe1d36bdcdd974d6dc6cfe8124fae7b8dc2c"
+      }
+    },
+    "sources/wikidata/Q2285343.json": {
+      "source_id": "sources/wikidata/Q2285343.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q2285343.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2285343.json",
+        "retrieved_at": "2026-12-15T15:24:44.294042+00:00",
+        "status": 200,
+        "size": 21918,
+        "sha256": "7c35be633b650553a8e09b0f77fb0b59316986532ee5d5902622215341035bbc"
+      }
+    },
+    "sources/wikidata/Q2425179.json": {
+      "source_id": "sources/wikidata/Q2425179.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q2425179.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2425179.json",
+        "retrieved_at": "2026-12-15T15:24:45.954687+00:00",
+        "status": 200,
+        "size": 24705,
+        "sha256": "ca5ad410c552c086832880a632bd920b113938b786b456bcc57c1be94b7b84e5"
+      }
+    },
+    "sources/wikidata/Q2522772.json": {
+      "source_id": "sources/wikidata/Q2522772.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q2522772.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2522772.json",
+        "retrieved_at": "2026-12-15T15:24:47.542766+00:00",
+        "status": 200,
+        "size": 9021,
+        "sha256": "e5117f5d698e834150c90481efed4c6c1c0b5e443b3ad6caccc9b55b06f936bb"
+      }
+    },
+    "sources/wikidata/Q25247514.json": {
+      "source_id": "sources/wikidata/Q25247514.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q25247514.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25247514.json",
+        "retrieved_at": "2026-12-15T15:26:16.379669+00:00",
+        "status": 200,
+        "size": 10597,
+        "sha256": "2d8db2b9ec8746ee5c923ec1ec173daf645b189bb7b9107b50de7ca4c97e8e6b"
+      }
+    },
+    "sources/wikidata/Q26213412.json": {
+      "source_id": "sources/wikidata/Q26213412.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q26213412.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26213412.json",
+        "retrieved_at": "2026-12-15T15:26:17.958843+00:00",
+        "status": 200,
+        "size": 3490,
+        "sha256": "472887aafeb0bbe52ccfa69cce7ff568fae172888aa23de9cd5f626892a70fa9"
+      }
+    },
+    "sources/wikidata/Q280585.json": {
+      "source_id": "sources/wikidata/Q280585.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q280585.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q280585.json",
+        "retrieved_at": "2026-12-15T15:24:19.020948+00:00",
+        "status": 200,
+        "size": 22939,
+        "sha256": "506799b09b3b43bf2145a82d71204885283d7eb4aa1447eaeda1ead2fd514dd6"
+      }
+    },
+    "sources/wikidata/Q2820150.json": {
+      "source_id": "sources/wikidata/Q2820150.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q2820150.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2820150.json",
+        "retrieved_at": "2026-12-15T15:24:49.361019+00:00",
+        "status": 200,
+        "size": 21300,
+        "sha256": "b949d464c628e8ea4bed8e089ac8dafa90003d7fbe87f20c00bb1d278bae19f5"
+      }
+    },
+    "sources/wikidata/Q2923946.json": {
+      "source_id": "sources/wikidata/Q2923946.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q2923946.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2923946.json",
+        "retrieved_at": "2026-12-15T15:27:33.292823+00:00",
+        "status": 200,
+        "size": 18713,
+        "sha256": "27c7db2f1470a99e8cdeb43400997d1b3c7a22ba38a9fca98393dedd9254ff96"
+      }
+    },
+    "sources/wikidata/Q3056264.json": {
+      "source_id": "sources/wikidata/Q3056264.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3056264.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3056264.json",
+        "retrieved_at": "2026-12-15T15:24:51.211538+00:00",
+        "status": 200,
+        "size": 16763,
+        "sha256": "8f309df199fa1b58481e9e49fdf41e3d0984badc67d90f3b406a58daf2017153"
+      }
+    },
+    "sources/wikidata/Q3139881.json": {
+      "source_id": "sources/wikidata/Q3139881.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3139881.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3139881.json",
+        "retrieved_at": "2026-12-15T15:24:53.088405+00:00",
+        "status": 200,
+        "size": 25669,
+        "sha256": "4a45593f6464e62518ac737b663045c2ef5cca45f8bef6be96461b4f6a067bc9"
+      }
+    },
+    "sources/wikidata/Q3238928.json": {
+      "source_id": "sources/wikidata/Q3238928.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3238928.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3238928.json",
+        "retrieved_at": "2026-12-15T15:24:55.397339+00:00",
+        "status": 200,
+        "size": 15451,
+        "sha256": "12b17903d9cae3a2ab0bb689bcccdc7fd8292106465c927cea16b2202352d053"
+      }
+    },
+    "sources/wikidata/Q3509545.json": {
+      "source_id": "sources/wikidata/Q3509545.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3509545.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3509545.json",
+        "retrieved_at": "2026-12-15T15:24:57.042276+00:00",
+        "status": 200,
+        "size": 21707,
+        "sha256": "a344005ff730b0c505efa21347e49fa5f70dcd48b607382445f87e7a92900f45"
+      }
+    },
+    "sources/wikidata/Q3509639.json": {
+      "source_id": "sources/wikidata/Q3509639.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3509639.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3509639.json",
+        "retrieved_at": "2026-12-15T15:24:58.673969+00:00",
+        "status": 200,
+        "size": 7643,
+        "sha256": "ba975078d7f4fffea6ad2bf5fe531c27902543bbf5e84e78477ab6bbdee37788"
+      }
+    },
+    "sources/wikidata/Q3510499.json": {
+      "source_id": "sources/wikidata/Q3510499.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3510499.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3510499.json",
+        "retrieved_at": "2026-12-15T15:25:00.563553+00:00",
+        "status": 200,
+        "size": 26786,
+        "sha256": "a80062c533ff6777c7e8339167059519c004b3c44eee8b2ee852c003af654a14"
+      }
+    },
+    "sources/wikidata/Q3848215.json": {
+      "source_id": "sources/wikidata/Q3848215.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3848215.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3848215.json",
+        "retrieved_at": "2026-12-15T15:25:02.632129+00:00",
+        "status": 200,
+        "size": 10752,
+        "sha256": "466d68f3f2d5306fad2003be7f89d7666e0b7def2de1c4af6b8874c586cf9bd5"
+      }
+    },
+    "sources/wikidata/Q3957.json": {
+      "source_id": "sources/wikidata/Q3957.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q3957.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3957.json",
+        "retrieved_at": "2026-12-15T15:27:27.030875+00:00",
+        "status": 200,
+        "size": 74793,
+        "sha256": "2026196fd859baab578bf0e99f859ee69bca2fe95017db50add609116ba543cd"
+      }
+    },
+    "sources/wikidata/Q4663313.json": {
+      "source_id": "sources/wikidata/Q4663313.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q4663313.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4663313.json",
+        "retrieved_at": "2026-12-15T15:25:04.218528+00:00",
+        "status": 200,
+        "size": 6019,
+        "sha256": "33ef48f42cf0758b21ab66f10e62be2f8dbb569a6b2240a75a7e63b0644271cf"
+      }
+    },
+    "sources/wikidata/Q4668297.json": {
+      "source_id": "sources/wikidata/Q4668297.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q4668297.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4668297.json",
+        "retrieved_at": "2026-12-15T15:25:05.843675+00:00",
+        "status": 200,
+        "size": 7266,
+        "sha256": "72a2cabaf8ee0289725cc95309a03710d2f9e953b3fc173f0091259b387cbe9f"
+      }
+    },
+    "sources/wikidata/Q4701936.json": {
+      "source_id": "sources/wikidata/Q4701936.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q4701936.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4701936.json",
+        "retrieved_at": "2026-12-15T15:27:37.523827+00:00",
+        "status": 200,
+        "size": 18545,
+        "sha256": "0ba2b86eb555daaa0765922037a7ff640e51391a07ba51c92688e69d554155c7"
+      }
+    },
+    "sources/wikidata/Q4803607.json": {
+      "source_id": "sources/wikidata/Q4803607.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q4803607.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4803607.json",
+        "retrieved_at": "2026-12-15T15:27:35.660083+00:00",
+        "status": 200,
+        "size": 14107,
+        "sha256": "bebfc9ab141785988eb82273ff106e56b2926775cf1ca5281ccd2587fc568d89"
+      }
+    },
+    "sources/wikidata/Q486972.json": {
+      "source_id": "sources/wikidata/Q486972.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q486972.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q486972.json",
+        "retrieved_at": "2026-12-15T15:27:25.284978+00:00",
+        "status": 200,
+        "size": 88190,
+        "sha256": "94e0354bfd08595b0f8ee5f19727fbf6ca40e04a56ec951f8043510f1c0ae83d"
+      }
+    },
+    "sources/wikidata/Q5003670.json": {
+      "source_id": "sources/wikidata/Q5003670.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5003670.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5003670.json",
+        "retrieved_at": "2026-12-15T15:25:07.483453+00:00",
+        "status": 200,
+        "size": 15976,
+        "sha256": "0fb8c7251994fe8126a578b924509d07bb8af062d8ae06518c1cd23ae2e21604"
+      }
+    },
+    "sources/wikidata/Q532.json": {
+      "source_id": "sources/wikidata/Q532.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q532.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q532.json",
+        "retrieved_at": "2026-12-15T15:27:30.036240+00:00",
+        "status": 200,
+        "size": 108564,
+        "sha256": "50e6d7ca31a580589b6bfd827b16ec0d5b90e5f59db0aa3650b399c887627621"
+      }
+    },
+    "sources/wikidata/Q5330341.json": {
+      "source_id": "sources/wikidata/Q5330341.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5330341.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5330341.json",
+        "retrieved_at": "2026-12-15T15:25:09.121033+00:00",
+        "status": 200,
+        "size": 15930,
+        "sha256": "bb0834886a466eb2eccb7f4d5f7ecdca25fd1466305454f8ecdf50cd6d1641fd"
+      }
+    },
+    "sources/wikidata/Q5332126.json": {
+      "source_id": "sources/wikidata/Q5332126.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5332126.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5332126.json",
+        "retrieved_at": "2026-12-15T15:25:10.695062+00:00",
+        "status": 200,
+        "size": 8413,
+        "sha256": "e3017189d0518f879352eddb6479b1ff9199466d0cf02d0c7878d312322e60f7"
+      }
+    },
+    "sources/wikidata/Q5397964.json": {
+      "source_id": "sources/wikidata/Q5397964.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5397964.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5397964.json",
+        "retrieved_at": "2026-12-15T15:25:12.520403+00:00",
+        "status": 200,
+        "size": 14101,
+        "sha256": "648e735cf87920d94e356f271ce7defc04d097973e799853f2c179a114579831"
+      }
+    },
+    "sources/wikidata/Q5399896.json": {
+      "source_id": "sources/wikidata/Q5399896.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5399896.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5399896.json",
+        "retrieved_at": "2026-12-15T15:25:14.449248+00:00",
+        "status": 200,
+        "size": 16170,
+        "sha256": "d0178282101546a874195ca022b4a7ae9854552ea9e0c621820b162195792d2f"
+      }
+    },
+    "sources/wikidata/Q5404527.json": {
+      "source_id": "sources/wikidata/Q5404527.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5404527.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5404527.json",
+        "retrieved_at": "2026-12-15T15:25:16.044258+00:00",
+        "status": 200,
+        "size": 19967,
+        "sha256": "9de24d082d40508bc23c4b6ac145cb160ad0b87e6cdc423c8cfd797bd936b281"
+      }
+    },
+    "sources/wikidata/Q5404590.json": {
+      "source_id": "sources/wikidata/Q5404590.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5404590.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5404590.json",
+        "retrieved_at": "2026-12-15T15:25:17.695326+00:00",
+        "status": 200,
+        "size": 18971,
+        "sha256": "6bd1b3efe8fe1f6bf3e89ef7a9dc77fe9816e08b5d7f9b1dd041f217c374bb9f"
+      }
+    },
+    "sources/wikidata/Q5404600.json": {
+      "source_id": "sources/wikidata/Q5404600.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5404600.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5404600.json",
+        "retrieved_at": "2026-12-15T15:25:20.043848+00:00",
+        "status": 200,
+        "size": 20064,
+        "sha256": "9a7158ecdfe563a2ecd0b83b3820abc4d9a692a9cf3d921f5eb0c141a96cb097"
+      }
+    },
+    "sources/wikidata/Q5445658.json": {
+      "source_id": "sources/wikidata/Q5445658.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5445658.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5445658.json",
+        "retrieved_at": "2026-12-15T15:25:21.597868+00:00",
+        "status": 200,
+        "size": 5602,
+        "sha256": "4760e9d75ea0bfcbf9d7f6f1d4030ed4593d18287c4aeb5ca1292bd8c8085a23"
+      }
+    },
+    "sources/wikidata/Q5448220.json": {
+      "source_id": "sources/wikidata/Q5448220.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5448220.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5448220.json",
+        "retrieved_at": "2026-12-15T15:25:23.214958+00:00",
+        "status": 200,
+        "size": 18694,
+        "sha256": "5766979865044bf4e7f6ed1a4cdfb752ffa9a10c62fd19c45c951f331e9fadb4"
+      }
+    },
+    "sources/wikidata/Q5637733.json": {
+      "source_id": "sources/wikidata/Q5637733.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5637733.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5637733.json",
+        "retrieved_at": "2026-12-15T15:25:25.160662+00:00",
+        "status": 200,
+        "size": 25474,
+        "sha256": "955d52389bf7b4c63fb66301b2b666e33828a31de1c4a7c816df3b875e60b560"
+      }
+    },
+    "sources/wikidata/Q574593.json": {
+      "source_id": "sources/wikidata/Q574593.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q574593.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q574593.json",
+        "retrieved_at": "2026-12-15T15:24:20.984818+00:00",
+        "status": 200,
+        "size": 32364,
+        "sha256": "76f6078a4a1bbc71c1e7b4869703b572b64788157ccfd1f07252139ca476a566"
+      }
+    },
+    "sources/wikidata/Q591598.json": {
+      "source_id": "sources/wikidata/Q591598.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q591598.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q591598.json",
+        "retrieved_at": "2026-12-15T15:24:22.637466+00:00",
+        "status": 200,
+        "size": 29211,
+        "sha256": "229c7316805d0370fd4e191129e974da48b985aa90dff4fa048a5c3381a9f584"
+      }
+    },
+    "sources/wikidata/Q59816091.json": {
+      "source_id": "sources/wikidata/Q59816091.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q59816091.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q59816091.json",
+        "retrieved_at": "2026-12-15T15:26:19.507962+00:00",
+        "status": 200,
+        "size": 1749,
+        "sha256": "5a33e6268a5b58b36fc41efcf48caf1e91bdb6172ec34e7560329fda8646c9e4"
+      }
+    },
+    "sources/wikidata/Q59816186.json": {
+      "source_id": "sources/wikidata/Q59816186.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q59816186.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q59816186.json",
+        "retrieved_at": "2026-12-15T15:26:21.072337+00:00",
+        "status": 200,
+        "size": 1787,
+        "sha256": "e8167a3221bbd27a5449822220f1197663ad2a3dfc023659e8b696a42e57a8ab"
+      }
+    },
+    "sources/wikidata/Q5983804.json": {
+      "source_id": "sources/wikidata/Q5983804.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5983804.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5983804.json",
+        "retrieved_at": "2026-12-15T15:25:26.781565+00:00",
+        "status": 200,
+        "size": 18207,
+        "sha256": "89289dc32d2500744cc8e197e8ac18d614aa7a8f2cbf5f59d566a22dc2b50b26"
+      }
+    },
+    "sources/wikidata/Q5983812.json": {
+      "source_id": "sources/wikidata/Q5983812.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5983812.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5983812.json",
+        "retrieved_at": "2026-12-15T15:25:28.377912+00:00",
+        "status": 200,
+        "size": 17273,
+        "sha256": "9dce103f6abe99d758ec10a1af8f895e469855faccfdb08a23956d83de373ba5"
+      }
+    },
+    "sources/wikidata/Q5983991.json": {
+      "source_id": "sources/wikidata/Q5983991.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5983991.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5983991.json",
+        "retrieved_at": "2026-12-15T15:25:30.663015+00:00",
+        "status": 200,
+        "size": 14565,
+        "sha256": "30fa125be37222839a6b0cf08064219b90dc2ff204854a301dfd472401057258"
+      }
+    },
+    "sources/wikidata/Q5984067.json": {
+      "source_id": "sources/wikidata/Q5984067.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5984067.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5984067.json",
+        "retrieved_at": "2026-12-15T15:25:32.568009+00:00",
+        "status": 200,
+        "size": 17673,
+        "sha256": "688281092c69f6dac3d889632e99d4d39797658cf637d3fe4672dc847efe4b5d"
+      }
+    },
+    "sources/wikidata/Q5991116.json": {
+      "source_id": "sources/wikidata/Q5991116.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5991116.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5991116.json",
+        "retrieved_at": "2026-12-15T15:25:34.206999+00:00",
+        "status": 200,
+        "size": 19390,
+        "sha256": "8d08defd5e1e16e09670110f7d745adedec7bd1df4418fe496f177f28b5ab0bd"
+      }
+    },
+    "sources/wikidata/Q5995177.json": {
+      "source_id": "sources/wikidata/Q5995177.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5995177.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5995177.json",
+        "retrieved_at": "2026-12-15T15:25:36.027230+00:00",
+        "status": 200,
+        "size": 16591,
+        "sha256": "e27aa112b408e65876c62100beeecde76c793c4f0eb014104347c689cf280313"
+      }
+    },
+    "sources/wikidata/Q5995269.json": {
+      "source_id": "sources/wikidata/Q5995269.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5995269.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5995269.json",
+        "retrieved_at": "2026-12-15T15:25:37.880992+00:00",
+        "status": 200,
+        "size": 15738,
+        "sha256": "ffa52c9af3fcba24821bd30b560047d5111d79ffe1b38e09a94d24294ae69408"
+      }
+    },
+    "sources/wikidata/Q5996152.json": {
+      "source_id": "sources/wikidata/Q5996152.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5996152.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5996152.json",
+        "retrieved_at": "2026-12-15T15:25:39.755716+00:00",
+        "status": 200,
+        "size": 19747,
+        "sha256": "a4d2ff58c332b6ba1bcd1f0d46a622d2c32ec1c7b742b7477e5f3971975df94c"
+      }
+    },
+    "sources/wikidata/Q5996219.json": {
+      "source_id": "sources/wikidata/Q5996219.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q5996219.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5996219.json",
+        "retrieved_at": "2026-12-15T15:25:41.374875+00:00",
+        "status": 200,
+        "size": 20581,
+        "sha256": "5fd0fd0c396653160dfa04173dabaab0822845b60739d92e8e9a3a83924af3e9"
+      }
+    },
+    "sources/wikidata/Q6441355.json": {
+      "source_id": "sources/wikidata/Q6441355.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q6441355.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6441355.json",
+        "retrieved_at": "2026-12-15T15:25:43.421225+00:00",
+        "status": 200,
+        "size": 4300,
+        "sha256": "818cd99cc2525bd5ae4fc0d8ebab52c68388b92c42d69a46de76d8d31e41aa65"
+      }
+    },
+    "sources/wikidata/Q6799703.json": {
+      "source_id": "sources/wikidata/Q6799703.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q6799703.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6799703.json",
+        "retrieved_at": "2026-12-15T15:25:45.047955+00:00",
+        "status": 200,
+        "size": 16550,
+        "sha256": "c201351f3497dc15e2c094e05822ff7d72cdd7fb7f6fcc0128b1ce7f0373b9c5"
+      }
+    },
+    "sources/wikidata/Q6885516.json": {
+      "source_id": "sources/wikidata/Q6885516.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q6885516.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6885516.json",
+        "retrieved_at": "2026-12-15T15:25:46.653036+00:00",
+        "status": 200,
+        "size": 19589,
+        "sha256": "57ba94ea1800126b0ef44efd41461bae41a203d9bab8367ef2e9bc148eac8ff9"
+      }
+    },
+    "sources/wikidata/Q7067566.json": {
+      "source_id": "sources/wikidata/Q7067566.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7067566.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7067566.json",
+        "retrieved_at": "2026-12-15T15:25:48.251608+00:00",
+        "status": 200,
+        "size": 12335,
+        "sha256": "0209fc435d7950df533a29c130b339647c1d79c27515b6a7cf854ab2a37185d6"
+      }
+    },
+    "sources/wikidata/Q7067567.json": {
+      "source_id": "sources/wikidata/Q7067567.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7067567.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7067567.json",
+        "retrieved_at": "2026-12-15T15:25:50.115744+00:00",
+        "status": 200,
+        "size": 16574,
+        "sha256": "8f3f649385756ce5b83308b914edc5fe44783710b9cf4ca5b81089ab4c8bc8ac"
+      }
+    },
+    "sources/wikidata/Q7074973.json": {
+      "source_id": "sources/wikidata/Q7074973.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7074973.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7074973.json",
+        "retrieved_at": "2026-12-15T15:27:40.737316+00:00",
+        "status": 200,
+        "size": 18894,
+        "sha256": "12008d96412d5ad90c963a2e02ea4a9a88d9f8dfe424eadf16f9dddde12adecb"
+      }
+    },
+    "sources/wikidata/Q7075311.json": {
+      "source_id": "sources/wikidata/Q7075311.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7075311.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7075311.json",
+        "retrieved_at": "2026-12-15T15:25:51.727256+00:00",
+        "status": 200,
+        "size": 16676,
+        "sha256": "1bc665e9bcd48cc3d39dd082b46b96b85927310812c1807ad3da5b75f74d9ea2"
+      }
+    },
+    "sources/wikidata/Q7082466.json": {
+      "source_id": "sources/wikidata/Q7082466.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7082466.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7082466.json",
+        "retrieved_at": "2026-12-15T15:25:53.354089+00:00",
+        "status": 200,
+        "size": 20653,
+        "sha256": "345d77087062aa53e170c651f539f3ac345ea0c284859e9d4b7be6261f23dd29"
+      }
+    },
+    "sources/wikidata/Q7094369.json": {
+      "source_id": "sources/wikidata/Q7094369.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7094369.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7094369.json",
+        "retrieved_at": "2026-12-15T15:25:55.246278+00:00",
+        "status": 200,
+        "size": 15730,
+        "sha256": "d1007c7394989fd7d73f483d664f77c473e63ec627f6f75b03f0968174d5ab62"
+      }
+    },
+    "sources/wikidata/Q7098375.json": {
+      "source_id": "sources/wikidata/Q7098375.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7098375.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7098375.json",
+        "retrieved_at": "2026-12-15T15:27:39.120204+00:00",
+        "status": 200,
+        "size": 13445,
+        "sha256": "ecf9b43e58c4e21219328d6086e84a741040a8f33e4fdfea47922f048a920cc4"
+      }
+    },
+    "sources/wikidata/Q7105162.json": {
+      "source_id": "sources/wikidata/Q7105162.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7105162.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7105162.json",
+        "retrieved_at": "2026-12-15T15:25:57.084078+00:00",
+        "status": 200,
+        "size": 14443,
+        "sha256": "aecb40b7c7b4678f1198d9e82036651b575bc7629f6ab1c68c0c0c8b705883a9"
+      }
+    },
+    "sources/wikidata/Q7116252.json": {
+      "source_id": "sources/wikidata/Q7116252.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7116252.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7116252.json",
+        "retrieved_at": "2026-12-15T15:25:58.687217+00:00",
+        "status": 200,
+        "size": 19282,
+        "sha256": "86a77b1fa82aab542b7fe3f1fe9598339f4db804ab3b3e2a7a565e9b71a46a16"
+      }
+    },
+    "sources/wikidata/Q7379429.json": {
+      "source_id": "sources/wikidata/Q7379429.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7379429.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7379429.json",
+        "retrieved_at": "2026-12-15T15:26:00.268779+00:00",
+        "status": 200,
+        "size": 6087,
+        "sha256": "6a0a0978ae495cecddcdd02f138109116ba5a32f554f0a9f8067af4757339b04"
+      }
+    },
+    "sources/wikidata/Q7859479.json": {
+      "source_id": "sources/wikidata/Q7859479.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7859479.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7859479.json",
+        "retrieved_at": "2026-12-15T15:26:02.354584+00:00",
+        "status": 200,
+        "size": 11393,
+        "sha256": "9fcdd2d58ce7cb8afd2770bccfa75e6f7abb37266b5785174645788ac27f4197"
+      }
+    },
+    "sources/wikidata/Q7877346.json": {
+      "source_id": "sources/wikidata/Q7877346.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7877346.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7877346.json",
+        "retrieved_at": "2026-12-15T15:26:04.183124+00:00",
+        "status": 200,
+        "size": 16511,
+        "sha256": "164859e62ab87a48e13f04778de60fc393d7d9941299277097ebffca0cf07c2b"
+      }
+    },
+    "sources/wikidata/Q7878266.json": {
+      "source_id": "sources/wikidata/Q7878266.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7878266.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7878266.json",
+        "retrieved_at": "2026-12-15T15:26:05.814518+00:00",
+        "status": 200,
+        "size": 18609,
+        "sha256": "674c917c8b9ba6322240e70dd4833396504fe4d80291601b2fdea921386dadb6"
+      }
+    },
+    "sources/wikidata/Q7901410.json": {
+      "source_id": "sources/wikidata/Q7901410.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q7901410.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7901410.json",
+        "retrieved_at": "2026-12-15T15:26:07.650002+00:00",
+        "status": 200,
+        "size": 16252,
+        "sha256": "386c41fc4b1c50fd9eab3cd56b94a71505bdb1bddc63296a08661ab86f137898"
+      }
+    },
+    "sources/wikidata/Q811144.json": {
+      "source_id": "sources/wikidata/Q811144.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q811144.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q811144.json",
+        "retrieved_at": "2026-12-15T15:24:24.297235+00:00",
+        "status": 200,
+        "size": 38679,
+        "sha256": "cd0a6bc672b6f24a1023605afba3c17ab13c607ec5ebc57d3c0af626bc52f7bf"
+      }
+    },
+    "sources/wikidata/Q8673.json": {
+      "source_id": "sources/wikidata/Q8673.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q8673.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8673.json",
+        "retrieved_at": "2026-12-15T15:24:15.700276+00:00",
+        "status": 200,
+        "size": 131356,
+        "sha256": "309ea91fff02ae7d9da7e1f3d6ffce3c4e28a1d931f7ab863a1329aa0753302a"
+      }
+    },
+    "sources/wikidata/Q868203.json": {
+      "source_id": "sources/wikidata/Q868203.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q868203.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q868203.json",
+        "retrieved_at": "2026-12-15T15:24:26.439715+00:00",
+        "status": 200,
+        "size": 51731,
+        "sha256": "d508d0bd9e08fa0f453b9bfde51d479d80aa071f4680451d288721710bcd19b3"
+      }
+    },
+    "sources/wikidata/Q937487.json": {
+      "source_id": "sources/wikidata/Q937487.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q937487.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q937487.json",
+        "retrieved_at": "2026-12-15T15:24:28.357170+00:00",
+        "status": 200,
+        "size": 41832,
+        "sha256": "1b0e6ecc721a4711f0694f3e2ecc8fe3211444003b72e3f7e6b2c1ba38984cc9"
+      }
+    },
+    "sources/wikidata/Q946097.json": {
+      "source_id": "sources/wikidata/Q946097.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q946097.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q946097.json",
+        "retrieved_at": "2026-12-15T15:24:30.788783+00:00",
+        "status": 200,
+        "size": 23814,
+        "sha256": "ad25fd27fece56277925dba1f241f2f6629ba47816478666f1437707927d3357"
+      }
+    },
+    "sources/wikidata/Q94751205.json": {
+      "source_id": "sources/wikidata/Q94751205.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q94751205.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q94751205.json",
+        "retrieved_at": "2026-12-15T15:26:22.745462+00:00",
+        "status": 200,
+        "size": 3696,
+        "sha256": "764869edeb5161e11e2c2f84425f8d90dc52e938f2b2fcf951a7a1d42017df68"
+      }
+    },
+    "sources/wikidata/Q994119.json": {
+      "source_id": "sources/wikidata/Q994119.json",
+      "path": "csc-data-audit/runs/specs/top15/ng_model/sources/wikidata/Q994119.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q994119.json",
+        "retrieved_at": "2026-12-15T15:24:32.530395+00:00",
+        "status": 200,
+        "size": 24707,
+        "sha256": "88824aae7172a5f0ca1915af4dae192744616624c85e1cdb670246603a402b9f"
+      }
+    }
+  },
+  "new_credit": "\n\nNigeria own-LGA population observations (ng_model_v6x, #1643)\nU.S. Census Bureau, Nigeria_uscb_202001.xlsx, Age-Sex (USCB), BTOTL, July 1, 2020 estimates.\nEdition: https://data.humdata.org/dataset/nigeria-subnational-boundaries-and-tabular-data\nResource: https://data.humdata.org/dataset/1caa305c-2d52-4361-a1bc-ce9b850859c6/resource/6b9d8931-46b7-4a93-8d30-fa466e87b668/download/nigeria_uscb_202001.xlsx\nLicence: Creative Commons Attribution International (CC BY), the exact HDX package's cc-by licence; its linked overview identifies CC BY 4.0: https://opendefinition.org/licenses/cc-by/ ; https://creativecommons.org/licenses/by/4.0/ .\nModifications: exact own-state/LGA-name joins; fill only empty own-area populations with BTOTL and 2020. Differing stored figures are retained. No population is taken from the GeoPoDe/Gates Population Estimates sheet. No provider endorsement is implied.\n",
+  "existing_credits": [
+    "Open Admin Data Nigeria: CC BY 4.0, existing Nigeria LGA credit",
+    "Wikidata: CC0 1.0, existing credit",
+    "OCHA COD-AB Nigeria: CC BY 3.0 IGO, existing credit"
+  ],
+  "population_rule": "15 December: Count them, own area only. USCB governmental estimates are admitted for exactly the own LGA/area council. Exact equality adds the observation year; missing population fills the estimate and year; differing stored counts and their years remain unchanged. Bakassi -999 is missing, never a population. Only Age-Sex (USCB), BTOTL, 2020-07-01.",
+  "rights_review": "The exact package_show identifies the exact workbook resource and the named CC BY licence. The linked licence overview identifies CC BY 4.0 for data and its complete legalcode is retained. Live HDX workbook bytes equal the retained original USCB publisher workbook. The catalogue describes other sheets too; its 2019 text is not used to date BTOTL. GADM geometry in the USCB workbook is not used. Only CC0, CC BY and CC BY IGO supply values or joins; no Wikipedia or unlicensed/CC BY-SA supplier is used."
+}

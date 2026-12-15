@@ -133,9 +133,11 @@ In `PL.json`, `municipality` is a gmina (`gmina wiejska` or `gmina miejsko-wiejs
 not a town. An urban-rural gmina and its town can share a name (Krobia, Nowogrodziec), and the gmina's population
 includes the town's, so do not add the two. An urban gmina (`gmina miejska`) is the town itself and is typed `city`.
 Villages (`village` / `wieś`) and towns (`city` / `miasto`) are level 4, linked by `parent_id` to their gmina where
-the gmina has a reviewed row (477 are not yet linked). This describes reviewed rows. The 83 legacy `adm3` rows and 1 `adm2` row remain held:
-some are towns, such as Jastrzębie-Zdrój (86528), and others carry a gmina's
-Wikidata item, so keep them in a settlement list. Many gminy have no separate row for their seat yet, so leaving out
+the gmina has a reviewed row (55 level-4 villages and towns are not yet linked). This describes reviewed rows. The 56 legacy `adm3` rows remain held; no `adm2` rows remain.
+For example, Abramów (85775) still carries a gmina's Wikidata item without a unique own current SIMC,
+so keep these rows in a settlement list. Jastrzębie-Zdrój (86528) is now a reviewed level-2 city with its own city-county link.
+The two retained Warsaw rows (88480 and 88481) both represent the national capital and use `capital / gmina miejska / 2`,
+with their own city-county link; the `capital` role takes precedence over the generic `city` class. Many gminy have no separate row for their seat yet, so leaving out
 `municipality` would drop that place too. The settlement filter below keeps Polish rows until v7 reviews them, so its
 results include gminy.
 
@@ -613,3 +615,34 @@ Sources: [IBGE DTB 2025](https://geoftp.ibge.gov.br/organizacao_do_territorio/es
 [IBGE Malha Municipal 2025](https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip),
 under the CC BY 4.0 compatible boundary licence stated in the [technical note, printed page 9](https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf),
 and Wikidata structured facts (CC0). The [source sidecar](.github/fixes-docs/ledgers/br_tld_v6x.sources.json) records licences and capture hashes.
+
+
+### Japan
+
+Current MIC municipalities map 市 to `city / 市 / 2`, 町 to `town / 町 / 2`,
+村 to `village / 村 / 2`, and Tokyo special wards to
+`municipality / 特別区 / 2`. Prefecture is level 1; gun is not an
+administrative tier. This restates
+[FIX_1643_SUMMARY.md, Japan: municipalities (type, local type, level)](.github/fixes-docs/FIX_1643_SUMMARY.md#japan-municipalities-type-local-type-level).
+
+The retained geographic district Rishiri Gun (`cities:64227`, `Q1134097`)
+is a one-row exception: `county / 郡 / null`. It stays in the cities file
+at its existing point, with no parent and no county-table counterpart.
+This geographic class has no administrative depth.
+
+### Indonesia
+
+Own kota units use `city / kota / 2`. A proved regency seat with no
+administrative category of its own uses `town / ibu kota kabupaten / 3`.
+Kabupaten and kota county records are level 2. A desa, kelurahan or
+kecamatan cannot borrow its containing unit's class. These are the mappings in
+[FIX_1643_SUMMARY.md, Indonesia: kabupaten and kota as counties, kota cities, seat towns](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-kabupaten-and-kota-as-counties-kota-cities-seat-towns),
+[Indonesia pass 2: regency rows by option (c)](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-pass-2-regency-rows-by-option-c),
+and [Indonesia pass 4: regency rows by the official seat register](.github/fixes-docs/FIX_1643_SUMMARY.md#indonesia-pass-4-regency-rows-by-the-official-seat-register).
+
+### Nigeria
+
+Own LGAs use `municipality / local government area / 2` and FCT area councils
+use `municipality / area council / 2`, below their state. This restates
+[FIX_1643_SUMMARY.md, Nigeria: LGAs and places typed; Wikidata ids repaired](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-lgas-and-places-typed-wikidata-ids-repaired)
+and [Nigeria pass 2: LGAs, area councils, towns and settlements](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-pass-2-lgas-area-councils-towns-and-settlements).

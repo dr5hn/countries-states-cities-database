@@ -253,12 +253,17 @@ status page. If you cannot open the doc (no access or no Claude Docs connector),
 - Doc: https://claude.ai/code/artifact/3d349193-5909-4e99-9376-849c02dd7b31. Edit it only with the Claude Docs
   connector (read / update / batch). Container: `{"kind":"project","id":"3d349193-5909-4e99-9376-849c02dd7b31"}`.
 - This repo's row in *Projects*: "Source data".
+- Both the **Tracker** and **Data accuracy** tabs open with *At a glance*: 3 to 6 short lines (what the owner can
+  merge now, what is running, what merged or closed this week). Re-check each line at its source and update it with
+  every tracker edit.
 - **Tracker** tab (node `01507658-75c4`) has these sections:
-  - *Waiting on you*: the owner's to-dos, as a checklist.
+  - *Waiting on you*: the owner's to-dos, as a checklist. One short line per ask, with its details folded into a
+    toggle under it. Remove an ask once it is answered or done.
   - *Projects*: one row per repo. Update "Live now" after every deploy.
   - *Open work*: Item | Project | Priority | Status | Next step.
-  - *Recently done*: Date | Project | What. Newest first, one line per merge or deploy.
-- **Data accuracy** tab (node `3b635a83-1a21`): this repo's data-correctness audit (#1643).
+  - *Recently done*: Date | Project | What. Newest first, one or two lines per row; keep about the last week.
+- **Data accuracy** tab (node `3b635a83-1a21`): this repo's data-correctness audit (#1643). Each dated update is one
+  line, with the full text folded into a toggle.
 - **Rollout log (26–29 Sep)**: history. Don't edit it.
 - Dropdowns are set by index:
   - Priority, enum `788341cc-02a9`: 0 High, 1 Medium, 2 Low.
@@ -271,5 +276,5 @@ Rules:
 2. Other sessions edit the doc too. Read it with `{"kind":"view","sinceRev":<your last rev>}` before writing.
    If a guard fails, keep their edit and re-apply yours on top.
 3. Change only your own rows. Keep cells short and plain, and link PRs.
-4. Anything the owner must do or decide goes in *Waiting on you*. Tick it when it's done.
+4. Anything the owner must do or decide goes in *Waiting on you*. Remove it once it's answered or done.
 5. Never put secrets, API keys or customer emails in the doc. Refer to customers by user ID.

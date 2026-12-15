@@ -1,0 +1,672 @@
+{
+  "schema_version": 1,
+  "base_commit": "85e5aa728f8c464c3d0faee6b7e2564fc9817dd3",
+  "ledger_path": ".github/fixes-docs/ledgers/us_recall3_v6x.jsonl",
+  "ledger_sha256": "6f5c667ff4f60f7bf7c269d42011f296d77559247426c4454e6bbac07aa66538",
+  "decisions": 24,
+  "sources": {
+    "2024_Gaz_place_national.zip": {
+      "source_id": "2024_Gaz_place_national.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/2024_Gaz_place_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+        "retrieved_at": "2026-12-12T12:56:59.365076+00:00",
+        "status": 200,
+        "size": 1221402,
+        "sha256": "cf262fc92b2326f7a8c62a89d156a60eb17d64d6d35f7a62310c43bb08972c06"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "2024_Gaz_counties_national.zip": {
+      "source_id": "2024_Gaz_counties_national.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/2024_Gaz_counties_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
+        "retrieved_at": "2026-12-12T12:57:01.905753+00:00",
+        "status": 200,
+        "size": 141679,
+        "sha256": "3c337402b5c6e8d5aa26b4278ccf4edc8989f2683765b3ffbf22296cdb2df3a0"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "2020_Gaz_place_national.zip": {
+      "source_id": "2020_Gaz_place_national.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/2020_Gaz_place_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_place_national.zip",
+        "retrieved_at": "2026-10-27T10:06:06.843072+00:00",
+        "status": 200,
+        "size": 1206088,
+        "sha256": "6e5745b3e1adf7a1e024a988301d484697e2a0f25b3cf10114eef676f09d5c18"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "2020_Gaz_cousubs_national.zip": {
+      "source_id": "2020_Gaz_cousubs_national.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/2020_Gaz_cousubs_national.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_cousubs_national.zip",
+        "retrieved_at": "2026-10-27T10:06:08.626364+00:00",
+        "status": 200,
+        "size": 1496760,
+        "sha256": "2225787f98a05729614a0827c805c19e2a3a79b69d62bd94ea1e07a6d4530c66"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "PopulatedPlaces_National_Text.zip": {
+      "source_id": "PopulatedPlaces_National_Text.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/PopulatedPlaces_National_Text.zip",
+      "receipt": {
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/PopulatedPlaces_National_Text.zip",
+        "retrieved_at": "2026-12-12T15:08:29.712689+00:00",
+        "status": 200,
+        "size": 7307224,
+        "sha256": "31c835c0512e4f1079f5ae6218aefa948743c61832dc5a21c656c9d2b71e9599"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "cities1000.zip": {
+      "source_id": "cities1000.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/cities1000.zip",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/cities1000.zip",
+        "retrieved_at": "2026-11-14T08:12:04.457147+00:00",
+        "status": 200,
+        "size": 11095530,
+        "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+      },
+      "licence": "CC BY 4.0",
+      "use": "checking only"
+    },
+    "timezones.geojson.zip": {
+      "source_id": "timezones.geojson.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/timezones.geojson.zip",
+      "receipt": {
+        "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 51940158,
+        "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01"
+      },
+      "licence": "ODbL 1.0",
+      "use": "field evidence"
+    },
+    "tzdata2026e.tar.gz": {
+      "source_id": "tzdata2026e.tar.gz",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tzdata2026e.tar.gz",
+      "receipt": {
+        "url": "https://data.iana.org/time-zones/tzdata-latest.tar.gz",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 481989,
+        "sha256": "b26882805f26aac59d5b222978e6580484b834ccdc98be89df2f05a6dc53a652"
+      },
+      "licence": "IANA public domain; accompanying LICENSE",
+      "use": "field evidence"
+    },
+    "tbb-DATA_LICENSE": {
+      "source_id": "tbb-DATA_LICENSE",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tbb-DATA_LICENSE",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/evansiroky/timezone-boundary-builder/master/DATA_LICENSE",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 26030,
+        "sha256": "064dbcd9fdd0ffdf36742c40718a23596be8a51838cb43b397f45d383ba42440"
+      },
+      "licence": "ODbL 1.0",
+      "use": "field evidence"
+    },
+    "tbb-release.json": {
+      "source_id": "tbb-release.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tbb-release.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/evansiroky/timezone-boundary-builder/releases/latest",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 31761,
+        "sha256": "740b3b46fd7e8bece1f44335a7e1509f8d5a51684a3ce96c5da04e3e19d7feb0"
+      },
+      "licence": "ODbL 1.0",
+      "use": "field evidence"
+    },
+    "live/Q61.json": {
+      "source_id": "live/Q61.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q61.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q61.json",
+        "retrieved_at": "2026-12-12T17:45:27.749288+00:00",
+        "status": 200,
+        "size": 592317,
+        "sha256": "22eb048cb36f1a378a47c7158bd310267b630d78870e17ef40d2d64fa4f6f3ec"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "tiger24_DC_28.json": {
+      "source_id": "tiger24_DC_28.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tiger24_DC_28.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/28/query?where=STATE%3D%2711%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:33:25.572598+00:00",
+        "status": "retained-archive",
+        "size": 168356,
+        "sha256": "92aa61001fff3de3735b5ea75b4f338bdd87b14b97ef4a1f7b37cd8074a11db2"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "tiger24_DC_82.json": {
+      "source_id": "tiger24_DC_82.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tiger24_DC_82.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/82/query?where=STATE%3D%2711%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:41:01.838181+00:00",
+        "status": "retained-archive",
+        "size": 168326,
+        "sha256": "0d3814c27f982875f24a10bf8677b6e2c287844f2a26072ebd64b744fbe08494"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "tl_2020_11_place.zip": {
+      "source_id": "tl_2020_11_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tl_2020_11_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_11_place.zip",
+        "retrieved_at": "2026-11-16T06:29:47.115378+00:00",
+        "status": 200,
+        "size": 84312,
+        "sha256": "fdf452248609a770aa41447b4be5d7e9e498fda4335309d050c7f396d22f6479"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "pl2020_DC.deflate": {
+      "source_id": "pl2020_DC.deflate",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/pl2020_DC.deflate",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/District_of_Columbia/dc2020.pl.zip",
+        "retrieved_at": "2026-10-19T09:01:10.726243+00:00",
+        "status": "retained-archive",
+        "size": 374035,
+        "sha256": "ce426e42b24856644287359beafa11e26010a35ea718e20fd6b176f17487068b"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "live/Q2057409.json": {
+      "source_id": "live/Q2057409.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q2057409.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2057409.json",
+        "retrieved_at": "2026-12-12T17:45:29.619289+00:00",
+        "status": 200,
+        "size": 18748,
+        "sha256": "3889cf5ce78fb66c51dcceec08fd680f0851264a029e7da8f429546ebc1192b5"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q4928307.json": {
+      "source_id": "live/Q4928307.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q4928307.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4928307.json",
+        "retrieved_at": "2026-12-12T17:45:31.581586+00:00",
+        "status": 200,
+        "size": 32578,
+        "sha256": "b63cea4aedaa753ab6716ba130c63f74405dba5c2ba6280eada1fa67bd54af92"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q4404091.json": {
+      "source_id": "live/Q4404091.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q4404091.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4404091.json",
+        "retrieved_at": "2026-12-12T17:45:33.367303+00:00",
+        "status": 200,
+        "size": 31986,
+        "sha256": "2b0c43adf3bfb720a2750c90fb5e15210543267add305a7700e6aac743765d1f"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q100.json": {
+      "source_id": "live/Q100.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q100.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q100.json",
+        "retrieved_at": "2026-12-12T17:45:35.634907+00:00",
+        "status": 200,
+        "size": 318205,
+        "sha256": "dd75130cce078398bc8641aa303b7528145daa6c8aa7a239be981911ae2aa711"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "tiger24_MA_28.json": {
+      "source_id": "tiger24_MA_28.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tiger24_MA_28.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/28/query?where=STATE%3D%2725%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T09:48:56.078771+00:00",
+        "status": "retained-archive",
+        "size": 780339,
+        "sha256": "5db45b80e65be2f502d382e86d5b5a79fa079f2425fb6d8eb46f58c4462a19e6"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "tiger24_MA_82.json": {
+      "source_id": "tiger24_MA_82.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tiger24_MA_82.json",
+      "receipt": {
+        "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/82/query?where=STATE%3D%2725%27&outFields=%2A&outSR=4326&returnGeometry=true&geometryPrecision=6&f=geojson",
+        "retrieved_at": "2026-10-19T13:41:52.708916+00:00",
+        "status": "retained-archive",
+        "size": 836116,
+        "sha256": "737d01b7f21e1a4502beca20b3e5dd758c47947ce86fc9e6762946a9af3fd63f"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "tl_2020_25_place.zip": {
+      "source_id": "tl_2020_25_place.zip",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/tl_2020_25_place.zip",
+      "receipt": {
+        "url": "https://www2.census.gov/geo/tiger/TIGER2020/PLACE/tl_2020_25_place.zip",
+        "retrieved_at": "2026-11-16T05:03:00.120058+00:00",
+        "status": 200,
+        "size": 1158393,
+        "sha256": "e28199498c856c1478bf33605da6aa8b5f333bbfbb55e9be07e07ec2a904373e"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "live/Q54072.json": {
+      "source_id": "live/Q54072.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q54072.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q54072.json",
+        "retrieved_at": "2026-12-12T17:47:33.255608+00:00",
+        "status": 200,
+        "size": 75540,
+        "sha256": "5a375bb89ad0ab87b6a33e839002930d7b5efcff3498192eaad88b183ac51d56"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "pl2020_MA.deflate": {
+      "source_id": "pl2020_MA.deflate",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/pl2020_MA.deflate",
+      "receipt": {
+        "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Massachusetts/ma2020.pl.zip",
+        "retrieved_at": "2026-10-19T09:01:08.141309+00:00",
+        "status": "retained-archive",
+        "size": 6736704,
+        "sha256": "eeebdc5d671943eee764d13c7284637c5294370d9b26b71492fa02fef32e5b32"
+      },
+      "licence": "US federal public domain under 17 USC 105",
+      "use": "field evidence"
+    },
+    "live/Q985993.json": {
+      "source_id": "live/Q985993.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q985993.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q985993.json",
+        "retrieved_at": "2026-12-12T17:47:35.433894+00:00",
+        "status": 200,
+        "size": 20450,
+        "sha256": "0497ceb6923abce22053c37f2cf7624a8f9be8269dcf675f2a1a194192fa5c48"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q1759693.json": {
+      "source_id": "live/Q1759693.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q1759693.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1759693.json",
+        "retrieved_at": "2026-12-12T17:47:37.136799+00:00",
+        "status": 200,
+        "size": 20923,
+        "sha256": "3e58dea36aad174b4a70e9d2358b9d6a99d0eed045033f728195ae3062acc8d3"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q4579829.json": {
+      "source_id": "live/Q4579829.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q4579829.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4579829.json",
+        "retrieved_at": "2026-12-12T17:47:39.003559+00:00",
+        "status": 200,
+        "size": 39896,
+        "sha256": "17dbc5fc853d2cef32eb77734f27a76af1e7290f5f5304c900f08d075f2fd40c"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q4883906.json": {
+      "source_id": "live/Q4883906.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q4883906.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4883906.json",
+        "retrieved_at": "2026-12-12T17:48:31.765787+00:00",
+        "status": 200,
+        "size": 36270,
+        "sha256": "a9c999cc40abb0ec85e8ba4085be027b20c0156a410b90a23dc82b1ee7bdd137"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q4889843.json": {
+      "source_id": "live/Q4889843.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q4889843.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4889843.json",
+        "retrieved_at": "2026-12-12T17:48:33.844939+00:00",
+        "status": 200,
+        "size": 14369,
+        "sha256": "b42064a73b36d1642fbecdf0bd5c845d6062120f87900384ea6f5e74c09ecbfe"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q4967829.json": {
+      "source_id": "live/Q4967829.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q4967829.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4967829.json",
+        "retrieved_at": "2026-12-12T17:48:35.700189+00:00",
+        "status": 200,
+        "size": 22817,
+        "sha256": "fc3463b1478d52bf86d0dadbfc3cb6b25e5edd7c5bbda7f4938cc11b1b714dee"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q4575058.json": {
+      "source_id": "live/Q4575058.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q4575058.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4575058.json",
+        "retrieved_at": "2026-12-12T17:48:37.581035+00:00",
+        "status": 200,
+        "size": 24622,
+        "sha256": "2e460fec1522c91aa1ad0021348f1acddd1eaab0438a50e48b6376054cbc5c7a"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q5132200.json": {
+      "source_id": "live/Q5132200.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q5132200.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5132200.json",
+        "retrieved_at": "2026-12-12T17:48:39.717071+00:00",
+        "status": 200,
+        "size": 35312,
+        "sha256": "1c1ad49df224cbd196ee49a55504d24cb0f7c94fe91815ca5ec110a56eb02153"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q5149710.json": {
+      "source_id": "live/Q5149710.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q5149710.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5149710.json",
+        "retrieved_at": "2026-12-12T17:48:41.801556+00:00",
+        "status": 200,
+        "size": 41471,
+        "sha256": "3e05fc175710b8afa02503a4180bcc005eaa67c536ea976f0b6e989f384a2f1b"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q5160793.json": {
+      "source_id": "live/Q5160793.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q5160793.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5160793.json",
+        "retrieved_at": "2026-12-12T17:48:43.862692+00:00",
+        "status": 200,
+        "size": 25627,
+        "sha256": "4df265bdc629ade0ad111f135bba707a0fb52666b0beda5ebbbf7379330aae0d"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q2019662.json": {
+      "source_id": "live/Q2019662.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q2019662.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2019662.json",
+        "retrieved_at": "2026-12-12T17:48:45.635873+00:00",
+        "status": 200,
+        "size": 17404,
+        "sha256": "9ab82ba0305462ef2c24817193321d187d9300695a9df7e2a641f9df485c41e4"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q5572172.json": {
+      "source_id": "live/Q5572172.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q5572172.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5572172.json",
+        "retrieved_at": "2026-12-12T17:48:47.479190+00:00",
+        "status": 200,
+        "size": 10701,
+        "sha256": "c630c53b98fb7c9e1ee545c60210d8596294ed70fdcf39607b16dae298b75944"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q11240683.json": {
+      "source_id": "live/Q11240683.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q11240683.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11240683.json",
+        "retrieved_at": "2026-12-12T17:48:49.296848+00:00",
+        "status": 200,
+        "size": 27994,
+        "sha256": "cc7d0317c11b2dbb99af8144a648ac415f9c276c15888e2f9944731f55f9183d"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q6389287.json": {
+      "source_id": "live/Q6389287.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q6389287.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6389287.json",
+        "retrieved_at": "2026-12-12T17:48:51.316739+00:00",
+        "status": 200,
+        "size": 14438,
+        "sha256": "39d05bcb961c84c07e6855f621573c10d363beb69063c08807120018e474a11e"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q7138122.json": {
+      "source_id": "live/Q7138122.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q7138122.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7138122.json",
+        "retrieved_at": "2026-12-12T17:48:53.158700+00:00",
+        "status": 200,
+        "size": 24796,
+        "sha256": "dff10797da25ea7f1d22e265d5ee38a8565644de122cbb79904b2724849fc524"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q7179432.json": {
+      "source_id": "live/Q7179432.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q7179432.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7179432.json",
+        "retrieved_at": "2026-12-12T17:48:55.706702+00:00",
+        "status": 200,
+        "size": 31086,
+        "sha256": "3d8f602b5be6954083518e8e7ff24b224339f69c6a53b65012363550a84bd9a5"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q7333431.json": {
+      "source_id": "live/Q7333431.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q7333431.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7333431.json",
+        "retrieved_at": "2026-12-12T17:48:57.500143+00:00",
+        "status": 200,
+        "size": 23653,
+        "sha256": "e5622b1a7de69d4d2429873e83dc5f67807253cb78d122903a43cf77be30bd34"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q2277455.json": {
+      "source_id": "live/Q2277455.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q2277455.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2277455.json",
+        "retrieved_at": "2026-12-12T17:49:00.072783+00:00",
+        "status": 200,
+        "size": 37142,
+        "sha256": "c498d2a17a4b91801ca4dbc023f5a1177df6ddea1537d972cd9f0072fe2fd6cc"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q7699929.json": {
+      "source_id": "live/Q7699929.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q7699929.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7699929.json",
+        "retrieved_at": "2026-12-12T17:49:02.626254+00:00",
+        "status": 200,
+        "size": 23441,
+        "sha256": "6cbb1ee52dd1e76f38148263c5d303400a7c8ecb667e65a0dda5f7f43ed55342"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q8033060.json": {
+      "source_id": "live/Q8033060.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q8033060.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8033060.json",
+        "retrieved_at": "2026-12-12T17:49:04.935613+00:00",
+        "status": 200,
+        "size": 48580,
+        "sha256": "c2fb0b6a3d3bebc5b376be7efbc84964a22cc69d48507de4fc39c6af9df1ca6f"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q8033136.json": {
+      "source_id": "live/Q8033136.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q8033136.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8033136.json",
+        "retrieved_at": "2026-12-12T17:49:06.713851+00:00",
+        "status": 200,
+        "size": 20564,
+        "sha256": "94f1e94defe30c91704d9df222b878fdc0e271ff3c2fe8dc3a0dc88e3ff94e95"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q915760.json": {
+      "source_id": "live/Q915760.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q915760.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q915760.json",
+        "retrieved_at": "2026-12-12T17:49:09.227064+00:00",
+        "status": 200,
+        "size": 21443,
+        "sha256": "3a191f95388d76a1a03f4f1a25c8bb737f7f66bec2d53de8c46f746837e3b12f"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q1756813.json": {
+      "source_id": "live/Q1756813.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q1756813.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1756813.json",
+        "retrieved_at": "2026-12-12T17:49:11.052053+00:00",
+        "status": 200,
+        "size": 33057,
+        "sha256": "20b4e0d3947d0986633a79540709ec1727d88405b4a2ff03bf00e756240928d5"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q988077.json": {
+      "source_id": "live/Q988077.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q988077.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q988077.json",
+        "retrieved_at": "2026-12-12T17:49:12.812664+00:00",
+        "status": 200,
+        "size": 18400,
+        "sha256": "7cd327f81a2f81f59f1d4adac56e3b35dc505f934945374b13b1a414e50f77ad"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q7428250.json": {
+      "source_id": "live/Q7428250.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q7428250.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7428250.json",
+        "retrieved_at": "2026-12-12T17:49:14.599561+00:00",
+        "status": 200,
+        "size": 10067,
+        "sha256": "8b670922005120ba980717128f5318441f2f3c6529eed0030b309668b42c5967"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    },
+    "live/Q2516663.json": {
+      "source_id": "live/Q2516663.json",
+      "archive": "csc-data-audit/runs/specs/top15/us_recall3/sources/live/Q2516663.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2516663.json",
+        "retrieved_at": "2026-12-12T17:49:16.621118+00:00",
+        "status": 200,
+        "size": 22237,
+        "sha256": "8961558ab781181d0b6b023c393f014fe8b672d71fc1c89b9fe765b20b423ab0"
+      },
+      "licence": "CC0 1.0",
+      "use": "field evidence"
+    }
+  },
+  "field_source_policy": {
+    "USGS": "Federal public domain: own names, GNIS ids, points padded to eight decimals.",
+    "Census": "Federal public domain: unique incorporated parent and whole-parent single-county proof.",
+    "Wikidata": "CC0 1.0: literal own GNIS identities and parent/county federal codes.",
+    "TBB": "Evan Siroky/timezone-boundary-builder contributors and OpenStreetMap contributors, ODbL 1.0. Original 2026e land/all-zones polygons queried to assign own-point timezone identifiers. No geometry or derived coordinate copied. Retain ODbL attribution, share-alike and access obligations; derived bindings supplied in this ledger.",
+    "IANA": "Public-domain tzdata2026e data, accompanying LICENSE retained; literal US zone.tab and northamerica Zone verified.",
+    "GeoNames": "CC BY 4.0 frozen checking benchmark only; no fields copied."
+  },
+  "policy": [
+    "All existing rows unchanged. No baseline identity or classification changes. Pure additions require no migrations event.",
+    "All named publishers and these source uses are already credited in .github/licenses/SOURCES.txt; unchanged.",
+    "No proved own dated population; population and population_year omitted."
+  ]
+}
