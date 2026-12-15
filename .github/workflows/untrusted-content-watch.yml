@@ -302,6 +302,11 @@ jobs:
               const fromOutside = (pr) => !isMaintainer(pr.author_association);
               let flagged = 0;
 
+              // A pull request opened after this run started gets its creation time as its checkpoint, so the next run
+              // does not discard its memory as older than the pull request. The fast path below still re-reads any
+              // version updated after creation, so no text edited during this run is skipped.
+              const checkpoint = (pr) => Math.max(started, Date.parse(pr.created_at) || 0);
+
               // Validates PR-relative checkpoint times before either pass uses memory. Old memory has no alert record.
               const entryFor = (pr) => {
                 let entry = memory.prs[pr.number];
@@ -399,7 +404,7 @@ jobs:
                   if (entry.failures === 0 && entry.scannedHash === currentHash &&
                       (body?.id || null) === (entry.body?.id || null) &&
                       (title?.id || null) === (entry.title?.id || null)) {
-                    entry.scannedAt = started;
+                    entry.scannedAt = checkpoint(pr);
                     continue;
                   }
 
@@ -426,7 +431,7 @@ jobs:
                   entry.body = h.body;
                   entry.title = h.title;
                   entry.scannedHash = currentHash;
-                  entry.scannedAt = started;
+                  entry.scannedAt = checkpoint(pr);
                   entry.failures = 0;
                   entry.pausedAt = null;
                 } catch (e) {
