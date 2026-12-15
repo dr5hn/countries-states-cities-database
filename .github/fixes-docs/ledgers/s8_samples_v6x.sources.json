@@ -575,6 +575,76 @@
         "size": 22111,
         "sha256": "9c4ef292b1b160829e424f361def289ce19be390b610314ae53f776899c0a710"
       }
+    },
+    "runs/specs/top15/sweep8/sources/geonames_ID.zip": {
+      "path": "evidence/runs/specs/top15/sweep8/sources/geonames_ID.zip",
+      "licence": "GeoNames CC BY 4.0; no official population/year inference",
+      "role": "check",
+      "sha256": "d1ce5a6672900be023a7937faa03dd00b9fc7ad819ec7cb1ac337de4f5ae82c0",
+      "size": 10391332,
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/ID.zip",
+        "retrieved_at": "2026-12-15T11:29:53.930426+00:00",
+        "status": 200,
+        "size": 10391332,
+        "sha256": "d1ce5a6672900be023a7937faa03dd00b9fc7ad819ec7cb1ac337de4f5ae82c0"
+      }
+    },
+    "runs/specs/top15/sweep8/sources/geonames_NG.zip": {
+      "path": "evidence/runs/specs/top15/sweep8/sources/geonames_NG.zip",
+      "licence": "GeoNames CC BY 4.0; no official population/year inference",
+      "role": "check",
+      "sha256": "a434d21445ad265f8cbd8513f2739955247e49a2f3ec439669084faec6ca35f6",
+      "size": 1957932,
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/NG.zip",
+        "retrieved_at": "2026-12-15T11:29:55.725513+00:00",
+        "status": 200,
+        "size": 1957932,
+        "sha256": "a434d21445ad265f8cbd8513f2739955247e49a2f3ec439669084faec6ca35f6"
+      }
+    },
+    "runs/specs/top15/sweep8/sources/iana_zone.tab": {
+      "path": "evidence/runs/specs/top15/sweep8/sources/iana_zone.tab",
+      "licence": "IANA public domain; own-country zone.tab only",
+      "role": "check",
+      "sha256": "e2e8e31c4e10f44576c79345e76060591dbb3eef6ce14e006afc8a373caa9593",
+      "size": 18809,
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/eggert/tz/main/zone.tab",
+        "retrieved_at": "2026-12-15T11:27:50.100066+00:00",
+        "status": 200,
+        "size": 18809,
+        "sha256": "e2e8e31c4e10f44576c79345e76060591dbb3eef6ce14e006afc8a373caa9593"
+      }
+    },
+    "runs/specs/top15/sweep8/sources/jp_local_government.html": {
+      "path": "evidence/runs/specs/top15/sweep8/sources/jp_local_government.html",
+      "licence": "Official reference or retained metadata; no storage rights inferred",
+      "role": "check",
+      "sha256": "45bbe34ca1ae646fb4fcaf8093690452f36220d2e1e808196b0b86c630557197",
+      "size": 246553,
+      "receipt": {
+        "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-008006",
+        "retrieved_at": "2026-12-15T11:27:49.817103+00:00",
+        "status": 200,
+        "size": 246553,
+        "sha256": "45bbe34ca1ae646fb4fcaf8093690452f36220d2e1e808196b0b86c630557197"
+      }
+    },
+    "runs/specs/top15/sweep8/sources/timezones.geojson.zip": {
+      "path": "evidence/runs/specs/top15/sweep8/sources/timezones.geojson.zip",
+      "licence": "timezone-boundary-builder/OpenStreetMap ODbL 1.0",
+      "role": "check",
+      "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01",
+      "size": 51940158,
+      "receipt": {
+        "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip",
+        "retrieved_at": null,
+        "status": "retained archive; original HTTP status/time unavailable",
+        "size": 51940158,
+        "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01"
+      }
     }
   },
   "licence_review": "MIC Public Data License 1.0; Wikidata CC0; Open Admin Data Nigeria CC BY 4.0 supply their own observations. Pakistan rows are held unchanged. PBS, BPS and ordinary web text are check-only. JPN share-alike geometry is check-only and supplies no stored value.",
