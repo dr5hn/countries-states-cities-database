@@ -136,7 +136,7 @@ Smaller reference files (countries, states, counties, schema) live in the repo. 
 - [Database browser](https://demo.countrystatecity.in/) — query and explore live data
 - [Encyclopedia](https://countrystatecity.org/) — country profiles and insights
 - [Community Manager](https://manager.countrystatecity.in/) — submit corrections via web UI
-- [CLI](https://cli.countrystatecity.in/) — terminal access
+- [CLI](https://github.com/dr5hn/countrystatecity-npm/tree/main/packages/cli) — terminal access (`npx @countrystatecity/cli`)
 - [Kaggle](https://www.kaggle.com/datasets/darshangada/countries-states-cities-database/data) · [Data.world](https://data.world/dr5hn/country-state-city)
 
 </details>
