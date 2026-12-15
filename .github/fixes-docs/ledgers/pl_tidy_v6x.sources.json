@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "title": "top15_pl_tidy",
+  "base_commit": "c61ddc7f5b148c741309f24a647248df69918719",
+  "master_commit": "b68d20e9cfadcc06085737ea93ccd437f12004f1",
+  "pr2400_unmerged_at_build": true,
+  "ledger_sha256": "cc5799177bbb5ef1c9521bbcb2d1d88e244fc2f11ffcd407e102ab821063365f",
+  "rule_found": true,
+  "rule": "With no label, Latin-script languages take the name (an attested alias or title is kept)",
+  "rule_proof": {
+    ".github/fixes-docs/FIX_1643_SUMMARY.md:55090-55098": {
+      "path": ".github/fixes-docs/FIX_1643_SUMMARY.md",
+      "commit": "c61ddc7f5b148c741309f24a647248df69918719",
+      "blob_sha256": "75ed2574cf3cedcf1c67272b418225bf8929aaaf4d7934eeafdd9e495ca4fea8",
+      "lines": [
+        55090,
+        55098
+      ],
+      "quote": "### Fix\nRule approved by the maintainer (as in #1707), applied to all 16,706 US records with translations: a value is the\nWikidata label of the record's own item in that language (or its Wikipedia title), with a state/county qualifier\nremoved; the own item counts only when its English label/alias equals the name and its point is within 5 km. With no\nlabel, Latin-script languages take the name (an attested alias or title is kept); non-Latin values that translate the\nwords are removed, transliterations stay, and unclear ones stay unchanged (held). zh-CN titles are written in\nsimplified characters. `native` is reset to the name where it translated or added words (60 spelling variants such as\nokina, spacing and Center/Centre forms kept). 15,232 records: 100,410 values replaced, 5,580 removed, 1,180 natives. 1,003 own items failed the\ncheck (name fallback only; QIDs not changed here) and 27,018 unclear non-Latin values were left as they are."
+    },
+    ".github/fixes-docs/FIX_1615_SUMMARY.md:24-31": {
+      "path": ".github/fixes-docs/FIX_1615_SUMMARY.md",
+      "commit": "c61ddc7f5b148c741309f24a647248df69918719",
+      "blob_sha256": "513833661cf71bedaf33cdf8ef2d3ae431fd55d25565765c0441dcab351dd713",
+      "lines": [
+        24,
+        31
+      ],
+      "quote": "The first version of this fix additionally changed 11 Latin-script `translations` fields (`br`, `pt-BR`, `pt`, `nl`, `hr`, `de`, `es`, `fr`, `it`, `tr`, `pl`) to `Ahilyanagar`, on the assumption — based on the precedent set by the prior [Gurgaon → Gurugram rename](./FIX_GURGAON_GURUGRAM_RENAME.md) — that simple Latin-alphabet copies of the English name would track the rename automatically, and left `translations.hi` unchanged based on an initial (incorrectly summarized) read of Wikidata `Q223517`'s labels.\n\nBoth of those were wrong, caught by an automated PR review (Pullfrog) and independently confirmed by querying Wikidata's raw entity JSON directly (`https://www.wikidata.org/wiki/Special:EntityData/Q223517.json`) rather than a rendered/summarized page fetch:\n\n- `Q223517`'s **Hindi** (`hi`) and **Marathi** (`mr`) labels *are* `अहिल्यानगर` — the rename did propagate there. `translations.hi` needed to change; the original fix had this backwards.\n- `Q223517`'s labels for **every one of the 11 Latin-script languages touched** are still on an *old*-name form — several aren't even `Ahmednagar`; `fr`/`pt`/`pt-BR` are `Ahmadnagar`, a different transliteration entirely. None of them had adopted `Ahilyanagar`. Those 11 fields were reverted to their original pre-fix values.\n\nLesson for future similar fixes: don't infer that Latin-script \"plain copy\" translation fields will track a rename just because that pattern happened to hold in an earlier, different fix — check each per-language Wikidata label directly (via the raw `Special:EntityData/<Q-id>.json` endpoint, not a summarized page render, which can misreport which script/field it's reading) before changing it."
+    },
+    "DATA_VERSIONING.md:9-15": {
+      "path": "DATA_VERSIONING.md",
+      "commit": "c61ddc7f5b148c741309f24a647248df69918719",
+      "blob_sha256": "b89d33eb23e15d7900491a3b88f2adf5686b4b394c6f77f32c4066d1af70aa35",
+      "lines": [
+        9,
+        15
+      ],
+      "quote": "A **key** is a table plus an id, for example `cities` 1403 or `states` 1509. A key identifies one geographic entity,\nsuch as a town, a municipality or a province. It does not identify a fixed set of attributes.\n\n- Facts about the entity are corrected under the same key: its spelling, local name, translations, coordinates\n  (`latitude`, `longitude`), time zone (`timezone`), Wikidata item, type and level, and its links to a parent, county\n  or state.\n- A different entity never gets an existing key. A different settlement, territorial unit, part of a unit or"
+    },
+    "migrations/README.md:37-38": {
+      "path": "migrations/README.md",
+      "commit": "c61ddc7f5b148c741309f24a647248df69918719",
+      "blob_sha256": "482df9e2b90b9a3550d1f43a485b7bc950a2014b5903217a6c1111dd41416bc4",
+      "lines": [
+        37,
+        38
+      ],
+      "quote": "| `added_ids.jsonl` | Every id present in this release and not in the earlier one: table, id, name, file and the commit that added it. An id a reviewed restoration brought back also has `restored` (its event and retirement commits). |\n| `identity_changes.jsonl` | The reviewed unresolved snapshot (`baseline: true`) when its anchor is in the interval, then later identity decisions in first-parent order. Reviewed identity decisions on ids that kept their number at the time, with the row before and after and the current targets. A repurpose has `remediation`: the removal that retired the id and the other entity's replacement. A repurpose decided before `--from` is listed again, with `event_before_from: true`, when the removal that retires it (`retires_repurpose`) is in this interval; other earlier decisions are not repeated. |"
+    },
+    "migrations/README.md:93-99": {
+      "path": "migrations/README.md",
+      "commit": "c61ddc7f5b148c741309f24a647248df69918719",
+      "blob_sha256": "482df9e2b90b9a3550d1f43a485b7bc950a2014b5903217a6c1111dd41416bc4",
+      "lines": [
+        93,
+        99
+      ],
+      "quote": "An identity event (`\"event_type\": \"identity\"`) records a review of what an id denotes, at the commit where its record\nchanged while keeping the number (the four outcomes of decisions_4_final.md):\n- `classification`: the same entity, with its category or depth corrected. No targets.\n- `dual_role`: the row stands for a place and its unit. The target, if any, is the unit's own record (`moved_dataset`).\n- `repurpose`: the number came to denote another entity. The targets are where the earlier entity is now\n  (`prior_identity`), which must exist at the event commit. If the earlier entity has no separate record there,\n  use `targets: []` with an explicit `prior_entity`: `status` is `ended` (the entity ceased to exist) or `unrecorded`"
+    }
+  },
+  "latin_keys": [
+    "br",
+    "de",
+    "es",
+    "fr",
+    "hr",
+    "it",
+    "nl",
+    "pl",
+    "pt",
+    "pt-BR",
+    "tr"
+  ],
+  "latin_key_precedent": {
+    "path": ".github/fixes-docs/ledgers/cu_munis_v5x.jsonl",
+    "commit": "c61ddc7f5b148c741309f24a647248df69918719",
+    "id": 174001,
+    "file_sha256": "f8213ecbec978a01487bbe4944a80c84472db439b0ed2a6e5bc6bd649c058444",
+    "translation_labels": {
+      "br": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "de": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "es": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "fr": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "hr": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "it": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "nl": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "pl": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "pt": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "pt-BR": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      },
+      "tr": {
+        "fallback": true,
+        "source_label": null,
+        "value": "Sandino"
+      }
+    }
+  },
+  "canonical_key_order": [
+    "id",
+    "name",
+    "state_id",
+    "county_id",
+    "state_code",
+    "country_id",
+    "country_code",
+    "type",
+    "type_local",
+    "level",
+    "parent_id",
+    "latitude",
+    "longitude",
+    "native",
+    "population",
+    "population_year",
+    "timezone",
+    "translations",
+    "created_at",
+    "updated_at",
+    "flag",
+    "wikiDataId"
+  ],
+  "canonical_cohort_rows": 1628,
+  "receipts": {
+    "Q1105455.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1105455.json",
+      "retrieved_at": "2026-12-13T06:07:14.764906+00:00",
+      "status": 200,
+      "size": 16864,
+      "sha256": "b919928eb9ba3847b6219a84358d07dd96e2eac9ef431b67e291c7c7731d268c"
+    },
+    "Q1849576.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1849576.json",
+      "retrieved_at": "2026-12-13T06:07:00.555669+00:00",
+      "status": 200,
+      "size": 18119,
+      "sha256": "84453f5d824489a284c5b96a29879aebf43dabed70431f5fe8411f0411e622c5"
+    },
+    "Q19401642.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19401642.json",
+      "retrieved_at": "2026-12-13T06:07:22.074900+00:00",
+      "status": 200,
+      "size": 17545,
+      "sha256": "015fc9c78cac92008c9873572ade233ced5baad65c3a3b90835e4f6928c88438"
+    },
+    "Q1969011.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1969011.json",
+      "retrieved_at": "2026-12-13T06:07:07.186056+00:00",
+      "status": 200,
+      "size": 19388,
+      "sha256": "594a99af46c8e430fc593346198b343b3f4b9fd4856cf3c19c4b2aa412fd98bb"
+    },
+    "Q2027054.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2027054.json",
+      "retrieved_at": "2026-12-13T06:07:10.738745+00:00",
+      "status": 200,
+      "size": 19357,
+      "sha256": "e4e1983c02deab536c0b67081419965d5ad526504a680fa23476a6c122c48c18"
+    },
+    "Q2075305.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2075305.json",
+      "retrieved_at": "2026-12-13T06:07:05.541899+00:00",
+      "status": 200,
+      "size": 20100,
+      "sha256": "eb43837839217f25d891adedd8a88f466b11e20dd6e08868187c791818c36647"
+    },
+    "Q2146739.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2146739.json",
+      "retrieved_at": "2026-12-13T06:07:13.127934+00:00",
+      "status": 200,
+      "size": 20102,
+      "sha256": "a7188b4e791a8e3aa03b9a4d804ccdbe7893e3d57d0345dbbc3d9e69f0d920f6"
+    },
+    "Q2324499.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2324499.json",
+      "retrieved_at": "2026-12-13T06:07:16.628794+00:00",
+      "status": 200,
+      "size": 16031,
+      "sha256": "3684c9bf32e798393ae443b3dd2aa726b2c737dc77d855c92e7de4c538aba762"
+    },
+    "Q2338331.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2338331.json",
+      "retrieved_at": "2026-12-13T06:07:08.815041+00:00",
+      "status": 200,
+      "size": 17947,
+      "sha256": "9b10671c65482656fcafd89f8e8eeb651a460a02b0fd963f9575275567487ea7"
+    },
+    "Q2461214.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2461214.json",
+      "retrieved_at": "2026-12-13T06:07:02.229584+00:00",
+      "status": 200,
+      "size": 18629,
+      "sha256": "eba930f5e54b78fbac3c03adff9c2bb99784e4999597f97f44e99d24bd35b0d0"
+    },
+    "Q551003.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q551003.json",
+      "retrieved_at": "2026-12-13T06:07:23.963730+00:00",
+      "status": 200,
+      "size": 20531,
+      "sha256": "5b15e093e0bbf0f01b265483942277cdca9e5f2ae6c41d3b8d0671320c2fc700"
+    },
+    "Q556458.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q556458.json",
+      "retrieved_at": "2026-12-13T06:07:25.604986+00:00",
+      "status": 200,
+      "size": 16253,
+      "sha256": "e8caccc2c43071aee04d88f300abcbbb19b630162381ce8aae693eae766a95bb"
+    },
+    "Q631495.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q631495.json",
+      "retrieved_at": "2026-12-13T06:07:03.885048+00:00",
+      "status": 200,
+      "size": 20279,
+      "sha256": "0f300fc650a28a2404a9307be0d57733a2d2f74bb655d2e82b23d9e56a034c7d"
+    },
+    "Q693826.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q693826.json",
+      "retrieved_at": "2026-12-13T06:07:18.476760+00:00",
+      "status": 200,
+      "size": 16878,
+      "sha256": "c22c4099b9477a0413c55f9bd173564c6339825dbf091efad2f6877d66b6aeb8"
+    },
+    "Q855983.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q855983.json",
+      "retrieved_at": "2026-12-13T06:06:58.700602+00:00",
+      "status": 200,
+      "size": 35285,
+      "sha256": "7b33421f7bc0cf24d53740acb224f30ede77c9c7fedb61e4fd6c1f559834662d"
+    },
+    "Q980689.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q980689.json",
+      "retrieved_at": "2026-12-13T06:07:20.392445+00:00",
+      "status": 200,
+      "size": 18230,
+      "sha256": "4ce67a0565f7c600e97756c104e25f51d30fd17b97bd020eb4a87ba1255f8c46"
+    },
+    "gus_licence.html": {
+      "url": "https://stat.gov.pl/copyright?contrast=default",
+      "retrieved_at": "2026-12-13T06:06:57.672765+00:00",
+      "status": 200,
+      "size": 37400,
+      "sha256": "5eea00a116e88c9b9d9e1b5c567ca7eb98ecffb62d25056b0d0f0a8ccfe2d39e"
+    },
+    "pr2398-reviews.json": {
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2398/reviews",
+      "retrieved_at": "2026-12-13T06:05:16.586133+00:00",
+      "status": 200,
+      "size": 12258,
+      "sha256": "ade9dcc73b16d513dbd23c65909c225a78fb6d69e1173f2d24cbc262adfdea15"
+    },
+    "pr2400.json": {
+      "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2400",
+      "retrieved_at": "2026-12-13T06:05:17.220821+00:00",
+      "status": 200,
+      "size": 21936,
+      "sha256": "012a4920d7ff7a91709caa05e5580624bdf8dcebe5b45239448a86aa42f272f6"
+    },
+    "terc2026.zip": {
+      "url": "https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx",
+      "retrieved_at": "2026-10-20T07:58:58.011467+00:00",
+      "status": null,
+      "size": 132057,
+      "sha256": "bee14e41af381bd49a2f8ca8e0de9a857de389b637cbf5052d0ec94422aadd72"
+    },
+    "wikidata_licence.html": {
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "retrieved_at": "2026-12-13T06:06:58.053378+00:00",
+      "status": 200,
+      "size": 66259,
+      "sha256": "65c8596b64b37a701ceec5f48f8577418257ca5ea61d16d757e5b617017b309c"
+    }
+  },
+  "source_terms": {
+    "GUS": {
+      "permission": "Explicit reuse with attribution",
+      "url": "https://stat.gov.pl/copyright?contrast=default",
+      "attribution": "Source: Statistics Poland (GUS), TERYT/TERC, record effective date 2026-01-01. Own elaboration: missing Latin-script translation keys copied from the official unit name. Archive filename date 2026-06-30; retrieval date retained in receipt."
+    },
+    "Wikidata": {
+      "licence": "CC0 1.0",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "use": "Own-item identity, label-absence verification, and row 85846's Polish label (Białołęka), which replaces its misspelled pl translation; its br, hr, pt and pt-BR translations take the corrected name by the documented fallback. No other existing translation changed."
+    }
+  },
+  "migration": {
+    "events_appended": 0,
+    "reason": "Same entity spelling correction (name, native and five translations of row 85846) and translation additions for the 15 gminas; no removal, restoration or category/depth/identity decision. migrations/README.md changed_fields covers name, native and translations per language."
+  }
+}
