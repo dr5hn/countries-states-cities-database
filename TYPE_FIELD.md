@@ -160,7 +160,11 @@ checking evidence only. No ONEI population is imported.
 ### Greece
 
 In `GR.json`, `municipality` is a municipal territory (e.g. Lake Plastiras, Pangaio), not a town, and Mount
-Athos's monasteries are `religious`. To list only settlements in Greece, leave out `municipality`.
+Athos's monasteries are `religious`. The retained Lesbos regional-unit row (cities 154255) is
+`administrative district / περιφερειακή ενότητα`, level 2, under North Aegean. Counties 5093 is its
+county-table counterpart; both IDs remain and the city-table row has no city parent. To list only
+settlements in Greece, leave out `municipality` and `administrative district`; see the
+[correction ledger](.github/fixes-docs/ledgers/triage_small_v6x.jsonl).
 
 ### Netherlands
 
@@ -402,11 +406,39 @@ under its level-1 municipality, bound by its own MOI township code. Mountain ind
 own councils, are not covered by this rule. #1935 typed the first 163 city districts this way. The settlement filter
 includes both `district` and `section`, so its result is unchanged.
 
-### United Kingdom (Scotland)
+### United Kingdom
 
 A Scottish NRS locality (own S19 code) sits at level 3: Scotland (level 1), council area (level 2), locality
 (level 3). Historic parishes are not a current tier, so they do not add a level. Only the level changes; type and
 links are kept, and village status is not inferred from the locality code.
+
+For England, Wales and Northern Ireland, the merged
+[gb_tld_v6x](.github/fixes-docs/ledgers/gb_tld_v6x.jsonl),
+[gb_city_v6x](.github/fixes-docs/ledgers/gb_city_v6x.jsonl) and
+[gb_city2_v6x](.github/fixes-docs/ledgers/gb_city2_v6x.jsonl) packages apply these mappings:
+
+- England and Wales: an own ONS built-up area is `town / built-up area` or
+  `village / built-up area`; the reviewed ONS Minor size class maps to village and the other
+  admitted sizes to town. A bound 2011 ONS built-up area sub-division has
+  `type_local: built-up area sub-division`; its independently proved town, village or section
+  type is retained. A 2011 sub-division is not 2022 built-up-area geography.
+- A proved own English civil parish or Welsh community keeps its legal scope. The reviewed
+  town council style maps to `town / town`; the other admitted parish/community rows map to
+  `village / civil parish` in England or `village / community` in Wales.
+- Northern Ireland: a proved own NISRA statistical settlement is `town / settlement` for
+  published bands A–E and `village / settlement` for F–H. Official UK city status maps to
+  `city / city`. A settlement band alone does not establish legal city status.
+- The later own-item corrections map town or market town to `town`, village to `village`,
+  and suburb, area of London, neighbourhood or central business district to `section`.
+  Generic settlement, administrative or resort classes alone do not decide the type.
+  These type-only corrections do not supply a local designation or level.
+
+Depth follows the proved current district/state chain: level 4 below an English two-tier
+county and district, and level 3 below a single-tier English authority, Welsh principal area
+or Northern Ireland district. Legal parish/community and statistical settlement scopes
+remain distinct. A local designation, level, county or city parent is set only where its
+own binding is proved; an unavailable binding stays held.
+
 
 ### Italy
 
@@ -463,6 +495,7 @@ historical_capital
 ```
 
 In Cuba, Mexico, Greece and the United States, also exclude `municipality` (the municipal territory; see [Cuba](#cuba), [Mexico](#mexico), [Greece](#greece), [United States](#united-states)).
+In Greece, also exclude `administrative district` (a regional unit).
 Romanian comune and Polish gminy stay in until v7 reviews their seats, because many seats have no row of their own yet; see [Romania](#romania) and [Poland](#poland).
 US legacy territorial towns retained as `town`, and Bethel Park, PA (112287), are explicit limitations; see the US section.
 In Vietnam, also exclude `municipality`: since the July 2025 reform it is a commune, ward or special zone (`xã`, `phường`,
@@ -493,6 +526,7 @@ WHERE (
   )
 )
 AND (country_code NOT IN ('CU', 'MX', 'GR', 'VN', 'US') OR type IS NULL OR type <> 'municipality')  -- CU/MX/GR/VN/US municipality = territory
+AND (country_code <> 'GR' OR type IS NULL OR type <> 'administrative district')  -- GR regional unit
 AND NOT (country_code = 'NL' AND name LIKE 'Gemeente %')  -- NL municipal territory beside its town
 AND latitude IS NOT NULL
 AND longitude IS NOT NULL;
@@ -516,6 +550,7 @@ const EXCLUDED_TYPES = new Set([
 const settlements = cities.filter(
   (c) => !EXCLUDED_TYPES.has(c.type)
     && !(['CU', 'MX', 'GR', 'VN', 'US'].includes(c.country_code) && c.type === 'municipality') // CU/MX/GR/VN/US municipality = territory
+    && !(c.country_code === 'GR' && c.type === 'administrative district') // GR regional unit
     && !(c.country_code === 'NL' && c.name.startsWith('Gemeente ')) // NL municipal territory beside its town
     && c.latitude != null && c.longitude != null
 );

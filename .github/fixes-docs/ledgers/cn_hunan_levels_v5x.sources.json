@@ -1,0 +1,43 @@
+{
+  "base_commit": [
+    "74c668928c52405da76868363db9049f6ee7f09b"
+  ],
+  "full_ledger_sha256": "93183c97df7f4f9e327038bbc3e9f0c6863445241cf10a56df4ac662eaf1b3c9",
+  "ledger": "cn_hunan_levels_v5x.jsonl",
+  "methods": [
+    "MCA division tree (dmfw.mca.gov.cn) exact name match under the province: county and county-level-city parent link re-derived from the official hierarchy (level 3)",
+    "Prefecture-level row re-derived from its MCA tier-2 node: level 2 once every county of the node is proved to be a child",
+    "Township row re-linked to its MCA county node; level 4 from the official hierarchy",
+    "identity audit hold: the row stays byte-identical, or a duplicate same-entity candidate is kept linked as MCA's single node; either way it is kept through v6.x; any removal is a v7 question (binding.duplicate_of / duplicate_evidence carry the evidence)",
+    "no assertion; row already at official-hierarchy depth and correctly linked (byte-identical to base)"
+  ],
+  "note": "In the ledger, `sources` holds indices into the manifest's `sources`, and method fields hold indices into `methods`. methods[3] marks held rows (identity-audit hold; rows kept through v6.x; any removal is a v7 question); methods[4] marks unchanged rows (byte-identical to base). Source 1 records the cited CN.json blob's own sha256 at the cited commit.",
+  "records": 239,
+  "sources": [
+    {
+      "edition": "MCA xzqh version publish 2026-10-10 (dmfw.mca.gov.cn tree fetched 2026-10-10T11:38:56)",
+      "retrieved_at": "2026-10-10",
+      "sha256": "30150e4c63b24f31d8b063f248efc7c7c41ec94f14c3436adfa251502e195151",
+      "url": "https://dmfw.mca.gov.cn/XzqhVersionPublish.html"
+    },
+    {
+      "edition": "74c668928c52405da76868363db9049f6ee7f09b",
+      "licence": "ODbL-1.0; existing data used only to correct depth and parent links",
+      "retrieved_at": "2026-12-16",
+      "sha256": "c205fc102fcb5879593a51820a64c1446befe1224554837d82cb7ae757a1daf3",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/contributions/cities/CN.json"
+    },
+    {
+      "licence": "CC0-1.0; Wikidata structured claims",
+      "retrieved_at": "2026-12-16",
+      "sha256": "6265b893c4b2405b540847f80a5af91e17e2f7ffb0caab391adc6c4d0a411088",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q14301389.json"
+    },
+    {
+      "licence": "CC0-1.0; Wikidata structured claims",
+      "retrieved_at": "2026-12-16",
+      "sha256": "322354a05d1a793dcb69690674ae012d26f583b03fe6a4ef2507245f1985d9ef",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10865686.json"
+    }
+  ]
+}
