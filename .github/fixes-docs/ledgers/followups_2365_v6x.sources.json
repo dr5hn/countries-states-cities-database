@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "base_commit": "74c668928c52405da76868363db9049f6ee7f09b",
+  "ledger": {
+    "path": ".github/fixes-docs/ledgers/followups_2365_v6x.jsonl",
+    "sha256": "17015f2505c98ee8f772de315a99f96ecb1d52469387cb88a9caa952ea6ad0d3"
+  },
+  "counts": {
+    "base_commit": "74c668928c52405da76868363db9049f6ee7f09b",
+    "before": {
+      "IT": 10265,
+      "FR": 10684,
+      "ES": 9118
+    },
+    "after": {
+      "IT": 10266,
+      "FR": 10685,
+      "ES": 9118
+    },
+    "added": 2,
+    "changed_existing": 3,
+    "migration_events": 3,
+    "held": [
+      "El Barraco duplicate removal for v7",
+      "El Barraco 152704 point"
+    ],
+    "new_ids": [
+      212400,
+      212401
+    ]
+  },
+  "sources": {
+    "check/timezones.geojson.zip": {
+      "publisher": "Evan Siroky and timezone-boundary-builder contributors; OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "role": "check-only; own-point timezone containment",
+      "kept_body": "runs/specs/triage/followups_2365/sources/check/timezones.geojson.zip",
+      "receipt": {
+        "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip",
+        "retrieval_time": "2026-11-24T10:47:27.014298+00:00",
+        "status": 200,
+        "size": 51940158,
+        "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01"
+      }
+    },
+    "cities1000.zip": {
+      "publisher": "GeoNames",
+      "licence": "CC BY 4.0",
+      "role": "frozen recall benchmark and own-feature IANA timezone identifiers",
+      "kept_body": "runs/specs/triage/followups_2365/sources/cities1000.zip",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/cities1000.zip",
+        "retrieval_time": "2026-11-14T08:12:04.457147+00:00",
+        "status": 200,
+        "size": 11095530,
+        "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+      }
+    },
+    "es/cnig_terms.html": {
+      "publisher": "IGN Spain / CNIG",
+      "licence": "CC BY 4.0",
+      "role": "own singular point, municipal geometry, own nucleus code or source rights",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/cnig_terms.html",
+      "receipt": {
+        "url": "https://centrodedescargas.cnig.es/CentroDescargas/politica-datos",
+        "retrieval_time": "2026-11-17T16:19:17.118962+00:00",
+        "status": 200,
+        "size": 47364,
+        "sha256": "618af4da6735167a366898c75fe5d6c11fc716073cd65d9f346b90b7ffc968c0"
+      }
+    },
+    "es/el-barraco-own.json": {
+      "publisher": "IGN Spain / CNIG",
+      "licence": "CC BY 4.0",
+      "role": "own singular point, municipal geometry, own nucleus code or source rights",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/el-barraco-own.json",
+      "receipt": {
+        "url": "https://www.ign.es/wfs-inspire/ngbe?service=WFS&version=2.0.0&request=GetFeature&typenames=gn%3ANamedPlace&srsName=urn%3Aogc%3Adef%3Acrs%3AOGC%3A1.3%3ACRS84&bbox=-4.67%2C40.45%2C-4.61%2C40.50%2Curn%3Aogc%3Adef%3Acrs%3AOGC%3A1.3%3ACRS84&count=10000&outputFormat=application%2Fgeo%2Bjson",
+        "retrieval_time": "2026-12-15T21:04:55.860023+00:00",
+        "status": 200,
+        "size": 154891,
+        "sha256": "927906d3075aeada79a2b3c3f358a9ce97393905cf884b92299f29e8cc5d7f5e"
+      }
+    },
+    "es/expanded_ign/36959.json": {
+      "publisher": "IGN Spain / CNIG",
+      "licence": "CC BY 4.0",
+      "role": "own singular point, municipal geometry, own nucleus code or source rights",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/expanded_ign/36959.json",
+      "receipt": {
+        "url": "https://www.ign.es/wfs-inspire/ngbe?service=WFS&version=2.0.0&request=GetFeature&typenames=gn%3ANamedPlace&srsName=urn%3Aogc%3Adef%3Acrs%3AOGC%3A1.3%3ACRS84&bbox=0.5670654788975278%2C40.59167%2C0.6329345211024722%2C40.64167%2Curn%3Aogc%3Adef%3Acrs%3AOGC%3A1.3%3ACRS84&count=10000&outputFormat=application%2Fgeo%2Bjson",
+        "retrieval_time": "2026-12-07T12:06:07.236823+00:00",
+        "status": 200,
+        "size": 110921,
+        "sha256": "b03db6015ac3b2cb81607fed2f89a831ed1b5b72e1ad8ee8e9c8e1d39b53e762"
+      }
+    },
+    "es/ign_licence.pdf": {
+      "publisher": "IGN Spain / CNIG",
+      "licence": "CC BY 4.0",
+      "role": "own singular point, municipal geometry, own nucleus code or source rights",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/ign_licence.pdf",
+      "receipt": {
+        "url": "https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf",
+        "retrieval_time": "2026-11-17T16:19:59.075614+00:00",
+        "status": 200,
+        "size": 145381,
+        "sha256": "48b745c62276e4d5ae8870922b9db89d276e9b339f66e3d1f9eea6379f2957d9"
+      }
+    },
+    "es/lineas_limite_gml.zip": {
+      "publisher": "IGN Spain / CNIG",
+      "licence": "CC BY 4.0",
+      "role": "own singular point, municipal geometry, own nucleus code or source rights",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/lineas_limite_gml.zip",
+      "receipt": {
+        "url": "https://centrodedescargas.cnig.es/CentroDescargas/documentos/atom/au/lineas_limite_gml.zip",
+        "retrieval_time": "2026-11-24T10:24:32.670080+00:00",
+        "status": 200,
+        "size": 66245318,
+        "sha256": "5bd73c530af995c05da8d9ff4e3d293f62d0dc91c5e48ee773fe881716c108a6"
+      }
+    },
+    "es/ngbe_capabilities.xml": {
+      "publisher": "IGN Spain / CNIG",
+      "licence": "CC BY 4.0",
+      "role": "own singular point, municipal geometry, own nucleus code or source rights",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/ngbe_capabilities.xml",
+      "receipt": {
+        "url": "https://www.ign.es/wfs-inspire/ngbe?SERVICE=WFS&REQUEST=GetCapabilities",
+        "retrieval_time": "2026-12-02T01:31:48.128252+00:00",
+        "status": 200,
+        "size": 29919,
+        "sha256": "b78abfa511254c579a914baaac5958a57bd4676dd88667be6cd625fd361edf63"
+      }
+    },
+    "es/nomenclator2025.zip": {
+      "publisher": "INE Spain",
+      "licence": "CC BY 4.0",
+      "role": "own singular point, municipal geometry, own nucleus code or source rights",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/nomenclator2025.zip",
+      "receipt": {
+        "url": "https://www.ine.es/nomen_files/nacional/es/Nacional_2025.zip",
+        "retrieval_time": "2026-10-20T08:17:27.987798+00:00",
+        "status": 200,
+        "size": 20973924,
+        "sha256": "960f268774cfb0c61d6b587d7822c0a943b004f6f01c130300b9be296b31c979"
+      }
+    },
+    "es/qlever_selected_codes.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/es/qlever_selected_codes.json",
+      "receipt": {
+        "url": "https://qlever.dev/api/wikidata",
+        "retrieval_time": "2026-12-07T12:06:18.553239+00:00",
+        "status": 200,
+        "size": 2710,
+        "sha256": "c000d1bdcf5e38b7f96f6032a2e859067f713cf60aeeb3fc5ec54714355ece4c"
+      }
+    },
+    "fr/COG2025.zip": {
+      "publisher": "INSEE",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/COG2025.zip",
+      "receipt": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8377162/cog_ensemble_2025_csv.zip",
+        "retrieval_time": "2026-11-14T11:00:26.482110+00:00",
+        "status": 200,
+        "size": 1943027,
+        "sha256": "89329a7fc6669e215f90d557b123a7eb83cb926cdb769946b1a9a8bf19bc12d9"
+      }
+    },
+    "fr/COG2026.zip": {
+      "publisher": "INSEE",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/COG2026.zip",
+      "receipt": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8740222/cog_ensemble_2026_csv.zip",
+        "retrieval_time": "2026-11-14T11:00:01.001392+00:00",
+        "status": 200,
+        "size": 1961824,
+        "sha256": "5c037e2977c9d476cfe2e7b7f923bbe09a87cbe448c59e492a71ef6a917aa53f"
+      }
+    },
+    "fr/chefs_175.json": {
+      "publisher": "IGN France",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/chefs_175.json",
+      "receipt": {
+        "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ADMINEXPRESS-COG.2026%3Achef_lieu_de_commune&count=200&outputFormat=application%2Fjson&srsName=EPSG%3A4326&CQL_FILTER=code_insee_de_la_commune+IN+%28%2783104%27%2C%2783113%27%2C%2784071%27%2C%2784102%27%2C%2784108%27%2C%2785010%27%2C%2785210%27%2C%2785273%27%2C%2786041%27%2C%2786245%27%2C%2786246%27%2C%2788090%27%2C%2788095%27%2C%2788424%27%2C%2789086%27%2C%2791458%27%2C%2793048%27%2C%2793078%27%2C%2794043%27%2C%2794069%27%2C%2795566%27%29",
+        "retrieval_time": "2026-12-07T11:23:48.647087+00:00",
+        "status": 200,
+        "size": 11491,
+        "sha256": "0ba31547c6cf56343edb046e2c667e991ac1fdd3594c7b333bd10577c8bc2e61"
+      }
+    },
+    "fr/cog_page.html": {
+      "publisher": "INSEE",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/cog_page.html",
+      "receipt": {
+        "url": "https://www.insee.fr/fr/information/2560452",
+        "retrieval_time": "2026-12-15T21:10:08.326135+00:00",
+        "status": 200,
+        "size": 59926,
+        "sha256": "e348c4a50837a5b4cb52eef86e75bda2e237ea2c94907fe2252fbc69332fcaa0"
+      }
+    },
+    "fr/commune62588.json": {
+      "publisher": "IGN France",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/commune62588.json",
+      "receipt": {
+        "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typenames=ADMINEXPRESS-COG.2026%3Acommune&outputFormat=application%2Fjson&srsName=EPSG%3A4326&CQL_FILTER=code_insee%3D%2762588%27",
+        "retrieval_time": "2026-12-15T20:53:37.376636+00:00",
+        "status": 200,
+        "size": 11152,
+        "sha256": "e54bb4c60dcbe6c24ea36dfb1ebb13c6a0fe33a8cfea8288f2b401062be0cbd4"
+      }
+    },
+    "fr/communes_175.json": {
+      "publisher": "IGN France",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/communes_175.json",
+      "receipt": {
+        "url": "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=ADMINEXPRESS-COG.2026%3Acommune&count=200&outputFormat=application%2Fjson&srsName=EPSG%3A4326&CQL_FILTER=code_insee+IN+%28%2783104%27%2C%2783113%27%2C%2784071%27%2C%2784102%27%2C%2784108%27%2C%2785010%27%2C%2785210%27%2C%2785273%27%2C%2786041%27%2C%2786245%27%2C%2786246%27%2C%2788090%27%2C%2788095%27%2C%2788424%27%2C%2789086%27%2C%2791458%27%2C%2793048%27%2C%2793078%27%2C%2794043%27%2C%2794069%27%2C%2795566%27%29",
+        "retrieval_time": "2026-12-07T11:23:43.528142+00:00",
+        "status": 200,
+        "size": 458863,
+        "sha256": "512d7c931e7822b63e34916ba4e644b57264cc697ec846600bb2ccb99539a582"
+      }
+    },
+    "fr/ign_admin_catalogue.json": {
+      "publisher": "IGN France",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/ign_admin_catalogue.json",
+      "receipt": {
+        "url": "https://www.data.gouv.fr/api/1/datasets/admin-express/",
+        "retrieval_time": "2026-11-16T05:56:35.121634+00:00",
+        "status": 200,
+        "size": 610183,
+        "sha256": "eb26d6e82c4c4db03706aced714e96f8acc3867c94446aeab75ff15e4f1d1204"
+      }
+    },
+    "fr/ign_admin_product.html": {
+      "publisher": "IGN France",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/ign_admin_product.html",
+      "receipt": {
+        "url": "https://geoservices.ign.fr/adminexpress",
+        "retrieval_time": "2026-11-16T05:56:38.002777+00:00",
+        "status": 200,
+        "size": 115512,
+        "sha256": "00699ae78cbc684bd21d071c099d3ee484979872c8b85e05c152f9fbf086356f"
+      }
+    },
+    "fr/montreuil-discovery.json": {
+      "publisher": "Wikipedia contributors",
+      "licence": "CC BY-SA 4.0",
+      "role": "check-only; item discovery; no stored values",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/montreuil-discovery.json",
+      "receipt": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Montreuil-sur-Mer&prop=pageprops&format=json",
+        "retrieval_time": "2026-12-15T20:53:35.387326+00:00",
+        "status": 200,
+        "size": 320,
+        "sha256": "104b48a42123bb474686dec3eaa00ff8483ee3b6d9e51d698b9bce7afaf37697"
+      }
+    },
+    "fr/open_licence_2.md": {
+      "publisher": "Etalab",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/open_licence_2.md",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/etalab/licence-ouverte/master/LO.md",
+        "retrieval_time": "2026-11-16T04:54:43.702239+00:00",
+        "status": 200,
+        "size": 8026,
+        "sha256": "a1deb9d7554ad10e041dbd7440b3dec0ac0d3679f9e1655ee9d850908b015995"
+      }
+    },
+    "fr/population2023.zip": {
+      "publisher": "INSEE",
+      "licence": "Licence Ouverte 2.0",
+      "role": "own commune code, geometry, chief-place point, population and legal-unit hierarchy",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/population2023.zip",
+      "receipt": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8680726/ensemble.zip",
+        "retrieval_time": "2026-11-14T11:00:00.996831+00:00",
+        "status": 200,
+        "size": 1032385,
+        "sha256": "5174fc225398a4c072fb8bb5298b7ccf30c017834c7a4171f44787379d83b3f5"
+      }
+    },
+    "fr/qlever_identity.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/qlever_identity.json",
+      "receipt": {
+        "url": "https://qlever.dev/api/wikidata",
+        "retrieval_time": "2026-11-16T10:43:22.540922+00:00",
+        "status": 200,
+        "size": 2127746,
+        "sha256": "3f2a1f8eeea84b11be11c5b11704bd494d0c56a7bec959bc7277b01997750e89"
+      }
+    },
+    "fr/qlever_places.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/fr/qlever_places.json",
+      "receipt": {
+        "url": "https://qlever.dev/api/wikidata",
+        "retrieval_time": "2026-11-16T10:54:21.377227+00:00",
+        "status": 200,
+        "size": 341426,
+        "sha256": "9e728be4d708fa45212f793b582d241045c00f8b2d7a6d065cc9ccc3265c5b2e"
+      }
+    },
+    "github/final-open-prs.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/final-open-prs.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls?state=open&per_page=100",
+        "retrieval_time": "2026-12-15T21:07:29.937669+00:00",
+        "status": 200,
+        "size": 134873,
+        "sha256": "4b5cead541d212c10d3d91f811ee864bc11cc8460e23183c047a5cd651d743b6"
+      }
+    },
+    "github/final-pr-2330-files.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/final-pr-2330-files.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2330/files?per_page=100",
+        "retrieval_time": "2026-12-15T21:07:32.848749+00:00",
+        "status": 200,
+        "size": 28323,
+        "sha256": "ad35dc8bc5cf77d0e6135a1792d22a522c57044a3db4761233c1b17eedff8ba4"
+      }
+    },
+    "github/final-pr-2333-files.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/final-pr-2333-files.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2333/files?per_page=100",
+        "retrieval_time": "2026-12-15T21:07:32.260376+00:00",
+        "status": 200,
+        "size": 30352,
+        "sha256": "08c6a849feed86c41d4cf766024d414ff3014bf5a3704874514e8ee6afa77f59"
+      }
+    },
+    "github/final-pr-2335-files.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/final-pr-2335-files.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2335/files?per_page=100",
+        "retrieval_time": "2026-12-15T21:07:31.641186+00:00",
+        "status": 200,
+        "size": 28823,
+        "sha256": "661073b61387a692b78d40c73d8cc74c8e81e24cfbd0c6e06250f34a959471a3"
+      }
+    },
+    "github/final-pr-2339-files.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/final-pr-2339-files.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2339/files?per_page=100",
+        "retrieval_time": "2026-12-15T21:07:31.058323+00:00",
+        "status": 200,
+        "size": 28832,
+        "sha256": "45f247cd2505f719fcc8e5632b476b1000fe7c57547ee6078649be056a4cc084"
+      }
+    },
+    "github/final-pr-2452-files.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/final-pr-2452-files.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2452/files?per_page=100",
+        "retrieval_time": "2026-12-15T21:07:30.466581+00:00",
+        "status": 200,
+        "size": 1283,
+        "sha256": "00b00f8eef313840f244207e9e674d2bd78c6f3478f68ea0a3395dd24c486f24"
+      }
+    },
+    "github/issue2365-comments.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/issue2365-comments.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/issues/2365/comments?per_page=100",
+        "retrieval_time": "2026-12-15T20:49:57.425809+00:00",
+        "status": 200,
+        "size": 6444,
+        "sha256": "c02ef3dbf71eec7282f2ad0b8572b8a66edfa91c251e8e3b729760b3e2ce01ca"
+      }
+    },
+    "github/issue2365.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/issue2365.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/issues/2365",
+        "retrieval_time": "2026-12-15T20:49:56.913309+00:00",
+        "status": 200,
+        "size": 6086,
+        "sha256": "c6bfe94e33582f29c2084153bed8f915e6fef7ade5ae137b2ca652da2bcbb79f"
+      }
+    },
+    "github/open-prs-1.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/open-prs-1.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls?state=open&per_page=100&page=1",
+        "retrieval_time": "2026-12-15T20:49:57.926271+00:00",
+        "status": 200,
+        "size": 134873,
+        "sha256": "4b5cead541d212c10d3d91f811ee864bc11cc8460e23183c047a5cd651d743b6"
+      }
+    },
+    "github/pr-2330-files-1.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/pr-2330-files-1.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2330/files?per_page=100&page=1",
+        "retrieval_time": "2026-12-15T20:50:00.773330+00:00",
+        "status": 200,
+        "size": 28323,
+        "sha256": "ad35dc8bc5cf77d0e6135a1792d22a522c57044a3db4761233c1b17eedff8ba4"
+      }
+    },
+    "github/pr-2333-files-1.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/pr-2333-files-1.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2333/files?per_page=100&page=1",
+        "retrieval_time": "2026-12-15T20:50:00.217133+00:00",
+        "status": 200,
+        "size": 30352,
+        "sha256": "08c6a849feed86c41d4cf766024d414ff3014bf5a3704874514e8ee6afa77f59"
+      }
+    },
+    "github/pr-2335-files-1.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/pr-2335-files-1.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2335/files?per_page=100&page=1",
+        "retrieval_time": "2026-12-15T20:49:59.645136+00:00",
+        "status": 200,
+        "size": 28823,
+        "sha256": "661073b61387a692b78d40c73d8cc74c8e81e24cfbd0c6e06250f34a959471a3"
+      }
+    },
+    "github/pr-2339-files-1.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/pr-2339-files-1.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2339/files?per_page=100&page=1",
+        "retrieval_time": "2026-12-15T20:49:59.050429+00:00",
+        "status": 200,
+        "size": 28832,
+        "sha256": "45f247cd2505f719fcc8e5632b476b1000fe7c57547ee6078649be056a4cc084"
+      }
+    },
+    "github/pr-2452-files-1.json": {
+      "publisher": "GitHub issue and PR authors",
+      "licence": "No blanket open licence established",
+      "role": "check-only; task context and overlap",
+      "kept_body": "runs/specs/triage/followups_2365/sources/github/pr-2452-files-1.json",
+      "receipt": {
+        "url": "https://api.github.com/repos/dr5hn/countries-states-cities-database/pulls/2452/files?per_page=100&page=1",
+        "retrieval_time": "2026-12-15T20:49:58.489318+00:00",
+        "status": 200,
+        "size": 1283,
+        "sha256": "00b00f8eef313840f244207e9e674d2bd78c6f3478f68ea0a3395dd24c486f24"
+      }
+    },
+    "it/comune_boundaries2026.zip": {
+      "publisher": "Istituto Nazionale di Statistica (ISTAT)",
+      "licence": "CC BY 4.0",
+      "role": "own census centre name, class, point, 2021 count and current containing comune geometry",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/comune_boundaries2026.zip",
+      "receipt": {
+        "url": "https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip",
+        "retrieval_time": "2026-10-08 archived, SHA-256 reverified 2026-10-23",
+        "status": null,
+        "size": 10450609,
+        "sha256": "b011a590656c3a3ebc297fba80726a376aa843b6f164641cf6a4a990021a81d6"
+      }
+    },
+    "it/istat_editions_current.html": {
+      "publisher": "Istituto Nazionale di Statistica (ISTAT)",
+      "licence": "CC BY 4.0",
+      "role": "own census centre name, class, point, 2021 count and current containing comune geometry",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/istat_editions_current.html",
+      "receipt": {
+        "url": "https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/",
+        "retrieval_time": "2026-12-07T10:20:47.275291+00:00",
+        "status": 200,
+        "size": 153403,
+        "sha256": "86523f57870ec135847f4b12b21f544fae2d0b6cf49ba12b125d3dc66b1a1899"
+      }
+    },
+    "it/istat_terms_current.html": {
+      "publisher": "Istituto Nazionale di Statistica (ISTAT)",
+      "licence": "CC BY 4.0",
+      "role": "own census centre name, class, point, 2021 count and current containing comune geometry",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/istat_terms_current.html",
+      "receipt": {
+        "url": "https://www.istat.it/note-legali/",
+        "retrieval_time": "2026-12-07T10:20:48.709947+00:00",
+        "status": 200,
+        "size": 109652,
+        "sha256": "6f86473b7e8c16dd67c4ddd74ee7f87b1f735c6072406da3230681f399af5688"
+      }
+    },
+    "it/locality2021.zip": {
+      "publisher": "Istituto Nazionale di Statistica (ISTAT)",
+      "licence": "CC BY 4.0",
+      "role": "own census centre name, class, point, 2021 count and current containing comune geometry",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/locality2021.zip",
+      "receipt": {
+        "url": "https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip",
+        "retrieval_time": "2026-10-23T09:19:16.419657+00:00",
+        "status": 200,
+        "size": 20976441,
+        "sha256": "67ba8a957b9c1ea21ed6144cc33ec1ac3c3a0b1370ba4443452e63ae37e2b9f9"
+      }
+    },
+    "it/locality_polygons.zip": {
+      "publisher": "Istituto Nazionale di Statistica (ISTAT)",
+      "licence": "CC BY 4.0",
+      "role": "own census centre name, class, point, 2021 count and current containing comune geometry",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/locality_polygons.zip",
+      "receipt": {
+        "url": "https://www.istat.it/storage/cartografia/basi_territoriali/2021/Localita_21.zip",
+        "retrieval_time": "2026-10-11T15:19:47.453238+00:00",
+        "status": 200,
+        "size": 254796317,
+        "sha256": "c65d59f44bfd20e935409c769b36a3a29d6e07289d85e869e659ab0403fda668"
+      }
+    },
+    "it/qlever_code_detail.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/qlever_code_detail.json",
+      "receipt": {
+        "url": "https://qlever.dev/api/wikidata?query=PREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E+PREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E+SELECT+%3Fitem+%3Fcode+%3Fname+%3Fparent+%3Fcoord+%3Fclass+WHERE+%7B+%3Fitem+wdt%3AP635+%3Fcode+.+OPTIONAL+%7B+%3Fitem+rdfs%3Alabel+%3Fname+.+FILTER%28LANG%28%3Fname%29+IN+%28%22it%22%2C%22en%22%29%29+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP131+%3Fparent+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Fclass+%7D+%7D&format=json",
+        "retrieval_time": "2026-11-21T06:15:55.475613+00:00",
+        "status": 200,
+        "size": 8443620,
+        "sha256": "1e16f474f4004eb08867fad324fb510405d40b1c131efc29e9d18aa572280038"
+      }
+    },
+    "it/qlever_gn.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/qlever_gn.json",
+      "receipt": {
+        "url": "https://qlever.dev/api/wikidata",
+        "retrieval_time": "2026-12-07T10:20:44.552627+00:00",
+        "status": 200,
+        "size": 99950,
+        "sha256": "0590279d9e3a786a81dc426fab4e374bb2d14a30d1d4728f71c0f5421d25ddfe"
+      }
+    },
+    "it/qlever_localities.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/it/qlever_localities.json",
+      "receipt": {
+        "url": "https://qlever.dev/api/wikidata",
+        "retrieval_time": "2026-11-21T06:17:17.651748+00:00",
+        "status": 200,
+        "size": 2202185,
+        "sha256": "4dd00aee1ea975850ac16e39b19472b8401867eceede9b883e7dd07d1025bdcb"
+      }
+    },
+    "licences/geonames.html": {
+      "publisher": "GeoNames",
+      "licence": "CC BY 4.0",
+      "role": "frozen recall benchmark and own-feature IANA timezone identifiers",
+      "kept_body": "runs/specs/triage/followups_2365/sources/licences/geonames.html",
+      "receipt": {
+        "url": "https://www.geonames.org/export/",
+        "retrieval_time": "2026-11-14T08:12:07.696662+00:00",
+        "status": 200,
+        "size": 30795,
+        "sha256": "d93b90224e48e2f27a6d7d60719b45ea5e99c82f8277343a4f254d2f0d09c417"
+      }
+    },
+    "licences/wikidata.html": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/licences/wikidata.html",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+        "retrieval_time": "2026-11-16T10:45:56.753984+00:00",
+        "status": 200,
+        "size": 64923,
+        "sha256": "38673d7feb652e8d300cd09b3540d9ab09873efbd97dd0f19f67154ca42a41dd"
+      }
+    },
+    "live/Q1194038.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q1194038.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1194038.json",
+        "retrieval_time": "2026-12-15T21:04:27.737241+00:00",
+        "status": 200,
+        "size": 16812,
+        "sha256": "157f8131bae9edcca7c934a22d10a72c40cae4bd1f6ccfff3a1d6052a0ff9f2a"
+      }
+    },
+    "live/Q120172391.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q120172391.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q120172391.json",
+        "retrieval_time": "2026-12-15T20:53:34.509414+00:00",
+        "status": 200,
+        "size": 12563,
+        "sha256": "d47da57c9f0c779a47f19bf9179362afa2f43f04b8db3055585a97f35ad03d17"
+      }
+    },
+    "live/Q131606967.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q131606967.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131606967.json",
+        "retrieval_time": "2026-12-15T21:04:26.632186+00:00",
+        "status": 200,
+        "size": 11393,
+        "sha256": "cc91ca42e86b6f547344aa072d756edaa312d2203b3314efe5011fa093322dfe"
+      }
+    },
+    "live/Q18449644.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q18449644.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18449644.json",
+        "retrieval_time": "2026-12-15T20:53:28.966631+00:00",
+        "status": 200,
+        "size": 4078,
+        "sha256": "5dcebdbdaf22ee752159d7379a563e43b984241a50a74f9cafa1184e02902ce3"
+      }
+    },
+    "live/Q193370.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q193370.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q193370.json",
+        "retrieval_time": "2026-12-15T20:53:31.186918+00:00",
+        "status": 200,
+        "size": 125273,
+        "sha256": "38d132408ebb91095682a277cd280b95c4df0f05d6f49daf684532ff834f45e3"
+      }
+    },
+    "live/Q213344.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q213344.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q213344.json",
+        "retrieval_time": "2026-12-15T20:53:36.161532+00:00",
+        "status": 200,
+        "size": 85345,
+        "sha256": "6d84ddd0b8d9e71ca2cf6739d3edea733bb3b5569bfd647785158a6db2a6bf5e"
+      }
+    },
+    "live/Q23992301.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q23992301.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23992301.json",
+        "retrieval_time": "2026-12-15T20:53:32.294316+00:00",
+        "status": 200,
+        "size": 19436,
+        "sha256": "e25d87784807d7a5a1744d094446edd860028b81b489ef1d366828add24e3701"
+      }
+    },
+    "live/Q24003173.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q24003173.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q24003173.json",
+        "retrieval_time": "2026-12-15T20:53:33.398288+00:00",
+        "status": 200,
+        "size": 12563,
+        "sha256": "d47da57c9f0c779a47f19bf9179362afa2f43f04b8db3055585a97f35ad03d17"
+      }
+    },
+    "live/Q341096.json": {
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "own item, code, structured English sitelink title and redirect evidence",
+      "kept_body": "runs/specs/triage/followups_2365/sources/live/Q341096.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q341096.json",
+        "retrieval_time": "2026-12-15T20:53:30.077951+00:00",
+        "status": 200,
+        "size": 66235,
+        "sha256": "b60f70a53dcb3f2273270dc3c9de9db62a04cacfdc94b048cb07e2d50a44b71c"
+      }
+    }
+  },
+  "proof_artifacts": {
+    "italy_proof.json": {
+      "path": "runs/specs/triage/followups_2365/italy_proof.json",
+      "size": 2749,
+      "sha256": "ece0bfe751042b22832327f19c6b2c2c8bcdb65d647a51194a0ca9a7245fac78"
+    },
+    "france_proof.json": {
+      "path": "runs/specs/triage/followups_2365/france_proof.json",
+      "size": 2083,
+      "sha256": "b5529252abe50194941c9a56fa83d4e533dfaa7f90d5db109d127b35bde06f6a"
+    },
+    "spain_proof.json": {
+      "path": "runs/specs/triage/followups_2365/spain_proof.json",
+      "size": 1782,
+      "sha256": "740c9f76d3cb2cfaf2a8e3e079af6b3b121111f738094beadc408211b4cbd389"
+    },
+    "own_item_lookup.json": {
+      "path": "runs/specs/triage/followups_2365/own_item_lookup.json",
+      "size": 38627,
+      "sha256": "aac0ad7190ec68001264b517b7684009dc7997c2f1929fe8dd4c93955233f6e0"
+    },
+    "timezone_proof.json": {
+      "path": "runs/specs/triage/followups_2365/timezone_proof.json",
+      "size": 1801,
+      "sha256": "341733f27d134cc969e887199029889bd4b825b220e6857da367ad9291a551bf"
+    },
+    "gates.json": {
+      "path": "runs/specs/triage/followups_2365/gates.json",
+      "size": 99881,
+      "sha256": "497581cdb0a8928df38e05ad6ef78a82866e7cbee3f0268e4dabb39a92f1643e"
+    },
+    "open_pr_overlap.json": {
+      "path": "runs/specs/triage/followups_2365/open_pr_overlap.json",
+      "size": 1874,
+      "sha256": "d6f64528c44f51c862953010d11f31a77c694ce1f159def5d5428ff4c4352fe1"
+    },
+    "evidence/county3393_binding.json": {
+      "path": "runs/specs/triage/followups_2365/evidence/county3393_binding.json",
+      "size": 290,
+      "sha256": "fef16d470b7aaf5344d1ccfad3518e257183a80aee19fcee399d6aa2ce55df4a"
+    },
+    "evidence/es_polygon_extract.json": {
+      "path": "runs/specs/triage/followups_2365/evidence/es_polygon_extract.json",
+      "size": 88687,
+      "sha256": "b169556edefc832252db2dbf9100427d23306e0a1a4ab5e2b0cc097bc7b4bd95"
+    },
+    "evidence/es_polygon_provenance.json": {
+      "path": "runs/specs/triage/followups_2365/evidence/es_polygon_provenance.json",
+      "size": 296,
+      "sha256": "3e25fa86817d510e495aba2afa4a94edfcf7c28916df229831fc50e8feb293f0"
+    },
+    "geometry_verification.json": {
+      "path": "runs/specs/triage/followups_2365/geometry_verification.json",
+      "size": 417,
+      "sha256": "83b23bfc6daa6907aedef2911ebdd58574e4ac4cee38efc7a4ceb6b4ba30dc67"
+    },
+    "el_barraco_candidates.json": {
+      "path": "runs/specs/triage/followups_2365/el_barraco_candidates.json",
+      "size": 5098,
+      "sha256": "3ec2889a7f1ceb812964506fdda2b8b57907ece983fe9f072c8ffcac136bc69c"
+    },
+    "final_remote_check.json": {
+      "path": "runs/specs/triage/followups_2365/final_remote_check.json",
+      "size": 1026,
+      "sha256": "24d7d31bb6e673909abda131adf597ce00f4f9d156d8181d4c110cac2df20757"
+    },
+    "duplicate_screen.json": {
+      "path": "runs/specs/triage/followups_2365/duplicate_screen.json",
+      "size": 2218,
+      "sha256": "6b36496188fa2629c2b28bfa1fb9f5630ef35209a3d253311ddecb26b7d231c5"
+    }
+  },
+  "method_inputs": {
+    "runs/specs/top15_it_close/work_recall/build_centres.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15_it_close__work_recall__build_centres.py",
+      "sha256": "1f24dfd82c4175a2e4c57744f3d4deebf27a8d66fcc9dfb0add93e7ab641b178"
+    },
+    "runs/specs/top15_fr_close/work_recall/build.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15_fr_close__work_recall__build.py",
+      "sha256": "8ba101fab7814ba20876cd685c275b298e3e0311592ccb5453027f581d95c7cc"
+    },
+    "runs/specs/top15_fr_close/work_recall/evaluate.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15_fr_close__work_recall__evaluate.py",
+      "sha256": "bc18c6b2e84dd2b7bbed22d2130fb05409dcdbe51de31ad178970dd0cb7cd907"
+    },
+    "runs/specs/top15_es_close/work_recall/build.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15_es_close__work_recall__build.py",
+      "sha256": "ee1498bc015e5951b4be951f54ee77c5956df4a421f21d1a234db6a300b76cb6"
+    },
+    "runs/specs/top15_es_close/work_recall/verify.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15_es_close__work_recall__verify.py",
+      "sha256": "8f1ed28c5e50aa1f13e26624fe66a57f639df2aa8b171aeacbe93b496e397c83"
+    },
+    "runs/specs/top15_es/work_scope/verify_official.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15_es__work_scope__verify_official.py",
+      "sha256": "92563b2823c23b4c502597c2aea14bf27371a203f1b5588a38f88c3b8e80bdfa"
+    },
+    "runs/specs/top15/sweep10/measure.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15__sweep10__measure.py",
+      "sha256": "fac44d8a640d94bf3ee59bcbd26fa514475fc3ea8d2c3a3f7f393ba71aeaa72b"
+    },
+    "runs/specs/top15/sweep10/closeout.py": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/runs__specs__top15__sweep10__closeout.py",
+      "sha256": "ef8f3500e2d9c1e327a6b60f16489e78d48b7272eb9daef69ac997f9636611e6"
+    },
+    "runs/specs/top15/sweep10/cohorts.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep10__cohorts.json",
+      "sha256": "957d6f3751f209d8df6de89b788e3cab3c33bd6872d7b2754b336ea329659657"
+    },
+    "runs/specs/top15/sweep10/frozen_pairings.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep10__frozen_pairings.json",
+      "sha256": "35ca36d33413f1f8518839920d2ef58cbe4b5fd69ce92d3e45c2d45b7e259436"
+    },
+    "runs/specs/top15/sweep10/national_recall_replay.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep10__national_recall_replay.json",
+      "sha256": "3085b306cc95b34dac8b4fe0322c4529cd1138520e3711da27e48067d3b8537e"
+    },
+    "runs/specs/top15/sweep3/recall_IT.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep3__recall_IT.json",
+      "sha256": "55a892b828c82d4a0867a7ef9540c01c2fd79d30c1e2236b3eaa392240c57ee1"
+    },
+    "runs/specs/top15/sweep3/measurements.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep3__measurements.json",
+      "sha256": "0e67906225017613266a8dbfed2175aa2e0ae227daf4e3f99972b69226be23bf"
+    },
+    "runs/specs/top15/sweep10/samples/IT.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep10__samples__IT.json",
+      "sha256": "7c0bb16b1cf5f5a8b28820a7c5dd6aeb41b72785b73f4e81d553dfa10b248005"
+    },
+    "runs/specs/top15/sweep10/samples/FR.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep10__samples__FR.json",
+      "sha256": "8f2329f8d8c1a3f46508e69f69ddb1a724bbf90f150ec17f0aa480fbba70042d"
+    },
+    "runs/specs/top15/sweep10/samples/ES.json": {
+      "kept_body": "runs/specs/triage/followups_2365/method_inputs/sweep10__samples__ES.json",
+      "sha256": "01e915bf26e171793ebabea027241a89ad81a6533a4b77ab5ae3a40493666b4c"
+    }
+  },
+  "licensing_policy": "Only named ODbL-compatible licences supply stored values. Wikipedia discovery and GitHub context are check-only. All existing credits cover these publishers and products; SOURCES.txt is unchanged.",
+  "migration_event_pr_placeholder": 0
+}
