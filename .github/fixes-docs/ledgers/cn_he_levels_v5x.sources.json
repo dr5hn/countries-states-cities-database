@@ -1,0 +1,49 @@
+{
+  "base_commit": [
+    "74c668928c52405da76868363db9049f6ee7f09b"
+  ],
+  "full_ledger_sha256": "9171c199dc7a39c2df4bcda7c1ef4cdfa80976aa31e592365046f6474f772a34",
+  "ledger": "cn_he_levels_v5x.jsonl",
+  "methods": [
+    "MCA division tree (dmfw.mca.gov.cn) exact name match under the province: county and county-level-city parent link re-derived from the official hierarchy (level 3)",
+    "Prefecture-level row re-derived from its MCA tier-2 node: level 2 once every county of the node is proved to be a child",
+    "Township row re-linked to its MCA county node; level 4 from the official hierarchy",
+    "identity audit hold: the row stays byte-identical, or a duplicate same-entity candidate is kept linked as MCA's single node; either way it is kept through v6.x; any removal is a v7 question (binding.duplicate_of / duplicate_evidence carry the evidence)",
+    "no assertion; row already at official-hierarchy depth and correctly linked (byte-identical to base)"
+  ],
+  "note": "In the ledger, `sources` holds indices into the manifest's `sources`, and method fields hold indices into `methods`. methods[3] marks held rows (identity-audit hold; rows kept through v6.x; any removal is a v7 question); methods[4] marks unchanged rows (byte-identical to base). Source 1 records the cited CN.json blob's own sha256 at the cited commit.",
+  "records": 203,
+  "sources": [
+    {
+      "edition": "MCA xzqh version publish 2026-11-04",
+      "retrieved_at": "2026-11-04",
+      "sha256": "30150e4c63b24f31d8b063f248efc7c7c41ec94f14c3436adfa251502e195151",
+      "url": "https://dmfw.mca.gov.cn/XzqhVersionPublish.html"
+    },
+    {
+      "edition": "74c668928c52405da76868363db9049f6ee7f09b",
+      "licence": "ODbL-1.0; existing data used only to correct depth and parent links",
+      "retrieved_at": "2026-12-16",
+      "sha256": "c205fc102fcb5879593a51820a64c1446befe1224554837d82cb7ae757a1daf3",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/contributions/cities/CN.json"
+    },
+    {
+      "licence": "CC0-1.0; Wikidata structured claims",
+      "retrieved_at": "2026-12-16",
+      "sha256": "d8467f0615891c485d5968c859b8bcc4cf5e7a1682822e4e1bc77cbb28d4a9b2",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7800165.json"
+    },
+    {
+      "licence": "CC0-1.0; Wikidata structured claims",
+      "retrieved_at": "2026-12-16",
+      "sha256": "e6cb5f0ec75f9ad704ce03dccc955c399b9809219cfead6b54b5b89788457641",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4881412.json"
+    },
+    {
+      "edition": "Official MCA 2023 county-and-above list",
+      "retrieved_at": "2026-12-01",
+      "sha256": "4909c8bc2384429a5da76c954c13bc3c7dec4bf2153b4a6dabaf0d1ce332771f",
+      "url": "https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html"
+    }
+  ]
+}
