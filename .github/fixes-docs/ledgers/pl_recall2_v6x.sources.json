@@ -1,8 +1,8 @@
 {
   "package": "top15_pl_recall2",
-  "base_commit": "6102ef43a9239eb9f91fbd03fac3faddb23e933e",
+  "base_commit": "90194d586116ed654ebfc0aea6c345fcc6d8267f",
   "evidence_root": "runs/specs/top15/pl_recall2",
-  "ledger_sha256": "ad859e38d9384394f9b723566544bc1fab5d221f39768b8c28f47dbe4569c404",
+  "ledger_sha256": "ddf30d87429fefbc3db31e93ec7dd9799a5a136bbc4725bdd456db3e590b704a",
   "counts": {
     "added": 21,
     "linked": 21,
@@ -13,7 +13,7 @@
     "id_max": 212220,
     "existing_rows": 4995,
     "after_rows": 5016,
-    "own_items": 5,
+    "own_items": 7,
     "population_dated": 0
   },
   "per_city_containment_model": [
@@ -288,6 +288,195 @@
       "status": 200,
       "size": 341,
       "sha256": "ded11066f1ef50b704339be612c6cee1ba4e611504d5f3e3b2e1b1f15ba641c9"
+    },
+    "sources/plwiki_candidates_fix2_0.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=25+Komenda+Odcinka+Kowale+Oleckie%7CBajorski+Gaj%7CBie%C5%84czyce%7CBie%C5%84czyce+%28Krak%C3%B3w%29%7CBie%C5%84czyce+%28osada%29%7CBie%C5%84czyce+%28stacja+kolejowa%29%7CBie%C5%84czyce+%28zajezdnia+autobusowa%29%7CBorek%7CBorek+%28Beskid+Wyspowy%29%7CBorek+%28Wola+Filipowska%29%7CBorek+%28Wroc%C5%82aw%29%7CBorek+%28herb+szlachecki%29%7CBorek+%28kraj+Wysoczyna%29%7CBorek+%28kraj+hradecki%29%7CBorek+%28kraj+pardubicki%29%7CBorek+%28kraj+po%C5%82udniowoczeski%29%7CBorek+%28kraj+%C5%9Brodkowoczeski%29%7CBorek+%28powiat+i%C5%82awski%29%7CBorek+%28powiat+szamotulski%29%7CBorek+%28rejon+bras%C5%82awski%29%7CBorek+%28rejon+miorski%29%7CBorek+%28rejon+wilejski%29%7CBorek+%28sielsowiet+Koz%C5%82owszczyzna%29%7CBorek+%28silelsowiet+Bildziugi%29%7CBorek+Fa%C5%82%C4%99cki%7CBorek+Fa%C5%82%C4%99cki+%28gmina%29%7CBorek+I%7CBorek+I+%28obw%C3%B3d+witebski%29%7CBorek+II%7CBorek+II+%28obw%C3%B3d+witebski%29%7CBorek+III%7CBorek+III+%28obw%C3%B3d+witebski%29%7CBorek+IV%7CBorek+Lipi%C5%84ski%7CBorek+Mikoci%C5%84ski%7CBorek+Nowy+%28gromada%29%7CBorek+Sedl%C3%A1k%7CBorek+Stary+%28gromada%29%7CBorek+Szlachecki+%28gromada%29%7CBorek+Szyszkowski%7CBorek+V%7CBorek+Wielki+%28gmina%29%7CBorek+Wielki+%28gromada%29%7CBorek+Wielkopolski%7CBorek+Wielkopolski+%28gmina%29%7CBorek+Wierzchnia%C5%84ski%7CBorek+%C5%81opatowski%7CBorki+%28gmina+Kowale+Oleckie%29%7CBo%C5%99ek+Do%C4%8Dkal%7CChe%C5%82chy+%28gmina+Kowale+Oleckie%29",
+      "retrieved_at": "2026-12-15T18:55:57.267407+00:00",
+      "status": 200,
+      "size": 5575,
+      "sha256": "8197edfb891aa2d772d54d8937eb4309fc9e21053d31299a5159475d36eef405"
+    },
+    "sources/plwiki_candidates_fix2_1.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Chrusty+%28%C5%BBerniki+G%C3%B3rne%29%7CCmentarz+wojenny+nr+398+%E2%80%93+Bie%C5%84czyce%7CCzes%C5%82awice+%28%C5%BBerniki+G%C3%B3rne%29%7CDekanat+Krak%C3%B3w-Bie%C5%84czyce%7CDunajek+%28osada+w+powiecie+go%C5%82dapskim%29%7CDzielnica+II+Grzeg%C3%B3rzki%7CDzielnica+XVI+Bie%C5%84czyce%7CD%C4%99bowy+Gaj%7CFort+g%C5%82%C3%B3wny+artyleryjski+52+%E2%80%9EBorek%E2%80%9D%7CGaj+%28Armenia%29%7CGaj+%28Chwa%C5%9Bcice%29%7CGaj+%28Knorydy%29%7CGaj+%28Ostr%C3%B3w%29%7CGaj+%28Wroc%C5%82aw%29%7CGaj+%28gmina+Bre%C5%BEice%29%7CGaj+%28gmina+Gornji+Vakuf-Uskoplje%29%7CGaj+%28gmina+Kiseljak%29%7CGaj+%28gmina+Nevesinje%29%7CGaj+%28gmina+Przedb%C3%B3rz%29%7CGaj+%28gmina+Slovenska+Bistrica%29%7CGaj+%28gmina+Srebrenica%29%7CGaj+%28gmina+%C5%A0marje+pri+Jel%C5%A1ah%29%7CGaj+%28gromada+w+powiecie+koneckim%29%7CGaj+%28gromada+w+powiecie+%C5%82%C4%99czyckim%29%7CGaj+%28kanton+bo%C5%9Bniacko-podri%C5%84ski%29%7CGaj+%28powiat+bartoszycki%29%7CGaj+%28powiat+brzezi%C5%84ski%29%7CGaj+%28powiat+koni%C5%84ski%29%7CGaj+%28powiat+olszty%C5%84ski%29%7CGaj+%28powiat+piotrkowski%29%7CGaj+%28powiat+rawski%29%7CGaj+%28powiat+%C5%82owicki%29%7CGaj+%28powiat+%C5%9Bremski%29%7CGaj+%28rejon+szarkowszczy%C5%84ski%29%7CGaj+%28rejon+wisagi%C5%84ski%29%7CGaj+%28wojew%C3%B3dztwo+dolno%C5%9Bl%C4%85skie%29%7CGaj+Koniem%C5%82ocki%7CGaj+Ma%C5%82y%7CGaj+Niw%7CGaj+Nowy+%28gromada%29%7CGaj+Stolarski%7CGaj+Wielki+%28wie%C5%9B%29%7CGaj+Zuzowski%7CGaj+oliwny%7CGaj+palmowy+w+Elche%7CGaj+%C5%BBelechowski%7CGaj-Grzmi%C4%99ca%7CGaja+Gaj%7CGrzeg%C3%B3rzki%7CGrzeg%C3%B3rzki+%28wojew%C3%B3dztwo+warmi%C5%84sko-mazurskie%29",
+      "retrieved_at": "2026-12-15T18:56:00.778932+00:00",
+      "status": 200,
+      "size": 5696,
+      "sha256": "24e7d8ffe2847b594e65f5e98ca6974e85ba00ae408c7d215188050d82c448aa"
+    },
+    "sources/plwiki_candidates_fix2_2.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Herb+Nowego+Dworu+Gda%C5%84skiego%7CJamio%C5%82ki-Kowale%7CKleczk%C3%B3w%7CKolonia+%28%C5%BBerniki+G%C3%B3rne%29%7CKopina+%28Chmieleniec%29%7CKowale%7CKowale+%28Chwaszczyno%29%7CKowale+%28Dobcza%29%7CKowale+%28Gda%C5%84sk%29%7CKowale+%28Wroc%C5%82aw%29%7CKowale+%28gromada+w+powiecie+trzebnickim%29%7CKowale+%28gromada+w+powiecie+wielu%C5%84skim%29%7CKowale+%28le%C5%9Bnicz%C3%B3wka%29%7CKowale+%28powiat+bielski%29%7CKowale+%28powiat+cieszy%C5%84ski%29%7CKowale+%28powiat+gda%C5%84ski%29%7CKowale+%28powiat+kartuski%29%7CKowale+%28powiat+kwidzy%C5%84ski%29%7CKowale+%28powiat+sok%C3%B3lski%29%7CKowale+%28rejon+g%C5%82%C4%99bocki%29%7CKowale+%28rejon+miadzielski%29%7CKowale+%28rejon+postawski%29%7CKowale+%28rejon+szarkowszczy%C5%84ski%29%7CKowale+%28sielsowiet+Ejsymonty%29%7CKowale+%28sielsowiet+Nowosi%C3%B3%C5%82ki%29%7CKowale+%28sielsowiet+S%C5%82oboda%29%7CKowale+%28sielsowiet+%C5%81u%C5%BCki%29%7CKowale+%28wojew%C3%B3dztwo+dolno%C5%9Bl%C4%85skie%29%7CKowale+%28wojew%C3%B3dztwo+mazowieckie%29%7CKowale+%28wojew%C3%B3dztwo+opolskie%29%7CKowale+%28wojew%C3%B3dztwo+warmi%C5%84sko-mazurskie%29%7CKowale+%28wojew%C3%B3dztwo+wielkopolskie%29%7CKowale+%28wojew%C3%B3dztwo+%C5%82%C3%B3dzkie%29%7CKowale+Jakubie%C5%84skie%7CKowale+Ksi%C4%99%C5%BCe%7CKowale+Oleckie%7CKowale+Oleckie+%28gmina%29%7CKowale+Oleckie+%28gromada%29%7CKowale+Pa%C5%84skie%7CKowale+Pa%C5%84skie+%28gmina%29%7CKowale+Pa%C5%84skie+%28gromada%29%7CKowale+Pa%C5%84skie-Kolonia%7CKowale-Kolonia%7CKo%C5%82o+Szosy+%28%C5%BBerniki+G%C3%B3rne%29%7CKo%C5%9Bci%C3%B3%C5%82+ewangelicki+na+Muchoborze+Wielkim%7CKo%C5%9Bci%C3%B3%C5%82+%C5%9Bw.+Ducha+we+Wroc%C5%82awiu+%28Tarnogaj%29%7CKrak%C3%B3w+Grzeg%C3%B3rzki%7CKrak%C3%B3w+Grzeg%C3%B3rzki+%28linia+kolejowa+nr+111%29%7CKrak%C3%B3w+Grzeg%C3%B3rzki+%28linia+kolejowa+nr+629%29%7CKrasny+Borek+%28rejon+wilejski%29",
+      "retrieved_at": "2026-12-15T18:56:04.293124+00:00",
+      "status": 200,
+      "size": 5955,
+      "sha256": "dc4d84ea5c8019d8e2894a67b461e250559c6f3af98d08e4c6887fb58d5527ff"
+    },
+    "sources/plwiki_candidates_fix2_3.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Kruh%C5%82y+Borek%7CKsi%C4%99%C5%BCe+Kowale%7CKu%C5%BAniki%7CKu%C5%BAniki+%28Wroc%C5%82aw%29%7CKu%C5%BAniki+%28wojew%C3%B3dztwo+kujawsko-pomorskie%29%7CKu%C5%BAniki+%28wojew%C3%B3dztwo+wielkopolskie%29%7CLipa+Piotrowska%7CLipusz+%28gmina%29%7CL%C4%85dowisko+%C5%BBerniki%7CMaciej%C3%B3w+%28Nowy+Gaj%29%7CMarian%C3%B3w+%28%C5%BBerniki+G%C3%B3rne%29%7CMazury+%28gmina+Kowale+Oleckie%29%7CMa%C5%9Blice%7CMa%C5%9Blice+Ma%C5%82e%7CMa%C5%9Blice+Wielkie%7CMuchob%C3%B3r+Ma%C5%82y%7CMuchob%C3%B3r+Wielki%7CNowy+Borek+%28wojew%C3%B3dztwo+podlaskie%29%7CNowy+Dw%C3%B3r%7CNowy+Dw%C3%B3r+%28Hopowo%29%7CNowy+Dw%C3%B3r+%28Kowalowice%29%7CNowy+Dw%C3%B3r+%28Wroc%C5%82aw%29%7CNowy+Dw%C3%B3r+%28gmina+Koronowo%29%7CNowy+Dw%C3%B3r+%28gmina+w+wojew%C3%B3dztwie+nowogr%C3%B3dzkim%29%7CNowy+Dw%C3%B3r+%28gmina+w+wojew%C3%B3dztwie+wo%C5%82y%C5%84skim%29%7CNowy+Dw%C3%B3r+%28gmina+w+wojew%C3%B3dztwie+w%C5%82oc%C5%82awskim%29%7CNowy+Dw%C3%B3r+%28gmina%29%7CNowy+Dw%C3%B3r+%28gromada+w+powiecie+d%C4%85browskim%29%7CNowy+Dw%C3%B3r+%28gromada+w+powiecie+radziejowskim%29%7CNowy+Dw%C3%B3r+%28gromada+w+powiecie+szczycie%C5%84skim%29%7CNowy+Dw%C3%B3r+%28osada+le%C5%9Bna+w+powiecie+dzia%C5%82dowskim%29%7CNowy+Dw%C3%B3r+%28powiat+chojnicki%29%7CNowy+Dw%C3%B3r+%28powiat+elbl%C4%85ski%29%7CNowy+Dw%C3%B3r+%28powiat+kartuski%29%7CNowy+Dw%C3%B3r+%28powiat+kwidzy%C5%84ski%29%7CNowy+Dw%C3%B3r+%28powiat+ostr%C3%B3dzki%29%7CNowy+Dw%C3%B3r+%28powiat+pilski%29%7CNowy+Dw%C3%B3r+%28powiat+s%C4%99pole%C5%84ski%29%7CNowy+Dw%C3%B3r+%28powiat+tczewski%29%7CNowy+Dw%C3%B3r+%28powiat+trzebnicki%29%7CNowy+Dw%C3%B3r+%28powiat+z%C5%82otowski%29%7CNowy+Dw%C3%B3r+%28rejon+g%C5%82%C4%99bocki%29%7CNowy+Dw%C3%B3r+%28rejon+miorski%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Mie%C5%BCany%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Nowy+Dw%C3%B3r%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Urzecze%29%7CNowy+Dw%C3%B3r+%28sielsowiet+Widze%29%7CNowy+Dw%C3%B3r+%28wie%C5%9B+w+powiecie+dzia%C5%82dowskim%29%7CNowy+Dw%C3%B3r+%28wie%C5%9B+w+wojew%C3%B3dztwie+%C5%82%C3%B3dzkim%29%7CNowy+Dw%C3%B3r+%28wojew%C3%B3dztwo+podlaskie%29",
+      "retrieved_at": "2026-12-15T18:56:07.805639+00:00",
+      "status": 200,
+      "size": 6145,
+      "sha256": "2aa507e9917d0e3a5cd1d115d1db9bbb3540d24e551cfc0bf878f3f192457605"
+    },
+    "sources/plwiki_candidates_fix2_4.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Nowy+Dw%C3%B3r+%28wojew%C3%B3dztwo+%C5%9Bwi%C4%99tokrzyskie%29%7CNowy+Dw%C3%B3r+Bratia%C5%84ski+%28gmina%29%7CNowy+Dw%C3%B3r+Gda%C5%84ski%7CNowy+Dw%C3%B3r+Gda%C5%84ski+%28gmina%29%7CNowy+Dw%C3%B3r+Gda%C5%84ski+W%C4%85skotorowy%7CNowy+Dw%C3%B3r+Mazowiecki%7CNowy+Dw%C3%B3r+Momaj%C5%84ski%7CNowy+Dw%C3%B3r+Wejherowski%7CNowy+Dw%C3%B3r+Wejherowski+%28gromada%29%7CNowy+Dw%C3%B3r+w+Kowarach%7COsiedle+mieszkaniowe+Tarnogaj+we+Wroc%C5%82awiu%7CO%C5%82taszyn%7CParafia+Matki+Bo%C5%BCej+Kr%C3%B3lowej+Polski+w+Krakowie+%28Bie%C5%84czyce%29%7CParafia+Mi%C5%82osierdzia+Bo%C5%BCego+w+Krakowie+%28Grzeg%C3%B3rzki%29%7CParafia+%C5%9Bw.+J%C3%B3zefa+Oblubie%C5%84ca+Naj%C5%9Bwi%C4%99tszej+Maryi+Panny+w+Krakowie+%28Bie%C5%84czyce%29%7CParafia+%C5%9Bw.+Kazimierza+w+Krakowie+%28Grzeg%C3%B3rzki%29%7CParafia+%C5%9Bw.+Stanis%C5%82awa+Biskupa+i+M%C4%99czennika+w+Krakowie+%28Grzeg%C3%B3rzki%29%7CPark+Plac+Grunwaldzki%7CPetrov+Gaj%7CPlac+Grunwaldzki%7CPlac+Grunwaldzki+%28osiedle+Wroc%C5%82awia%29%7CPlac+Grunwaldzki+w+Bytomiu%7CPlac+Grunwaldzki+w+Gorzowie+Wielkopolskim%7CPlac+Grunwaldzki+w+Katowicach%7CPlac+Grunwaldzki+w+Szczecinie%7CPlac+Grunwaldzki+w+Warszawie%7CPlac+Grunwaldzki+w+Wa%C5%82brzychu%7CPlac+Grunwaldzki+w+%C5%BBywcu%7CPlac+Grunwaldzki+we+Wroc%C5%82awiu%7CPlac%C3%B3wka+Stra%C5%BCy+Celnej+%E2%80%9EBorek%E2%80%9D%7CPlac%C3%B3wka+Stra%C5%BCy+Celnej+%E2%80%9EKowale%E2%80%9D%7CPlac%C3%B3wka+Stra%C5%BCy+Granicznej+I+linii+%E2%80%9EBorek%E2%80%9D%7CPodlesie+%28%C5%BBerniki+G%C3%B3rne%29%7CRezerwat+przyrody+Borek+%28wojew%C3%B3dztwo+kujawsko-pomorskie%29%7CRezerwat+przyrody+Gaj+Kraje%C5%84ski%7CRogojny+%28gmina+Kowale+Oleckie%29%7CStra%C5%BCnica+KOP+%E2%80%9ECzarne+Kowale%E2%80%9D%7CStra%C5%BCnica+KOP+%E2%80%9EKorno%E2%80%9D%7CStra%C5%BCnica+WOP+Romaliny%7CSynagoga+w+Bytomiu+%28plac+Grunwaldzki+6%29%7CSzeszki+%28gmina+Kowale+Oleckie%29%7CSzewczenkowski+gaj+%28skansen%29%7CTarnogaj%7CWielkopole+%28powiat+w%C5%82oszczowski%29%7CWroc%C5%82aw+Kowale%7CWroc%C5%82aw+Ku%C5%BAniki%7CWroc%C5%82aw+Nowy+Dw%C3%B3r%7CWroc%C5%82aw+%C5%BBerniki%7CWroc%C5%82awska+Kolej+Dojazdowa%7CZakupniki+%28%C5%BBerniki+G%C3%B3rne%29",
+      "retrieved_at": "2026-12-15T18:56:11.359434+00:00",
+      "status": 200,
+      "size": 6296,
+      "sha256": "4cebc2a93db0158ccd8b8681c5c18695e584c95873294dc35dd4642d887a73a9"
+    },
+    "sources/plwiki_candidates_fix2_5.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Zamek+Nowy+Dw%C3%B3r+w+Wa%C5%82brzychu%7CZb%C4%85szy%C5%84+%28gromada%29%7CZielony+Gaj+%28powiat+sok%C3%B3lski%29%7CZielonyj+Gaj+%28rejon+rylski%29%7CZ%C5%82oty+Borek%7C%C5%9Awit+Nowy+Dw%C3%B3r+Mazowiecki%7C%C5%9Awi%C4%99ty+gaj+%28antropologia%29%7C%C5%BBerniki+%28Wroc%C5%82aw%29%7C%C5%BBerniki+%28powiat+inowroc%C5%82awski%29%7C%C5%BBerniki+%28powiat+obornicki%29%7C%C5%BBerniki+%28powiat+opatowski%29%7C%C5%BBerniki+%28powiat+wrzesi%C5%84ski%29%7C%C5%BBerniki+%28wojew%C3%B3dztwo+%C5%82%C3%B3dzkie%29%7C%C5%BBerniki+G%C3%B3rne%7C%C5%BBerniki+G%C3%B3rne-Kolonia%7C%C5%BBerniki+Wroc%C5%82awskie%7C%C5%BBerniki-Grabie%7C%C5%BBerniki-Gr%C3%B3jec",
+      "retrieved_at": "2026-12-15T18:56:14.856173+00:00",
+      "status": 200,
+      "size": 2155,
+      "sha256": "3483acb38446b4e83a428dd2861bc2de2f0c2bf113fa3112f7adc97eb0bf426c"
+    },
+    "sources/plwiki_search_fix2/212200.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Bystra%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:20.615985+00:00",
+      "status": 200,
+      "size": 7840,
+      "sha256": "39319257215bdc1225ba117f00633fe80f00eed6534ff68532a75ebedc6bb4a7"
+    },
+    "sources/plwiki_search_fix2/212201.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Brze%C5%BAnica%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:21.205397+00:00",
+      "status": 200,
+      "size": 8577,
+      "sha256": "95ba7cabe5bc21b6719a83e247a68351a48de61f706e12a0c75cbdde207eaa55"
+    },
+    "sources/plwiki_search_fix2/212202.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Bie%C5%84czyce%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:21.743888+00:00",
+      "status": 200,
+      "size": 4139,
+      "sha256": "d51c487a7237ffdabd0ab3728c9bb6a81c558549763a3417646a7a0225b1260c"
+    },
+    "sources/plwiki_search_fix2/212203.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22%C5%BBerniki%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:22.262135+00:00",
+      "status": 200,
+      "size": 8716,
+      "sha256": "21ac22cc03deae55c97160826bc4c4eddcb672e1fb0590bb944eaa1f353ece6a"
+    },
+    "sources/plwiki_search_fix2/212204.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22O%C5%82taszyn%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:22.806106+00:00",
+      "status": 200,
+      "size": 439,
+      "sha256": "ab74cae194cbdb2fc8b378afb10f5b6a47b6d650e853eca6465b6577c8cb9d12"
+    },
+    "sources/plwiki_search_fix2/212205.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Obora%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:23.347644+00:00",
+      "status": 200,
+      "size": 6707,
+      "sha256": "f3d5438484568617557f1861318a4df92fd43c25b5284bdf0134c4ac93b32e1f"
+    },
+    "sources/plwiki_search_fix2/212206.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Ma%C5%9Blice%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:23.881141+00:00",
+      "status": 200,
+      "size": 1253,
+      "sha256": "5fedb8d1d19a857fc49128f9f65544fd539585d68299631a9525e6783ed863ce"
+    },
+    "sources/plwiki_search_fix2/212207.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Lipa+Piotrowska%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:24.403758+00:00",
+      "status": 200,
+      "size": 574,
+      "sha256": "36f9f152d84f00758b359f4ffd734194c23e000881aab75e4836a08a4b24e0f6"
+    },
+    "sources/plwiki_search_fix2/212208.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Grzeg%C3%B3rzki%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:24.949079+00:00",
+      "status": 200,
+      "size": 3712,
+      "sha256": "c27c9c3b2fe9bb9503ad360b56d1807ff1051dc74094be1d4a88e48c00b944bb"
+    },
+    "sources/plwiki_search_fix2/212209.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Ku%C5%BAniki%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:25.468788+00:00",
+      "status": 200,
+      "size": 2073,
+      "sha256": "84c42fe43fd9f59d3e5396a8fb3a2f8aca7665ddf39fd9e0ed0020c6f99374f5"
+    },
+    "sources/plwiki_search_fix2/212210.html": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Muchob%C3%B3r+Ma%C5%82y%22&srnamespace=0&srlimit=20",
+      "retrieved_at": "2026-12-15T18:54:26.019518+00:00",
+      "status": 429,
+      "size": 274,
+      "sha256": "04e45eda85ad9a9283354a3d3cbe65f274e4602a46457e6c0395dbf63858d5b0"
+    },
+    "sources/plwiki_search_fix2/212210.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Muchob%C3%B3r+Ma%C5%82y%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:24.138129+00:00",
+      "status": 200,
+      "size": 467,
+      "sha256": "61a6babb57c5e45f7c6423282a5fedae3637e174b8cef2b7ec53173ca899851f"
+    },
+    "sources/plwiki_search_fix2/212211.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Muchob%C3%B3r+Wielki%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:27.701175+00:00",
+      "status": 200,
+      "size": 930,
+      "sha256": "4a30797f2d610fcd010ee3d941fbc2b6dd4beeab40ca5a5041dad1ee8480c6d0"
+    },
+    "sources/plwiki_search_fix2/212212.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Nowy+Dw%C3%B3r%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:31.207897+00:00",
+      "status": 200,
+      "size": 22416,
+      "sha256": "5b9a4ac7600466244a3ddab51e4e33b074c9aa3795b0f122f83c95ebe7afb592"
+    },
+    "sources/plwiki_search_fix2/212213.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Borek%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:35.133970+00:00",
+      "status": 200,
+      "size": 18940,
+      "sha256": "fe4c8951b83cb028b0f0435df8c2886851fc177335f5175b4603997df907da1c"
+    },
+    "sources/plwiki_search_fix2/212214.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Gaj%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:38.987179+00:00",
+      "status": 200,
+      "size": 20219,
+      "sha256": "5a153e821b7a5c5bbdea4d843b160627aa8b1ceb6f38187414bccc40f05105e7"
+    },
+    "sources/plwiki_search_fix2/212217.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Tarnogaj%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:42.811383+00:00",
+      "status": 200,
+      "size": 1279,
+      "sha256": "223edd4b1aecd812fa16092b42d109543ef914feed4cf6323a026842f046f728"
+    },
+    "sources/plwiki_search_fix2/212218.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Kleczk%C3%B3w%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:46.311640+00:00",
+      "status": 200,
+      "size": 421,
+      "sha256": "0a5925467063efc717793d8ccfdd7ccc81257799d593fe3c79d3088deb452006"
+    },
+    "sources/plwiki_search_fix2/212219.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Plac+Grunwaldzki%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:49.830999+00:00",
+      "status": 200,
+      "size": 5182,
+      "sha256": "6449dba1cbb7135d5edc06d5583818694b846907bfdce5503facac1c13239f47"
+    },
+    "sources/plwiki_search_fix2/212220.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=intitle%3A%22Kowale%22&srnamespace=0&srlimit=50",
+      "retrieved_at": "2026-12-15T18:55:53.439024+00:00",
+      "status": 200,
+      "size": 19897,
+      "sha256": "1c986298e37fdb96068e1ad3d5429a55d53f7b2008f88a4faaf250f35968d018"
+    },
+    "sources/polish_titles_fix2.json": {
+      "url": "https://pl.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Bie%C5%84czyce+%28Krak%C3%B3w%29%7CGrzeg%C3%B3rzki+%28Krak%C3%B3w%29%7C%C5%BBerniki+%28Wroc%C5%82aw%29%7CO%C5%82taszyn%7CMa%C5%9Blice%7CLipa+Piotrowska%7CKu%C5%BAniki+%28Wroc%C5%82aw%29%7CMuchob%C3%B3r+Ma%C5%82y%7CMuchob%C3%B3r+Wielki%7CNowy+Dw%C3%B3r+%28Wroc%C5%82aw%29%7CBorek+%28Wroc%C5%82aw%29%7CGaj+%28Wroc%C5%82aw%29%7CTarnogaj%7CKleczk%C3%B3w%7CPlac+Grunwaldzki+%28Wroc%C5%82aw%29%7CKowale+%28Wroc%C5%82aw%29%7CBystra+%28powiat+gorlicki%29%7CBrze%C5%BAnica+%28powiat+boche%C5%84ski%29%7CObora+%28powiat+lubi%C5%84ski%29%7CHuby+%28Wroc%C5%82aw%29%7CJagodno+%28Wroc%C5%82aw%29",
+      "retrieved_at": "2026-12-15T18:53:50.656221+00:00",
+      "status": 200,
+      "size": 2279,
+      "sha256": "b5d83f0686788afc185883b30c1657148dbaadfd1e817fd21ea53bcb32a48589"
     },
     "sources/retained/08fab4859cdac2ee_Q4981447.json": {
       "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4981447.json",
@@ -800,12 +989,26 @@
       "size": 21869,
       "sha256": "57a22b3a5dd980d7c4b4936b2433c5e1d05136bf45287ff1b31323a4e97e7335"
     },
+    "sources/wikidata/Q9171472.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9171472.json",
+      "retrieved_at": "2026-12-15T18:53:49.028011+00:00",
+      "status": 200,
+      "size": 5511,
+      "sha256": "102315c3f58b8730ec05e6d66f1b919ca94162fbe183e9e3c966f5ba77608140"
+    },
     "sources/wikidata/Q9265297.json": {
       "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9265297.json",
       "retrieved_at": "2026-12-15T17:54:34.500401+00:00",
       "status": 200,
       "size": 7883,
       "sha256": "8afe2871ca9b01cb82c9c526fb45e10a4a2349b7bbfbcdbab9c0a0e49ea117b5"
+    },
+    "sources/wikidata/Q9282236.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9282236.json",
+      "retrieved_at": "2026-12-15T18:53:50.132294+00:00",
+      "status": 200,
+      "size": 5158,
+      "sha256": "113c21388678033333e6c24ec50c5eb1050df9da3ab9dd10c3f12f2d5f6f07e0"
     },
     "sources/wikidata/Q9294650.json": {
       "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9294650.json",
@@ -831,6 +1034,139 @@
     "sources/wikidata/Q9397436.json": {
       "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9397436.json",
       "retrieved_at": "2026-12-15T17:54:38.927321+00:00",
+      "status": 200,
+      "size": 7322,
+      "sha256": "407450833c6e5cdf3e923c4358338ad408e1a140a75c49742492f99a9a848075"
+    },
+    "sources/wikidata_fix2/Q11739920.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11739920.json",
+      "retrieved_at": "2026-12-15T18:57:20.733121+00:00",
+      "status": 200,
+      "size": 7901,
+      "sha256": "e0766e1e8fdd60b40a1a32c4313803128049855f51b79e18ed3dc39f68e9a86f"
+    },
+    "sources/wikidata_fix2/Q11744456.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11744456.json",
+      "retrieved_at": "2026-12-15T18:57:25.573441+00:00",
+      "status": 200,
+      "size": 7374,
+      "sha256": "2b4d2bb799ba025bb9bc39a891aae49a73292a4a6488e2a4f659edd190d099e3"
+    },
+    "sources/wikidata_fix2/Q11751514.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11751514.json",
+      "retrieved_at": "2026-12-15T18:57:11.086260+00:00",
+      "status": 200,
+      "size": 7776,
+      "sha256": "70360825bffabba57d949da6d14f77f1bb2850ec833a79dc1407a2be731dcb35"
+    },
+    "sources/wikidata_fix2/Q11757648.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11757648.json",
+      "retrieved_at": "2026-12-15T18:57:09.885025+00:00",
+      "status": 200,
+      "size": 6047,
+      "sha256": "c6aa86b5ada51236f1aab0fbdcf1b2285cf047ff2397dad794076bd604c4e9fb"
+    },
+    "sources/wikidata_fix2/Q11772669.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11772669.json",
+      "retrieved_at": "2026-12-15T18:57:06.264124+00:00",
+      "status": 200,
+      "size": 6139,
+      "sha256": "8239fb97631bd5fb455c2c121624079a2f1ca8c8088bca2e640c1d32e1230543"
+    },
+    "sources/wikidata_fix2/Q11772671.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11772671.json",
+      "retrieved_at": "2026-12-15T18:57:08.684414+00:00",
+      "status": 200,
+      "size": 1458,
+      "sha256": "e09c7be8925f359ca3f876362568e422baf0c7d807e308f901cfb7a1af1c33d5"
+    },
+    "sources/wikidata_fix2/Q11772672.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11772672.json",
+      "retrieved_at": "2026-12-15T18:57:07.474248+00:00",
+      "status": 200,
+      "size": 1173,
+      "sha256": "58fe28cc9942ec8a51e25e4d8eee14d561b5861956ad58f5a7a2ab21581f4d5f"
+    },
+    "sources/wikidata_fix2/Q11786468.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11786468.json",
+      "retrieved_at": "2026-12-15T18:57:12.290624+00:00",
+      "status": 200,
+      "size": 7038,
+      "sha256": "ff9803d9075932744e3a4e267106654141663e542683cfeb7d4179dbb7bdafd8"
+    },
+    "sources/wikidata_fix2/Q11786470.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11786470.json",
+      "retrieved_at": "2026-12-15T18:57:13.491630+00:00",
+      "status": 200,
+      "size": 7111,
+      "sha256": "d68b775fbac111b4ac4376ff407e836469b62939f6aa9e89d7b0542ab3043b67"
+    },
+    "sources/wikidata_fix2/Q11793834.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11793834.json",
+      "retrieved_at": "2026-12-15T18:57:14.699396+00:00",
+      "status": 200,
+      "size": 5334,
+      "sha256": "c0e2401d063373baa652ebf653536d9c8d7a41ad8b677f44660be243726d4d6b"
+    },
+    "sources/wikidata_fix2/Q11800358.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11800358.json",
+      "retrieved_at": "2026-12-15T18:57:19.529280+00:00",
+      "status": 200,
+      "size": 4375,
+      "sha256": "053755697fb6aaf434f433dbd3906e8ebcca14da61c6b853c92309289bed7b61"
+    },
+    "sources/wikidata_fix2/Q11801546.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11801546.json",
+      "retrieved_at": "2026-12-15T18:57:05.057355+00:00",
+      "status": 200,
+      "size": 8797,
+      "sha256": "90fb0ea932bc42a0407cc61070f9c674fa78413a05e0cfd8be5410b9fae1e989"
+    },
+    "sources/wikidata_fix2/Q20818566.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20818566.json",
+      "retrieved_at": "2026-12-15T18:57:24.362892+00:00",
+      "status": 200,
+      "size": 14291,
+      "sha256": "7bcbda7e94cfa041c098fb88d02a9711178ff45d63d86a87af8f9eef441da470"
+    },
+    "sources/wikidata_fix2/Q2910808.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2910808.json",
+      "retrieved_at": "2026-12-15T18:57:15.907048+00:00",
+      "status": 200,
+      "size": 12050,
+      "sha256": "4dc924ed293fc2c24bd0a4f5c5a5b237db73aa00a656b84b7641183952b7e603"
+    },
+    "sources/wikidata_fix2/Q30910520.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q30910520.json",
+      "retrieved_at": "2026-12-15T18:57:21.943394+00:00",
+      "status": 200,
+      "size": 8245,
+      "sha256": "df13ed286fcbc1989df502cb1f9427eee1a1c4bba8730a8401af1ce199b60bd7"
+    },
+    "sources/wikidata_fix2/Q3389843.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3389843.json",
+      "retrieved_at": "2026-12-15T18:57:23.153207+00:00",
+      "status": 200,
+      "size": 11451,
+      "sha256": "893acf53ef0a3116376e327471c762e56bf34d0435df563b6cd8e62b42905dd3"
+    },
+    "sources/wikidata_fix2/Q9265297.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9265297.json",
+      "retrieved_at": "2026-12-15T18:57:17.116856+00:00",
+      "status": 200,
+      "size": 7883,
+      "sha256": "8afe2871ca9b01cb82c9c526fb45e10a4a2349b7bbfbcdbab9c0a0e49ea117b5"
+    },
+    "sources/wikidata_fix2/Q9355713.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9355713.json",
+      "retrieved_at": "2026-12-15T18:57:18.324077+00:00",
+      "status": 200,
+      "size": 5754,
+      "sha256": "57af8b7028861244521d23cecf0566e7dc8c25508bfe9e58e2e1be01120d4c25"
+    },
+    "sources/wikidata_fix2/Q9397436.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9397436.json",
+      "retrieved_at": "2026-12-15T18:57:03.852330+00:00",
       "status": 200,
       "size": 7322,
       "sha256": "407450833c6e5cdf3e923c4358338ad408e1a140a75c49742492f99a9a848075"
@@ -871,6 +1207,13 @@
       "sha256": "ef4a7682c542d5afc327183ce74ca4f99e1254e10594d11d3727e869def03d9f"
     },
     "inputs/migrations/events.jsonl": {
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/90194d586116ed654ebfc0aea6c345fcc6d8267f/migrations/events.jsonl",
+      "retrieved_at": "2026-12-15T18:57:41.363055+00:00",
+      "status": null,
+      "size": 50166151,
+      "sha256": "7ce8eef2b038be8be526971d0812dd0dd7a891901eb412237545126bd81ec189"
+    },
+    "inputs/migrations/events_v2.jsonl": {
       "url": "https://github.com/dr5hn/countries-states-cities-database/blob/6102ef43a9239eb9f91fbd03fac3faddb23e933e/migrations/events.jsonl",
       "retrieved_at": "2026-12-15T18:05:41.261725+00:00",
       "status": null,
@@ -1056,9 +1399,9 @@
     },
     "after": {
       "W": {
-        "n": 4935,
+        "n": 4937,
         "d": 5016,
-        "share": 0.9838516746411483,
+        "share": 0.9842503987240829,
         "target": 0.95,
         "pass": true
       },
@@ -1245,7 +1588,7 @@
   },
   "limitations": [
     "Komorniki gmina and its two links held for the exact point workbook licence.",
-    "Sixteen new rows have unproved own items; all twenty-one own populations remain null.",
+    "Fourteen new rows have unproved own items; all twenty-one own populations remain null.",
     "W and P percentages decrease; no passing gate becomes failing. Raw and adjusted figures are separate.",
     "The local MySQL server is down; no retry or start. Its database integration round trip is unrun.",
     "No Brave browser in this headless run; CODEX_BRAVE_CDP unset."
@@ -1256,5 +1599,7 @@
       "scope": "2010–2015 statistical-area and census-district boundaries in Shapefile/GML via INSPIRE ATOM",
       "reason": "Retained only because the preserved v1 registry cites it; not evidence for imported TERC, SIMC or WMRODZ registers."
     }
-  }
+  },
+  "own_item_recheck": "own_item_review_fix2.json",
+  "open_pull_requests_check": "open_pr_check.json"
 }
