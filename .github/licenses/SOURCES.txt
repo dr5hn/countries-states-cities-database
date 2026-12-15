@@ -2675,3 +2675,11 @@ CD COD-AB boundary checks: GRID3 (CIESIN, Columbia University) and Ministère de
 BD COD-AB boundary checks: Bangladesh Bureau of Statistics (BBS); OCHA/HDX. https://data.humdata.org/dataset/cod-ab-bgd . Creative Commons Attribution for Intergovernmental Organisations 3.0 (CC BY 3.0 IGO), https://creativecommons.org/licenses/by/3.0/igo/ . Dataset edition [2023-05-21T00:00:00 TO 2025-06-01T23:59:59]. Original feature names/codes/geometry establish same-place containment and administrative scope only; no geometry or polygon-derived point is copied into city rows. Evidence and exact response hashes: .github/fixes-docs/ledgers/s9_samples_v6x.sources.json. No endorsement implied.
 
 Japan boundary checks (jp_model_v6x): geoBoundaries JPN-ADM2-22064153, reference year 2017, build 6 November 2026. Source: OpenStreetMap contributors and Wambacher, https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM2/ ; https://wambachers-osm.website/boundaries/ . Publisher metadata declares Creative Commons Attribution-ShareAlike 2.0, https://creativecommons.org/licenses/by-sa/2.0/ . Check-only containment evidence; no source geometry, coordinate, name, class, code or population is supplied to database rows. Original valid polygons are checked without modification. Existing MIC, e-Stat, Wikidata and GeoNames supplier credits remain applicable. Exact source bytes, rights and receipts: .github/fixes-docs/ledgers/jp_model_v6x.sources.json. No endorsement implied.
+
+
+Nigeria own-LGA population observations (ng_model_v6x, #1643)
+U.S. Census Bureau, Nigeria_uscb_202001.xlsx, Age-Sex (USCB), BTOTL, July 1, 2020 estimates.
+Edition: https://data.humdata.org/dataset/nigeria-subnational-boundaries-and-tabular-data
+Resource: https://data.humdata.org/dataset/1caa305c-2d52-4361-a1bc-ce9b850859c6/resource/6b9d8931-46b7-4a93-8d30-fa466e87b668/download/nigeria_uscb_202001.xlsx
+Licence: Creative Commons Attribution International (CC BY), the exact HDX package's cc-by licence; its linked overview identifies CC BY 4.0: https://opendefinition.org/licenses/cc-by/ ; https://creativecommons.org/licenses/by/4.0/ .
+Modifications: exact own-state/LGA-name joins; fill only empty own-area populations with BTOTL and 2020. Differing stored figures are retained. No population is taken from the GeoPoDe/Gates Population Estimates sheet. No provider endorsement is implied.
