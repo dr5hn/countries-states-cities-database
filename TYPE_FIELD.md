@@ -665,6 +665,15 @@ is a one-row exception: `county / 郡 / null`. It stays in the cities file
 at its existing point, with no parent and no county-table counterpart.
 This geographic class has no administrative depth.
 
+The [jp_ident_v6x ledger](.github/fixes-docs/ledgers/jp_ident_v6x.jsonl)
+also proves this geographic class individually for 17 existing rows:
+`63217`, `63237`, `63240`, `63475`, `63634`, `63761`, `63987`, `63999`,
+`64016`, `64207`, `64224`, `64275`, `64418`, `64626`, `64726`, `64754`
+and `157043`. Each has its own geographic district item and named N03
+district at its unchanged point. These rows likewise stay in cities as
+`county / 郡 / null`, with no parent or county-table counterpart. A gun
+suffix alone proves neither this identity nor an administrative level.
+
 ### Indonesia
 
 Own kota units use `city / kota / 2`. A proved regency seat with no
