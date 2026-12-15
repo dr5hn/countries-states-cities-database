@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "package": "idpk_quick_v6x",
+  "base_commit": "74c668928c52405da76868363db9049f6ee7f09b",
+  "ledger_sha256": "6f19be12bea6cbf6f133ff31cf7d006a10cdc3c27de2fe5060c058f8dfe4ec17",
+  "assets": [
+    {
+      "path": "frozen/cities1000.zip",
+      "url": "https://download.geonames.org/export/dump/cities1000.zip",
+      "size": 11095530,
+      "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab",
+      "licence": "CC BY 4.0",
+      "role": "Frozen sweep10 recall yardstick only",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "frozen/cohorts.json",
+      "url": null,
+      "size": 1438525,
+      "sha256": "957d6f3751f209d8df6de89b788e3cab3c33bd6872d7b2754b336ea329659657",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "frozen/frozen_pairings.json",
+      "url": null,
+      "size": 10360993,
+      "sha256": "35ca36d33413f1f8518839920d2ef58cbe4b5fd69ce92d3e45c2d45b7e259436",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "frozen/measurements.json",
+      "url": null,
+      "size": 1152116,
+      "sha256": "b14a86ebcb49b8ab40a6eafc3e741a0ba7d2a6626a59f933ada0a753f218618b",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "frozen/methods/work/finish.py",
+      "url": null,
+      "size": 26383,
+      "sha256": "c7efe36f53e2195c2b63a816a06b301ab187059cc08e26b9e05d580b871d7a13",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "frozen/methods/work/measure.py",
+      "url": null,
+      "size": 10323,
+      "sha256": "66731971e7eea61a6747d74767e2ad991290cc267aceae5ec159eadb20e220a6",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "frozen/samples/ID.json",
+      "url": null,
+      "size": 524060,
+      "sha256": "cd2114584d1b731fdce0ab4a369fba03daeb8f21aa9d636b815fce2e0bfbbc66",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "frozen/samples/PK.json",
+      "url": null,
+      "size": 563188,
+      "sha256": "4bb1962afec9001f611ec78d84c679228c0d5bb0c8c0519041c6f89731c01f01",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/.github/fixes-docs/FIX_1643_SUMMARY.md",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/.github/fixes-docs/FIX_1643_SUMMARY.md",
+      "size": 4938089,
+      "sha256": "98fc15fdfcc9751f201cc2da827440c96189deb144ea7165ce65a21c4b41041e",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/ADMINISTRATIVE_STRUCTURE.md",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/ADMINISTRATIVE_STRUCTURE.md",
+      "size": 10563,
+      "sha256": "c5eac5fb44dbeb597736dedd8212d5721f666ee18689cf9c61f64a01c1c363fc",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/DATA_VERSIONING.md",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/DATA_VERSIONING.md",
+      "size": 14812,
+      "sha256": "b89d33eb23e15d7900491a3b88f2adf5686b4b394c6f77f32c4066d1af70aa35",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/TYPE_FIELD.md",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/TYPE_FIELD.md",
+      "size": 50843,
+      "sha256": "3f52cad7e09d09576ce233f8fac48d846327bb7afd0cab37fa68d0ebb754afb5",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/contributions/cities/ID.json",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/contributions/cities/ID.json",
+      "size": 628077,
+      "sha256": "b1c165e803754c609011dea44d94a9c9e705319a12b676f89b2ad0c82ca005e8",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/contributions/cities/PK.json",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/contributions/cities/PK.json",
+      "size": 492286,
+      "sha256": "714afdcf3b630019cb3711c0c35f832e4c39b5e2a9979fded4596d0737b7dd6d",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/contributions/counties/ID.json",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/contributions/counties/ID.json",
+      "size": 264178,
+      "sha256": "6a22c17029aabf23e2494e13abfe7d6ad33935f4777abcd36811ab5eb554b24b",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/json/counties.json",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/json/counties.json",
+      "size": 10912035,
+      "sha256": "d595160063775ddfb277ed5edb0d960827198e7c4411ac5203d68fd9064c8790",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "inputs/json/states.json",
+      "url": "https://github.com/dr5hn/countries-states-cities-database/blob/74c668928c52405da76868363db9049f6ee7f09b/json/states.json",
+      "size": 6626736,
+      "sha256": "698fee214a1b41e17c46a16bc9f88cc71e44a8474f2cb6deb84d1d99a36d9e61",
+      "licence": "Existing CSC data: ODbL 1.0; project policy unchanged",
+      "role": "Pinned baseline or accepted model; no imported field from policy text",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "sources/ID_county_identity.json",
+      "url": null,
+      "size": 1018766,
+      "sha256": "a1fd6f279ef5e49f6a54090f84c1c066260d69c76f6c8839e970bba42dbf06a1",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "sources/ID_decisions.json",
+      "url": null,
+      "size": 3799922,
+      "sha256": "cb3b6393f36dce79996e6a7927008dc0f7ac57b920ecc87d4c84ed6e46ad39f0",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "sources/Q11495.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11495.json",
+      "size": 65983,
+      "sha256": "f40af5ab12db4dbfcb6de6b0f2efbeedc44d3f68c1028d36eba1a79d09a9c48e",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T20:29:11.477148+00:00",
+      "status": 200,
+      "receipt": "receipts/Q11495.json.json",
+      "receipt_sha256": "5914628daab0427f985007ff1f192c87b6131f3ea5e0b403a179ef389824e717"
+    },
+    {
+      "path": "sources/Q12504901.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12504901.json",
+      "size": 24058,
+      "sha256": "e482846c40229c72d97d651d995eb95b8ee31fe42ed99765e084fdffae4359d3",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T11:39:43.403773+00:00",
+      "status": 200,
+      "receipt": "receipts/Q12504901.json.json",
+      "receipt_sha256": "23d1c6efb49b32c4b7f36d5e9d0163d252f3c918edb4e0a0b74f0a58cf8ca957"
+    },
+    {
+      "path": "sources/Q1350702.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1350702.json",
+      "size": 28742,
+      "sha256": "5fbc0f20c28e16303fbe3b9fc09d9157b492394fc1117a73fd7f97ae0399ab7f",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T15:02:47.673427+00:00",
+      "status": 200,
+      "receipt": "receipts/Q1350702.json.json",
+      "receipt_sha256": "acaaf077e99332fb099aa314c0068fc308b01a05a44c035710838a298fa47882"
+    },
+    {
+      "path": "sources/Q19153.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19153.json",
+      "size": 67494,
+      "sha256": "03264e576000a6a44938ad42c2f16819fbc5063363736f0db559c95ddfd2c567",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T20:29:13.498309+00:00",
+      "status": 200,
+      "receipt": "receipts/Q19153.json.json",
+      "receipt_sha256": "b1e514e20e7793520af864a903f1cd03ce73bb92d71e0270f553489d5d23c8c6"
+    },
+    {
+      "path": "sources/Q2271788.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2271788.json",
+      "size": 28497,
+      "sha256": "ef89495b7c7a9ece5fbb3ffe290c7d294b29d45c9a4a75422f622d8d55e3c0a2",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T15:03:00.197021+00:00",
+      "status": 200,
+      "receipt": "receipts/Q2271788.json.json",
+      "receipt_sha256": "60e56890b18e6df90d69281a78c62a9bf7f4052c3bae0fed2e7f9bd4f5ecbf84"
+    },
+    {
+      "path": "sources/Q2297206.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2297206.json",
+      "size": 24019,
+      "sha256": "9f96a05456ee5db8b9a24a526a437a5ca77b3f92dd387959ba09bec586e4569f",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T15:03:01.233213+00:00",
+      "status": 200,
+      "receipt": "receipts/Q2297206.json.json",
+      "receipt_sha256": "567cd8dff167e70b903c9fbab367849e6d8b21e15855583551b17699423979bb"
+    },
+    {
+      "path": "sources/Q5804.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5804.json",
+      "size": 150061,
+      "sha256": "b40747941453765c93331a78c23992a960f193dcc5515b7db108bb0cb7f9e494",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T20:29:05.596790+00:00",
+      "status": 200,
+      "receipt": "receipts/Q5804.json.json",
+      "receipt_sha256": "7f4cab1f6e048c97a8c6e08155bc1c94ed28d4360078a4f74ac1abb1716e5cae"
+    },
+    {
+      "path": "sources/Q5903.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5903.json",
+      "size": 115934,
+      "sha256": "52dd5c7f3d53df70daca56d91fdce0b0c8305489c4a3d61fa96979449df5a8d9",
+      "licence": "CC0 1.0",
+      "role": "CC0 own entity structured facts",
+      "supplies_changed_fields": [
+        "county_id join from own-unit and own-county P2588 codes"
+      ],
+      "retrieved_at": "2026-12-15T20:29:08.938773+00:00",
+      "status": 200,
+      "receipt": "receipts/Q5903.json.json",
+      "receipt_sha256": "f558d9fb67dcb21deed52777f0af52a87e054adcbc45ff1c29c31f64f566f499"
+    },
+    {
+      "path": "sources/big_adm2_12.geojson",
+      "url": "https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KABKOTA_AR/MapServer/0/query?where=KDPPUM%3D%2712%27&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=1000&geometryPrecision=6",
+      "size": 10962514,
+      "sha256": "aa658920aebe603d8889e6caf540a4eff920f716bd9639250043d2d10071e57c",
+      "licence": null,
+      "role": "Check only: containment; no geometry imported",
+      "supplies_changed_fields": [],
+      "retrieved_at": "2026-10-11T06:30:44.021992+00:00",
+      "status": 200,
+      "receipt": "receipts/big_adm2_12.geojson.json",
+      "receipt_sha256": "a3857a5e1473009d36d80a658939f803005c048f18bbc16c313fad4fa8b3c374"
+    },
+    {
+      "path": "sources/big_adm2_51.geojson",
+      "url": "https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KABKOTA_AR/MapServer/0/query?where=KDPPUM%3D%2751%27&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=1000&geometryPrecision=6",
+      "size": 15768823,
+      "sha256": "bd63a230c87b5f297f4882e85133da0089ce44b10ed32e49c6e182701e94e68b",
+      "licence": null,
+      "role": "Check only: containment; no geometry imported",
+      "supplies_changed_fields": [],
+      "retrieved_at": "2026-10-11T06:33:30.306459+00:00",
+      "status": 200,
+      "receipt": "receipts/big_adm2_51.geojson.json",
+      "receipt_sha256": "14dbac895b2297ac9e42c4e453ed299233130c0049d70664d1c8e38eeef66d44"
+    },
+    {
+      "path": "sources/big_adm2_82_generalized.geojson",
+      "url": "https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KABKOTA_AR/MapServer/0/query?where=KDPPUM%3D%2782%27&outFields=%2A&outSR=4326&f=geojson&resultRecordCount=1000&maxAllowableOffset=5e-05&geometryPrecision=7",
+      "size": 3947038,
+      "sha256": "1b97f1967241e59ef3c3080fe876c8ddc262e84b34e6425b23157ba609669a03",
+      "licence": null,
+      "role": "Check only: containment; no geometry imported",
+      "supplies_changed_fields": [],
+      "retrieved_at": "2026-10-11T06:40:22.092966+00:00",
+      "status": 200,
+      "receipt": "receipts/big_adm2_82_generalized.geojson.json",
+      "receipt_sha256": "61e1fa56ccdabbf32bd068420095a5ddb3087ead48d229feb0fd908fcd983963"
+    },
+    {
+      "path": "sources/copyright_law_dgip.pdf",
+      "url": "https://www.dgip.go.id/unduhan/download/uu-nomor-28-tahun-2014-tentang-hak-cipta-34-2014",
+      "size": 200126,
+      "sha256": "26b7f77332ec343e12585349143c7d3ba42aba5d2675498524504c93d81f7c9a",
+      "licence": null,
+      "role": "Check only: official code/category or legal context; no stored value supplied",
+      "supplies_changed_fields": [],
+      "retrieved_at": "2026-10-11T06:59:28.551774+00:00",
+      "status": 200,
+      "receipt": "receipts/copyright_law_dgip.pdf.json",
+      "receipt_sha256": "7de69aaea8e1734de3ecba948327d8ecddf03a7c31050fb5623d7aa279e7754e"
+    },
+    {
+      "path": "sources/kepmen_2138.pdf",
+      "url": "https://api-pelita.kemendagri.go.id/uploads/foto/1784946104482.pdf",
+      "size": 60269027,
+      "sha256": "4a40e41cc2be515ca5b88df17a91e3f7ac6161ce7326a9fd38691753efa6b3fd",
+      "licence": null,
+      "role": "Check only: official code/category or legal context; no stored value supplied",
+      "supplies_changed_fields": [],
+      "retrieved_at": "2026-10-11T06:30:39.789450+00:00",
+      "status": 200,
+      "receipt": "receipts/kepmen_2138.pdf.json",
+      "receipt_sha256": "2ffc358124b200223929e1658c5af569bb3d514a78d6697d21447f516d6a8a5b"
+    },
+    {
+      "path": "sources/kepmen_2138.txt",
+      "url": null,
+      "size": 24625298,
+      "sha256": "e93bebba537b20adb91b652701e0958acaa6d885511d9e938e5f216112b88699",
+      "licence": null,
+      "role": "Check only: official code/category or legal context; no stored value supplied",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "sources/kepmen_2430_sumut.pdf",
+      "url": "https://jdih.sumutprov.go.id/assets/reg/1753776905441_KEPMEN_NOMOR_300222430_TAHUN_2025.pdf",
+      "size": 3008015,
+      "sha256": "4b5fd2023b8fc0efd4910c5490997c93107d227937536e6cfef414d05f315886",
+      "licence": null,
+      "role": "Check only: official code/category or legal context; no stored value supplied",
+      "supplies_changed_fields": [],
+      "retrieved_at": "2026-10-11T06:27:56.899102+00:00",
+      "status": 200,
+      "receipt": "receipts/kepmen_2430_sumut.pdf.json",
+      "receipt_sha256": "4c09c182a1d8568709f862a753449612f5f423b397d9b013328e066440d9eb2b"
+    },
+    {
+      "path": "sources/plan/ID_C_build.csv",
+      "url": null,
+      "size": 928,
+      "sha256": "b3da87b44859c691c32bb91f3c8fc91cd883a99248a0d9618ec2062c42634db6",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    },
+    {
+      "path": "sources/plan/ID_C_four_link_screen.json",
+      "url": null,
+      "size": 2256,
+      "sha256": "95e778b3634c0c8e62722e8f03308757aa9d3fed7701161d774c24972c280799",
+      "licence": "Project analysis; no external stored-value supplier",
+      "role": "Reproducibility or accepted-model evidence",
+      "supplies_changed_fields": [],
+      "retrieved_at": null,
+      "status": null
+    }
+  ],
+  "counts": {
+    "ID_links": 4,
+    "PK_types": 0,
+    "PK_local_terms": 0,
+    "PK_levels": 0,
+    "changed_rows": 4,
+    "rows_added": 0,
+    "rows_removed": 0,
+    "held": 0
+  },
+  "registry_paths_relative_to": "csc-data-audit/runs/specs/top15/idpk_quick",
+  "stored_value_rule": "Only a named ODbL-compatible open licence supplies a new stored value. Unlicensed sources are checks only.",
+  "limits": [
+    "No rows added or removed; no population imported",
+    "No source of a changed value is unlicensed",
+    "Local MySQL down; no retry or startup",
+    "Archived unknown retrieval timestamps remain null"
+  ]
+}
