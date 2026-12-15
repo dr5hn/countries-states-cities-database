@@ -625,6 +625,11 @@ Current MIC municipalities map 市 to `city / 市 / 2`, 町 to `town / 町 / 2`,
 administrative tier. This restates
 [FIX_1643_SUMMARY.md, Japan: municipalities (type, local type, level)](.github/fixes-docs/FIX_1643_SUMMARY.md#japan-municipalities-type-local-type-level).
 
+The retained geographic district Rishiri Gun (`cities:64227`, `Q1134097`)
+is a one-row exception: `county / 郡 / null`. It stays in the cities file
+at its existing point, with no parent and no county-table counterpart.
+This geographic class has no administrative depth.
+
 ### Indonesia
 
 Own kota units use `city / kota / 2`. A proved regency seat with no
