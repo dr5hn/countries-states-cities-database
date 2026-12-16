@@ -309,10 +309,14 @@ jobs:
                 (res) => {
                   if (res.statusCode === 200) core.info('Weekly digest sent to Slack.');
                   else core.warning(`Slack responded with ${res.statusCode}`);
+                  res.on('close', () => clearTimeout(deadline));
+                  res.resume();   // read and drop the body so the connection closes, as in auto-changelog.yml
                   resolve();
                 }
               );
+              const deadline = setTimeout(() => req.destroy(new Error('no answer within 15 seconds')), 15000);
               req.on('error', (err) => {
+                clearTimeout(deadline);
                 core.warning(`Slack error: ${err.message}`);
                 resolve();
               });
