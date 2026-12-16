@@ -20,6 +20,11 @@ on:
 permissions:
   contents: read
 
+# A new push to the same pull request cancels the run it replaces, so superseded runs stop using Actions minutes.
+concurrency:
+  group: format-tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   unit:
     name: Unit tests

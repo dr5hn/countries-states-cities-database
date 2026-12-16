@@ -58,9 +58,14 @@ jobs:
                 headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data) },
               }, (res) => {
                 if (res.statusCode !== 200) core.warning(`Slack responded with ${res.statusCode}`);
+                res.on('close', () => clearTimeout(deadline));
+                res.resume();   // read and drop the body so the connection closes; an unread body kept the job open about 4 minutes
                 resolve();
               });
+              // A hard 15-second deadline from now, covering the DNS lookup, connecting and reading the reply.
+              const deadline = setTimeout(() => req.destroy(new Error('no answer within 15 seconds')), 15000);
               req.on('error', (err) => {
+                clearTimeout(deadline);
                 core.warning(`Slack error: ${err.message}`);
                 resolve();
               });
