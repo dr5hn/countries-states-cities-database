@@ -158163,7 +158163,6 @@ All 61 legacy adm3 rows stay held because their seat records, gmina items and co
 reuse terms, Wikidata CC0 and GeoNames CC BY 4.0, all already credited in SOURCES.txt. Rollback: revert the PR. Files:
 `contributions/cities/PL.json` (20 rows), `migrations/events.jsonl` (3 events), the ledger and its sidecar.
 
-<<<<<<< ours
 ## Indonesia: needed kecamatan counties and cross-table parents (id_hier_v6x)
 
 Sixteen district counties (15300–15315) complete the represented ancestry for
@@ -158195,7 +158194,7 @@ pairings remain, and the original sample keys remain. The new ledger and source
 registry record every change, hold, source body and licence restriction. Existing
 ledgers are unchanged. Revert this contribution to remove its sixteen counties
 and restore the sixteen city county links together.
-=======
+
 ## Russia: nine sampled own-entity type corrections
 
 Nikolo-Pavlovskoye (100141, Q15268167) is `village` from its own village
@@ -158211,4 +158210,3 @@ No seat replaces a district, no row moves or disappears, and no T/S or D
 exception is created. The ledger records full before/after rows and the
 source registry records revisions, licences and byte hashes. Time-zone
 recommendations are separate comparison advice, with no stored-zone edit.
->>>>>>> theirs
