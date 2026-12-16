@@ -723,7 +723,6 @@ The existing settlement filter excludes `county`. The exact own-item
 revisions and before/after rows are in
 [ru_types_v6x.jsonl](.github/fixes-docs/ledgers/ru_types_v6x.jsonl).
 
-
 ## Democratic Republic of the Congo
 
 Organic Law 08/016 of 7 October 2008, articles 3–4, 6, 46 and 66–68, and Organic Law 10/011 of 18 May 2010, articles 2–4, 16, 23 and 30, give the civil branches below. States retain the ISO province/city categories. A health zone or health area is not a civil tier. District/cité is the superseded nomenclature; a former cité needs its own current notification.
@@ -747,7 +746,26 @@ Sources: [Organic Law 08/016](https://www.relation-parlement.gouv.cd/uploads/tex
 
 Named-licence value admission: own Wikidata structured claims and labels (CC0) supply each admitted civil class and the new native/parent values. Own official-city P31 Q117214267, through its explicit second-level class Q12357832, supplies ordinary ville depth. Kinshasa's own P31 Q10864048 supplies depth 1; its own largest-city class supplies city/ville. Masina's own commune class Q117209621 and P131 Kinshasa supply its class and immediate parent, hence depth 2. Each county's own territoire P31 Q7703797 supplies administrative district/territoire; its own coded COD-AB level attribute supplies depth 2. The laws and Gazette have no named open licence and serve only as agreement checks. Statutory copyright exclusions do not waive this admission rule. The 134 affected fields on 46 rows are rebound without changing any value; no affected field is held.
 
-
 ## Poland: recall closure and published gmina parents
 
 Adds nine villages, twelve Gdańsk districts, five Wrocław osiedla and twelve distinct gminas. Links 23 existing children to their whole-gmina parents. Districts and osiedla use section at level 3 beneath their city. Gminas use municipality at level 3; villages use village at level 4. Published own points only. Twelve Gdańsk 2018 counts use Creative Commons Attribution (CC BY), version unspecified. Twelve whole-gmina GUS counts refer to 30 June 2026. Other new populations stay empty. Existing P405 and L/D70 exceptions are unchanged. Evidence: `.github/fixes-docs/ledgers/pl_close_v6x.jsonl` and `.sources.json`.
+
+## Bangladesh: identity and upazila model (16 December 2026)
+
+
+Legal sources: [Constitution,arts.59–60](https://bdlaws.minlaw.gov.bd/act-367.html); [Upazila Parishad Act1998](https://bdlaws.minlaw.gov.bd/act-details-827.html); [Local Government(Paurashava) Act2009,ss.2–6 and ward provisions](https://bdlaws.minlaw.gov.bd/act-details-1024.html); [City Corporation Act2009,s.3(7),s.3A and ward provisions](https://bdlaws.minlaw.gov.bd/act-print-1026.html?lang=bn); [Union Parishad Act2009,ss.2–4](https://bdlaws.minlaw.gov.bd/act-details-1027.html). These official texts establish administrative units and distinguish municipality, corporation, union and electoral wards. **No named open redistribution licence for these website editions was established.** Use them for legal/category facts and notifications, as the accepted Pakistan model does; get names/points/codes for bulk copying from an actual openly licensed edition. Do not call every government publication public domain or borrow the COD grant for a BBS report.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| বিভাগ / division; জেলা / district | states | Existing ISO units, levels 1 and 2, with state parent links preserved |
+| উপজেলা / upazila, where intermediate | counties | `administrative district / উপজেলা /3`; police thana is not automatically an equivalent civil tier |
+| সিটি কর্পোরেশন / city corporation | cities | `municipality / সিটি কর্পোরেশন /3` on the direct-district branch; a separate physical city is `city` only after distinct own-place proof |
+| পৌরসভা / paurashava | cities | `municipality / পৌরসভা /3` if directly below district; level 4 **only if the applicable official administrative concordance proves an intervening upazila**, not merely point overlap. No uniform branch is admitted from current files |
+| ইউনিয়ন / union local-government unit | cities | `municipality / ইউনিয়ন /4` below upazila; use the exact national register's spelling/category |
+| Urban ward, ওয়ার্ড; named মহল্লা where separately bound | cities | `section / ওয়ার্ড` one below its corporation/paurashava; a mahalla one below its own proved immediate ward/urban parent, never from the name alone |
+| Rural গ্রাম / village, or a separately designated locality | cities | `village / গ্রাম` below its proved union/administrative branch; normally level 5 on a direct union→village chain. The Union Act's section 9 electoral wards are not, by themselves, proof of another civil tier for every village. A rural locality without its own class/chain remains held |
+
+These are proposed branch rules; the two urban municipality variants need the official jurisdictional concordance before row assignment. Do not manufacture “urban locality” as a local official term. Statistical mouzas, police thanas, reserved-seat wards and city-corporation boundaries must be distinguished from civil hierarchy. Dhaka physical city, the former corporation and Dhaka North/South corporations are different scopes; s.3A is not a direction to relabel a city key as one corporation.
+
+
+This package implements five upazila counties and five containing-county links. No city class or depth is admitted without the separate own-identity and official branch proof. District-versus-seat holds remain explicit. See [.github/fixes-docs/ledgers/bd_model_v6x.jsonl](.github/fixes-docs/ledgers/bd_model_v6x.jsonl).
