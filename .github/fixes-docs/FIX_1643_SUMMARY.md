@@ -158257,3 +158257,11 @@ These are proposed branch rules; the two urban municipality variants need the of
 
 
 I add five required upazila counties, IDs 15500–15504, and link Sonārgaon 164478, Mirzāpur 164482, Chhātak 164487, Nālchiti 164488 and Savar 165920. I preserve all 80 original city identities and fields except these five county links. I hold all 80 local-class and depth decisions and all 181 frozen recall misses. I add no city and copy no population. The 52 frozen pairings stay unchanged. The source ledger is [bd_model_v6x.jsonl](ledgers/bd_model_v6x.jsonl) with its [source registry](ledgers/bd_model_v6x.sources.json). No exception is adopted.
+
+## Japan: missing municipalities and named places (jp_recall_v6x)
+
+I add 70 current municipalities and 1 named settlements with their own identities and licensed points. I preserve all existing rows. I use each municipality's own MIC code, official local name and 2020 census boundary. I retain the accepted Japan class and level mapping.
+
+Frozen recall becomes 969/1,947; all 905 original pairings remain. I hold 978 unmatched features. The additive ledger and source registry record each admitted identity, own-area population where available, source terms and per-point time zone. No previously passing sweep10 gate falls below its pass mark.
+
+Rollback: revert the added rows and this additive ledger; existing row IDs and values are unchanged.
