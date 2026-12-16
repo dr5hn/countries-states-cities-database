@@ -158194,3 +158194,19 @@ pairings remain, and the original sample keys remain. The new ledger and source
 registry record every change, hold, source body and licence restriction. Existing
 ledgers are unchanged. Revert this contribution to remove its sixteen counties
 and restore the sixteen city county links together.
+
+## Russia: nine sampled own-entity type corrections
+
+Nikolo-Pavlovskoye (100141, Q15268167) is `village` from its own village
+P31; Usogorsk (102100, Q2280758) is `town` from its own urban-type-settlement
+P31 under the accepted Russia mapping. Seven retained rayon territories
+(97523, 97863, 98593, 99099, 99658, 101211, 105883) take `county` from their
+own district P31. All nine supplied types come from Wikidata structured
+facts (CC0); unlicensed Rosstat text is check-only.
+
+Only `type` changes on these nine rows. Existing IDs, points, items,
+populations, relationships and missing depths/local classes are retained.
+No seat replaces a district, no row moves or disappears, and no T/S or D
+exception is created. The ledger records full before/after rows and the
+source registry records revisions, licences and byte hashes. Time-zone
+recommendations are separate comparison advice, with no stored-zone edit.
