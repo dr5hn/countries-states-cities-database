@@ -690,3 +690,22 @@ Own LGAs use `municipality / local government area / 2` and FCT area councils
 use `municipality / area council / 2`, below their state. This restates
 [FIX_1643_SUMMARY.md, Nigeria: LGAs and places typed; Wikidata ids repaired](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-lgas-and-places-typed-wikidata-ids-repaired)
 and [Nigeria pass 2: LGAs, area councils, towns and settlements](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-pass-2-lgas-area-councils-towns-and-settlements).
+
+## Indonesia: kecamatan counties and immediate parents
+
+The Indonesia model also represents a needed kecamatan (or Papuan distrik) as a
+county: `administrative district / kecamatan|distrik / 3`, with its own kabupaten
+or kota county as `parent_id`. The province is level 1 and kabupaten/kota is level
+2. Desa and kelurahan retain their own level-4 classes. Their `county_id` points
+to the deepest proved represented district; their immediate parent is in counties,
+so their city `parent_id` stays null. A proved cross-table parent is recorded in
+the ledger and is never counted as a populated city-parent link.
+
+The id_hier_v6x package adds only districts needed by proved existing children.
+Each district has its own official code chain, CC0 own item/name/point and a point
+inside its own unit. The exact codes are retained in the ledger, since county
+records have no administrative-code field. Decree and BIG boundaries are checks;
+CC0 structured claims and names supply new values. Unknown original keys are held.
+A namesake town is never reinterpreted as its district. The accepted seat rule
+remains the official seat decree, exactly one existing named town, and that town's
+own named populated-place point inside its regency, with no conflicting own item.

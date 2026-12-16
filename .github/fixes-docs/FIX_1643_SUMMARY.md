@@ -158162,3 +158162,35 @@ All 61 legacy adm3 rows stay held because their seat records, gmina items and co
 86623, 88028 and 88843 keep their name and scope disputes. Sources: GUS TERYT with attribution, GUGiK PRG/PRNG under their
 reuse terms, Wikidata CC0 and GeoNames CC BY 4.0, all already credited in SOURCES.txt. Rollback: revert the PR. Files:
 `contributions/cities/PL.json` (20 rows), `migrations/events.jsonl` (3 events), the ledger and its sidecar.
+
+## Indonesia: needed kecamatan counties and cross-table parents (id_hier_v6x)
+
+Sixteen district counties (15300–15315) complete the represented ancestry for
+sixteen existing desa/kelurahan rows. They are `administrative district` at level
+3, with local term `kecamatan` (15) or `distrik` (1), parented by their own
+kabupaten/kota county. Each has an exact decree chain and its own CC0 name, code,
+item and point strictly inside its own district. BIG geometry checks containment
+only. The city rows change only `county_id`; their `parent_id` remains null.
+
+The 21 frozen H rows each have a dossier. Nineteen have positive own-code and
+point-supported cross-table ancestry, including three protected rows left
+unchanged. Those are not nineteen city links: raw H remains 0/21. Percut's stored
+point is outside its coded district in the checked BIG edition and remains a
+hold. The four idpk_quick rows are unchanged. Enarotali's 2025 decree entries
+explicitly record the former Papua scope and the current Papua Tengah branch.
+Sumedang Utara remains held: its original populated-part feature is distinct
+from the coded namesake district. No original key is repurposed.
+
+All 236 missing local types and levels remain held. Their dossiers retain exact
+before rows, own-item/code checks, GeoNames witnesses and the accepted seat-proof
+results. The 41 regency keys and 36 administrative keys need original-scope and
+version decisions; generic populated-place classes cannot supply a legal local
+category. The accepted pass-4 seat rule remains unchanged: official seat decree,
+exactly one existing named town, own populated-place point inside its regency,
+and no conflicting own item. No fallback city class or new exception is used.
+
+All ten sweep10 gates are recounted. No gate is lowered, all 440 frozen recall
+pairings remain, and the original sample keys remain. The new ledger and source
+registry record every change, hold, source body and licence restriction. Existing
+ledgers are unchanged. Revert this contribution to remove its sixteen counties
+and restore the sixteen city county links together.
