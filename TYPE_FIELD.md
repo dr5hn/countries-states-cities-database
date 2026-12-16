@@ -691,6 +691,7 @@ use `municipality / area council / 2`, below their state. This restates
 [FIX_1643_SUMMARY.md, Nigeria: LGAs and places typed; Wikidata ids repaired](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-lgas-and-places-typed-wikidata-ids-repaired)
 and [Nigeria pass 2: LGAs, area councils, towns and settlements](.github/fixes-docs/FIX_1643_SUMMARY.md#nigeria-pass-2-lgas-area-councils-towns-and-settlements).
 
+<<<<<<< ours
 ## Indonesia: kecamatan counties and immediate parents
 
 The Indonesia model also represents a needed kecamatan (or Papuan distrik) as a
@@ -709,3 +710,17 @@ CC0 structured claims and names supply new values. Unknown original keys are hel
 A namesake town is never reinterpreted as its district. The accepted seat rule
 remains the official seat decree, exactly one existing named town, and that town's
 own named populated-place point inside its regency, with no conflicting own item.
+=======
+### Russia retained district territories
+
+Seven retained cities-table keys (97523, 97863, 98593, 99099, 99658,
+101211, 105883) represent their own district territories, not their seats.
+Their own Wikidata P31 district class (CC0) maps to `county`; the keys,
+points, items and relationships stay unchanged. Existing null levels and
+missing local classes remain unproved, with no depth exemption. Unlike
+Japan's geographic Rishiri Gun, Russian administrative districts do have
+an administrative tier; null here records missing evidence, not no tier.
+The existing settlement filter excludes `county`. The exact own-item
+revisions and before/after rows are in
+[ru_types_v6x.jsonl](.github/fixes-docs/ledgers/ru_types_v6x.jsonl).
+>>>>>>> theirs
