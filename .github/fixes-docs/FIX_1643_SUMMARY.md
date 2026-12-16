@@ -158210,3 +158210,26 @@ No seat replaces a district, no row moves or disappears, and no T/S or D
 exception is created. The ledger records full before/after rows and the
 source registry records revisions, licences and byte hashes. Time-zone
 recommendations are separate comparison advice, with no stored-zone edit.
+
+## Democratic Republic of the Congo
+
+Organic Law 08/016 of 7 October 2008, articles 3–4, 6, 46 and 66–68, and Organic Law 10/011 of 18 May 2010, articles 2–4, 16, 23 and 30, give the civil branches below. States retain the ISO province/city categories. A health zone or health area is not a civil tier. District/cité is the superseded nomenclature; a former cité needs its own current notification.
+
+| Official category / branch | Dataset | `type / type_local / level` |
+|---|---|---|
+| Province; Kinshasa province-city | states | Preserve ISO province/city category; `province`/`ville` local term;1 |
+| Ordinary ville directly under province | cities | `city / ville /2`; basic urban identity, no duplicate county required merely from COD ADM2 |
+| Kinshasa's own province-city identity | cities, if separately retained and same scope proved | `city / ville /1`; do not insert a fictitious level2 ville between state and communes |
+| Territoire under province | counties | `administrative district / territoire /2` |
+| Commune under a ville | cities | `section / commune /3` (Kinshasa branch2); autonomy does not preclude section |
+| Rural commune; secteur; chefferie under territoire | cities | `municipality / commune`, `/ secteur`, `/ chefferie`, all3 |
+| Quartier; groupement incorporé under commune | cities | `section / quartier` or `/ groupement incorporé`, parent depth+1:usually4, Kinshasa3 |
+| Groupement under secteur/chefferie; village under groupement | cities | `section / groupement /4`; `village / village /5`. A retained physical locality needs proof it is that village; otherwise its own lower branch must be established |
+
+This package applies `city / ville / 2` to 30 independently bound existing villes, and `city / ville / 1` to the separately retained Kinshasa province-city identity. It adds the Zongo ville at level 2 and the Masina commune as `section / commune / 2` under Kinshasa city, with its immediate parent. It adds only 13 required territoires as `administrative district / territoire / 2` counties and links the 13 proved existing places. A basic ville is not duplicated as a county merely because COD-AB includes it in ADM2. The counties' own official source codes are retained in the ledger because the county schema has no code column.
+
+The other 52 existing rows keep their classification fields. A territoire row is never replaced with its seat. Bondo and Mbanza-Ngungu have unresolved territory/seat scope conflicts. Rural classes and depths are not inferred from GeoNames PPL/PPLA, population, capital status, generic Wikidata town/city classes or health-source Village/Avenue labels. No rural commune, secteur, chefferie, quartier, groupement or village class is assigned by this package. Commune autonomy does not preclude section. No absent-parent or urban-containment exception is introduced.
+
+Sources: [Organic Law 08/016](https://www.relation-parlement.gouv.cd/uploads/textes/68f8f48941e2d_Loi%20organique%20n%C2%B0%2008-016%20du%2007%20octobre%202008%20portant%20composition%2C%20organisation%20et%20fonctionnement%20des%20Entit%C3%A9s%20Territoriales%20D%C3%A9centralis%C3%A9es%20et%20leurs%20rapports%20avec%20l%27Etat%20et%20les%20Provinces%20VF.pdf), [Organic Law 10/011](https://www.leganet.be/Legislation/Droit%20Public/Administration.ter/Loi.10.011.18.05.2010.pdf), [2023 Gazette, Law 23/025, Annex I.2 and II.2](https://www.ceni.cd/sites/default/files/2023-10/J.O.%20n%C2%B0%20sp%C3%A9cial%20du%2024%20juin%202023_REPARTITION%20DES%20SIEGES.pdf), [COD-AB, 26 November 2026](https://data.humdata.org/dataset/cod-ab-cod). The unchanged 26-state ISO crosswalk and per-field evidence are retained in `.github/fixes-docs/ledgers/cd_model_v6x.jsonl` and its source registry.
+
+Named-licence value admission: own Wikidata structured claims and labels (CC0) supply each admitted civil class and the new native/parent values. Own official-city P31 Q117214267, through its explicit second-level class Q12357832, supplies ordinary ville depth. Kinshasa's own P31 Q10864048 supplies depth 1; its own largest-city class supplies city/ville. Masina's own commune class Q117209621 and P131 Kinshasa supply its class and immediate parent, hence depth 2. Each county's own territoire P31 Q7703797 supplies administrative district/territoire; its own coded COD-AB level attribute supplies depth 2. The laws and Gazette have no named open licence and serve only as agreement checks. Statutory copyright exclusions do not waive this admission rule. The 134 affected fields on 46 rows are rebound without changing any value; no affected field is held.
