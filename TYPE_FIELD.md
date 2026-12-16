@@ -757,13 +757,13 @@ Legal sources: [Constitution,arts.59–60](https://bdlaws.minlaw.gov.bd/act-367.
 
 | Official category / branch | Dataset | Proposed `type / type_local / level` |
 |---|---|---|
-| বিভাগ / division; জেলা / district | states | Existing ISO units,1 and2, with state parent links preserved |
+| বিভাগ / division; জেলা / district | states | Existing ISO units, levels 1 and 2, with state parent links preserved |
 | উপজেলা / upazila, where intermediate | counties | `administrative district / উপজেলা /3`; police thana is not automatically an equivalent civil tier |
 | সিটি কর্পোরেশন / city corporation | cities | `municipality / সিটি কর্পোরেশন /3` on the direct-district branch; a separate physical city is `city` only after distinct own-place proof |
-| পৌরসভা / paurashava | cities | `municipality / পৌরসভা /3` if directly below district;4 **only if the applicable official administrative concordance proves an intervening upazila**, not merely point overlap. No uniform branch is admitted from current files |
+| পৌরসভা / paurashava | cities | `municipality / পৌরসভা /3` if directly below district; level 4 **only if the applicable official administrative concordance proves an intervening upazila**, not merely point overlap. No uniform branch is admitted from current files |
 | ইউনিয়ন / union local-government unit | cities | `municipality / ইউনিয়ন /4` below upazila; use the exact national register's spelling/category |
 | Urban ward, ওয়ার্ড; named মহল্লা where separately bound | cities | `section / ওয়ার্ড` one below its corporation/paurashava; a mahalla one below its own proved immediate ward/urban parent, never from the name alone |
-| Rural গ্রাম / village, or a separately designated locality | cities | `village / গ্রাম` below its proved union/administrative branch; normally5 on a direct union→village chain. The Union Act's9 electoral wards are not, by themselves, proof of another civil tier for every village. A rural locality without its own class/chain remains held |
+| Rural গ্রাম / village, or a separately designated locality | cities | `village / গ্রাম` below its proved union/administrative branch; normally level 5 on a direct union→village chain. The Union Act's section 9 electoral wards are not, by themselves, proof of another civil tier for every village. A rural locality without its own class/chain remains held |
 
 These are proposed branch rules; the two urban municipality variants need the official jurisdictional concordance before row assignment. Do not manufacture “urban locality” as a local official term. Statistical mouzas, police thanas, reserved-seat wards and city-corporation boundaries must be distinguished from civil hierarchy. Dhaka physical city, the former corporation and Dhaka North/South corporations are different scopes; s.3A is not a direction to relabel a city key as one corporation.
 
