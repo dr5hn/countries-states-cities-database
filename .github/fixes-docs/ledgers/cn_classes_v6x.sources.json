@@ -1,0 +1,104 @@
+{
+  "pin": "38c5b1d8a168ab75a05b594bda05833b3b0f3326",
+  "sources": [
+    {
+      "id": "mca_2023",
+      "url": "https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html",
+      "edition": "2023",
+      "sha256": "4909c8bc2384429a5da76c954c13bc3c7dec4bf2153b4a6dabaf0d1ce332771f",
+      "rights": "PRC Copyright Law Article 5(1), administrative instruments; no blanket open licence",
+      "method": "Exact own and parent code/name pairs with retained row category binding; no suffix or seat inference"
+    },
+    {
+      "id": "uiwjs_town_mirror",
+      "url": "https://raw.githubusercontent.com/uiwjs/province-city-china/a708f0df0ebdb68f09f5fcf6345367f7d5e9a7dc/packages/core/dist/town.json",
+      "sha256": "d78f1ca26348b80b45b3c3bdadee694ea9bd0bd1b9382ec0addbd8691cf64bb7",
+      "retrieved_utc": "2026-10-23T13:02:41.591674+00:00",
+      "bytes": 5326977,
+      "edition": "a708f0df0ebdb68f09f5fcf6345367f7d5e9a7dc",
+      "rights": "Third-party mirror; MIT repository licence does not establish upstream government-data licence",
+      "method": "Exact raw code/name and immediate parent with own category binding; township values rest on third-party MCA tree mirror"
+    },
+    {
+      "id": "structure",
+      "path": "ADMINISTRATIVE_STRUCTURE.md",
+      "method": "Invalid stored parent edges are cleared on exact structural proof. Clearing does not establish a replacement."
+    }
+  ],
+  "evidence": [
+    {
+      "original": "runs/specs/top15/incn_plan/CN_class_candidates.csv",
+      "copy": "evidence/CN_class_candidates.csv",
+      "sha256": "c77fac2437273e29edb28a9c537a71a108512846a920148e4d695cf5bf19efd6"
+    },
+    {
+      "original": "runs/specs/top15/incn_plan/CN_class_screen.json",
+      "copy": "evidence/CN_class_screen.json",
+      "sha256": "63331e705ff6a7620d6fda94d67bbd738747240877141e1346b1edecea80960d"
+    },
+    {
+      "original": "runs/specs/top15/incn_plan/report.md",
+      "copy": "evidence/report.md",
+      "sha256": "6d55da67b8cb2b101fd5c961c1c370743871977198a4eaf9f6267a7124ba494a"
+    },
+    {
+      "original": "runs/specs/cn_reviews/mca_official/raw/page_202301xzqh.html",
+      "copy": "evidence/page_202301xzqh.html",
+      "sha256": "4909c8bc2384429a5da76c954c13bc3c7dec4bf2153b4a6dabaf0d1ce332771f"
+    },
+    {
+      "original": "runs/specs/cn_reviews/mca_official/mca_2023_county_codes.json",
+      "copy": "evidence/mca_2023_county_codes.json",
+      "sha256": "8b35616a0a35eacb21e55ae813e7508c4351c3d7352ad53b535d59eec2ea046a"
+    },
+    {
+      "original": "runs/specs/cn_reviews/mca_official/receipts.json",
+      "copy": "evidence/receipts.json",
+      "sha256": "5db987bcd09b8463a6e2ace5aa0f81a68ebda088a0740e919e24a8a5c2e311ba"
+    },
+    {
+      "original": "runs/specs/cn_rereview_1124/evidence/mca-mirror-town.json",
+      "copy": "evidence/mca-mirror-town.json",
+      "sha256": "d78f1ca26348b80b45b3c3bdadee694ea9bd0bd1b9382ec0addbd8691cf64bb7"
+    },
+    {
+      "original": "runs/specs/cn_rereview_1124/evidence/mca-mirror-town.json.meta.json",
+      "copy": "evidence/mca-mirror-town.json.meta.json",
+      "sha256": "46ae708e85c4217796a57b207a73a47ae62aafa1c3533ba83743b2a3865122d5"
+    },
+    {
+      "original": "TYPE_FIELD.md",
+      "copy": "evidence/TYPE_FIELD.md",
+      "sha256": "b4f85399381fd265b945cbc699c9ea2194a5b9ec868fabc2b11142d4fab60389"
+    },
+    {
+      "original": "ADMINISTRATIVE_STRUCTURE.md",
+      "copy": "evidence/ADMINISTRATIVE_STRUCTURE.md",
+      "sha256": "c5eac5fb44dbeb597736dedd8212d5721f666ee18689cf9c61f64a01c1c363fc"
+    },
+    {
+      "original": "contributions/counties/CN.json",
+      "copy": "evidence/contributions__counties__CN.json",
+      "sha256": "540f62e77f8d67e8ea72858b78ada6ce25d463cc10abc8c56395d4ab78933ce3"
+    },
+    {
+      "original": "cn_classes_fix full admission screening",
+      "copy": "admission_screen.json",
+      "sha256": "88efaaf2098acf574249d56518edfce50f4f61766d952016811dc8b5684f9f84"
+    },
+    {
+      "original": "cn_classes_fix full admission screening",
+      "copy": "screen_holds.json",
+      "sha256": "3c23323e8d66b77df584b05c6926f847a27d6c7b0103d35d86a113819e584d40"
+    },
+    {
+      "original": "candidate row-bound legacy bindings",
+      "copy": "evidence/candidate_legacy_bindings.json",
+      "sha256": "26812ba34603eb9e2bf8a25a9f16e98f52440bcd7323470d7b8631272a07ff72"
+    }
+  ],
+  "ledger": {
+    "path": ".github/fixes-docs/ledgers/cn_classes_v6x.jsonl",
+    "sha256": "d1567a1f34eb6078ea91bbd80218e97fb372807b8d3c279485d22ba7db9e94fe"
+  }
+}
