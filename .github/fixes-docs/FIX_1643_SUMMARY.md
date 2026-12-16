@@ -158211,24 +158211,7 @@ exception is created. The ledger records full before/after rows and the
 source registry records revisions, licences and byte hashes. Time-zone
 recommendations are separate comparison advice, with no stored-zone edit.
 
-## Russia: nine sampled own-entity type corrections
-
-Nikolo-Pavlovskoye (100141, Q15268167) is `village` from its own village
-P31; Usogorsk (102100, Q2280758) is `town` from its own urban-type-settlement
-P31 under the accepted Russia mapping. Seven retained rayon territories
-(97523, 97863, 98593, 99099, 99658, 101211, 105883) take `county` from their
-own district P31. All nine supplied types come from Wikidata structured
-facts (CC0); unlicensed Rosstat text is check-only.
-
-Only `type` changes on these nine rows. Existing IDs, points, items,
-populations, relationships and missing depths/local classes are retained.
-No seat replaces a district, no row moves or disappears, and no T/S or D
-exception is created. The ledger records full before/after rows and the
-source registry records revisions, licences and byte hashes. Time-zone
-recommendations are separate comparison advice, with no stored-zone edit.
-
-
-### Democratic Republic of the Congo
+## Democratic Republic of the Congo
 
 Organic Law 08/016 of 7 October 2008, articles 3–4, 6, 46 and 66–68, and Organic Law 10/011 of 18 May 2010, articles 2–4, 16, 23 and 30, give the civil branches below. States retain the ISO province/city categories. A health zone or health area is not a civil tier. District/cité is the superseded nomenclature; a former cité needs its own current notification.
 

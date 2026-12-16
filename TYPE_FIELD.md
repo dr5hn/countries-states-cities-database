@@ -724,7 +724,7 @@ revisions and before/after rows are in
 [ru_types_v6x.jsonl](.github/fixes-docs/ledgers/ru_types_v6x.jsonl).
 
 
-### Democratic Republic of the Congo
+## Democratic Republic of the Congo
 
 Organic Law 08/016 of 7 October 2008, articles 3–4, 6, 46 and 66–68, and Organic Law 10/011 of 18 May 2010, articles 2–4, 16, 23 and 30, give the civil branches below. States retain the ISO province/city categories. A health zone or health area is not a civil tier. District/cité is the superseded nomenclature; a former cité needs its own current notification.
 
