@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "base_commit": "74c668928c52405da76868363db9049f6ee7f09b",
+  "ledger": ".github/fixes-docs/ledgers/np_recall2_v6x.jsonl",
+  "ledger_sha256": "1b0cab903b1de392080a54d7915950c4da5fa4fd5e78ae99b46f4d907ca9eedf",
+  "counts": {
+    "added": 4,
+    "changed_existing": 0,
+    "new_events": 0,
+    "items": 4,
+    "follow_up_candidates": 12
+  },
+  "sources": {
+    "ADMINISTRATIVE_STRUCTURE.md": {
+      "path": "runs/specs/triage/np_recall2/sources/ADMINISTRATIVE_STRUCTURE.md",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/74c668928c52405da76868363db9049f6ee7f09b/ADMINISTRATIVE_STRUCTURE.md",
+        "retrieved_at": "2026-12-15T20:56:33.405454+00:00",
+        "status": "git-show",
+        "size": 10563,
+        "sha256": "c5eac5fb44dbeb597736dedd8212d5721f666ee18689cf9c61f64a01c1c363fc"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "NP.zip": {
+      "path": "runs/specs/triage/np_recall2/sources/NP.zip",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/NP.zip",
+        "retrieved_at": "2026-12-15T18:49:45.201046+00:00",
+        "status": 200,
+        "sha256": "fa0a2a502b91be9d2400d9cb7990429a7587d172b34d21a90ec0bb8033dc61e8",
+        "size": 3459581
+      },
+      "publisher": "GeoNames",
+      "licence": "CC BY 4.0",
+      "role": "NP.zip supplies points, state mapping and plain populated-place classification; cities1000.zip is the frozen benchmark"
+    },
+    "Q1108338.json": {
+      "path": "runs/specs/triage/np_recall2/sources/Q1108338.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1108338.json",
+        "retrieved_at": "2026-12-15T20:51:09.336558+00:00",
+        "status": 200,
+        "size": 42884,
+        "sha256": "df135b223d0348ef2c25e7e869a5d72534bdb089527661f5ec2d084a94994265"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "Own structured item names, labels, codes and identity"
+    },
+    "Q3037.json": {
+      "path": "runs/specs/triage/np_recall2/sources/Q3037.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3037.json",
+        "retrieved_at": "2026-12-15T20:44:47.430268+00:00",
+        "status": 200,
+        "size": 138052,
+        "sha256": "f57a3dfe1f14ba8f358fdfb1aa3171450610933fd59fd0d65c3bb175908444c8"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "Own structured item names, labels, codes and identity"
+    },
+    "Q378649.json": {
+      "path": "runs/specs/triage/np_recall2/sources/Q378649.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q378649.json",
+        "retrieved_at": "2026-12-15T20:44:51.088225+00:00",
+        "status": 200,
+        "size": 30424,
+        "sha256": "84e80a68174ce563aab597b932b6906ae9d90d1d566864b3e2371a5e8553ba44"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "Own structured item names, labels, codes and identity"
+    },
+    "Q6640.json": {
+      "path": "runs/specs/triage/np_recall2/sources/Q6640.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6640.json",
+        "retrieved_at": "2026-12-15T20:51:11.060536+00:00",
+        "status": 200,
+        "size": 56541,
+        "sha256": "986b196fc88a3e45e0b67081453c07a24eff722e8141ddf9753dc0aef38fd360"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "Own structured item names, labels, codes and identity"
+    },
+    "Q6647.json": {
+      "path": "runs/specs/triage/np_recall2/sources/Q6647.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6647.json",
+        "retrieved_at": "2026-12-15T20:44:49.157125+00:00",
+        "status": 200,
+        "size": 49865,
+        "sha256": "3bf47e4cf9c60cb823060d98702f3074972fffd196553976bfcf45de7b3c02ea"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "Own structured item names, labels, codes and identity"
+    },
+    "Q797472.json": {
+      "path": "runs/specs/triage/np_recall2/sources/Q797472.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q797472.json",
+        "retrieved_at": "2026-12-15T20:51:07.627623+00:00",
+        "status": 200,
+        "size": 32973,
+        "sha256": "68528a48c58a3d16608abdbaec9d6932cb313c788e9fcceb5a862e8b3673d94e"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "Own structured item names, labels, codes and identity"
+    },
+    "Q8254.json": {
+      "path": "runs/specs/triage/np_recall2/sources/Q8254.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8254.json",
+        "retrieved_at": "2026-12-15T20:44:52.723412+00:00",
+        "status": 200,
+        "size": 20747,
+        "sha256": "6689dcf3acad48c98648dd0c9e615740eb91cf8c2d9acea372cd5a6902caf084"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC0 1.0",
+      "role": "Own structured item names, labels, codes and identity"
+    },
+    "SOURCES.txt": {
+      "path": "runs/specs/triage/np_recall2/sources/SOURCES.txt",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/74c668928c52405da76868363db9049f6ee7f09b/.github/licenses/SOURCES.txt",
+        "retrieved_at": "2026-12-15T20:56:33.558436+00:00",
+        "status": "git-show",
+        "size": 308386,
+        "sha256": "91f58014bdc1bcf4126f5fb113340086271f27ba74192a7e9af05c9db229bf44"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "TYPE_FIELD.md": {
+      "path": "runs/specs/triage/np_recall2/sources/TYPE_FIELD.md",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/74c668928c52405da76868363db9049f6ee7f09b/TYPE_FIELD.md",
+        "retrieved_at": "2026-12-15T20:56:33.305668+00:00",
+        "status": "git-show",
+        "size": 50843,
+        "sha256": "3f52cad7e09d09576ce233f8fac48d846327bb7afd0cab37fa68d0ebb754afb5"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "baseline_NP.json": {
+      "path": "runs/specs/triage/np_recall2/sources/baseline_NP.json",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/74c668928c52405da76868363db9049f6ee7f09b/contributions/cities/NP.json",
+        "retrieved_at": "2026-12-15T20:56:33.113846+00:00",
+        "status": "git-show",
+        "size": 90163,
+        "sha256": "f71eb87b2aeced9e5f45f8c4ba7b6751e05107fb7eab09e31b2af5bf56fcf940"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "baseline_states.json": {
+      "path": "runs/specs/triage/np_recall2/sources/baseline_states.json",
+      "receipt": {
+        "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/74c668928c52405da76868363db9049f6ee7f09b/contributions/states/states.json",
+        "retrieved_at": "2026-12-15T20:56:33.215189+00:00",
+        "status": "git-show",
+        "size": 5898019,
+        "sha256": "95a9b8fc4469404ef82f919e9f053b6096553f10f0b94f832a76f224ad12572b"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "cities1000.zip": {
+      "path": "runs/specs/triage/np_recall2/sources/cities1000.zip",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/cities1000.zip",
+        "retrieved_at": "2026-11-14T08:12:04.457147+00:00",
+        "status": "retained-archive",
+        "size": 11095530,
+        "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+      },
+      "publisher": "GeoNames",
+      "licence": "CC BY 4.0",
+      "role": "NP.zip supplies points, state mapping and plain populated-place classification; cities1000.zip is the frozen benchmark"
+    },
+    "geonames-readme.txt": {
+      "path": "runs/specs/triage/np_recall2/sources/geonames-readme.txt",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/readme.txt",
+        "retrieved_at": "2026-12-15T20:44:54.271186+00:00",
+        "status": 200,
+        "size": 8843,
+        "sha256": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5"
+      },
+      "publisher": "GeoNames",
+      "licence": "CC BY 4.0",
+      "role": "NP.zip supplies points, state mapping and plain populated-place classification; cities1000.zip is the frozen benchmark"
+    },
+    "method_runs__specs__top15__sweep10__closeout.py": {
+      "path": "runs/specs/triage/np_recall2/sources/method_runs__specs__top15__sweep10__closeout.py",
+      "receipt": {
+        "url": "audit:runs/specs/top15/sweep10/closeout.py",
+        "retrieved_at": "2026-12-15T20:56:33.042298+00:00",
+        "status": "retained-archive",
+        "size": 23097,
+        "sha256": "ef8f3500e2d9c1e327a6b60f16489e78d48b7272eb9daef69ac997f9636611e6"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "method_runs__specs__top15__sweep10__measure.py": {
+      "path": "runs/specs/triage/np_recall2/sources/method_runs__specs__top15__sweep10__measure.py",
+      "receipt": {
+        "url": "audit:runs/specs/top15/sweep10/measure.py",
+        "retrieved_at": "2026-12-15T20:56:33.025098+00:00",
+        "status": "retained-archive",
+        "size": 13762,
+        "sha256": "fac44d8a640d94bf3ee59bcbd26fa514475fc3ea8d2c3a3f7f393ba71aeaa72b"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "method_runs__specs__top15__sweep10__methods__work__measure.py": {
+      "path": "runs/specs/triage/np_recall2/sources/method_runs__specs__top15__sweep10__methods__work__measure.py",
+      "receipt": {
+        "url": "audit:runs/specs/top15/sweep10/methods/work/measure.py",
+        "retrieved_at": "2026-12-15T20:56:33.053190+00:00",
+        "status": "retained-archive",
+        "size": 10323,
+        "sha256": "66731971e7eea61a6747d74767e2ad991290cc267aceae5ec159eadb20e220a6"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "official-codes.json": {
+      "path": "runs/specs/triage/np_recall2/sources/official-codes.json",
+      "receipt": {
+        "url": "https://fhir.digitalhealth.gov.np/core/en/CodeSystem-nepal-administrative-location.json",
+        "retrieved_at": "2026-12-15T20:45:51.756347+00:00",
+        "status": 200,
+        "size": 321035,
+        "sha256": "56de38d23a228cb4dbf58ee05e82dfe06045c2daf33bdb988b70ed4eeea36ed8"
+      },
+      "publisher": "Government of Nepal digital health",
+      "licence": "Unestablished; check-only",
+      "role": "Official-code lookup only; no stored value supplied"
+    },
+    "sweep10_frozen_pairings.json": {
+      "path": "runs/specs/triage/np_recall2/sources/sweep10_frozen_pairings.json",
+      "receipt": {
+        "url": "audit:runs/specs/top15/sweep10/frozen_pairings.json",
+        "retrieved_at": "2026-12-15T20:56:42.651786+00:00",
+        "status": "retained-archive",
+        "size": 10360993,
+        "sha256": "35ca36d33413f1f8518839920d2ef58cbe4b5fd69ce92d3e45c2d45b7e259436"
+      },
+      "publisher": "CSC audit / repository",
+      "licence": "ODbL 1.0 (repository data); internal evidence",
+      "role": "Existing data, policy or frozen-method evidence; no new external data supplier"
+    },
+    "timezones.geojson.zip": {
+      "path": "runs/specs/triage/np_recall2/sources/timezones.geojson.zip",
+      "receipt": {
+        "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip",
+        "retrieved_at": "2026-10-26",
+        "status": "retained-archive",
+        "size": 51940158,
+        "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01"
+      },
+      "publisher": "Evan Siroky, timezone-boundary-builder and OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "role": "Original point-in-zone check only; no geometry redistributed in patch"
+    },
+    "wikidata-licensing.html": {
+      "path": "runs/specs/triage/np_recall2/sources/wikidata-licensing.html",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+        "retrieved_at": "2026-12-15T20:44:54.666950+00:00",
+        "status": 200,
+        "size": 66260,
+        "sha256": "a1a51227711b9ae2d67e8523b875da69a9f5e27fce53ea0ebd810323c6f1db7f"
+      },
+      "publisher": "Wikidata contributors",
+      "licence": "CC BY-SA (licensing page text; check-only)",
+      "role": "Checks the stated CC0 licence of structured data; supplies no database value"
+    }
+  },
+  "follow_up_candidates": {
+    "selection": "Twelve well-known named places from NP.zip; non-exhaustive discovery list, not all municipalities or proved import-ready rows.",
+    "count": 12,
+    "candidates": [
+      {
+        "geonames_id": 6254843,
+        "name": "Birendranagar",
+        "ascii_name": "Birendranagar",
+        "feature": "PPLA",
+        "point": [
+          "28.59669",
+          "81.61658"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1283161,
+        "name": "Lahān",
+        "ascii_name": "Lahan",
+        "feature": "PPL",
+        "point": [
+          "26.72022",
+          "86.48258"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1283095,
+        "name": "Bhimdatta",
+        "ascii_name": "Bhimdatta",
+        "feature": "PPL",
+        "point": [
+          "28.96399",
+          "80.17715"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 8410807,
+        "name": "Triyuga",
+        "ascii_name": "Triyuga",
+        "feature": "PPLL",
+        "point": [
+          "26.7919",
+          "86.699"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 7997918,
+        "name": "Inaruwa",
+        "ascii_name": "Inaruwa",
+        "feature": "PPLL",
+        "point": [
+          "26.60675",
+          "87.1478"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1282635,
+        "name": "Tulsi̇̄pur",
+        "ascii_name": "Tulsipur",
+        "feature": "PPL",
+        "point": [
+          "28.13328",
+          "82.29803"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1283448,
+        "name": "Dhulikhel",
+        "ascii_name": "Dhulikhel",
+        "feature": "PPL",
+        "point": [
+          "27.6221",
+          "85.54281"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1283323,
+        "name": "Jaleshwar",
+        "ascii_name": "Jaleshwar",
+        "feature": "PPL",
+        "point": [
+          "26.64874",
+          "85.79996"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1283217,
+        "name": "Khā̃dbāri̇̄",
+        "ascii_name": "Khadbari",
+        "feature": "PPL",
+        "point": [
+          "27.37647",
+          "87.20773"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1283401,
+        "name": "Gaur",
+        "ascii_name": "Gaur",
+        "feature": "PPL",
+        "point": [
+          "26.76371",
+          "85.27659"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 6254842,
+        "name": "Besisahar",
+        "ascii_name": "Besisahar",
+        "feature": "PPL",
+        "point": [
+          "28.23111",
+          "84.3775"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      },
+      {
+        "geonames_id": 1283011,
+        "name": "Namche Bazaar",
+        "ascii_name": "Namche Bazaar",
+        "feature": "PPL",
+        "point": [
+          "27.80528",
+          "86.71058"
+        ],
+        "status": "follow_up_only",
+        "reason": "No CSC name/alias identity found; own-item, official scope, names and duplicate review remain required."
+      }
+    ]
+  },
+  "credits": "Existing SOURCES.txt entries 13 (GeoNames), 14 (Wikidata), and existing TBB/OSM ODbL credit apply. No new supplier; no credit appended."
+}
