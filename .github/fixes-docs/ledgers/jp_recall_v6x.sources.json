@@ -1,0 +1,3772 @@
+{
+  "schema_version": 1,
+  "base_commit": "bf1522ed46e2d99221fdd695377f82d17c2c861c",
+  "ledger_sha256": "a2b0b6222480c5c9a30d43f9e2ad69451af0628cbb6ec6c894ae7de38c5c0849",
+  "counts": {
+    "existing_fixed": 0,
+    "added": 70,
+    "municipalities": 69,
+    "other_settlements": 1,
+    "recall": 975,
+    "gained": 70,
+    "held_features": 972,
+    "hold_causes": {
+      "existing_official_unit_no_seat_twin": 49,
+      "existing_own_item_no_settlement_twin": 63,
+      "existing_own_name_nearby_reconciliation_hold": 30,
+      "own_distinct_current_identity_official_code_native_class_not_proved": 893,
+      "own_unique_CC0_point_unproved": 9,
+      "own_2020_census_boundary_point_check_unproved": 9,
+      "existing_unbound_same_name_wrong_point_reconciliation_hold": 7,
+      "own_point_feature_identity_distance_conflict": 7,
+      "former_or_dissolved_scope": 2,
+      "own_current_settlement_class_unproved": 3,
+      "duplicate_of_existing_63279_reconcile_separately": 1
+    },
+    "names_unqualified": 39,
+    "kept_qualified": 0,
+    "Ayase": "held; duplicate of 63279"
+  },
+  "sources": {
+    "sources/archive/JPN_ADM2.geojson": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/JPN_ADM2.geojson",
+      "licence": "CC BY-SA 2.0; check only, supplies no stored field",
+      "receipt": {
+        "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JPN/ADM2/geoBoundaries-JPN-ADM2.geojson",
+        "retrieved_at": "2026-12-15T11:33:16.225146+00:00",
+        "status": 200,
+        "size": 10897463,
+        "sha256": "a27f07fb5b619ccaaaf264899d382ded809cb59f921bb7f16e6cbba4c51bede4"
+      }
+    },
+    "sources/archive/JPN_geoboundaries_metadata.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/JPN_geoboundaries_metadata.json",
+      "licence": "CC BY-SA 2.0; check only, supplies no stored field",
+      "receipt": {
+        "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM2/",
+        "retrieved_at": "2026-12-15T11:31:09.112192+00:00",
+        "status": 200,
+        "size": 2029,
+        "sha256": "2f0d35139dac51f8f5eba4be2920c76e747439fe4bc18c27de15dc54f7739629"
+      }
+    },
+    "sources/archive/cities1000.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/cities1000.zip",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/cities1000.zip",
+        "retrieved_at": "2026-11-14T08:12:04.457147+00:00",
+        "status": null,
+        "size": 11095530,
+        "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+      }
+    },
+    "sources/archive/geonames_JP.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/geonames_JP.zip",
+      "licence": "CC BY 4.0",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/JP.zip",
+        "retrieved_at": "2026-12-15T11:29:51.036513+00:00",
+        "status": 200,
+        "size": 4960215,
+        "sha256": "362a0911a8d291765ed9cfc163b440f25b977ed8d5685cc2b6704e991cee346c"
+      }
+    },
+    "sources/archive/jp_census2020.xlsx": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/jp_census2020.xlsx",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0",
+        "retrieved_at": "2026-10-20T10:36:32.540188+00:00",
+        "status": "retained successful body; original HTTP status not recorded",
+        "size": 794110,
+        "sha256": "91ba30c83013cf2f6efb9fcec8c3496be99b77ab0b800f97441648e9108215ab"
+      }
+    },
+    "sources/archive/jp_estat_terms.html": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/jp_estat_terms.html",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/terms-of-use",
+        "retrieved_at": "2026-12-15T11:27:49.544583+00:00",
+        "status": 200,
+        "size": 132062,
+        "sha256": "7e80beda49e6aa42f2c06aa0c85f460ece3bb34b3f6e7af08808527b6995f3cd"
+      }
+    },
+    "sources/archive/jp_mic_roster.xlsx": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/jp_mic_roster.xlsx",
+      "licence": "Public Data License 1.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.soumu.go.jp/main_content/000925835.xlsx",
+        "retrieved_at": "2026-12-15T11:27:48.684413+00:00",
+        "status": 200,
+        "size": 97186,
+        "sha256": "7d04c8a7f6a6e76a7823a0414a8422bf2b26bb6070766971df76eab58ea6ff78"
+      }
+    },
+    "sources/archive/jp_mic_terms.html": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/jp_mic_terms.html",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html",
+        "retrieved_at": "2026-12-15T11:27:48.565514+00:00",
+        "status": 200,
+        "size": 48872,
+        "sha256": "630337f4dcc2cf6dc1e11f922884391d4c95dafb7a8301183882c2ec9a5961ef"
+      }
+    },
+    "sources/archive/jp_pdl.html": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/archive/jp_pdl.html",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+        "retrieved_at": "2026-12-15T11:27:49.446969+00:00",
+        "status": 200,
+        "size": 59078,
+        "sha256": "70cf73b71db060f69a3022885a412a61affca59873bb58fa7d96f7e180079075"
+      }
+    },
+    "sources/boundaries/estat_boundary_01.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_01.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=01&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:23.982987+00:00",
+        "status": null,
+        "size": 16126329,
+        "sha256": "893656e260a455199befed1ac0e2202a9886feb65fc9574bd822c8405e85dc25"
+      }
+    },
+    "sources/boundaries/estat_boundary_02.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_02.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=02&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:20.027154+00:00",
+        "status": null,
+        "size": 7426494,
+        "sha256": "a99372268d1fc725039033a9b71362c69292e379c2581ba820afd9ce5f873c0d"
+      }
+    },
+    "sources/boundaries/estat_boundary_03.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_03.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=03&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:20.266431+00:00",
+        "status": null,
+        "size": 7847144,
+        "sha256": "891ff2f5eea9b4acd08311896cf5a3ac9d66f86f87b3f1f67cd4eaf27ae16214"
+      }
+    },
+    "sources/boundaries/estat_boundary_04.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_04.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=04&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:26.518444+00:00",
+        "status": null,
+        "size": 8574079,
+        "sha256": "91f60a77c77c5997823a7d1c96605e65a96fb5737f156fbbf0716ab5f57ec8e4"
+      }
+    },
+    "sources/boundaries/estat_boundary_05.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_05.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=05&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:25.390413+00:00",
+        "status": null,
+        "size": 6475694,
+        "sha256": "796fa01812c68b9c9ca421632a948eb39d015f7c84563c91759235748153e728"
+      }
+    },
+    "sources/boundaries/estat_boundary_06.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_06.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=06&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:27.941479+00:00",
+        "status": null,
+        "size": 7191893,
+        "sha256": "39747eedf4eedcbb65c432ff4da02b92284d6deedbb8421e27ce5280510b70a7"
+      }
+    },
+    "sources/boundaries/estat_boundary_07.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_07.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=07&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:30.651704+00:00",
+        "status": null,
+        "size": 10357455,
+        "sha256": "13d09db35537ad892c2c280c0f328066925ec1c281d75c1ed666dfbedf565500"
+      }
+    },
+    "sources/boundaries/estat_boundary_08.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_08.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=08&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:29.955902+00:00",
+        "status": null,
+        "size": 7417936,
+        "sha256": "b69076558e497a5f9c4b4159049db81a53c5414465fc4fcb72f5a93e1510485e"
+      }
+    },
+    "sources/boundaries/estat_boundary_09.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_09.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=09&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:31.009170+00:00",
+        "status": null,
+        "size": 3747602,
+        "sha256": "3fa02b4d0f7aaba413823366726db18b29ca327f8073bacfad18244ae59b6c08"
+      }
+    },
+    "sources/boundaries/estat_boundary_10.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_10.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=10&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:33.059369+00:00",
+        "status": null,
+        "size": 4435272,
+        "sha256": "0972490cfcdd6f7f1d800dc0b4cc81684074adec973d2be6d2ad35bb53b5bf89"
+      }
+    },
+    "sources/boundaries/estat_boundary_11.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_11.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=11&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:33.316703+00:00",
+        "status": null,
+        "size": 5797974,
+        "sha256": "8f08dc5c345b9dba600d6092aa208c147235f6b1e811b5c781c87c5aa6ef7331"
+      }
+    },
+    "sources/boundaries/estat_boundary_12.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_12.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=12&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:36.453567+00:00",
+        "status": null,
+        "size": 10199187,
+        "sha256": "c00ef474930bbf53e814d0bef04b699c2d2e06bf0f09fd48a804c0cbe120fd4c"
+      }
+    },
+    "sources/boundaries/estat_boundary_13.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_13.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=13&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:50:12.396788+00:00",
+        "status": null,
+        "size": 5679981,
+        "sha256": "fefff9196e8d2dd0e089065a37bb30141ff07bac976cae138c42e26acb441886"
+      }
+    },
+    "sources/boundaries/estat_boundary_14.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_14.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=14&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:36.427484+00:00",
+        "status": null,
+        "size": 5041900,
+        "sha256": "82e901cf0e9736ff3a22803c8193419781988cb275579fb97cde1013907dc59c"
+      }
+    },
+    "sources/boundaries/estat_boundary_15.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_15.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=15&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:37.325423+00:00",
+        "status": null,
+        "size": 10286476,
+        "sha256": "86df517101c48078ffed9fab93e0dfa5b67f23a5bd8858a6156b34541a30e689"
+      }
+    },
+    "sources/boundaries/estat_boundary_16.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_16.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=16&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:39.063281+00:00",
+        "status": null,
+        "size": 3702062,
+        "sha256": "a0bba8b519940cd042ddb5c43fe6cd5755f100b773355a188d0f163a93912a63"
+      }
+    },
+    "sources/boundaries/estat_boundary_17.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_17.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=17&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:38.921241+00:00",
+        "status": null,
+        "size": 4720053,
+        "sha256": "c9677f91384237d99ac87282de241ef383ae816d3d42021df723fe5eaa4df671"
+      }
+    },
+    "sources/boundaries/estat_boundary_18.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_18.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=18&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:39.978646+00:00",
+        "status": null,
+        "size": 4824033,
+        "sha256": "99936cafe6514d07e3ac1cdef6dcb605533bcbbb760359b3779050e804505bc6"
+      }
+    },
+    "sources/boundaries/estat_boundary_20.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_20.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=20&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:42.524574+00:00",
+        "status": null,
+        "size": 7391138,
+        "sha256": "57c6f2787b183b052e448cfd94a3fb7c98e649b1ef83ff3bd9e50838a33a9037"
+      }
+    },
+    "sources/boundaries/estat_boundary_21.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_21.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=21&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:44.125439+00:00",
+        "status": null,
+        "size": 10396514,
+        "sha256": "f4dbb688483bfa0bfe78ef4cac8c6443f60b4316f28ada756ba5bef05ac17b92"
+      }
+    },
+    "sources/boundaries/estat_boundary_22.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_22.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=22&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:44.982638+00:00",
+        "status": null,
+        "size": 7652265,
+        "sha256": "937c1f4df0ff4a039f22d3632d62db7cc34bb7c3c3a3a544bde51e0de1bf5a89"
+      }
+    },
+    "sources/boundaries/estat_boundary_23.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_23.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=23&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:47.903945+00:00",
+        "status": null,
+        "size": 9215778,
+        "sha256": "c660f461fd3b7153f50aac9081e6668ce129a33bf557805e793758a832218720"
+      }
+    },
+    "sources/boundaries/estat_boundary_24.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_24.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=24&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:47.734451+00:00",
+        "status": null,
+        "size": 7490405,
+        "sha256": "027d352c9dc40201add630f8d7d799394f4177a4211ec8111a1b25296c49dc4c"
+      }
+    },
+    "sources/boundaries/estat_boundary_25.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_25.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=25&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:46.669795+00:00",
+        "status": null,
+        "size": 3810759,
+        "sha256": "6465d453785c62535a8c15633ff56f27e55d6f3268451fd71290c0fa42e590a7"
+      }
+    },
+    "sources/boundaries/estat_boundary_26.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_26.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=26&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:49.439653+00:00",
+        "status": null,
+        "size": 6978952,
+        "sha256": "c81d3ab499bfec208a8399e9b3f34602ee71e54efa670c70689c3626c816a4cd"
+      }
+    },
+    "sources/boundaries/estat_boundary_27.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_27.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=27&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:51.945051+00:00",
+        "status": null,
+        "size": 7179528,
+        "sha256": "e8cede9aed9288c747f97f734bf27f11e51801edcaea1043bd4d5d6bd7a3a351"
+      }
+    },
+    "sources/boundaries/estat_boundary_28.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_28.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=28&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:53.792008+00:00",
+        "status": null,
+        "size": 11502134,
+        "sha256": "66ab3515d562647abbc2914184f295e1973d7171b174e90a05f6f63663f7fc09"
+      }
+    },
+    "sources/boundaries/estat_boundary_29.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_29.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=29&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:51.939659+00:00",
+        "status": null,
+        "size": 3936563,
+        "sha256": "0a40657f18f39aa2cc239abd0223b3b7f670611814c48866637a17ec7bfee906"
+      }
+    },
+    "sources/boundaries/estat_boundary_30.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_30.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=30&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:55.453817+00:00",
+        "status": null,
+        "size": 4723427,
+        "sha256": "c8faddfa80fb97e2dceeaa7a3a98904551677ab9f2d7ca421f4484effce618f3"
+      }
+    },
+    "sources/boundaries/estat_boundary_31.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_31.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=31&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:58.953035+00:00",
+        "status": null,
+        "size": 2491228,
+        "sha256": "5a1db68f5655658bb15ce0a4ac3a889377c86fc7e1280e0ca0b792772c84bea5"
+      }
+    },
+    "sources/boundaries/estat_boundary_32.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_32.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=32&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:57.495471+00:00",
+        "status": null,
+        "size": 4812027,
+        "sha256": "d5f9a7031752246d77dac45839d92c5d90931297336a80dfb91c314c828ccb27"
+      }
+    },
+    "sources/boundaries/estat_boundary_33.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_33.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=33&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:51:59.261229+00:00",
+        "status": null,
+        "size": 7395149,
+        "sha256": "5de47f4cd30f1d5341ae86fe5f86eb04c160ff0090617d355a20bd5919a681bc"
+      }
+    },
+    "sources/boundaries/estat_boundary_34.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_34.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=34&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:01.339683+00:00",
+        "status": null,
+        "size": 9998183,
+        "sha256": "d47668e4e7fbbd16d0f5eb9407754e085a7243e1a8681b915bdb9ba64592d62f"
+      }
+    },
+    "sources/boundaries/estat_boundary_35.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_35.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=35&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:03.615737+00:00",
+        "status": null,
+        "size": 9005885,
+        "sha256": "769758144cfda9dc6bd88f52277d4359f79d62d8cae99ca3c2e2a2c38b974b0b"
+      }
+    },
+    "sources/boundaries/estat_boundary_36.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_36.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=36&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:01.502725+00:00",
+        "status": null,
+        "size": 2962096,
+        "sha256": "3a9d9bcb35f8770093e1eb9ae5369e3263052c6ce86bf7596133f31e6a36328b"
+      }
+    },
+    "sources/boundaries/estat_boundary_40.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_40.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=40&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:08.256232+00:00",
+        "status": null,
+        "size": 9818355,
+        "sha256": "5d9031ac2e6fb08124ee1c5c9007e5fc016b7296c2a665d64b13c5f02ca12ed1"
+      }
+    },
+    "sources/boundaries/estat_boundary_41.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_41.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=41&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:09.269464+00:00",
+        "status": null,
+        "size": 3733044,
+        "sha256": "7e0ecaac1537581092ecbec16b14a360968669c8a676a9ae975b5ee140180fb6"
+      }
+    },
+    "sources/boundaries/estat_boundary_43.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_43.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=43&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:13.979597+00:00",
+        "status": null,
+        "size": 7511839,
+        "sha256": "7aeae2783ad1000a158b29af55e85b241662e44f741e8e4aed17e4e0a82af4b6"
+      }
+    },
+    "sources/boundaries/estat_boundary_46.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_46.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=46&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:17.097637+00:00",
+        "status": null,
+        "size": 8224901,
+        "sha256": "ac4715411ab2cf1983b2d257cc0d68c49d2639d428313505bc00f55510ed79ab"
+      }
+    },
+    "sources/boundaries/estat_boundary_47.zip": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/boundaries/estat_boundary_47.zip",
+      "licence": "Government Standard Terms 2.0 with CC BY 4.0 compliance",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=47&coordSys=1&format=shape&downloadType=5&datum=2011",
+        "retrieved_at": "2026-10-09T08:52:17.600990+00:00",
+        "status": null,
+        "size": 4271521,
+        "sha256": "1026ac04aa649aafd5fbf9093082d7454c3429fef2e489c44f7b216548138395"
+      }
+    },
+    "sources/discovery/places_0.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_0.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%28%E9%B0%8D%E6%B2%A2%E7%94%BA%7C%E3%81%82%E3%81%8D%E3%82%8B%E9%87%8E%7C%E3%81%82%E3%81%96%E3%81%BF%E9%87%8E%7C%E3%81%82%E3%82%8F%E3%82%89%E5%B8%82%7C%E3%81%84%E3%81%A1%E3%81%8D%E4%B8%B2%E6%9C%A8%E9%87%8E%7C%E3%81%84%E3%81%AA%E3%81%B9%E5%B8%82%7C%E3%81%88%E3%82%8A%E3%82%82%E7%94%BA%7C%E3%81%A4%E3%81%8C%E3%82%8B%E5%B8%82%7C%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82%7C%E3%81%B2%E3%81%B0%E3%82%8A%E3%81%8C%E4%B8%98%7C%E3%81%B5%E3%81%98%E3%81%BF%E9%87%8E%7C%E3%81%BF%E3%81%AA%E3%81%B9%E7%94%BA%7C%E3%81%BF%E3%82%88%E3%81%97%E5%8F%B0%7C%E4%B8%80%E5%8B%9D%E5%9C%B0%7C%E4%B8%80%E5%AE%AE%7C%E4%B8%80%E5%B7%9D%E7%9B%AE%7C%E4%B8%80%E9%9D%92%7C%E4%B8%83%E5%8C%BA%7C%E4%B8%83%E6%88%B8%7C%E4%B8%83%E6%88%B8%E7%94%BA%7C%E4%B8%83%E6%A2%9D%7C%E4%B8%87%E5%A0%B4%7C%E4%B8%89%E3%83%B6%E6%89%80%7C%E4%B8%89%E5%AE%85%7C%E4%B8%89%E6%88%90%7C%E4%B8%89%E6%9C%9D%7C%E4%B8%89%E6%9D%A1%7C%E4%B8%89%E6%9D%A1%E5%B8%82%7C%E4%B8%89%E6%A2%9D%E5%B8%82%7C%E4%B8%89%E6%B8%93%7C%E4%B8%89%E7%94%B0%E4%BA%95%7C%E4%B8%89%E8%B1%8A%7C%E4%B8%8A%7C%E4%B8%8A%E3%83%8E%E5%9B%BD%7C%E4%B8%8A%E4%B8%AD%E9%87%8C%7C%E4%B8%8A%E4%BA%95%E8%8D%89%7C%E4%B8%8A%E5%8E%9A%E7%9C%9F%7C%E4%B8%8A%E5%9C%9F%E4%BD%90%7C%E4%B8%8A%E5%A3%AB%E5%B9%8C%7C%E4%B8%8A%E5%B0%8F%E6%B3%89",
+        "retrieved_at": "2026-12-16T17:38:07.277457+00:00",
+        "status": 200,
+        "size": 3400,
+        "sha256": "339a0fd87bba49d9a9e6ea816a6fa8dc6ceb5b3e1425f50462817ae9930905da"
+      }
+    },
+    "sources/discovery/places_1.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_1.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E4%B8%8A%E5%B3%B6%7C%E4%B8%8A%E6%9C%AC%E5%88%A5%7C%E4%B8%8A%E6%B2%A2%7C%E4%B8%8A%E6%B9%A7%E5%88%A5%E5%B1%AF%E7%94%B0%E5%B8%82%E8%A1%97%E5%9C%B0%7C%E4%B8%8A%E7%B3%B8%E7%94%B0%7C%E4%B8%8A%E9%83%A1%7C%E4%B8%8A%E9%83%A1%E7%94%BA%7C%E4%B8%8A%E9%87%8E%E9%96%93%7C%E4%B8%8A%E9%BA%BB%E7%94%9F%7C%E4%B8%8B%E4%B8%AD%E6%B4%A5%E5%B7%9D%7C%E4%B8%8B%E4%BA%95%E8%8D%89%7C%E4%B8%8B%E4%BB%81%E7%94%B0%7C%E4%B8%8B%E4%BB%81%E7%94%B0%E7%94%BA%7C%E4%B8%8B%E5%85%B3%E5%B8%82%7C%E4%B8%8B%E5%8A%A0%E8%8C%82%7C%E4%B8%8B%E5%A6%BB%7C%E4%B8%8B%E5%B1%B1%7C%E4%B8%8B%E5%B7%9D%E5%86%85%7C%E4%B8%8B%E5%B8%82%7C%E4%B8%8B%E5%B8%82%E7%94%BA%7C%E4%B8%8B%E5%BC%93%E5%89%8A%7C%E4%B8%8B%E5%BE%8C%E8%97%A4%7C%E4%B8%8B%E6%9D%BE%E6%9C%AC%7C%E4%B8%8B%E6%B8%95%7C%E4%B8%8B%E8%90%BD%E5%90%88%7C%E4%B8%8B%E9%96%A2%7C%E4%B8%8B%E9%96%A2%E5%B8%82%7C%E4%B8%8E%E8%AB%96%E7%94%BA%7C%E4%B8%96%E7%94%B0%E7%B1%B3%7C%E4%B8%AD%E4%B9%8B%E4%B8%8A%7C%E4%B8%AD%E5%9C%9F%E7%8B%A9%7C%E4%B8%AD%E5%A4%AE%E5%8C%BA%7C%E4%B8%AD%E5%B1%B1%7C%E4%B8%AD%E5%B3%B6%7C%E4%B8%AD%E5%B7%9D%7C%E4%B8%AD%E6%9D%BE%7C%E4%B8%AD%E6%B4%A5%E9%9A%88%7C%E4%B8%AD%E9%87%8C%7C%E4%B8%AD%E9%87%8C%E7%94%BA%7C%E4%B8%AD%E9%A0%93%E5%88%A5",
+        "retrieved_at": "2026-12-16T17:38:07.288744+00:00",
+        "status": 200,
+        "size": 3303,
+        "sha256": "5c42caee001bbe2337559ce1e0b6f87ce6c6eeba4e3751dbe626b457d2205e41"
+      }
+    },
+    "sources/discovery/places_10.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_10.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%B0%84%E6%B0%B4%E7%94%BA%7C%E5%B0%8F%E5%80%89%7C%E5%B0%8F%E5%8E%9F%7C%E5%B0%8F%E5%9B%BD%E7%94%BA%7C%E5%B0%8F%E5%9D%82%7C%E5%B0%8F%E5%9D%82%E7%94%BA%7C%E5%B0%8F%E5%9F%8E%7C%E5%B0%8F%E5%B1%B1%7C%E5%B0%8F%E5%B1%B1%E7%94%BA%7C%E5%B0%8F%E5%B7%9D%7C%E5%B0%8F%E5%B7%9D%E7%94%BA%7C%E5%B0%8F%E5%B9%A1%7C%E5%B0%8F%E5%B9%B3%7C%E5%B0%8F%E5%B9%B3%E7%94%BA%7C%E5%B0%8F%E6%9D%BE%7C%E5%B0%8F%E6%A3%AE%7C%E5%B0%8F%E6%B2%A2%7C%E5%B0%8F%E6%B2%A2%E7%94%B0%7C%E5%B0%8F%E6%B2%BC%7C%E5%B0%8F%E6%B5%B7%E5%8E%9F%7C%E5%B0%8F%E6%B8%85%E6%B0%B4%7C%E5%B0%8F%E6%B8%85%E6%B0%B4%E7%94%BA%7C%E5%B0%8F%E7%95%A0%7C%E5%B0%8F%E7%9F%B3%E5%8E%9F%7C%E5%B0%8F%E7%AB%B9%7C%E5%B0%8F%E7%AC%A0%E5%8E%9F%7C%E5%B0%8F%E7%BE%8E%E7%8E%89%7C%E5%B0%8F%E7%BE%8E%E7%8E%89%E5%B8%82%7C%E5%B0%8F%E8%8F%85%7C%E5%B0%8F%E9%83%A1%7C%E5%B0%8F%E9%87%8E%E6%96%B0%E7%94%BA%7C%E5%B0%8F%E9%87%91%E4%BA%95%7C%E5%B0%8F%E9%B9%BF%E9%87%8E%7C%E5%B0%8F%E9%B9%BF%E9%87%8E%E7%94%BA%E3%80%80%7C%E5%B0%BE%E5%BC%B5%E6%97%AD%7C%E5%B0%BE%E9%A7%AE%7C%E5%B1%B1%E4%B8%AD%7C%E5%B1%B1%E5%8F%A3%7C%E5%B1%B1%E5%8F%A3%E5%B8%82%7C%E5%B1%B1%E6%9C%A8%E5%B1%8B",
+        "retrieved_at": "2026-12-16T17:38:08.306047+00:00",
+        "status": 200,
+        "size": 3696,
+        "sha256": "0d7dcf595b8aa2112428f6e5bc58b9102f632072dc0d6cd33851f0df8224e3b9"
+      }
+    },
+    "sources/discovery/places_11.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_11.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%B1%B1%E6%A2%A8%7C%E5%B1%B1%E6%B1%9F%E6%9D%91%7C%E5%B1%B1%E7%94%B0%7C%E5%B1%B1%E7%9C%8C%7C%E5%B1%B1%E7%9C%8C%E5%B8%82%7C%E5%B1%B1%E8%BE%BA%E7%94%BA%7C%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%7C%E5%B1%B1%E9%9A%88%7C%E5%B1%B1%E9%B9%BF%7C%E5%B1%B1%E9%B9%BF%E5%B8%82%7C%E5%B2%A1%E5%B4%8E%7C%E5%B2%A1%E5%B4%8E%E5%B8%82%7C%E5%B2%A9%E4%B8%8B%7C%E5%B2%A9%E4%BA%95%7C%E5%B2%A9%E5%9B%BD%7C%E5%B2%A9%E5%9B%BD%E5%B8%82%7C%E5%B2%A9%E5%9C%8B%E5%B8%82%7C%E5%B2%A9%E6%B3%89%E7%94%BA%7C%E5%B2%B3%E6%B8%A9%E6%B3%89%7C%E5%B2%B8%E6%9C%AC%7C%E5%B3%B0%E6%B5%9C%E7%9B%AE%E5%90%8D%E6%BD%9F%7C%E5%B3%B6%E7%94%B0%7C%E5%B4%8E%7C%E5%B5%90%E5%B1%B1%7C%E5%B5%90%E5%B1%B1%E7%94%BA%7C%E5%B7%9D%E5%8D%97%7C%E5%B7%9D%E5%8E%9F%E7%94%B0%7C%E5%B7%9D%E5%8F%A3%7C%E5%B7%9D%E5%90%88%7C%E5%B7%9D%E5%B4%8E%E7%94%BA%7C%E5%B7%9D%E6%9C%AC%7C%E5%B7%9D%E6%9C%AC%E7%94%BA%7C%E5%B7%9D%E6%9D%B1%7C%E5%B7%9D%E6%B4%A5%E7%AD%8F%E5%A0%B4%7C%E5%B7%9D%E8%A5%BF%7C%E5%B7%9D%E8%A5%BF%E5%B8%82%7C%E5%B7%A6%E6%B2%A2%7C%E5%B8%82%E5%B7%9D%E5%A4%A7%E9%96%80%7C%E5%B8%82%E8%B0%B7%7C%E5%B8%82%E8%B0%B7%E6%9C%AC%E6%9D%91%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:08.316405+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "64cd3adc3ab0aa733ac718fb5836f9f2469e683f506b77780093c4605b3ddda1"
+      }
+    },
+    "sources/discovery/places_12.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_12.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%B8%82%E8%B2%9D%E7%94%BA%7C%E5%B8%83%E5%B7%9D%7C%E5%B8%B8%E9%99%B8%E5%A4%A7%E5%AE%AE%7C%E5%B9%8C%E5%8A%A0%E5%86%85%7C%E5%B9%8C%E5%8A%A0%E5%86%85%E7%94%BA%7C%E5%B9%8C%E5%BB%B6%7C%E5%B9%8C%E5%BB%B6%E7%94%BA%7C%E5%B9%95%E5%BC%B5%7C%E5%B9%B3%E5%86%85%E7%94%BA%7C%E5%B9%B3%E5%8F%96%E7%94%BA%7C%E5%B9%B3%E5%92%8C%E5%8F%B0%7C%E5%B9%B3%E6%9C%A8%7C%E5%B9%B3%E7%94%9F%E7%94%BA%7C%E5%B9%B3%E8%89%AF%7C%E5%B9%B3%E8%89%AF%E5%B8%82%7C%E5%BA%83%E5%B0%BE%7C%E5%BA%83%E5%B0%BE%E7%94%BA%7C%E5%BA%83%E9%A6%AC%E5%A0%B4%7C%E5%BA%9C%E4%B8%AD%7C%E5%BC%8F%E6%A0%B9%E5%B3%B6%7C%E5%BC%95%E6%B2%BB%7C%E5%BC%9F%E5%AD%90%E5%B1%88%7C%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA%7C%E5%BC%A5%E4%BA%94%E5%B3%B6%7C%E5%BC%A5%E5%AF%8C%7C%E5%BC%A5%E5%BD%A6%7C%E5%BD%BC%E6%9D%B5%E5%AE%BF%E9%83%B7%7C%E5%BE%A1%E5%AE%BF%E7%94%BA%7C%E5%BE%A1%E6%9D%A5%E5%B1%8B%7C%E5%BE%A1%E6%AE%BF%E5%A0%B4%7C%E5%BE%A1%E8%88%B9%7C%E5%BE%A1%E8%88%B9%E7%94%BA%7C%E5%BE%A1%E8%8D%98%E5%B9%B3%E5%9F%8E%7C%E5%BE%B3%E5%92%8C%E7%80%AC%7C%E5%BF%8D%E9%87%8E%E6%9D%91%7C%E5%BF%97%E6%9D%91%7C%E5%BF%97%E6%B4%A5%E5%B7%9D%7C%E5%BF%97%E6%B4%A5%E5%B7%9D%E7%94%BA%7C%E5%BF%A0%E5%B2%A1%E6%9D%B1%7C%E6%81%A9%E7%B4%8D",
+        "retrieved_at": "2026-12-16T17:38:08.739973+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "ecf221739aa5d74776a35af791622151917da9949b41b48419f43476ea180363"
+      }
+    },
+    "sources/discovery/places_13.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_13.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E6%81%A9%E7%B4%8D%E6%9D%91%7C%E6%81%B5%E5%BA%AD%7C%E6%84%9B%E5%88%A5%7C%E6%84%9B%E5%88%A5%E7%94%BA%7C%E6%84%9B%E7%9F%A5%E5%B7%9D%7C%E6%88%90%E5%A2%97%7C%E6%89%87%7C%E6%8C%87%E6%89%87%7C%E6%91%82%E6%B4%A5%7C%E6%94%9D%E6%B4%A5%7C%E6%95%B7%E6%B4%A5%7C%E6%96%87%E8%94%B5%7C%E6%96%8E%E5%AE%AE%7C%E6%96%9C%E9%87%8C%7C%E6%96%B0%E4%B8%8B%E5%B7%9D%7C%E6%96%B0%E4%BB%8A%E9%87%8C%7C%E6%96%B0%E5%AD%90%E5%AE%89%7C%E6%96%B0%E5%AF%8C%7C%E6%96%B0%E5%BE%97%E7%94%BA%7C%E6%96%B0%E6%BD%9F%7C%E6%96%B0%E6%BD%9F%E5%B8%82%7C%E6%96%B0%E7%94%B0%7C%E6%96%B0%E7%94%BA%7C%E6%97%A5%E4%B9%8B%E5%BD%B1%E7%94%BA%7C%E6%97%A5%E5%85%89%7C%E6%97%A5%E5%85%89%E5%B8%82%7C%E6%97%A5%E5%90%89%E6%B4%A5%E6%9D%91%7C%E6%97%A5%E5%90%91%7C%E6%97%A5%E5%92%8C%E4%BD%90%E6%B5%A6%7C%E6%97%A5%E6%9C%AC%E6%A9%8B%E8%8C%85%E5%A0%B4%E7%94%BA%7C%E6%97%A5%E6%9C%AC%E6%A9%8B%E9%A6%AC%E5%96%B0%E7%94%BA%7C%E6%97%A5%E8%A9%B0%7C%E6%97%A9%E5%B3%B6%7C%E6%97%A9%E5%B3%B6%E7%94%BA%7C%E6%97%A9%E5%B7%9D%7C%E6%97%A9%E5%B7%9D%E7%94%BA%7C%E6%97%A9%E7%A8%B2%E7%94%B0%E9%B6%B4%E5%B7%BB%E7%94%BA%7C%E6%97%AD%E7%94%BA%7C%E6%98%8E%E6%97%A5%E9%A6%99%E6%9D%91%7C%E6%98%AD%E5%92%8C%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:08.755010+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "e494d609019636a7218114a0d4b20bf9146a40eba4fa0a73ba04ad2cc1309ef9"
+      }
+    },
+    "sources/discovery/places_14.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_14.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E6%99%AE%E4%BB%A3%7C%E6%99%AE%E4%BB%A3%E6%9D%91%7C%E6%99%BA%E9%A0%AD%E7%94%BA%7C%E6%9B%B4%E5%88%A5%7C%E6%9B%B4%E5%88%A5%E6%9D%91%7C%E6%9B%BD%E6%96%BC%7C%E6%9C%88%E5%A4%9C%E9%87%8E%7C%E6%9C%88%E5%A4%9C%E9%87%8E%E7%94%BA%7C%E6%9C%88%E5%BD%A2%E7%94%BA%7C%E6%9C%89%E7%94%B0%7C%E6%9C%89%E7%94%B0%E7%94%BA%7C%E6%9C%9D%E5%80%89%7C%E6%9C%9D%E6%97%A5%E7%94%BA%7C%E6%9C%9D%E6%9D%A5%7C%E6%9C%A8%E4%B8%8A%E8%A5%BF%7C%E6%9C%A8%E5%8E%9F%7C%E6%9C%A8%E5%8F%A4%E5%86%85%7C%E6%9C%A8%E5%8F%A4%E5%86%85%E7%94%BA%7C%E6%9C%A8%E6%B4%A5%E5%B7%9D%7C%E6%9C%A8%E8%91%89%7C%E6%9C%AC%E5%B7%A2%E5%B8%82%7C%E6%9C%AC%E5%B7%A3%7C%E6%9C%AC%E5%B7%A3%E5%B8%82%7C%E6%9C%AC%E6%9D%91%7C%E6%9C%AC%E7%94%BA%7C%E6%9C%AC%E9%83%A8%E7%94%BA%7C%E6%9C%AC%E9%83%B7%7C%E6%9D%89%E7%94%B0%7C%E6%9D%91%E4%B8%8A%7C%E6%9D%91%E4%B8%8A%E5%B8%82%7C%E6%9D%91%E7%94%B0%7C%E6%9D%B1%E3%81%8B%E3%81%8C%E3%82%8F%7C%E6%9D%B1%E4%B8%AD%7C%E6%9D%B1%E4%B9%85%E7%95%99%E7%B1%B3%7C%E6%9D%B1%E4%BC%8F%E8%A6%8B%7C%E6%9D%B1%E5%93%A1%E7%94%BA%7C%E6%9D%B1%E5%AE%89%E5%A0%B5%7C%E6%9D%B1%E5%B7%9D%E7%94%BA%7C%E6%9D%B1%E5%BA%83%E5%B3%B6%7C%E6%9D%B1%E6%97%A5%E6%9C%AC%E6%A9%8B",
+        "retrieved_at": "2026-12-16T17:38:08.754720+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "4814bcfeda5700dd0361141d1649df8e13b0a77e1aa7f7331a86cd73a26013c5"
+      }
+    },
+    "sources/discovery/places_15.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_15.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E6%9D%B1%E6%9D%91%7C%E6%9D%B1%E6%9D%BE%E5%B1%B1%7C%E6%9D%B1%E6%B1%9F%E8%A6%8B%7C%E6%9D%B1%E6%B5%B7%7C%E6%9D%B1%E6%B8%A9%7C%E6%9D%B1%E7%A5%9E%E5%A5%88%E5%B7%9D%7C%E6%9D%B1%E7%A5%9E%E6%A5%BD%E7%94%BA%7C%E6%9D%B1%E7%A7%A9%E7%88%B6%E6%9D%91%7C%E6%9D%B1%E8%88%98%7C%E6%9D%B1%E9%83%B7%7C%E6%9D%B1%E9%87%8E%E6%B7%BB%7C%E6%9D%B1%E9%99%BD%7C%E6%9D%BE%E4%B8%B8%7C%E6%9D%BE%E5%89%8D%E7%94%BA%7C%E6%9D%BE%E5%8E%9F%7C%E6%9D%BE%E5%9D%82%E5%B8%82%7C%E6%9D%BE%E5%B4%8E%7C%E6%9D%BE%E5%B4%8E%E7%94%BA%7C%E6%9D%BE%E7%94%B0%E6%83%A3%E9%A0%98%7C%E6%9D%BE%E8%8C%82%E7%94%BA%7C%E6%9D%BE%E9%98%AA%7C%E6%9D%BF%E6%9F%B3%7C%E6%9D%BF%E6%9F%B3%E7%94%BA%7C%E6%9E%97%E9%87%8E%7C%E6%9E%9D%E5%B9%B8%7C%E6%9E%9D%E5%B9%B8%E7%94%BA%7C%E6%9F%B3%E4%BA%95%7C%E6%9F%B3%E6%B4%A5%7C%E6%9F%B3%E6%B4%A5%E7%94%BA%7C%E6%9F%B3%E7%80%AC%7C%E6%9F%B4%E5%B1%B1%7C%E6%A0%97%E5%B1%B1%E7%94%BA%7C%E6%A0%97%E6%9D%B1%7C%E6%A0%97%E8%B0%B7%E6%B2%A2%7C%E6%A0%B9%E5%8D%A0%E5%B7%9D%E5%8D%97%7C%E6%A0%B9%E5%B2%B8%E7%94%BA%7C%E6%A0%B9%E9%9B%A8%7C%E6%A1%91%E6%8A%98%E7%94%BA%7C%E6%A1%9C%E4%B8%98%E7%94%BA%7C%E6%A2%85%E5%B3%B6",
+        "retrieved_at": "2026-12-16T17:38:08.775926+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "1e3b99ec5dcafb7ab6fbf0f84b4ee66a065e3ea65fd28f073849ccd3a9950837"
+      }
+    },
+    "sources/discovery/places_16.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_16.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E6%A2%85%E7%94%B0%7C%E6%A3%9A%E5%80%89%7C%E6%A3%9A%E5%80%89%E7%94%BA%7C%E6%A3%AE%E4%B8%8B%7C%E6%A3%AE%E5%B2%B3%7C%E6%A4%8D%E7%AB%B9%7C%E6%A4%8E%E8%91%89%E6%9D%91%7C%E6%A4%9C%E8%A6%8B%E5%B7%9D%E7%94%BA%7C%E6%A6%8E%E7%94%BA%7C%E6%A8%99%E8%8C%B6%7C%E6%A8%99%E8%8C%B6%E7%94%BA%7C%E6%A8%AA%E6%B5%9C%7C%E6%A8%AA%E7%94%B0%7C%E6%A8%AA%E8%8A%9D%7C%E6%A8%AA%E8%8A%9D%E7%94%BA%7C%E6%AF%94%E5%B8%83%E7%94%BA%7C%E6%B0%B4%E5%85%83%E7%94%BA%7C%E6%B0%B4%E5%88%86%7C%E6%B0%B4%E6%B2%A2%7C%E6%B0%B4%E7%84%A1%7C%E6%B0%B4%E7%84%A1%E7%80%AC%7C%E6%B0%B7%E5%B7%9D%7C%E6%B0%B7%E5%B7%9D%E5%8F%B0%7C%E6%B0%B8%E8%B1%8A%E7%94%BA%7C%E6%B0%B8%E9%87%8E%7C%E6%B1%9F%E5%B0%BE%7C%E6%B1%9F%E6%9D%B1%E5%8C%BA%7C%E6%B1%9F%E7%94%B0%E5%B3%B6%7C%E6%B1%A0%E7%94%B0%7C%E6%B1%A0%E7%94%B0%E7%94%BA%7C%E6%B1%A0%E9%87%8E%7C%E6%B2%96%E9%87%8E%7C%E6%B2%B3%E5%86%85%7C%E6%B2%B3%E5%86%85%E9%95%B7%E9%87%8E%7C%E6%B2%B3%E5%8E%9F%7C%E6%B2%B3%E6%B4%A5%E7%94%BA%7C%E6%B2%B3%E9%A0%88%E3%83%B6%E8%B0%B7%7C%E6%B2%BC%E5%AE%AE%E5%86%85%7C%E6%B2%BC%E7%94%B0%7C%E6%B2%BC%E7%94%B0%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:09.218599+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "d870212e85a34a109018cbfbaf5c4e3a5524575835226dc1b7cdf23b9cd1f16a"
+      }
+    },
+    "sources/discovery/places_17.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_17.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E6%B2%BC%E8%A2%8B%7C%E6%B3%89%E5%8D%97%7C%E6%B3%89%E5%B4%8E%7C%E6%B3%89%E5%B4%8E%E6%9D%91%7C%E6%B3%8A%E6%9D%91%7C%E6%B4%A5%E5%88%A5%E7%94%BA%7C%E6%B4%A5%E5%A5%88%E6%9C%A8%7C%E6%B4%A5%E5%AE%88%7C%E6%B4%A5%E5%B7%9D%7C%E6%B4%A5%E5%B7%9D%E7%94%BA%7C%E6%B4%A5%E6%B3%A2%7C%E6%B4%A5%E8%BC%95%E5%B8%82%7C%E6%B5%85%E5%8F%A3%7C%E6%B5%85%E5%B7%9D%7C%E6%B5%85%E5%B7%9D%E7%94%BA%7C%E6%B5%9C%E3%83%8E%E7%80%AC%7C%E6%B5%9C%E4%B8%AD%E6%A1%9C%E5%8D%97%7C%E6%B5%9C%E4%BA%95%E5%B7%9D%7C%E6%B5%9C%E5%9D%82%7C%E6%B5%9C%E9%A0%93%E5%88%A5%7C%E6%B5%9C%E9%A0%93%E5%88%A5%E7%94%BA%7C%E6%B5%A6%E4%BD%90%7C%E6%B5%A6%E6%B7%BB%7C%E6%B5%B7%E5%A3%AB%7C%E6%B5%B7%E6%B4%A5%7C%E6%B5%B7%E8%80%81%E5%90%8D%7C%E6%B5%B7%E8%80%81%E5%90%8D%E5%B8%82%7C%E6%B7%A1%E8%B7%AF%7C%E6%B7%B1%E6%97%A5%7C%E6%B7%B1%E6%B5%A6%7C%E6%B7%B1%E6%B5%A6%E7%94%BA%7C%E6%B7%BB%E7%94%B0%7C%E6%B7%BB%E7%94%B0%E7%94%BA%7C%E6%B8%85%E6%B0%B4%7C%E6%B8%85%E6%B0%B4%E7%94%BA%7C%E6%B8%85%E7%80%AC%7C%E6%B9%8A%7C%E6%B9%96%E5%8D%97%7C%E6%B9%96%E6%9D%B1%7C%E6%B9%AF%E5%89%8D%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:09.224213+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "66d8491ca5ae97bb22fcc17fac352324fd3a6febdd41fc5c8989bd195c333882"
+      }
+    },
+    "sources/discovery/places_18.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_18.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E6%B9%AF%E5%B0%BE%7C%E6%B9%AF%E5%B1%B1%7C%E6%B9%AF%E6%B2%A2%7C%E6%B9%AF%E6%B2%A2%E7%94%BA%7C%E6%B9%AF%E6%B5%85%7C%E6%B9%AF%E6%B5%85%E7%94%BA%7C%E6%B9%AF%E6%BE%A4%E7%94%BA%7C%E6%BB%9D%E4%B8%8A%E7%94%BA%7C%E6%BB%9D%E5%AE%AE%7C%E6%BB%9D%E6%B2%A2%7C%E7%80%AC%E6%88%B8%E5%86%85%7C%E7%86%8A%E5%80%89%7C%E7%86%8A%E5%B7%9D%7C%E7%89%87%E5%93%81%E6%9D%91%7C%E7%89%87%E7%B8%84%7C%E7%89%87%E8%B2%9D%7C%E7%89%9B%E8%BE%BC%7C%E7%89%9F%E5%B2%90%E6%B5%A6%7C%E7%8B%9B%E6%B1%9F%7C%E7%8B%A9%E5%88%A5%7C%E7%8B%AD%E5%B1%B1%7C%E7%8C%AA%E5%80%89%7C%E7%8C%BF%E3%82%B1%E6%A3%AE%7C%E7%8C%BF%E5%88%A5%7C%E7%8C%BF%E6%A9%8B%7C%E7%8E%89%E4%BA%95%7C%E7%90%B4%E5%B9%B3%7C%E7%90%B4%E5%B9%B3%E7%94%BA%7C%E7%91%9E%E6%B1%9F%7C%E7%91%9E%E7%A9%82%7C%E7%94%98%E5%9C%B0%7C%E7%94%9F%E5%B1%B1%7C%E7%94%A3%E5%B1%B1%7C%E7%94%A3%E5%B1%B1%E6%9D%91%7C%E7%94%B0%E4%B8%8A%7C%E7%94%B0%E4%B8%8A%E7%94%BA%7C%E7%94%B0%E4%B8%B8%7C%E7%94%B0%E4%BB%A3%7C%E7%94%B0%E5%9C%92%E8%AA%BF%E5%B8%83%7C%E7%94%B0%E5%AD%90",
+        "retrieved_at": "2026-12-16T17:38:09.209972+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "0d87923499cb63fdea9bd7a4e305e11b1dcba5034f127856403d6f5e5e07bf92"
+      }
+    },
+    "sources/discovery/places_19.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_19.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E7%94%B0%E5%AD%90%E5%86%85%7C%E7%94%B0%E8%88%8E%E8%88%98%7C%E7%94%B0%E8%BE%BA%7C%E7%94%B0%E8%BE%BA%E5%B8%82%7C%E7%94%B0%E9%82%8A%E5%B8%82%7C%E7%94%B0%E9%87%8E%E5%8F%A3%7C%E7%94%B1%E4%BB%81%E7%94%BA%7C%E7%94%B1%E5%B8%83%7C%E7%94%B1%E8%89%AF%E5%AE%BF%7C%E7%94%B2%E4%BD%90%E7%94%BA%7C%E7%94%B2%E5%B7%9E%7C%E7%94%B2%E6%96%90%7C%E7%94%B2%E8%89%AF%E7%94%BA%7C%E7%94%B2%E8%B3%80%7C%E7%94%B2%E8%B3%80%E5%B8%82%7C%E7%94%BA%E5%B1%8B%7C%E7%95%99%E5%AF%BF%E9%83%BD%7C%E7%95%99%E5%AF%BF%E9%83%BD%E6%9D%91%7C%E7%96%8B%E7%9B%B8%7C%E7%99%BB%E5%88%A5%7C%E7%99%BB%E5%88%A5%E5%B8%82%7C%E7%99%BB%E6%88%B6%7C%E7%99%BB%E6%88%B8%7C%E7%99%BB%E7%B1%B3%7C%E7%99%BD%E6%B2%A2%7C%E7%99%BD%E6%B2%B3%7C%E7%99%BD%E6%B5%9C%7C%E7%99%BD%E7%B3%A0%E7%94%BA%7C%E7%99%BE%E5%90%88%E3%83%B6%E4%B8%98%7C%E7%9A%86%E9%87%8E%7C%E7%9A%86%E9%87%8E%E7%94%BA%E3%80%80%7C%E7%9B%8A%E7%94%B0%7C%E7%9B%8A%E7%94%B0%E5%B8%82%7C%E7%9B%AE%E7%99%BD%7C%E7%9B%B8%E5%8E%9F%7C%E7%9B%B8%E6%A8%A1%E5%8E%9F%7C%E7%9C%9F%E5%BA%AD%7C%E7%9C%9F%E7%8B%A9%7C%E7%9C%9F%E7%8B%A9%E6%9D%91%7C%E7%9C%9F%E9%B6%B4",
+        "retrieved_at": "2026-12-16T17:38:09.228368+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "dd6bee490fcdf682312d50a0ae0c911fff12d25328a3e458f81a54be865c702c"
+      }
+    },
+    "sources/discovery/places_2.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_2.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E4%B8%AD%E9%A3%AF%E9%99%8D%7C%E4%B8%B2%E6%9C%AC%E7%94%BA%7C%E4%B8%B8%E5%B0%BE%E5%8E%9F%7C%E4%B8%B9%E6%B3%A2%7C%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82%7C%E4%B9%85%E4%B8%87%7C%E4%B9%85%E7%B1%B3%E5%B3%B6%7C%E4%B9%85%E8%83%BD%E5%AF%BA%7C%E4%B9%85%E9%87%8C%E6%B5%9C%7C%E4%B9%99%E6%AF%8D%7C%E4%B9%99%E9%83%A8%E7%94%BA%7C%E4%B9%9D%E5%BA%A6%E5%B1%B1%7C%E4%BA%80%E5%B3%B6%7C%E4%BA%8C%E3%83%84%E4%BA%95%E7%94%BA%7C%E4%BA%8C%E6%88%B8%7C%E4%BA%94%E5%9F%8E%E7%9B%AE%E7%94%BA%7C%E4%BA%94%E5%B3%B6%7C%E4%BA%94%E7%99%BE%E7%9F%B3%7C%E4%BA%95%E5%87%BA%7C%E4%BA%95%E5%9C%9F%E3%83%B6%E8%B0%B7%E4%B8%8A%E7%94%BA%7C%E4%BA%95%E6%89%8B%E7%94%BA%7C%E4%BA%A4%E9%87%8E%7C%E4%BA%AC%E4%B8%B9%E5%BE%8C%7C%E4%BA%AC%E4%B8%B9%E6%B3%A2%E7%94%BA%7C%E4%BA%AC%E7%94%B0%E8%BE%BA%7C%E4%BB%81%E6%9C%A8%E7%94%BA%7C%E4%BB%81%E7%A7%91%7C%E4%BB%81%E8%B3%80%E4%BF%9D%E5%B8%82%7C%E4%BB%8A%E4%BA%95%7C%E4%BB%8A%E5%88%A5%7C%E4%BB%8A%E5%88%A5%E7%94%BA%7C%E4%BB%8A%E5%B8%B0%E4%BB%81%E6%9D%91%7C%E4%BB%8A%E6%AD%B8%E4%BB%81%E6%9D%91%7C%E4%BB%8A%E9%87%91%7C%E4%BB%99%E5%8C%97%7C%E4%BB%A3%E5%AE%98%E5%B1%B1%E7%94%BA%7C%E4%BB%B2%E7%A5%9E%7C%E4%BC%8A%E4%BB%99%7C%E4%BC%8A%E4%BB%99%E7%94%BA%7C%E4%BC%8A%E4%BD%90",
+        "retrieved_at": "2026-12-16T17:38:07.302313+00:00",
+        "status": 200,
+        "size": 3569,
+        "sha256": "624bfe39659e0012a2e4dd8030d378bafbe1861188000e06b90d59e1c8417d7d"
+      }
+    },
+    "sources/discovery/places_20.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_20.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E7%9C%9F%E9%B6%B4%E7%94%BA%7C%E7%9F%A2%E4%B8%8A%7C%E7%9F%A2%E5%90%B9%7C%E7%9F%A2%E5%90%B9%E7%94%BA%7C%E7%9F%A2%E5%B7%BE%E7%94%BA%7C%E7%9F%A2%E6%8E%9B%7C%E7%9F%A2%E6%8E%9B%E7%94%BA%7C%E7%9F%A5%E5%90%8D%7C%E7%9F%A5%E5%90%8D%E7%94%BA%7C%E7%9F%B3%E5%8B%95%7C%E7%9F%B3%E5%A1%9A%7C%E7%A0%BA%E6%B3%A2%7C%E7%A3%90%E6%88%B8%7C%E7%A3%AF%E5%AD%90%7C%E7%A5%87%E5%9C%92%7C%E7%A5%90%E5%A4%A9%E5%AF%BA%7C%E7%A5%96%E6%AF%8D%E4%BA%95%7C%E7%A5%9E%E5%9F%BC%E7%94%BA%E7%A5%9E%E5%9F%BC%7C%E7%A5%9E%E5%B4%8E%E7%94%BA%7C%E7%A5%9E%E6%A0%96%7C%E7%A5%9E%E6%A0%96%E5%B8%82%7C%E7%A5%9E%E6%B2%B3%E7%94%BA%7C%E7%A5%9E%E6%B4%A5%E5%B3%B6%E6%9D%91%7C%E7%A5%9E%E7%94%B0%E6%B7%A1%E8%B7%AF%E7%94%BA%7C%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA%7C%E7%A5%9E%E8%B6%B3%7C%E7%A6%8F%E5%B1%B1%7C%E7%A6%8F%E5%B3%B6%7C%E7%A6%8F%E5%B3%B6%E7%94%BA%7C%E7%A6%8F%E6%B4%A5%7C%E7%A6%8F%E8%B2%B4%7C%E7%A7%A9%E7%88%B6%E5%88%A5%E7%94%BA%7C%E7%A8%B2%E5%8F%96%7C%E7%A8%B2%E5%9F%8E%7C%E7%A8%B2%E7%BE%8E%E7%94%BA%7C%E7%A9%B4%E6%B0%B4%E7%94%BA%7C%E7%AB%8B%E5%B2%A9%7C%E7%AB%8B%E5%B7%9D%7C%E7%AB%8B%E9%87%8E%E5%8C%97%7C%E7%AB%9C%E7%8E%8B%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:09.724270+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "e4ed88ee1c1ea840c7dd526b8a4edab0716732488250057e46b7c1221b6ac37d"
+      }
+    },
+    "sources/discovery/places_21.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_21.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E7%AB%9C%E8%88%9E%E7%94%BA%7C%E7%AB%B9%E3%81%AE%E5%A1%9A%7C%E7%AB%B9%E5%86%85%7C%E7%AB%B9%E8%B2%AB%7C%E7%AC%88%E5%B7%9D%7C%E7%AC%9B%E5%90%B9%7C%E7%AC%A0%E7%9F%B3%7C%E7%AC%A0%E7%BD%AE%7C%E7%AC%A0%E7%BD%AE%E7%94%BA%7C%E7%AD%91%E5%BE%8C%7C%E7%AE%B1%E6%A0%B9%E3%82%B1%E5%B4%8E%7C%E7%B3%B8%E5%B3%B6%7C%E7%B3%B8%E5%B7%9D%7C%E7%B4%80%E5%8C%97%E7%94%BA%7C%E7%B4%8D%E5%AE%98%7C%E7%B5%90%E5%B4%8E%7C%E7%B6%BE%E7%80%AC%7C%E7%B7%92%E5%B7%9D%7C%E7%BD%AE%E6%88%B8%7C%E7%BE%85%E8%87%BC%7C%E7%BE%85%E8%87%BC%E7%94%BA%7C%E7%BE%8E%E6%B7%B1%7C%E7%BE%8E%E6%BF%83%7C%E7%BE%8E%E7%91%9B%E7%94%BA%7C%E7%BE%8E%E7%A5%A2%7C%E7%BE%8E%E9%A6%AC%7C%E7%BE%BD%E5%B9%8C%E7%94%BA%7C%E7%BE%BD%E6%9D%91%7C%E7%BF%92%E5%BF%97%E9%87%8E%7C%E8%81%96%E7%B1%A0%E7%94%BA%7C%E8%82%9D%E5%B7%9D%7C%E8%83%BD%E7%BE%8E%7C%E8%83%BD%E7%BE%8E%E7%94%BA%7C%E8%88%88%E9%83%A8%7C%E8%88%88%E9%83%A8%E7%94%BA%7C%E8%88%9E%E6%B5%9C%7C%E8%88%9F%E5%BD%A2%7C%E8%88%9F%E6%A9%8B%7C%E8%88%B9%E8%B6%8A%7C%E8%89%B2%E9%BA%BB%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:09.723530+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "604ddcc49baf2d13515378adbaf482680dada4c379cd0ff2e3d7d1b3db7ed744"
+      }
+    },
+    "sources/discovery/places_22.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_22.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E8%8A%A6%E3%82%B1%E4%B9%85%E4%BF%9D%7C%E8%8A%A6%E3%83%B6%E4%B9%85%E4%BF%9D%7C%E8%8A%A6%E5%B1%8B%7C%E8%8A%A6%E5%B1%8B%E7%94%BA%7C%E8%8A%BD%E5%AE%A4%E5%8D%97%7C%E8%8B%A5%E6%9D%89%7C%E8%8B%A5%E6%A1%9C%7C%E8%8B%A5%E6%A1%9C%E7%94%BA%7C%E8%8B%A5%E6%B4%B2%7C%E8%8B%AB%E5%89%8D%7C%E8%8B%AB%E5%89%8D%E7%94%BA%7C%E8%8C%B6%E8%8A%B1%7C%E8%8D%89%E6%B4%A5%7C%E8%8D%89%E6%B4%A5%E7%94%BA%7C%E8%8D%89%E9%87%8E%7C%E8%8D%8F%E5%8E%9F%7C%E8%8D%92%E5%B0%BE%7C%E8%8D%92%E7%A0%A5%E7%94%B2%7C%E8%8F%85%E4%BA%95%7C%E8%8F%85%E6%B5%9C%7C%E8%8F%85%E7%A8%B2%E7%94%B0%E5%A0%A4%7C%E8%8F%8A%E5%90%8D%7C%E8%8F%8A%E5%B7%9D%7C%E8%8F%96%E8%92%B2%E7%94%B0%E6%B5%9C%7C%E8%91%9B%E5%B7%BB%E7%94%BA%7C%E8%92%B2%E5%8E%9F%7C%E8%92%B2%E5%8E%9F%E7%94%BA%7C%E8%92%B2%E7%94%9F%7C%E8%93%AC%E7%94%B0%7C%E8%93%AC%E7%94%B0%E6%9D%91%7C%E8%95%A8%7C%E8%97%A4%E3%82%B1%E5%B4%8E%7C%E8%97%A4%E4%BA%95%E5%AF%BA%7C%E8%97%A4%E5%B4%8E%7C%E8%97%A4%E5%B4%8E%E7%94%BA%7C%E8%97%A4%E6%9E%9D%7C%E8%97%A4%E6%9E%9D%E5%B8%82%7C%E8%97%A4%E7%90%B4%7C%E8%97%A4%E7%94%B0%7C%E8%98%86%E5%8E%9F%E5%B8%82",
+        "retrieved_at": "2026-12-16T17:38:09.720428+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "14442f97bd469315275454fde2d7d50b3ff42a32bf6164b17cf5a30c94a0caa6"
+      }
+    },
+    "sources/discovery/places_23.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_23.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E8%98%AD%E8%B6%8A%E7%94%BA%7C%E8%9F%B9%E7%94%B0%7C%E8%A2%96%E3%82%B1%E6%B5%A6%7C%E8%A5%9F%E8%A3%B3%7C%E8%A5%BF%E5%9F%8E%E7%94%BA%7C%E8%A5%BF%E5%B1%8B%7C%E8%A5%BF%E6%B5%B7%7C%E8%A5%BF%E7%94%B0%7C%E8%A5%BF%E7%94%B0%E5%8E%9F%7C%E8%A5%BF%E7%AA%AA%7C%E8%A5%BF%E7%B2%9F%E5%80%89%E6%9D%91%7C%E8%A5%BF%E8%88%88%E9%83%A8%7C%E8%A5%BF%E9%83%BD%7C%E8%A5%BF%E9%87%8E%7C%E8%A5%BF%E9%A6%AC%E9%9F%B3%E5%86%85%7C%E8%A8%AD%E6%A5%BD%E7%94%BA%7C%E8%AB%B8%E6%B5%A6%7C%E8%AB%B8%E8%BC%AA%7C%E8%B0%B7%E5%9C%B0%7C%E8%B0%B7%E5%9C%B0%E5%B0%8F%E5%B1%8B%7C%E8%B1%8A%E5%AF%8C%7C%E8%B1%8A%E5%AF%8C%E7%94%BA%7C%E8%B1%8A%E6%A0%B9%E6%9D%91%7C%E8%B1%8A%E6%B5%A6%E7%94%BA%7C%E8%B1%8A%E7%94%B0%7C%E8%B1%8A%E9%83%B7%E7%94%BA%7C%E8%B1%8A%E9%A0%83%7C%E8%B1%8A%E9%A0%83%E7%94%BA%7C%E8%B2%9E%E5%85%89%7C%E8%B5%A4%7C%E8%B5%A4%E4%BA%95%E5%B7%9D%7C%E8%B5%A4%E5%90%8D%7C%E8%B5%A4%E5%9D%82%E4%B8%AD%E9%87%8E%7C%E8%B5%A4%E5%B2%A9%7C%E8%B5%A4%E6%9D%91%7C%E8%B5%A4%E6%B1%A0%7C%E8%B5%A4%E7%A3%90%7C%E8%B5%A4%E9%80%A3%7C%E8%B5%A4%E9%A6%AC%E5%A0%B4%7C%E8%B6%8A",
+        "retrieved_at": "2026-12-16T17:38:09.714215+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "5c00c05d45e8edc5eb8bd6195f70c92339584b36b8b8aa011fc58ea728504979"
+      }
+    },
+    "sources/discovery/places_24.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_24.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E8%B6%8A%E4%B8%AD%E5%B3%B6%7C%E8%B6%8A%E5%89%8D%7C%E8%B6%8A%E7%94%9F%7C%E8%B6%8A%E7%94%9F%E7%94%BA%E3%80%80%7C%E8%B6%B3%E5%AF%84%E7%94%BA%7C%E8%BB%BD%E7%B1%B3%7C%E8%BB%BD%E7%B1%B3%E7%94%BA%7C%E8%BC%AA%E5%B3%B6%7C%E8%BC%AA%E5%B3%B6%E5%B4%8E%E7%94%BA%7C%E8%BC%AA%E5%B3%B6%E5%B8%82%7C%E9%80%97%E5%AD%90%7C%E9%81%93%E5%A0%B4%7C%E9%82%A3%E9%A0%88%E5%A1%A9%E5%8E%9F%7C%E9%82%A3%E9%A0%88%E5%A1%A9%E5%8E%9F%E5%B8%82%7C%E9%82%A3%E9%A0%88%E9%B9%BD%E5%8E%9F%E5%B8%82%7C%E9%83%BD%E7%95%99%7C%E9%83%BD%E8%BE%B2%E7%94%BA%7C%E9%87%8C%7C%E9%87%8C%E5%BA%84%E7%94%BA%7C%E9%87%8C%E7%95%91%7C%E9%87%8E%E5%A1%A9%7C%E9%87%8E%E6%B2%A2%7C%E9%87%8E%E6%B4%B2%7C%E9%87%8E%E7%94%B0%7C%E9%87%8E%E8%BE%BA%E5%9C%B0%7C%E9%87%91%E3%82%B1%E5%B4%8E%E7%94%BA%7C%E9%87%91%E4%BA%95%E5%B3%B6%7C%E9%87%91%E5%B1%B1%7C%E9%87%91%E5%B1%B1%E7%94%BA%7C%E9%87%91%E6%AD%A6%7C%E9%87%91%E6%AD%A6%E7%94%BA%7C%E9%87%91%E6%B5%A6%7C%E9%87%9C%E5%A1%9A%7C%E9%8A%9A%E5%AD%90%7C%E9%8A%9A%E5%AD%90%E5%B8%82%7C%E9%8E%8C%E3%82%B1%E8%B0%B7%7C%E9%95%B7%E4%B8%87%E9%83%A8%7C%E9%95%B7%E4%B8%87%E9%83%A8%E7%94%BA%7C%E9%95%B7%E4%B9%85%E6%89%8B%7C%E9%95%B7%E5%8D%97",
+        "retrieved_at": "2026-12-16T17:38:10.180896+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "a1f1ce6bee6a50ce8ee5e2cb10e0760d36259abda3a6d15998a7e5d048f7e395"
+      }
+    },
+    "sources/discovery/places_25.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_25.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E9%95%B7%E5%AF%8C%7C%E9%95%B7%E5%B0%8F%E7%94%B0%7C%E9%95%B7%E5%B4%8E%7C%E9%95%B7%E6%B2%BC%E7%94%BA%7C%E9%95%B7%E6%B4%B2%7C%E9%95%B7%E6%B4%B2%E7%94%BA%7C%E9%95%B7%E7%80%9E%7C%E9%95%B7%E7%80%AC%7C%E9%95%B7%E7%AB%BF%7C%E9%95%B7%E9%87%8E%E5%8E%9F%7C%E9%95%B7%E9%87%8E%E5%8E%9F%E7%94%BA%7C%E9%96%80%E5%88%A5%E6%9C%AC%E7%94%BA%7C%E9%96%80%E5%89%8D%E4%BB%B2%E7%94%BA%7C%E9%96%80%E5%B7%9D%E7%94%BA%7C%E9%96%A2%7C%E9%96%A2%E3%82%B1%E5%8E%9F%7C%E9%96%A2%E7%94%BA%7C%E9%96%A2%E7%94%BA%E5%8D%97%7C%E9%96%A2%E7%94%BA%E5%8F%A4%E5%8E%A9%7C%E9%96%A2%E7%94%BA%E6%9D%B1%7C%E9%98%BF%E4%BD%90%E3%83%B6%E8%B0%B7%7C%E9%98%BF%E4%BD%90%E8%B0%B7%E5%8D%97%7C%E9%98%BF%E5%8D%97%7C%E9%98%BF%E5%8D%97%E5%B8%82%7C%E9%98%BF%E6%AD%A6%E7%94%BA%7C%E9%98%BF%E6%B3%A2%7C%E9%98%BF%E8%B3%80%E9%87%8E%7C%E9%99%B8%E5%88%A5%7C%E9%99%B8%E5%88%A5%E7%94%BA%7C%E9%99%B8%E5%89%8D%E9%AB%98%E7%94%B0%7C%E9%9B%84%E6%AD%A6%7C%E9%9B%A8%E7%AB%9C%E7%94%BA%7C%E9%9B%B2%E4%BB%99%7C%E9%9B%B2%E5%8D%97%7C%E9%9C%A7%E5%B3%B6%7C%E9%9D%92%E4%BA%95%7C%E9%9D%92%E5%B1%B1%E7%BE%BD%E6%A0%B9%7C%E9%9E%86%E6%B5%A6%7C%E9%A3%9B%E9%A8%A8%7C%E9%A3%9B%E9%A8%A8%E5%B8%82",
+        "retrieved_at": "2026-12-16T17:38:10.194358+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "aac0df44ed0c0f7d7cd11f8e9d9bb52cb26be36ef31b984652a48a3f1e2aece9"
+      }
+    },
+    "sources/discovery/places_26.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_26.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E9%A3%9B%E9%B3%A5%7C%E9%A3%AF%E5%9D%82%E7%94%BA%7C%E9%A3%AF%E5%AF%8C%7C%E9%A3%AF%E5%B3%B6%7C%E9%A3%AF%E7%94%B0%E6%A9%8B%7C%E9%A4%85%E5%8E%9F%7C%E9%A6%99%E6%98%A5%7C%E9%A6%99%E6%98%A5%E7%94%BA%7C%E9%A6%99%E6%B7%B1%7C%E9%A6%99%E6%B7%B1%E6%9D%91%7C%E9%A6%AC%E6%A9%8B%7C%E9%AB%98%E5%8E%9F%7C%E9%AB%98%E5%9D%82%7C%E9%AB%98%E5%9D%8A%7C%E9%AB%98%E5%A1%9A%E5%8F%B0%7C%E9%AB%98%E5%B3%B6%7C%E9%AB%98%E5%B3%B6%E5%B8%82%7C%E9%AB%98%E6%A3%AE%7C%E9%AB%98%E6%B1%A0%7C%E9%AB%98%E6%B5%9C%E7%94%BA%7C%E9%AB%98%E7%94%B0%7C%E9%AB%98%E7%A0%82%7C%E9%AB%98%E9%87%8E%E5%8F%B0%7C%E9%B0%8D%E6%B2%A2%7C%E9%B0%BA%E3%83%B6%E6%B2%A2%E7%94%BA%7C%E9%B0%BA%E6%BE%A4%E7%94%BA%7C%E9%B3%A5%E5%8F%96%7C%E9%B3%A5%E5%8F%96%E5%B8%82%7C%E9%B3%A9%E5%B1%B1%E7%94%BA%7C%E9%B3%B4%E6%B2%A2%7C%E9%B3%B4%E6%B2%A2%E6%9D%91%7C%E9%B4%9B%E6%B3%8A%7C%E9%B5%9C%E6%AE%BF%7C%E9%B5%9C%E6%AE%BF%E6%9D%91%7C%E9%B5%A4%7C%E9%B6%B4%E3%83%B6%E5%B3%B6%7C%E9%B6%B4%E6%A9%8B%7C%E9%B6%B4%E7%94%B0%7C%E9%B6%B4%E7%94%B0%E7%94%BA%7C%E9%B7%B2%E5%AE%AE",
+        "retrieved_at": "2026-12-16T17:38:10.192235+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "5ac760034aa8c723acb1509814c88fccc6ccd6f9ad44ef356d5ceff33d158463"
+      }
+    },
+    "sources/discovery/places_27.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_27.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E9%B7%B9%E5%B7%A3%7C%E9%B7%B9%E6%A0%96%E7%94%BA%7C%E9%B9%BF%E9%83%A8%7C%E9%B9%BF%E9%83%A8%E7%94%BA%7C%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA%7C%E9%BB%92%E6%9D%BE%E5%86%85%7C%E9%BB%92%E6%9D%BE%E5%86%85%E7%94%BA%7C%E9%BB%92%E9%87%8E%7C%E9%BE%8D%E9%83%B7%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:10.671198+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "d2416bf9730c87c6579a14fa8b3abb522a5af1e1291cfc598c66b8ef8350b5d0"
+      }
+    },
+    "sources/discovery/places_3.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_3.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E4%BC%8A%E5%B9%B3%E5%B1%8B%7C%E4%BC%8A%E5%B9%B3%E5%B1%8B%E6%9D%91%7C%E4%BC%8A%E6%96%B9%E8%B6%8A%7C%E4%BC%8A%E6%98%AF%E5%90%8D%7C%E4%BC%8A%E6%98%AF%E5%90%8D%E6%9D%91%7C%E4%BC%8A%E6%A0%B9%E7%94%BA%7C%E4%BC%8A%E6%B1%9F%E6%9D%91%7C%E4%BC%8A%E8%8D%89%7C%E4%BC%8A%E8%B1%86%E3%81%AE%E5%9B%BD%7C%E4%BC%8A%E9%81%94%7C%E4%BC%8F%E8%A6%8B%7C%E4%BC%9A%E6%B4%A5%E7%BE%8E%E9%87%8C%E7%94%BA%7C%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%7C%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E3%80%80%7C%E4%BC%B4%E5%A0%82%7C%E4%BD%8F%E5%90%89%7C%E4%BD%90%E4%BA%95%7C%E4%BD%90%E4%BA%95%E6%9D%91%7C%E4%BD%90%E4%BF%A3%7C%E4%BD%90%E5%8E%9F%7C%E4%BD%90%E5%B1%B1%7C%E4%BD%90%E6%95%B7%7C%E4%BD%90%E6%B8%A1%7C%E4%BD%90%E7%94%A8%7C%E4%BD%90%E7%94%A8%E7%94%BA%7C%E4%BD%90%E7%95%99%E5%BF%97%7C%E4%BD%90%E9%82%A3%E6%B2%B3%E5%86%85%E6%9D%91%7C%E4%BD%99%E9%87%8E%7C%E4%BF%AE%E5%96%84%E5%AF%BA%7C%E4%BF%AE%E5%96%84%E5%AF%BA%E7%94%BA%7C%E5%80%89%E5%90%89%7C%E5%80%89%E5%90%89%E5%B8%82%7C%E5%82%99%E5%89%8D%7C%E5%85%83%E4%BB%A3%E3%80%85%E6%9C%A8%E7%94%BA%7C%E5%85%83%E5%90%8D%7C%E5%85%83%E7%94%BA%7C%E5%85%8D%E7%94%B0%E6%9D%B1%7C%E5%85%AB%E4%B8%81%E5%A0%80%7C%E5%85%AB%E4%B8%88%E7%94%BA%7C%E5%85%AB%E5%8D%83%E4%BB%A3%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:07.308308+00:00",
+        "status": 200,
+        "size": 3666,
+        "sha256": "3b49e005e2a48420fbe281fa364f9aab014ff8c98b6ecefbef783ee4e039d8c7"
+      }
+    },
+    "sources/discovery/places_4.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_4.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%85%AB%E5%A5%B3%7C%E5%85%AB%E5%B9%A1%E6%B5%9C%7C%E5%85%AB%E6%A9%8B%7C%E5%85%AB%E7%94%BA%E7%89%9F%E7%94%B0%7C%E5%85%AB%E7%99%BE%E6%B4%A5%7C%E5%85%AB%E9%9B%B2%E7%94%BA%7C%E5%85%AD%E7%94%BA%7C%E5%85%AD%E9%83%B7%7C%E5%85%BC%E5%9F%8E%7C%E5%86%85%E5%AD%90%7C%E5%86%AC%E6%9C%A8%7C%E5%87%BA%E9%9B%B2%E5%B4%8E%E7%94%BA%7C%E5%88%88%E7%BE%BD%7C%E5%88%88%E7%BE%BD%E6%9D%91%7C%E5%88%9D%E5%8F%B0%7C%E5%88%9D%E5%B1%B1%E5%88%A5%7C%E5%88%9D%E5%B1%B1%E5%88%A5%E6%9D%91%7C%E5%89%8D%E7%94%B0%7C%E5%8A%A0%E6%9D%B1%7C%E5%8A%A0%E7%B4%8D%7C%E5%8A%A0%E8%A5%BF%7C%E5%8A%A0%E8%B3%80%7C%E5%8A%A9%E5%B7%9D%7C%E5%8B%9D%E9%96%93%E7%94%B0%7C%E5%8C%97%7C%E5%8C%97%E5%A4%A7%E6%B2%B3%E5%8E%9F%7C%E5%8C%97%E6%96%B9%7C%E5%8C%97%E6%96%B9%E7%94%BA%7C%E5%8C%97%E6%9C%AC%7C%E5%8C%97%E7%A7%8B%E7%94%B0%7C%E5%8C%97%E7%AB%9C%E7%94%BA%7C%E5%8C%97%E9%9D%92%E5%B1%B1%7C%E5%8C%97%E9%A0%88%E9%87%9C%7C%E5%8D%81%E5%92%8C%E7%94%B0%7C%E5%8D%81%E5%92%8C%E7%94%B0%E5%B8%82%7C%E5%8D%81%E6%9D%A1%E4%BB%B2%E5%8E%9F%7C%E5%8D%97%E3%81%82%E3%82%8F%E3%81%98%7C%E5%8D%97%E3%81%95%E3%81%A4%E3%81%BE%7C%E5%8D%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%7C%E5%8D%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E5%B8%82",
+        "retrieved_at": "2026-12-16T17:38:07.805013+00:00",
+        "status": 200,
+        "size": 3544,
+        "sha256": "cbe4ff1d3fedbe8a164d6bf848a8c6b0e7dd38a759a03bbe1a99a3eae6b0b80c"
+      }
+    },
+    "sources/discovery/places_5.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_5.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%8D%97%E4%B8%89%E9%99%B8%E7%94%BA%7C%E5%8D%97%E4%B8%B9%7C%E5%8D%97%E4%B9%9D%E5%B7%9E%7C%E5%8D%97%E4%BC%8A%E5%8B%A2%E7%94%BA%7C%E5%8D%97%E5%A3%AB%E5%88%A5%E7%94%BA%7C%E5%8D%97%E5%B3%B6%E5%8E%9F%7C%E5%8D%97%E6%88%BF%E7%B7%8F%7C%E5%8D%97%E6%B5%81%E5%B1%B1%7C%E5%8D%97%E6%B5%A6%7C%E5%8D%97%E7%94%B0%7C%E5%8D%97%E7%9F%A5%E5%A4%9A%E7%94%BA%7C%E5%8D%97%E7%A0%BA%7C%E5%8D%97%E7%A0%BA%E5%B8%82%7C%E5%8D%97%E9%83%A8%7C%E5%8D%97%E9%83%A8%E7%94%BA%7C%E5%8D%97%E9%99%BD%7C%E5%8D%97%E9%AD%9A%E6%B2%BC%7C%E5%8D%9A%E5%8A%B4%E7%94%BA%7C%E5%8D%A0%E5%86%A0%7C%E5%8D%A0%E5%86%A0%E6%9D%91%7C%E5%8D%B0%E5%8D%97%7C%E5%8D%B0%E5%8D%97%E7%94%BA%7C%E5%8E%9A%E5%B2%B8%7C%E5%8E%9A%E5%B2%B8%E7%94%BA%7C%E5%8E%9F%7C%E5%8E%9F%E4%BA%95%7C%E5%8E%9F%E6%9C%A8%7C%E5%8E%9F%E7%94%BA%7C%E5%8E%9F%E7%94%BA%E7%94%B0%7C%E5%8F%A4%E5%8F%A3%7C%E5%8F%A4%E5%B7%9D%E5%85%8D%7C%E5%8F%A4%E5%B9%B3%E7%94%BA%7C%E5%8F%A4%E8%B0%B7%E6%9C%AC%E9%83%B7%7C%E5%8F%A4%E8%B3%80%7C%E5%8F%A4%E9%87%9C%E8%B0%B7%7C%E5%8F%AA%E8%A6%8B%7C%E5%90%88%E5%BF%97%7C%E5%90%89%E5%B2%A1%7C%E5%90%89%E7%A5%A5%E5%AF%BA%7C%E5%90%89%E7%A5%A5%E5%AF%BA%E6%9C%AC%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:38:07.814956+00:00",
+        "status": 200,
+        "size": 3614,
+        "sha256": "646a42653fee6e894028dfe3fc3ce7adbaf8cf4dc6e3100d0965faa87243effe"
+      }
+    },
+    "sources/discovery/places_6.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_6.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%90%89%E9%87%8E%E5%B7%9D%7C%E5%90%91%E6%97%A5%7C%E5%90%91%E7%B2%9F%E5%B4%8E%7C%E5%90%91%E9%81%A0%E8%BB%BD%7C%E5%91%A8%E5%8D%97%7C%E5%91%A8%E5%8F%82%E8%A6%8B%7C%E5%92%8C%E4%BD%90%7C%E5%92%8C%E5%AF%92%E7%94%BA%7C%E5%92%8C%E6%9C%A8%7C%E5%92%8C%E6%9C%A8%E7%94%BA%7C%E5%92%8C%E6%B0%97%7C%E5%92%8C%E6%B0%97%E7%94%BA%7C%E5%92%8C%E6%B3%8A%7C%E5%92%8C%E6%B3%8A%E7%94%BA%7C%E5%92%8C%E7%94%B0%E7%94%BA%7C%E5%93%81%E5%B7%9D%E5%8C%BA%7C%E5%96%84%E9%80%9A%E5%AF%BA%7C%E5%96%84%E9%80%9A%E5%AF%BA%E7%94%BA%7C%E5%96%9C%E8%88%8E%E5%A0%B4%7C%E5%96%9C%E8%8C%82%E5%88%A5%7C%E5%98%89%E6%89%8B%E7%B4%8D%7C%E5%98%89%E6%89%8B%E7%B4%8D%E7%94%BA%7C%E5%9B%9B%E5%9B%BD%E4%B8%AD%E5%A4%AE%7C%E5%9B%9B%E6%97%A5%E5%B8%82%7C%E5%9B%9B%E6%9D%A1%E7%95%B7%7C%E5%9B%9B%E6%A2%9D%E7%95%B7%7C%E5%9B%9B%E7%AB%83%7C%E5%9B%9B%E8%BE%BB%7C%E5%9B%BD%E5%BA%9C%E6%B4%A5%7C%E5%9B%BD%E6%9D%B1%7C%E5%9B%BD%E7%AB%8B%7C%E5%9B%BD%E9%A0%AD%7C%E5%9B%BD%E9%A0%AD%E6%9D%91%7C%E5%9C%92%E9%83%A8%7C%E5%9C%9F%E4%BD%90%E5%B1%B1%E7%94%B0%E7%94%BA%E4%B8%AD%E9%87%8E%7C%E5%9C%9F%E5%B1%85%7C%E5%9C%9F%E6%B5%A6%7C%E5%9C%9F%E8%82%A5%7C%E5%9C%A8%E6%89%80%7C%E5%9D%82%E4%B8%8B",
+        "retrieved_at": "2026-12-16T17:38:07.829532+00:00",
+        "status": 200,
+        "size": 3506,
+        "sha256": "26c1f006d41463082aa7b60acf57b0f4de557d2c63eb271a4614aa41a77221c6"
+      }
+    },
+    "sources/discovery/places_7.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_7.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%9D%82%E4%BA%95%7C%E5%9D%82%E5%85%83%7C%E5%9D%82%E7%94%BA%7C%E5%9D%8A%E6%89%80%7C%E5%9F%8E%E5%85%83%7C%E5%9F%8E%E9%99%BD%7C%E5%A0%80%E8%B6%8A%7C%E5%A1%99%7C%E5%A1%99%E7%94%BA%7C%E5%A1%A9%E5%85%A5%7C%E5%A2%83%7C%E5%A2%97%E6%AF%9B%E7%94%BA%7C%E5%A3%AB%E5%88%A5%7C%E5%A3%AB%E5%88%A5%E5%B8%82%7C%E5%A3%AB%E5%B9%8C%7C%E5%A3%AB%E5%B9%8C%E7%94%BA%7C%E5%A3%AE%E7%9E%A5%E7%94%BA%7C%E5%A3%B1%E5%B2%90%7C%E5%A4%9A%E4%B9%85%7C%E5%A4%9A%E5%8F%A4%7C%E5%A4%9A%E5%8F%A4%E7%94%BA%7C%E5%A4%9A%E8%89%AF%7C%E5%A4%9A%E8%89%AF%E6%9C%A8%7C%E5%A4%9A%E8%89%AF%E9%96%93%7C%E5%A4%9A%E8%89%AF%E9%96%93%E6%9D%91%7C%E5%A4%9A%E8%B3%80%7C%E5%A4%A7%E4%B8%B2%7C%E5%A4%A7%E4%B9%85%E4%BF%9D%E4%B8%AD%7C%E5%A4%A7%E5%86%85%7C%E5%A4%A7%E5%88%80%E6%B4%97%E7%94%BA%7C%E5%A4%A7%E5%89%B2%E9%87%8E%7C%E5%A4%A7%E5%92%8C%7C%E5%A4%A7%E5%92%8C%E6%B5%9C%7C%E5%A4%A7%E5%92%8C%E9%83%A1%E5%B1%B1%7C%E5%A4%A7%E5%92%8C%E9%AB%98%E7%94%B0%7C%E5%A4%A7%E5%A1%A9%7C%E5%A4%A7%E5%A4%9A%E5%96%9C%7C%E5%A4%A7%E5%A4%9A%E5%96%9C%E7%94%BA%7C%E5%A4%A7%E5%AE%87%E9%99%80%E5%B1%B1%E5%8F%A3%7C%E5%A4%A7%E5%AE%9C%E5%91%B3",
+        "retrieved_at": "2026-12-16T17:38:07.837776+00:00",
+        "status": 200,
+        "size": 3416,
+        "sha256": "4930c29ea5b692dc9e04f000103102b84007ce2abb33e2c6be54e03eb1f825d6"
+      }
+    },
+    "sources/discovery/places_8.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_8.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%A4%A7%E5%AF%BA%E3%80%80%7C%E5%A4%A7%E5%B1%B1%E6%9D%B1%E7%94%BA%7C%E5%A4%A7%E5%B1%B1%E8%A5%BF%E7%94%BA%7C%E5%A4%A7%E5%B1%B1%E9%87%91%E4%BA%95%E7%94%BA%7C%E5%A4%A7%E5%B3%B6%7C%E5%A4%A7%E5%B3%B6%E7%94%BA%7C%E5%A4%A7%E5%B4%8E%E7%94%BA%7C%E5%A4%A7%E6%A8%B9%7C%E5%A4%A7%E6%B3%89%E5%AD%A6%E5%9C%92%E7%94%BA%7C%E5%A4%A7%E6%B3%89%E7%94%BA%7C%E5%A4%A7%E6%B4%A5%7C%E5%A4%A7%E6%B4%A5%E5%B8%82%7C%E5%A4%A7%E7%94%BA%7C%E5%A4%A7%E7%94%BA%E7%94%BA%7C%E5%A4%A7%E7%9F%A2%E9%87%8E%E7%94%BA%E7%99%BB%E7%AB%8B%7C%E5%A4%A7%E7%9F%B3%E7%94%B0%7C%E5%A4%A7%E7%9F%B3%E7%94%B0%E7%94%BA%7C%E5%A4%A7%E7%A9%BA%E7%94%BA%7C%E5%A4%A7%E7%AB%B9%7C%E5%A4%A7%E7%B6%B2%E7%99%BD%E9%87%8C%7C%E5%A4%A7%E8%A1%8C%E4%BA%8B%7C%E5%A4%A7%E8%A1%A1%7C%E5%A4%A7%E8%A1%A1%E6%9D%91%7C%E5%A4%A7%E8%A5%BF%7C%E5%A4%A7%E8%BC%AA%7C%E5%A4%A7%E9%87%8C%7C%E5%A4%A7%E9%87%8E%E6%9D%91%7C%E5%A4%A7%E9%96%93%7C%E5%A4%A7%E9%96%93%E7%94%BA%7C%E5%A4%A7%E9%98%AA%E7%8B%AD%E5%B1%B1%7C%E5%A4%A7%E9%B0%90%7C%E5%A4%A7%E9%B0%90%E7%94%BA%7C%E5%A4%A9%E5%9F%8E%7C%E5%A4%A9%E5%A1%A9%7C%E5%A4%A9%E5%A1%A9%E7%94%BA%7C%E5%A4%A9%E8%8D%89%7C%E5%A4%A9%E8%8D%89%E5%B8%82%E5%BD%B9%E6%89%80%7C%E5%A4%A9%E8%90%AC%7C%E5%A4%AA%E5%9C%B0%E7%94%BA%7C%E5%A4%AA%E5%AD%90",
+        "retrieved_at": "2026-12-16T17:38:08.303989+00:00",
+        "status": 200,
+        "size": 3798,
+        "sha256": "0ba8d6bf863ed046be45f453115eb59015c096c7f202716b769bda3480544b27"
+      }
+    },
+    "sources/discovery/places_9.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/places_9.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%A4%AA%E5%AD%90%E7%94%BA%7C%E5%A4%AA%E7%94%B0%7C%E5%A4%AA%E8%89%AF%E7%94%BA%7C%E5%A5%88%E7%BE%A9%E7%94%BA%7C%E5%A5%A5%E5%B0%BB%7C%E5%A5%A5%E9%87%8E%7C%E5%A6%99%E9%AB%98%7C%E5%A7%B6%E8%89%AF%7C%E5%AC%89%E9%87%8E%E7%94%BA%E4%B8%8B%E5%AE%BF%7C%E5%AE%87%E5%87%BA%E6%B4%A5%7C%E5%AE%87%E5%9F%8E%7C%E5%AE%87%E5%A4%9A%E6%B4%A5%E7%94%BA%7C%E5%AE%87%E6%A4%9C%7C%E5%AE%87%E6%A4%9C%E6%9D%91%7C%E5%AE%87%E9%99%80%7C%E5%AE%89%E5%B9%B3%7C%E5%AE%89%E5%B9%B3%E7%94%BA%7C%E5%AE%89%E6%9B%87%E9%87%8E%7C%E5%AE%89%E8%8A%B8%E9%AB%98%E7%94%B0%7C%E5%AE%89%E9%A3%9F%7C%E5%AE%8D%E7%B2%9F%7C%E5%AE%97%E5%83%8F%7C%E5%AE%9C%E9%87%8E%E5%BA%A7%7C%E5%AE%9C%E9%87%8E%E5%BA%A7%E6%9D%91%7C%E5%AE%9D%E9%81%94%E5%BF%97%E6%B0%B4%E7%94%BA%7C%E5%AE%AE%E4%B8%8B%7C%E5%AE%AE%E5%8E%9F%7C%E5%AE%AE%E5%AE%BF%7C%E5%AE%AE%E5%B0%BE%E5%8F%B0%7C%E5%AE%AE%E8%8B%A5%7C%E5%AE%BF%E9%83%B7%7C%E5%AF%8C%E5%B1%B1%7C%E5%AF%8C%E5%B1%B1%E5%B8%82%7C%E5%AF%8C%E5%B2%A1%7C%E5%AF%8C%E5%B2%A1%E7%94%BA%7C%E5%AF%8C%E6%AD%A6%E5%A3%AB%7C%E5%AF%8C%E8%89%AF%E9%87%8E%7C%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%7C%E5%AF%BF%E9%83%BD%E7%94%BA%7C%E5%B0%84%E6%B0%B4",
+        "retrieved_at": "2026-12-16T17:38:08.285591+00:00",
+        "status": 429,
+        "size": 274,
+        "sha256": "a6e7ed5d383481e1925afa9b121cb2769a60d0f39516168c91b22d7fd6e6c4be"
+      }
+    },
+    "sources/discovery/wiki_0.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/discovery/wiki_0.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E3%81%B5%E3%81%98%E3%81%BF%E9%87%8E%E5%B8%82%7C%E7%B6%BE%E7%80%AC%E5%B8%82",
+        "retrieved_at": "2026-12-16T17:36:55.935063+00:00",
+        "status": 200,
+        "size": 258,
+        "sha256": "942d7decec76e104ae8cfdb30ce4071d21c41939753f70f7fced463f2ac8d9ea"
+      }
+    },
+    "sources/items/Q1023770.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1023770.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1023770.json",
+        "retrieved_at": "2026-12-16T17:38:12.889906+00:00",
+        "status": 200,
+        "size": 35147,
+        "sha256": "34bce0bcc2292d87dbf608a24303e2090199ad9936d157b4e3df6affdebcc64e"
+      }
+    },
+    "sources/items/Q105755972.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q105755972.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q105755972.json",
+        "retrieved_at": "2026-12-16T17:38:13.884684+00:00",
+        "status": 200,
+        "size": 1763,
+        "sha256": "ea691c08783b385ebbe5adfd24c8cdb417de3c348a4532326e4b46a9cf5c4867"
+      }
+    },
+    "sources/items/Q10855490.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10855490.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10855490.json",
+        "retrieved_at": "2026-12-16T17:38:15.013867+00:00",
+        "status": 200,
+        "size": 3749,
+        "sha256": "3b5bf4e823ed655435575eef4545c91a4697edd0dd67dce2a605ff650809800d"
+      }
+    },
+    "sources/items/Q10868284.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10868284.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10868284.json",
+        "retrieved_at": "2026-12-16T17:38:16.111218+00:00",
+        "status": 200,
+        "size": 1898,
+        "sha256": "323e946c03d401e6f2cfdf06d3dea91f47ead92ccdb14eb84422d7bfa30c737a"
+      }
+    },
+    "sources/items/Q108778727.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q108778727.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q108778727.json",
+        "retrieved_at": "2026-12-16T17:38:17.252135+00:00",
+        "status": 200,
+        "size": 9312,
+        "sha256": "84653f24b92cb40eaab31baddb78351ca07f32fa0b89f94866f4d3d2a4e028c8"
+      }
+    },
+    "sources/items/Q10920214.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10920214.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10920214.json",
+        "retrieved_at": "2026-12-16T17:38:18.363303+00:00",
+        "status": 200,
+        "size": 11211,
+        "sha256": "632038ad9a2725d92eedff3a8ac6fd9c9637ef2d7583cea34035a80d0c25469d"
+      }
+    },
+    "sources/items/Q10924028.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10924028.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10924028.json",
+        "retrieved_at": "2026-12-16T17:38:19.441649+00:00",
+        "status": 200,
+        "size": 11349,
+        "sha256": "0efdaa59644a59054191902acc3642686a8236627cd6557232abf746211a0273"
+      }
+    },
+    "sources/items/Q10936389.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10936389.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10936389.json",
+        "retrieved_at": "2026-12-16T17:38:20.571466+00:00",
+        "status": 200,
+        "size": 12116,
+        "sha256": "e3c1749f805ea041dbf035e5278417ff79082ea120fba49b0d5d0286e7060916"
+      }
+    },
+    "sources/items/Q10937214.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10937214.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10937214.json",
+        "retrieved_at": "2026-12-16T17:38:21.692886+00:00",
+        "status": 200,
+        "size": 15200,
+        "sha256": "cd91f1a5311f90832bf0210a8412a5e0ce4d2b38e6ae85fe23668ecee2526136"
+      }
+    },
+    "sources/items/Q10938246.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10938246.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10938246.json",
+        "retrieved_at": "2026-12-16T17:38:23.010427+00:00",
+        "status": 200,
+        "size": 15068,
+        "sha256": "6f4b72f95cf9eccea336e1c62f9c0a8c04a4b95fc2cfcb3cce4ef715c442c094"
+      }
+    },
+    "sources/items/Q10941159.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q10941159.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10941159.json",
+        "retrieved_at": "2026-12-16T17:38:23.872430+00:00",
+        "status": 200,
+        "size": 11987,
+        "sha256": "defdbff76ab74d1ccab114c3b666e3f7badae36f6f3eb486cdb1e9b7c4a8a156"
+      }
+    },
+    "sources/items/Q1111031.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1111031.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1111031.json",
+        "retrieved_at": "2026-12-16T17:38:25.549862+00:00",
+        "status": 200,
+        "size": 45569,
+        "sha256": "3305f88fb44d158fe9feab6550749ead4df91ec047f5e7a94499f50497f2a99d"
+      }
+    },
+    "sources/items/Q11276450.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11276450.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11276450.json",
+        "retrieved_at": "2026-12-16T17:38:26.085375+00:00",
+        "status": 200,
+        "size": 11554,
+        "sha256": "46ca6e989da55772345fa382403c053f39ba6b4b8dec636fa8b65f81cc6cee29"
+      }
+    },
+    "sources/items/Q11357301.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11357301.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11357301.json",
+        "retrieved_at": "2026-12-16T17:38:27.210094+00:00",
+        "status": 200,
+        "size": 10982,
+        "sha256": "7123a3e3d6bad7fa8d81655b3112815c71c82ed529458a6b03f132b67d8355e7"
+      }
+    },
+    "sources/items/Q11358409.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11358409.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11358409.json",
+        "retrieved_at": "2026-12-16T17:38:28.794788+00:00",
+        "status": 200,
+        "size": 7219,
+        "sha256": "b3f5d437a91a838a5b8b7b440a70a60d857934908453779774b0bc4d3564d9be"
+      }
+    },
+    "sources/items/Q11358441.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11358441.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11358441.json",
+        "retrieved_at": "2026-12-16T17:38:29.399902+00:00",
+        "status": 200,
+        "size": 6195,
+        "sha256": "441ccf58d4bde9a6fb6ace9e08cafe8af75b6e42778b0dfae0c33b70585c9a00"
+      }
+    },
+    "sources/items/Q11358722.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11358722.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11358722.json",
+        "retrieved_at": "2026-12-16T17:38:30.526129+00:00",
+        "status": 200,
+        "size": 11003,
+        "sha256": "51cd351869853a778933a521fdc3f0f34ede63e5cc3952968735885e442dc659"
+      }
+    },
+    "sources/items/Q11358914.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11358914.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11358914.json",
+        "retrieved_at": "2026-12-16T17:38:31.899081+00:00",
+        "status": 200,
+        "size": 15993,
+        "sha256": "f1d52d397109a72d3f1e15189854692b5b2ac040f3da6e9fde00014d50d1ac97"
+      }
+    },
+    "sources/items/Q11359502.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11359502.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11359502.json",
+        "retrieved_at": "2026-12-16T17:38:32.757591+00:00",
+        "status": 200,
+        "size": 11046,
+        "sha256": "b1b3d9e8fff04a0d9572a735b9edfaf953334cb7f471b06c010485c3d5b3aa7e"
+      }
+    },
+    "sources/items/Q11360595.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11360595.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11360595.json",
+        "retrieved_at": "2026-12-16T17:38:33.834292+00:00",
+        "status": 200,
+        "size": 4889,
+        "sha256": "37cf282b900710a9e3609f67ba9182b632cebf5f1968d6a4ae8d6f0ff3a21480"
+      }
+    },
+    "sources/items/Q11360766.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11360766.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11360766.json",
+        "retrieved_at": "2026-12-16T17:38:34.918135+00:00",
+        "status": 200,
+        "size": 11196,
+        "sha256": "69bc75ca838956ba043d9ba85c47386876a41ab3163cdcf6f3f46be78d847384"
+      }
+    },
+    "sources/items/Q11368553.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11368553.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11368553.json",
+        "retrieved_at": "2026-12-16T17:38:36.032611+00:00",
+        "status": 200,
+        "size": 10913,
+        "sha256": "9535cee110d22b3511ad3965d95c8f434ad68bde5cf30584c32e44e3fe653463"
+      }
+    },
+    "sources/items/Q11372300.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11372300.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11372300.json",
+        "retrieved_at": "2026-12-16T17:38:37.416768+00:00",
+        "status": 200,
+        "size": 17868,
+        "sha256": "046c84f7b1d9efb7a80de9b664e82ca85f976bef1d10514704bce4d93f64eebb"
+      }
+    },
+    "sources/items/Q11373338.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11373338.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11373338.json",
+        "retrieved_at": "2026-12-16T17:38:38.519235+00:00",
+        "status": 200,
+        "size": 14528,
+        "sha256": "2ac4fc11d43721665adf8e8e46d752cf5e4b06fd10c21811a53f9c0a66c02a89"
+      }
+    },
+    "sources/items/Q11376770.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11376770.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11376770.json",
+        "retrieved_at": "2026-12-16T17:38:39.373203+00:00",
+        "status": 200,
+        "size": 13230,
+        "sha256": "fe33d6fa15c09c85feafc3dac5453bf5227fb9ecf82a1a554601e97ba01cd0a7"
+      }
+    },
+    "sources/items/Q11377680.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11377680.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11377680.json",
+        "retrieved_at": "2026-12-16T17:38:40.476046+00:00",
+        "status": 200,
+        "size": 11041,
+        "sha256": "a663efcc6ae27785c003e53a3b96ef5a7215a2d7f04b15b29b97915179d5d48b"
+      }
+    },
+    "sources/items/Q11380527.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11380527.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11380527.json",
+        "retrieved_at": "2026-12-16T17:38:41.671692+00:00",
+        "status": 200,
+        "size": 13336,
+        "sha256": "8c67ce9774796771ea0238822885d7d14ea34e58e6901b31b4c79f45b3cad6f7"
+      }
+    },
+    "sources/items/Q11383122.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11383122.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11383122.json",
+        "retrieved_at": "2026-12-16T17:38:42.686728+00:00",
+        "status": 200,
+        "size": 11668,
+        "sha256": "228cbf7fae2c14026f52136d03693b050294a1fb5df3b95c2d82f3e47ee0756c"
+      }
+    },
+    "sources/items/Q11383331.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11383331.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11383331.json",
+        "retrieved_at": "2026-12-16T17:38:43.931981+00:00",
+        "status": 200,
+        "size": 13230,
+        "sha256": "31e6b4e410a28c26e82fb95577dd8a9755ac9c6b4340d01c5f3f4fc9be06ad57"
+      }
+    },
+    "sources/items/Q11386304.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11386304.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11386304.json",
+        "retrieved_at": "2026-12-16T17:38:45.154494+00:00",
+        "status": 200,
+        "size": 13373,
+        "sha256": "0a9fef627996830bab3a18720ae26e1641d763dab0fc51304d044612b0824611"
+      }
+    },
+    "sources/items/Q11387772.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11387772.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11387772.json",
+        "retrieved_at": "2026-12-16T17:38:45.974314+00:00",
+        "status": 200,
+        "size": 7343,
+        "sha256": "42d78198bef8ad2eefde559178796073443213368a07e91dbfb25f686f57f91d"
+      }
+    },
+    "sources/items/Q11390442.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11390442.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11390442.json",
+        "retrieved_at": "2026-12-16T17:38:47.185340+00:00",
+        "status": 200,
+        "size": 11172,
+        "sha256": "d7a3e29afeab7b922e44d46d1ce354397d5a7b83e45f2061f23ad95bf887426d"
+      }
+    },
+    "sources/items/Q11391028.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11391028.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11391028.json",
+        "retrieved_at": "2026-12-16T17:38:48.226073+00:00",
+        "status": 200,
+        "size": 11078,
+        "sha256": "a79f1d538b4a11d9bcc0f1b2380d6b1a4744da870036553577a031da2d42437f"
+      }
+    },
+    "sources/items/Q11391476.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11391476.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11391476.json",
+        "retrieved_at": "2026-12-16T17:38:49.301161+00:00",
+        "status": 200,
+        "size": 11046,
+        "sha256": "a9993c92cf63f8b4fe67a86c554eb334862427ee90fc6bcbbed2fb864ccbe74b"
+      }
+    },
+    "sources/items/Q11392480.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11392480.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11392480.json",
+        "retrieved_at": "2026-12-16T17:38:50.437677+00:00",
+        "status": 200,
+        "size": 6143,
+        "sha256": "87c6741aff741e95fdde5e7c717dc1fe611106cb2956133032108ccae09a8e70"
+      }
+    },
+    "sources/items/Q11395236.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11395236.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11395236.json",
+        "retrieved_at": "2026-12-16T17:38:52.070801+00:00",
+        "status": 200,
+        "size": 4708,
+        "sha256": "bcb8210dcf78b4f6a96a52ed07e841d2f02c70c93fb426a13e88cd43f99fbd23"
+      }
+    },
+    "sources/items/Q11396445.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11396445.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11396445.json",
+        "retrieved_at": "2026-12-16T17:38:52.666101+00:00",
+        "status": 200,
+        "size": 8696,
+        "sha256": "0829804b395de27b2ebfaefe865a9f3f1cfbab12fbb86972686833ac393d1ee0"
+      }
+    },
+    "sources/items/Q11398733.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11398733.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11398733.json",
+        "retrieved_at": "2026-12-16T17:38:53.771308+00:00",
+        "status": 200,
+        "size": 14860,
+        "sha256": "5bd6a48b6be4dd32386c414a7fd3cf15453b1496c928259552d017d379ae4a9a"
+      }
+    },
+    "sources/items/Q11400529.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11400529.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11400529.json",
+        "retrieved_at": "2026-12-16T17:38:54.863177+00:00",
+        "status": 200,
+        "size": 11003,
+        "sha256": "223811f4ad612f6b1fb12ea796cb2b9c6d00b4992e517d75631ab05d2f881808"
+      }
+    },
+    "sources/items/Q11401910.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11401910.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11401910.json",
+        "retrieved_at": "2026-12-16T17:38:55.957644+00:00",
+        "status": 200,
+        "size": 13196,
+        "sha256": "790972d957a8c8f5103df3c6438e2caedd44966d4d3b0a64ff43025741cf726c"
+      }
+    },
+    "sources/items/Q11404504.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11404504.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11404504.json",
+        "retrieved_at": "2026-12-16T17:38:57.046502+00:00",
+        "status": 200,
+        "size": 9509,
+        "sha256": "9271a2c7a1253db9cf7ecf93ee3b45167ce38b974fe68fb8cc1182e1a7096d72"
+      }
+    },
+    "sources/items/Q11407391.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11407391.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11407391.json",
+        "retrieved_at": "2026-12-16T17:38:58.155721+00:00",
+        "status": 200,
+        "size": 2766,
+        "sha256": "17097163cb5347464438d1b09506967bc477d51d75a4e799f90de3dc92b7e328"
+      }
+    },
+    "sources/items/Q11408101.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11408101.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11408101.json",
+        "retrieved_at": "2026-12-16T17:38:59.252054+00:00",
+        "status": 200,
+        "size": 4314,
+        "sha256": "262603d91270477d92725de9ff33d182f52348bd51cfed8f12b27447f4b80dc3"
+      }
+    },
+    "sources/items/Q11408107.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11408107.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11408107.json",
+        "retrieved_at": "2026-12-16T17:39:00.413710+00:00",
+        "status": 200,
+        "size": 11539,
+        "sha256": "f8abcc029cfe9c22dd0023fa17bd40c421a4af25cc7e6991d454f4d846a06a20"
+      }
+    },
+    "sources/items/Q11408882.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11408882.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11408882.json",
+        "retrieved_at": "2026-12-16T17:39:01.543685+00:00",
+        "status": 200,
+        "size": 11335,
+        "sha256": "5bb6742e5be9b5faf88f91940c4b3e854ef840a13368247f4b6549245ead1ead"
+      }
+    },
+    "sources/items/Q11409224.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11409224.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11409224.json",
+        "retrieved_at": "2026-12-16T17:39:03.074565+00:00",
+        "status": 200,
+        "size": 11314,
+        "sha256": "805a71fb9ea94893c509b66502af476a13c2efa938a4a5025868b599a278a718"
+      }
+    },
+    "sources/items/Q11409660.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11409660.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11409660.json",
+        "retrieved_at": "2026-12-16T17:39:03.694377+00:00",
+        "status": 200,
+        "size": 11046,
+        "sha256": "4731e1e4deaa3e51271e0e73fbff00697fffbe9919849d4245b6dcd4386bb619"
+      }
+    },
+    "sources/items/Q11409974.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11409974.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11409974.json",
+        "retrieved_at": "2026-12-16T17:39:04.786658+00:00",
+        "status": 200,
+        "size": 11214,
+        "sha256": "ada06c90a44fac8d29d7c83011a6ab29c679cefa3cf94690e49c154050e6316b"
+      }
+    },
+    "sources/items/Q11409988.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11409988.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11409988.json",
+        "retrieved_at": "2026-12-16T17:39:05.935136+00:00",
+        "status": 200,
+        "size": 18214,
+        "sha256": "1803a5226c2a7e63dc460e91071b5beb0288869ce72007f00de554b5629ac4ae"
+      }
+    },
+    "sources/items/Q11414197.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11414197.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11414197.json",
+        "retrieved_at": "2026-12-16T17:39:07.042033+00:00",
+        "status": 200,
+        "size": 7697,
+        "sha256": "56a697ce1f6505e8cff6386df77752b17a7ee996385089c86c21b85d7a95df68"
+      }
+    },
+    "sources/items/Q11417720.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11417720.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11417720.json",
+        "retrieved_at": "2026-12-16T17:39:08.134878+00:00",
+        "status": 200,
+        "size": 11093,
+        "sha256": "f030cda333bb5fd72b2694b104174a2dc6947e6361d2afc165a1da96209116c5"
+      }
+    },
+    "sources/items/Q11418073.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11418073.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11418073.json",
+        "retrieved_at": "2026-12-16T17:39:09.247181+00:00",
+        "status": 200,
+        "size": 11521,
+        "sha256": "2a19ea22bbc1249a50f875eea1ec6878a25ffaf8208c939adc9c51079af991fa"
+      }
+    },
+    "sources/items/Q11419916.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11419916.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11419916.json",
+        "retrieved_at": "2026-12-16T17:39:10.354948+00:00",
+        "status": 200,
+        "size": 11335,
+        "sha256": "fb8785f6068699084544a71ad61267514026022a64c86c6bc305a29c984b45dd"
+      }
+    },
+    "sources/items/Q11420876.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11420876.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11420876.json",
+        "retrieved_at": "2026-12-16T17:39:11.461535+00:00",
+        "status": 200,
+        "size": 5226,
+        "sha256": "a47f7cc7c74a2fdde3f17163c5a26a3f756270c285f5b9de13674f2ad1b8c255"
+      }
+    },
+    "sources/items/Q11420970.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11420970.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11420970.json",
+        "retrieved_at": "2026-12-16T17:39:13.320575+00:00",
+        "status": 200,
+        "size": 13289,
+        "sha256": "889a309c84c2de86d87574ed73c937aaeae4ec26ffb6c03678b932a48d73e64c"
+      }
+    },
+    "sources/items/Q11423160.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11423160.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11423160.json",
+        "retrieved_at": "2026-12-16T17:39:13.895323+00:00",
+        "status": 200,
+        "size": 12715,
+        "sha256": "95cd8ec6d9ccff5180eb3357274459e54d32b35f18c9d77496658c4293261e0e"
+      }
+    },
+    "sources/items/Q11424818.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11424818.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11424818.json",
+        "retrieved_at": "2026-12-16T17:39:14.992175+00:00",
+        "status": 200,
+        "size": 13042,
+        "sha256": "212b36f48b4504aea1f165e83207bf582521f21a8d8b3aaacda17c7fcec7046a"
+      }
+    },
+    "sources/items/Q11424855.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11424855.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11424855.json",
+        "retrieved_at": "2026-12-16T17:39:16.067969+00:00",
+        "status": 200,
+        "size": 11668,
+        "sha256": "1c4e63e4925ee14484ffd3faecf0458250e0346354f93859a32cf9e411e232ce"
+      }
+    },
+    "sources/items/Q11427775.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11427775.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11427775.json",
+        "retrieved_at": "2026-12-16T17:39:17.175781+00:00",
+        "status": 200,
+        "size": 16084,
+        "sha256": "be289cd34baffbc00765f0c612b6e13819a4bd10f64daab0c579b5689729e2b2"
+      }
+    },
+    "sources/items/Q11433607.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11433607.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11433607.json",
+        "retrieved_at": "2026-12-16T17:39:18.253651+00:00",
+        "status": 200,
+        "size": 13336,
+        "sha256": "da273d5d3010e59845afadbd3ff21443229d6b1ece12111e30cbd67cc4dddeff"
+      }
+    },
+    "sources/items/Q11434514.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11434514.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11434514.json",
+        "retrieved_at": "2026-12-16T17:39:19.378365+00:00",
+        "status": 200,
+        "size": 13230,
+        "sha256": "34f3e8fda132559a6138afdbb4b49d8a7da38688dbdcc284188513e18c246097"
+      }
+    },
+    "sources/items/Q11434643.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11434643.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11434643.json",
+        "retrieved_at": "2026-12-16T17:39:20.468454+00:00",
+        "status": 200,
+        "size": 6701,
+        "sha256": "b3260fb42d772369244680a17dd76e7023f929199d73ee3f4d11bc2f5d9416be"
+      }
+    },
+    "sources/items/Q11434696.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11434696.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11434696.json",
+        "retrieved_at": "2026-12-16T17:39:21.628473+00:00",
+        "status": 200,
+        "size": 6890,
+        "sha256": "9a32c7570a0dee38a035ae8dee750f772e9b271dbfd0a6a967dc746146b040c0"
+      }
+    },
+    "sources/items/Q11434712.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11434712.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11434712.json",
+        "retrieved_at": "2026-12-16T17:39:22.656530+00:00",
+        "status": 200,
+        "size": 6673,
+        "sha256": "eed54639c876491bf5ec22ea4740d9fc5885d3b16715b004213719f3a8f00d26"
+      }
+    },
+    "sources/items/Q11436514.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11436514.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11436514.json",
+        "retrieved_at": "2026-12-16T17:39:24.048412+00:00",
+        "status": 200,
+        "size": 14251,
+        "sha256": "339e913f2626ff61b35ed73aa34ed78f2ada75c6863a415bd38a693b1397d27d"
+      }
+    },
+    "sources/items/Q11439637.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11439637.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11439637.json",
+        "retrieved_at": "2026-12-16T17:39:24.896308+00:00",
+        "status": 200,
+        "size": 11585,
+        "sha256": "dc4e8df1d7fc7231954239dad6a83db06a2b56c6084700f617240b0f81409bad"
+      }
+    },
+    "sources/items/Q11460671.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11460671.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11460671.json",
+        "retrieved_at": "2026-12-16T17:39:26.261291+00:00",
+        "status": 200,
+        "size": 14728,
+        "sha256": "fe2731ee677ab2afd94c560826149bc752c4d5241cbcbf42efd3d17b3a902515"
+      }
+    },
+    "sources/items/Q11463843.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11463843.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11463843.json",
+        "retrieved_at": "2026-12-16T17:39:27.135484+00:00",
+        "status": 200,
+        "size": 13230,
+        "sha256": "126311b6eac0c63e00b13c280fab27133fd7d163a750e560be06c7302c2b4e5f"
+      }
+    },
+    "sources/items/Q11464098.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11464098.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11464098.json",
+        "retrieved_at": "2026-12-16T17:39:28.212944+00:00",
+        "status": 200,
+        "size": 9625,
+        "sha256": "bef935d5cd0221e5336bbbf924a10a0239ad56abd5cefba529f99108286b6606"
+      }
+    },
+    "sources/items/Q11464312.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q11464312.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11464312.json",
+        "retrieved_at": "2026-12-16T17:39:29.459025+00:00",
+        "status": 200,
+        "size": 11253,
+        "sha256": "a3e58fc85e0b863aa70e27451ab93c3b7fa0d38c863927a55366d64f7b1bea51"
+      }
+    },
+    "sources/items/Q1153788.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1153788.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1153788.json",
+        "retrieved_at": "2026-12-16T17:39:30.430490+00:00",
+        "status": 200,
+        "size": 11132,
+        "sha256": "74277edf9c515c9e1af3a2fd1ebd173998f8d604a12b7a5f95af82f8661a48a8"
+      }
+    },
+    "sources/items/Q1155179.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1155179.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1155179.json",
+        "retrieved_at": "2026-12-16T17:39:31.650646+00:00",
+        "status": 200,
+        "size": 46443,
+        "sha256": "d6f3901b6fdebccd616a03b90a01ba85e2a230efe186e27c09f1c6fc376a7002"
+      }
+    },
+    "sources/items/Q1155253.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1155253.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1155253.json",
+        "retrieved_at": "2026-12-16T17:36:56.589689+00:00",
+        "status": 200,
+        "size": 39384,
+        "sha256": "6a3bb2ef78c591aa91afea740628df15678c54d4f2149250fee09b8c0b7e267a"
+      }
+    },
+    "sources/items/Q1156120.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1156120.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1156120.json",
+        "retrieved_at": "2026-12-16T17:39:32.708514+00:00",
+        "status": 200,
+        "size": 40756,
+        "sha256": "81b8b02043d4a0b4929b431d4bf775d11a38f1b8f8ffe5ec99f291d76552fa7c"
+      }
+    },
+    "sources/items/Q118152694.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q118152694.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q118152694.json",
+        "retrieved_at": "2026-12-16T17:39:34.256215+00:00",
+        "status": 200,
+        "size": 11365,
+        "sha256": "dd7e5215e3e5e7f265d057023ad0f0d6cb203c809dd8b464f8affdb1c54d86cc"
+      }
+    },
+    "sources/items/Q118164646.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q118164646.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q118164646.json",
+        "retrieved_at": "2026-12-16T17:39:34.862107+00:00",
+        "status": 200,
+        "size": 9869,
+        "sha256": "9f3bad806c6d8ee2462434c9131a9a316004ac336881b29617f362ddefa40df0"
+      }
+    },
+    "sources/items/Q1184480.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1184480.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1184480.json",
+        "retrieved_at": "2026-12-16T17:39:36.048485+00:00",
+        "status": 200,
+        "size": 45407,
+        "sha256": "59091b2693d50732604a0c870b1e48b5a089eea730dbb51b4c6083c19a784b7c"
+      }
+    },
+    "sources/items/Q1184661.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1184661.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1184661.json",
+        "retrieved_at": "2026-12-16T17:39:37.119051+00:00",
+        "status": 200,
+        "size": 38745,
+        "sha256": "14952e7489f8c6ec6194fbc6dbf2b822efec75a1a9d77d7b1576a3ce7f9b4cfc"
+      }
+    },
+    "sources/items/Q1193315.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1193315.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1193315.json",
+        "retrieved_at": "2026-12-16T17:39:38.284501+00:00",
+        "status": 200,
+        "size": 33933,
+        "sha256": "852b83ccf9a8646482e8b88f7ebc8244854836aabff624f550d2f5261aca815e"
+      }
+    },
+    "sources/items/Q1193528.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1193528.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1193528.json",
+        "retrieved_at": "2026-12-16T17:39:39.623566+00:00",
+        "status": 200,
+        "size": 31781,
+        "sha256": "2b1aa31bce935434c4acbc82717c4a794c9edbb3e362a5d91ac9082d9b88a873"
+      }
+    },
+    "sources/items/Q119380152.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q119380152.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q119380152.json",
+        "retrieved_at": "2026-12-16T17:39:40.380832+00:00",
+        "status": 200,
+        "size": 1432,
+        "sha256": "2a82d8409c7bf9f46dc93c886bbc2da942f6db128644d7a58afc5dccb5210ef4"
+      }
+    },
+    "sources/items/Q1202807.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1202807.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1202807.json",
+        "retrieved_at": "2026-12-16T17:39:41.860057+00:00",
+        "status": 200,
+        "size": 43116,
+        "sha256": "60c0577af1e9d3e669c4282b2aaeed29346d354d19a9ff63dcf590ffad4eab16"
+      }
+    },
+    "sources/items/Q1202856.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1202856.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1202856.json",
+        "retrieved_at": "2026-12-16T17:39:42.941785+00:00",
+        "status": 200,
+        "size": 37066,
+        "sha256": "ae080da96789425b701e06d82bb1b0070639486bb2e58254556902fc06230355"
+      }
+    },
+    "sources/items/Q1203064.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1203064.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1203064.json",
+        "retrieved_at": "2026-12-16T17:39:44.208738+00:00",
+        "status": 200,
+        "size": 40545,
+        "sha256": "0568845c421b8dd4dced1ef6ffbc686f9d9100460aba5253ffe2ef5121267158"
+      }
+    },
+    "sources/items/Q1203097.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1203097.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1203097.json",
+        "retrieved_at": "2026-12-16T17:39:44.937265+00:00",
+        "status": 200,
+        "size": 42671,
+        "sha256": "cf2de26977b6dbf27387f25d5d947e3d1225c5635f073d7d7bea28c0f3fb68b9"
+      }
+    },
+    "sources/items/Q1203236.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1203236.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1203236.json",
+        "retrieved_at": "2026-12-16T17:39:46.026638+00:00",
+        "status": 200,
+        "size": 47250,
+        "sha256": "070b1397de16eb0dc3cd494598d480a473832392c48322817fb02b822f88e740"
+      }
+    },
+    "sources/items/Q1203394.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1203394.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1203394.json",
+        "retrieved_at": "2026-12-16T17:39:47.577335+00:00",
+        "status": 200,
+        "size": 45107,
+        "sha256": "379da5da7ee6e08a7d813e6f9e34f825054acef2b8a54021ca38d1fb2dfebe31"
+      }
+    },
+    "sources/items/Q1203589.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1203589.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1203589.json",
+        "retrieved_at": "2026-12-16T17:39:48.472151+00:00",
+        "status": 200,
+        "size": 40062,
+        "sha256": "2499fa49605993fded834656216f454e136d2e1770f4018576bfc00881a8f5d1"
+      }
+    },
+    "sources/items/Q1203696.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1203696.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1203696.json",
+        "retrieved_at": "2026-12-16T17:39:49.584218+00:00",
+        "status": 200,
+        "size": 36079,
+        "sha256": "6a181ee63b936200214e3005f025fddb35180cb5ec6193a21d7dcc6d4ea55f74"
+      }
+    },
+    "sources/items/Q1203734.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1203734.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1203734.json",
+        "retrieved_at": "2026-12-16T17:39:50.451226+00:00",
+        "status": 200,
+        "size": 40602,
+        "sha256": "f1b8dd6f763a1fedbe9252766abd82481ed1ee7f26ca902de3205e69c8527928"
+      }
+    },
+    "sources/items/Q1204507.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1204507.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1204507.json",
+        "retrieved_at": "2026-12-16T17:39:51.625394+00:00",
+        "status": 200,
+        "size": 56317,
+        "sha256": "e023d005f3479e7260c25d21915ff5600d60da71d80e23f30acffd9e8b663d7a"
+      }
+    },
+    "sources/items/Q1204583.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1204583.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1204583.json",
+        "retrieved_at": "2026-12-16T17:39:52.653601+00:00",
+        "status": 200,
+        "size": 38490,
+        "sha256": "9539542872063abf2048e9f459c5cc8b36769254b9b699310b2b2f3625ed6edb"
+      }
+    },
+    "sources/items/Q1204681.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1204681.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1204681.json",
+        "retrieved_at": "2026-12-16T17:39:54.045699+00:00",
+        "status": 200,
+        "size": 31202,
+        "sha256": "242c3fbfe36c48fd07c043c954638a40235a069f009f24485c5d2ca0f804c842"
+      }
+    },
+    "sources/items/Q1205357.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205357.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205357.json",
+        "retrieved_at": "2026-12-16T17:39:54.846800+00:00",
+        "status": 200,
+        "size": 36925,
+        "sha256": "6031df50afc244f8223c3de30ff863bb4ec38c0f9208a2a540b137a30d9bd388"
+      }
+    },
+    "sources/items/Q1205432.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205432.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205432.json",
+        "retrieved_at": "2026-12-16T17:39:56.495562+00:00",
+        "status": 200,
+        "size": 49406,
+        "sha256": "67bd5320252d03286c16c40479302b09bdadea88ea256c53ba1ce0d5a2083655"
+      }
+    },
+    "sources/items/Q1205469.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205469.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205469.json",
+        "retrieved_at": "2026-12-16T17:39:57.106594+00:00",
+        "status": 200,
+        "size": 39688,
+        "sha256": "3ef6775c5d545de2918d9ba32ddb1a0e844e5f5f92d840616266758baffd396d"
+      }
+    },
+    "sources/items/Q1205554.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205554.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205554.json",
+        "retrieved_at": "2026-12-16T17:36:57.709049+00:00",
+        "status": 200,
+        "size": 43728,
+        "sha256": "e863bdf309cfdd73b2cebb39c62e4a0b2d41b86c9b45dc2a0eb73db218d3e5e5"
+      }
+    },
+    "sources/items/Q1205864.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205864.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205864.json",
+        "retrieved_at": "2026-12-16T17:39:58.197685+00:00",
+        "status": 200,
+        "size": 34785,
+        "sha256": "804a731b509c345a8197504419309a3ae7702a6af450f59863d9a9d5c2efb39b"
+      }
+    },
+    "sources/items/Q1205922.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205922.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205922.json",
+        "retrieved_at": "2026-12-16T17:39:59.538703+00:00",
+        "status": 200,
+        "size": 44627,
+        "sha256": "c05e4c1317fadabfd38b996108ac263b7f8f3d512054630425ed2dfbc1b459ca"
+      }
+    },
+    "sources/items/Q1205986.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205986.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205986.json",
+        "retrieved_at": "2026-12-16T17:40:00.406514+00:00",
+        "status": 200,
+        "size": 35906,
+        "sha256": "1fb08560d21b76bd045120d58e6b9e7323b26e962eb9902234690ad8eeb134c9"
+      }
+    },
+    "sources/items/Q1205996.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1205996.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1205996.json",
+        "retrieved_at": "2026-12-16T17:40:01.766593+00:00",
+        "status": 200,
+        "size": 41782,
+        "sha256": "7972d40250f47c33cbb7dea4c923557689cc8a5b027b9084153d321ef3a6433b"
+      }
+    },
+    "sources/items/Q1206025.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1206025.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1206025.json",
+        "retrieved_at": "2026-12-16T17:40:02.839743+00:00",
+        "status": 200,
+        "size": 33059,
+        "sha256": "cb98f9b1165b300b6e707c5eaf6a88f6b347361d331cfbe5ad6356d7deaa3117"
+      }
+    },
+    "sources/items/Q1206355.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1206355.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1206355.json",
+        "retrieved_at": "2026-12-16T17:40:03.740905+00:00",
+        "status": 200,
+        "size": 39054,
+        "sha256": "1d7262ae4244a91dfd6d0051a17f5d86f8cb16e5cb53c381c004f4f685c9805d"
+      }
+    },
+    "sources/items/Q1206643.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1206643.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1206643.json",
+        "retrieved_at": "2026-12-16T17:40:05.074444+00:00",
+        "status": 200,
+        "size": 39366,
+        "sha256": "691ff91ccb211b38a140f036e67632365368cad04163c4143cd100fc0ca60e1f"
+      }
+    },
+    "sources/items/Q1208839.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1208839.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1208839.json",
+        "retrieved_at": "2026-12-16T17:40:06.004716+00:00",
+        "status": 200,
+        "size": 46388,
+        "sha256": "79b7b0a8cbfccca9446380246a3829fb8adfedd4d39c7065ae19c5f3243c6042"
+      }
+    },
+    "sources/items/Q1210187.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1210187.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1210187.json",
+        "retrieved_at": "2026-12-16T17:40:07.095141+00:00",
+        "status": 200,
+        "size": 39839,
+        "sha256": "0aa97ca75b46bf4dcc809149d00413c1e6b9e46d371ea5d47c61d5be7d2b6794"
+      }
+    },
+    "sources/items/Q122199064.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q122199064.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q122199064.json",
+        "retrieved_at": "2026-12-16T17:40:08.093311+00:00",
+        "status": 200,
+        "size": 10828,
+        "sha256": "cb64c7b22845eeeadcf7d45a8cd44a77918bb59f654160d734ad4de044eff8cb"
+      }
+    },
+    "sources/items/Q125856642.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q125856642.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q125856642.json",
+        "retrieved_at": "2026-12-16T17:40:09.165929+00:00",
+        "status": 200,
+        "size": 2000,
+        "sha256": "2d30aae9ee61301f7a275072b723bb6213eb65e6710950c4f8e95edfb08169b9"
+      }
+    },
+    "sources/items/Q125925746.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q125925746.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q125925746.json",
+        "retrieved_at": "2026-12-16T17:40:10.303019+00:00",
+        "status": 200,
+        "size": 8710,
+        "sha256": "15923f77afbb03725cdae2b68d8a3e42e765d83930c2a04f7f23ad4638285bc4"
+      }
+    },
+    "sources/items/Q126073891.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q126073891.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q126073891.json",
+        "retrieved_at": "2026-12-16T17:40:11.923728+00:00",
+        "status": 200,
+        "size": 8845,
+        "sha256": "c3da3b88658af4469ef877707046fe40360d86fce7049e23f3164d51a4516f68"
+      }
+    },
+    "sources/items/Q1270534.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1270534.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1270534.json",
+        "retrieved_at": "2026-12-16T17:40:12.491768+00:00",
+        "status": 200,
+        "size": 13151,
+        "sha256": "8d16e1e50888ffbe024137a9c5acbcf40aa89e29e717ad459ff86f0b7a3a58de"
+      }
+    },
+    "sources/items/Q1272571.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1272571.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1272571.json",
+        "retrieved_at": "2026-12-16T17:36:58.958285+00:00",
+        "status": 200,
+        "size": 35424,
+        "sha256": "50691899686394ff182e6ee4d001a3ee70945121a82ddc777ae6f2bd656aef81"
+      }
+    },
+    "sources/items/Q1296670.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1296670.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1296670.json",
+        "retrieved_at": "2026-12-16T17:40:13.619116+00:00",
+        "status": 200,
+        "size": 11214,
+        "sha256": "ca2691d86ca6de653a6b6263404fd3b5c8308be8972742b96ce1e55478d94348"
+      }
+    },
+    "sources/items/Q1305829.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1305829.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1305829.json",
+        "retrieved_at": "2026-12-16T17:40:14.745703+00:00",
+        "status": 200,
+        "size": 11307,
+        "sha256": "cf92093019eee113edfdb9994fdc7a51dde37fc2a8fd45b506c075de8a06dd45"
+      }
+    },
+    "sources/items/Q1307166.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1307166.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1307166.json",
+        "retrieved_at": "2026-12-16T17:40:15.889379+00:00",
+        "status": 200,
+        "size": 41677,
+        "sha256": "e1a7f628a6bc65b546dc0f212ea623c1d4f85de88a4197b4e07f05eaa3dfcd38"
+      }
+    },
+    "sources/items/Q131227524.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q131227524.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131227524.json",
+        "retrieved_at": "2026-12-16T17:40:16.918304+00:00",
+        "status": 200,
+        "size": 8588,
+        "sha256": "61656387c971631a9c83f4736ab932da9d59267598f78ba7c1271c8199380939"
+      }
+    },
+    "sources/items/Q131227620.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q131227620.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131227620.json",
+        "retrieved_at": "2026-12-16T17:40:18.046463+00:00",
+        "status": 200,
+        "size": 8423,
+        "sha256": "d60e78528adbfd4da76ba91697559558e484e601fe043f840a049d35c109ae6d"
+      }
+    },
+    "sources/items/Q131227661.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q131227661.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131227661.json",
+        "retrieved_at": "2026-12-16T17:40:19.209171+00:00",
+        "status": 200,
+        "size": 8542,
+        "sha256": "d830dc13a8808ca5f96c153ae61c5551fa0847a374e5580484f46aac594f94fd"
+      }
+    },
+    "sources/items/Q132396875.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q132396875.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q132396875.json",
+        "retrieved_at": "2026-12-16T17:40:20.236522+00:00",
+        "status": 200,
+        "size": 1432,
+        "sha256": "7f081dee72bdc5a2ad9096b31ae8d554795f3da5b31e8cf191c934d7870f317c"
+      }
+    },
+    "sources/items/Q133346.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q133346.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q133346.json",
+        "retrieved_at": "2026-12-16T17:40:21.943644+00:00",
+        "status": 200,
+        "size": 71673,
+        "sha256": "c29c0732431910161475c6146b589933a1c6bb6d0d4797b981395b15fe63932f"
+      }
+    },
+    "sources/items/Q13417196.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q13417196.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13417196.json",
+        "retrieved_at": "2026-12-16T17:40:22.492079+00:00",
+        "status": 200,
+        "size": 2647,
+        "sha256": "26bcb04493d4a9d55484da26521507a0056a67a30764465d2947d76c697d4287"
+      }
+    },
+    "sources/items/Q1343733.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1343733.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1343733.json",
+        "retrieved_at": "2026-12-16T17:40:23.955717+00:00",
+        "status": 200,
+        "size": 67056,
+        "sha256": "7df184503722fb6d64350d7987e1ac10eb377425abd2c03522f553a27fb0b5ee"
+      }
+    },
+    "sources/items/Q1345311.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1345311.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1345311.json",
+        "retrieved_at": "2026-12-16T17:40:25.058178+00:00",
+        "status": 200,
+        "size": 40873,
+        "sha256": "76b9bfba578524ea6a4f88e4e248ad5250e654e5cdee922ec9da5d1f27515df7"
+      }
+    },
+    "sources/items/Q1345614.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1345614.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1345614.json",
+        "retrieved_at": "2026-12-16T17:40:26.630025+00:00",
+        "status": 200,
+        "size": 37961,
+        "sha256": "092c533fd3e72f596f05283baa6d288038556c0eaf71a6aa85b4d6ef1d34c105"
+      }
+    },
+    "sources/items/Q1345966.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1345966.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1345966.json",
+        "retrieved_at": "2026-12-16T17:40:27.227503+00:00",
+        "status": 200,
+        "size": 34989,
+        "sha256": "6214336ed78391b8c2b57a8ac10f32a0b69ed3bf4e88570fb48a820e13025280"
+      }
+    },
+    "sources/items/Q1346191.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1346191.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1346191.json",
+        "retrieved_at": "2026-12-16T17:40:28.610840+00:00",
+        "status": 200,
+        "size": 54434,
+        "sha256": "54d206e385ddca6269c3bc61bcbae7e0912281776fb05fa61cb52ebdc9f4c8bb"
+      }
+    },
+    "sources/items/Q1346871.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1346871.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1346871.json",
+        "retrieved_at": "2026-12-16T17:40:29.980502+00:00",
+        "status": 200,
+        "size": 44463,
+        "sha256": "4b9265ba052fa1a086b3f43f080a7cbb2e0465ded16e63277512f7d3c80c5213"
+      }
+    },
+    "sources/items/Q1347263.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1347263.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1347263.json",
+        "retrieved_at": "2026-12-16T17:40:30.660292+00:00",
+        "status": 200,
+        "size": 52121,
+        "sha256": "f059f1bc658b2180809568afe49e01045455a8d875ca0ca733f1fe06195860e0"
+      }
+    },
+    "sources/items/Q1347334.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1347334.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1347334.json",
+        "retrieved_at": "2026-12-16T17:40:32.430445+00:00",
+        "status": 200,
+        "size": 37096,
+        "sha256": "7d98f25ba3eaf4ea9255b3cd6ea96169387496d32cc20d4fccd5e20603d41cc1"
+      }
+    },
+    "sources/items/Q1347678.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1347678.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1347678.json",
+        "retrieved_at": "2026-12-16T17:40:33.300949+00:00",
+        "status": 200,
+        "size": 40436,
+        "sha256": "e7e26da7c78dc225ae5e8de0f055ba84747c7abe852b9704e6e73ed024fb1286"
+      }
+    },
+    "sources/items/Q1348684.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1348684.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1348684.json",
+        "retrieved_at": "2026-12-16T17:40:34.456046+00:00",
+        "status": 200,
+        "size": 41353,
+        "sha256": "ccccec455afb104335e29dfab99629925c2b6f5cf5ba92f3a99e2d14b2384526"
+      }
+    },
+    "sources/items/Q1349448.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1349448.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1349448.json",
+        "retrieved_at": "2026-12-16T17:40:35.731606+00:00",
+        "status": 200,
+        "size": 43545,
+        "sha256": "4485009cf8f5587cc03d21300f69e2c727eba61126d5ec88d015b3f08bdaaed6"
+      }
+    },
+    "sources/items/Q1350839.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1350839.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1350839.json",
+        "retrieved_at": "2026-12-16T17:40:36.394285+00:00",
+        "status": 200,
+        "size": 39244,
+        "sha256": "a03ab6e7c3c90ef1ae5c557074a5b96fe09eae942abc63d8a760c97241a8d7a8"
+      }
+    },
+    "sources/items/Q1351062.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1351062.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1351062.json",
+        "retrieved_at": "2026-12-16T17:40:37.761514+00:00",
+        "status": 200,
+        "size": 39764,
+        "sha256": "4a0746dec83b7a06c1805e6d742de87be7505a8c00f1a384c21340b26b94387a"
+      }
+    },
+    "sources/items/Q1351707.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1351707.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1351707.json",
+        "retrieved_at": "2026-12-16T17:37:00.184584+00:00",
+        "status": 200,
+        "size": 35312,
+        "sha256": "e62e0aff2db1301cf9a5715ad9480dd3efc50fdef73078db79305c51c57b703b"
+      }
+    },
+    "sources/items/Q1354219.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1354219.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1354219.json",
+        "retrieved_at": "2026-12-16T17:40:39.096051+00:00",
+        "status": 200,
+        "size": 42321,
+        "sha256": "2ae5c742bd390c17b52fed9dd74deacdda9e2880a49fb48befedea0ec5276149"
+      }
+    },
+    "sources/items/Q1354242.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1354242.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1354242.json",
+        "retrieved_at": "2026-12-16T17:40:40.207992+00:00",
+        "status": 200,
+        "size": 49407,
+        "sha256": "b2df691b378d5a2f827c0e5ede42dc54601103bc3ec0a29dae29d8c8f9741214"
+      }
+    },
+    "sources/items/Q1354360.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1354360.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1354360.json",
+        "retrieved_at": "2026-12-16T17:40:41.069706+00:00",
+        "status": 200,
+        "size": 38505,
+        "sha256": "27254867d338de847c1b67604b080fc47b0402f62363dc44dfb372e29280b352"
+      }
+    },
+    "sources/items/Q1354815.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1354815.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1354815.json",
+        "retrieved_at": "2026-12-16T17:40:42.953888+00:00",
+        "status": 200,
+        "size": 60181,
+        "sha256": "0a790326adf60d7eb7ac0ee5b97f033a65cce69e78302ca72f9234e8560e0c11"
+      }
+    },
+    "sources/items/Q1354919.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1354919.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1354919.json",
+        "retrieved_at": "2026-12-16T17:40:43.857894+00:00",
+        "status": 200,
+        "size": 36912,
+        "sha256": "eb59ca77823335cb1eb50a943d375171566821d8890130deb3d95f9951130fe6"
+      }
+    },
+    "sources/items/Q1355358.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1355358.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1355358.json",
+        "retrieved_at": "2026-12-16T17:40:44.947412+00:00",
+        "status": 200,
+        "size": 32663,
+        "sha256": "2f84881074be64b8dad6c5aaeed562eb8bba7af889e006f000372a3824b09c78"
+      }
+    },
+    "sources/items/Q1355384.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1355384.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1355384.json",
+        "retrieved_at": "2026-12-16T17:40:45.841868+00:00",
+        "status": 200,
+        "size": 36783,
+        "sha256": "63c8a15272e3b43db03baea87479a7a758dfd9e0ac92d91f7d7e78be729b9785"
+      }
+    },
+    "sources/items/Q1356989.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1356989.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1356989.json",
+        "retrieved_at": "2026-12-16T17:40:46.976617+00:00",
+        "status": 200,
+        "size": 45357,
+        "sha256": "e16f1df13cee1042586048f3940f311ce0964aa2e6792810bd0c5d985d187fd7"
+      }
+    },
+    "sources/items/Q1357113.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1357113.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1357113.json",
+        "retrieved_at": "2026-12-16T17:40:48.072113+00:00",
+        "status": 200,
+        "size": 39856,
+        "sha256": "ddb4224b2812c87ad6c90059b5020f58bfbd05ff562724ff438639df8c1128d5"
+      }
+    },
+    "sources/items/Q1357267.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1357267.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1357267.json",
+        "retrieved_at": "2026-12-16T17:40:49.188635+00:00",
+        "status": 200,
+        "size": 43456,
+        "sha256": "876a87ad3d80427b409b2ac17483ed8a6ab762745794a99adf27b66a1ba7b377"
+      }
+    },
+    "sources/items/Q1357492.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1357492.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1357492.json",
+        "retrieved_at": "2026-12-16T17:40:50.204998+00:00",
+        "status": 200,
+        "size": 40649,
+        "sha256": "68a14de5a2c0f4f6df8237db9602d5a411771cc16f7a967ca8d1cdebb75d74e7"
+      }
+    },
+    "sources/items/Q1362366.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1362366.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1362366.json",
+        "retrieved_at": "2026-12-16T17:40:51.544631+00:00",
+        "status": 200,
+        "size": 37118,
+        "sha256": "17942db8a97441a81d3a84c119e73c1d07310c4f6ccba3dd9c97747a96a6f0ca"
+      }
+    },
+    "sources/items/Q1362378.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1362378.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1362378.json",
+        "retrieved_at": "2026-12-16T17:40:53.011783+00:00",
+        "status": 200,
+        "size": 49213,
+        "sha256": "81b3165962f73494a4f6d370a10274048a1df611716c0327bf2bf44f7dbe2c4e"
+      }
+    },
+    "sources/items/Q1362393.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1362393.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1362393.json",
+        "retrieved_at": "2026-12-16T17:40:53.590793+00:00",
+        "status": 200,
+        "size": 33677,
+        "sha256": "42a620df74853935847bc7347ecd43c8ad5cac580bf9285815de9de6a33bcc24"
+      }
+    },
+    "sources/items/Q136826057.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q136826057.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q136826057.json",
+        "retrieved_at": "2026-12-16T17:40:54.683974+00:00",
+        "status": 200,
+        "size": 9431,
+        "sha256": "c89b84667e4f3925ad94e42bc0f3dc963e86efc5ef511d8410cf124d9004d6bf"
+      }
+    },
+    "sources/items/Q136914177.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q136914177.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q136914177.json",
+        "retrieved_at": "2026-12-16T17:40:55.761757+00:00",
+        "status": 200,
+        "size": 2894,
+        "sha256": "b1627dd066a3ec19a33eef01d83f1ae324537a0484f5984e051dfa615aff883c"
+      }
+    },
+    "sources/items/Q13713456.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q13713456.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13713456.json",
+        "retrieved_at": "2026-12-16T17:40:56.839598+00:00",
+        "status": 200,
+        "size": 9421,
+        "sha256": "dbdc7b6699be5c30c68cb77de509e6085381a713ac38556c87fd2634d457b0c5"
+      }
+    },
+    "sources/items/Q141627016.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q141627016.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q141627016.json",
+        "retrieved_at": "2026-12-16T17:40:57.987570+00:00",
+        "status": 200,
+        "size": 9312,
+        "sha256": "a81ebd1f7534bd0ea7e80d1f175c54dbff0c73d5a3cabffb3cf5f1220f1f537a"
+      }
+    },
+    "sources/items/Q141887792.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q141887792.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q141887792.json",
+        "retrieved_at": "2026-12-16T17:40:59.030841+00:00",
+        "status": 200,
+        "size": 1097,
+        "sha256": "e51b9077a898b9258438cd147e6955884a72ccb02aac00f93c82a21f00bd4d3b"
+      }
+    },
+    "sources/items/Q142074233.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q142074233.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q142074233.json",
+        "retrieved_at": "2026-12-16T17:41:00.159965+00:00",
+        "status": 200,
+        "size": 743,
+        "sha256": "4422d47ac4cd508ea5f4a8801dd45950e42fba0b7e6f9a0097af46c64dd67929"
+      }
+    },
+    "sources/items/Q1584360.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1584360.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1584360.json",
+        "retrieved_at": "2026-12-16T17:41:01.605824+00:00",
+        "status": 200,
+        "size": 18692,
+        "sha256": "9fe8e4ce1328bfc064ca078e0b02a5e601133e6bd23a1cc85f9431623548a092"
+      }
+    },
+    "sources/items/Q16280199.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q16280199.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16280199.json",
+        "retrieved_at": "2026-12-16T17:41:02.902404+00:00",
+        "status": 200,
+        "size": 14631,
+        "sha256": "59b90ed217995c78871a6c98db138f7f9fa947671e0e181c8498e1a53545cf52"
+      }
+    },
+    "sources/items/Q16280679.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q16280679.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16280679.json",
+        "retrieved_at": "2026-12-16T17:41:03.972132+00:00",
+        "status": 200,
+        "size": 10970,
+        "sha256": "646e057900e622cf669671a30bd0b0692a1b85c76685687137d3d29c4bd7cbea"
+      }
+    },
+    "sources/items/Q1656379.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1656379.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1656379.json",
+        "retrieved_at": "2026-12-16T17:41:04.582592+00:00",
+        "status": 200,
+        "size": 12438,
+        "sha256": "59a8bb706bcf198b09f2a4a4f2655a0fc3670fcba3e84d14aba2713281217216"
+      }
+    },
+    "sources/items/Q1659666.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1659666.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1659666.json",
+        "retrieved_at": "2026-12-16T17:41:05.703711+00:00",
+        "status": 200,
+        "size": 16862,
+        "sha256": "3685e9faf410ce397f9c68f36c16f13c3d8ff5a433320a4cf7a5a215e6f0ed11"
+      }
+    },
+    "sources/items/Q16766789.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q16766789.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16766789.json",
+        "retrieved_at": "2026-12-16T17:41:06.809013+00:00",
+        "status": 200,
+        "size": 9403,
+        "sha256": "574eed9757d631c877e14ad28f4b50e30f7a8c7640ccf5d1c4f71574cb72f4b2"
+      }
+    },
+    "sources/items/Q16767018.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q16767018.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16767018.json",
+        "retrieved_at": "2026-12-16T17:41:07.907818+00:00",
+        "status": 200,
+        "size": 9360,
+        "sha256": "3281a314910d6eceab6743fb0b9fb5a6bc1f6ad4f3211fe637f86f6db0509881"
+      }
+    },
+    "sources/items/Q16767926.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q16767926.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16767926.json",
+        "retrieved_at": "2026-12-16T17:41:09.497448+00:00",
+        "status": 200,
+        "size": 11980,
+        "sha256": "b27daaeeea6fb92f4f06d9df944bb0f7f8d853ccb719ed80f194824c386f2887"
+      }
+    },
+    "sources/items/Q16768241.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q16768241.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16768241.json",
+        "retrieved_at": "2026-12-16T17:41:10.100411+00:00",
+        "status": 200,
+        "size": 9339,
+        "sha256": "e9df03f506a7ca9634334a1e73ffff0f3c920ae911486d98f89bba12fbd3da51"
+      }
+    },
+    "sources/items/Q16929798.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q16929798.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16929798.json",
+        "retrieved_at": "2026-12-16T17:41:11.243113+00:00",
+        "status": 200,
+        "size": 11684,
+        "sha256": "f0ccd5925449558305c2cbbf063c3a9da2d012d8a67cb48ffec53d57c06faf7d"
+      }
+    },
+    "sources/items/Q17213444.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q17213444.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17213444.json",
+        "retrieved_at": "2026-12-16T17:41:12.372231+00:00",
+        "status": 200,
+        "size": 1750,
+        "sha256": "8f070b7ddc2f296310895dba619d722dca3e38dc5183469ce90a099b0d36a686"
+      }
+    },
+    "sources/items/Q17214533.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q17214533.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17214533.json",
+        "retrieved_at": "2026-12-16T17:41:13.435804+00:00",
+        "status": 200,
+        "size": 5990,
+        "sha256": "2b9ec461d0713aad89291b842721f84d47294de249188316bb3a9e460d3baaec"
+      }
+    },
+    "sources/items/Q174749.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q174749.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q174749.json",
+        "retrieved_at": "2026-12-16T17:41:14.579933+00:00",
+        "status": 200,
+        "size": 16583,
+        "sha256": "b9028350884cc86db8ff5daf0acbafd930869ae92d8a3a7a001ab3c860966536"
+      }
+    },
+    "sources/items/Q17506908.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q17506908.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17506908.json",
+        "retrieved_at": "2026-12-16T17:41:15.718964+00:00",
+        "status": 200,
+        "size": 10463,
+        "sha256": "9ef20b19019180af79ff5739079672500a7c12675f969b4f2640f80dc257f39d"
+      }
+    },
+    "sources/items/Q1778173.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1778173.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1778173.json",
+        "retrieved_at": "2026-12-16T17:41:16.790287+00:00",
+        "status": 200,
+        "size": 19271,
+        "sha256": "7ee474462db337b8238cd697524a1d0436fd76a785b513dadf9e2f31e1decc5b"
+      }
+    },
+    "sources/items/Q1792804.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1792804.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1792804.json",
+        "retrieved_at": "2026-12-16T17:41:17.927574+00:00",
+        "status": 200,
+        "size": 18709,
+        "sha256": "c8c826ca41b1de0772ce98e31487aecfd3f0fe1373b198ce4d75d635fd2d4bef"
+      }
+    },
+    "sources/items/Q18457825.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q18457825.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18457825.json",
+        "retrieved_at": "2026-12-16T17:41:19.009166+00:00",
+        "status": 200,
+        "size": 9424,
+        "sha256": "37d5481031bf939962f6eca9c3028fbdcba8d60d5ce2744dc4b1051976a90228"
+      }
+    },
+    "sources/items/Q18668747.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q18668747.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18668747.json",
+        "retrieved_at": "2026-12-16T17:41:20.094606+00:00",
+        "status": 200,
+        "size": 9567,
+        "sha256": "78c8c14dd786916185917d3db1cd55f2ea44751c45de0b2c6e971c322736ca33"
+      }
+    },
+    "sources/items/Q187124.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q187124.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q187124.json",
+        "retrieved_at": "2026-12-16T17:41:21.265177+00:00",
+        "status": 200,
+        "size": 36298,
+        "sha256": "30d526c5fbec2dcd27541636472cc56d5110be2189f85f3d49682e902bbca219"
+      }
+    },
+    "sources/items/Q18989658.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q18989658.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18989658.json",
+        "retrieved_at": "2026-12-16T17:41:22.299724+00:00",
+        "status": 200,
+        "size": 13210,
+        "sha256": "b61f288dc948326700d2356cd3460c2990327da62de3afb1b35c7fa913875dab"
+      }
+    },
+    "sources/items/Q195646.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q195646.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q195646.json",
+        "retrieved_at": "2026-12-16T17:41:23.449520+00:00",
+        "status": 200,
+        "size": 16137,
+        "sha256": "7d77155ea94c2f84d79b6e98a4360cda3fcc907eb8eec3c3198bc6c23b08a39e"
+      }
+    },
+    "sources/items/Q1963981.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q1963981.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1963981.json",
+        "retrieved_at": "2026-12-16T17:41:24.533796+00:00",
+        "status": 200,
+        "size": 16832,
+        "sha256": "a3f3ba85ec7901bd13872f5608b00e245c44f52c9abd76a4906f769f2e2e95a9"
+      }
+    },
+    "sources/items/Q2024287.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q2024287.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2024287.json",
+        "retrieved_at": "2026-12-16T17:41:25.848448+00:00",
+        "status": 200,
+        "size": 13662,
+        "sha256": "b6231c80f5dcf8612d5282a2e4d848c450f8d41525e037f3ccd9507a366cb5de"
+      }
+    },
+    "sources/items/Q2041626.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q2041626.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2041626.json",
+        "retrieved_at": "2026-12-16T17:41:26.721156+00:00",
+        "status": 200,
+        "size": 17807,
+        "sha256": "84c205befa6ddbe7e85889130195f15af95cb6ce27225f0b7c479ec9bf5cb29b"
+      }
+    },
+    "sources/items/Q22312466.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q22312466.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q22312466.json",
+        "retrieved_at": "2026-12-16T17:41:28.092390+00:00",
+        "status": 200,
+        "size": 15193,
+        "sha256": "56faff4e02fbe7ca43292c39e2761c94ec28740e55ef215d16a97af8975e2e89"
+      }
+    },
+    "sources/items/Q229064.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q229064.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q229064.json",
+        "retrieved_at": "2026-12-16T17:41:29.242657+00:00",
+        "status": 200,
+        "size": 22533,
+        "sha256": "aaf6d749f5d74422eb41b1514fb308cdbf9a4853873c7456b17f56efcff552f7"
+      }
+    },
+    "sources/items/Q2302322.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q2302322.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2302322.json",
+        "retrieved_at": "2026-12-16T17:41:30.115083+00:00",
+        "status": 200,
+        "size": 18433,
+        "sha256": "5a5fc225ca913ef65629c04b9530179d3a25109936012d379156f3ae6da179cb"
+      }
+    },
+    "sources/items/Q230653.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q230653.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q230653.json",
+        "retrieved_at": "2026-12-16T17:41:31.220225+00:00",
+        "status": 200,
+        "size": 23111,
+        "sha256": "fa762d84e319376b99feb0c11ee5db0e91a8ea3fe52bf666e58e9d5e448d6532"
+      }
+    },
+    "sources/items/Q23997821.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q23997821.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23997821.json",
+        "retrieved_at": "2026-12-16T17:41:32.304008+00:00",
+        "status": 200,
+        "size": 11013,
+        "sha256": "7d8b0e42ac2b6066a5aeff430224dea67a4b60f6de14960125f9d9444ca34ad1"
+      }
+    },
+    "sources/items/Q23998670.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q23998670.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23998670.json",
+        "retrieved_at": "2026-12-16T17:41:33.884260+00:00",
+        "status": 200,
+        "size": 10949,
+        "sha256": "523934ddf35c72619367d40474351cca86deb22a93e9456eaa84df59249ee1d6"
+      }
+    },
+    "sources/items/Q23999004.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q23999004.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23999004.json",
+        "retrieved_at": "2026-12-16T17:41:34.515815+00:00",
+        "status": 200,
+        "size": 13251,
+        "sha256": "4c5e9fd32a8d709331a6504c6f8bedd7150e5c7d346ddbe4300186509ed3aef7"
+      }
+    },
+    "sources/items/Q23999024.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q23999024.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23999024.json",
+        "retrieved_at": "2026-12-16T17:41:36.055515+00:00",
+        "status": 200,
+        "size": 11294,
+        "sha256": "500cb0ba1e216ac6a1830ea056b8f4126932cdf9f9762190632e98e54b6e01e4"
+      }
+    },
+    "sources/items/Q23999025.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q23999025.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23999025.json",
+        "retrieved_at": "2026-12-16T17:41:36.704265+00:00",
+        "status": 200,
+        "size": 11358,
+        "sha256": "2c47090a312b0a9d5a4d552f20cc9ce78608a41536d677201cff96b27b6d2557"
+      }
+    },
+    "sources/items/Q23999027.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q23999027.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23999027.json",
+        "retrieved_at": "2026-12-16T17:41:37.815390+00:00",
+        "status": 200,
+        "size": 11220,
+        "sha256": "05833aab1d1eb514b7b78ce029dbcfac7fa7152100be22d4d2c9b1c4b1a7095b"
+      }
+    },
+    "sources/items/Q23999036.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q23999036.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q23999036.json",
+        "retrieved_at": "2026-12-16T17:41:39.217016+00:00",
+        "status": 200,
+        "size": 32951,
+        "sha256": "4214291f6101635eeb4aa4fd250ec0fa2d3474bdb53bde794431f34e82d23a64"
+      }
+    },
+    "sources/items/Q247515.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q247515.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q247515.json",
+        "retrieved_at": "2026-12-16T17:41:40.065316+00:00",
+        "status": 200,
+        "size": 25047,
+        "sha256": "049827b6cae9e4e9451900b4e3aa91b47cac83750e9e0097a30f244e87920666"
+      }
+    },
+    "sources/items/Q248153.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q248153.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q248153.json",
+        "retrieved_at": "2026-12-16T17:41:41.862742+00:00",
+        "status": 200,
+        "size": 17844,
+        "sha256": "a6bca43c2f7781c35310f8af0eac987a28f0818cd9781042a347959e9a5f01d3"
+      }
+    },
+    "sources/items/Q2569354.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q2569354.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2569354.json",
+        "retrieved_at": "2026-12-16T17:41:42.403729+00:00",
+        "status": 200,
+        "size": 7307,
+        "sha256": "1fb3532e9e36e421ae3e0bc294c0df51fc67c34a861da3ac5f96f4933e0c24ca"
+      }
+    },
+    "sources/items/Q2601029.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q2601029.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2601029.json",
+        "retrieved_at": "2026-12-16T17:41:43.505845+00:00",
+        "status": 200,
+        "size": 18067,
+        "sha256": "3df02da2d47fefe3b1e7d827a2a526fee5f5a7dafc7908d63e5f736ca9896625"
+      }
+    },
+    "sources/items/Q2613967.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q2613967.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2613967.json",
+        "retrieved_at": "2026-12-16T17:41:44.655872+00:00",
+        "status": 200,
+        "size": 23068,
+        "sha256": "0c505b25ffa53f77cb7470ae17781791fb115177bcdbfa9afdfb519fb2e2d103"
+      }
+    },
+    "sources/items/Q28296.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q28296.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28296.json",
+        "retrieved_at": "2026-12-16T17:41:45.734561+00:00",
+        "status": 200,
+        "size": 11819,
+        "sha256": "f338fdcbc728940d8971af047ae2faacfa62508803c545d8c6cbcd1ba57dda2a"
+      }
+    },
+    "sources/items/Q28415353.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q28415353.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28415353.json",
+        "retrieved_at": "2026-12-16T17:41:46.930858+00:00",
+        "status": 200,
+        "size": 13849,
+        "sha256": "34cd8c5f75a740ffc401cff4381b566a10083c4e462e73e6120f131665f8dc54"
+      }
+    },
+    "sources/items/Q28684704.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q28684704.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28684704.json",
+        "retrieved_at": "2026-12-16T17:41:47.997201+00:00",
+        "status": 200,
+        "size": 3997,
+        "sha256": "a7b2211819fcb0ec8f3542847f31ad39812edfb472c5699bc6a4a7c368f67d7b"
+      }
+    },
+    "sources/items/Q287771.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q287771.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q287771.json",
+        "retrieved_at": "2026-12-16T17:41:49.562057+00:00",
+        "status": 200,
+        "size": 25770,
+        "sha256": "39d1f94370df152700c965cf707d0e8b5baae34f7b97f73423920abf07bf1fdf"
+      }
+    },
+    "sources/items/Q298545.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q298545.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q298545.json",
+        "retrieved_at": "2026-12-16T17:41:50.448667+00:00",
+        "status": 200,
+        "size": 17914,
+        "sha256": "159d57b1b68e988c1e7d73c295fd0839c105b7fa3a4eac79892ab9570add67e1"
+      }
+    },
+    "sources/items/Q30936978.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q30936978.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q30936978.json",
+        "retrieved_at": "2026-12-16T17:41:51.240155+00:00",
+        "status": 200,
+        "size": 8764,
+        "sha256": "69d2a89fd238768dc731b2f8fffff86acdb23a79e7af9c823e72d11a781723fc"
+      }
+    },
+    "sources/items/Q344451.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q344451.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q344451.json",
+        "retrieved_at": "2026-12-16T17:41:52.574045+00:00",
+        "status": 200,
+        "size": 17906,
+        "sha256": "186699f03538712c7f859e58a86eee571bd424177175ba0d4b3f038572413b6d"
+      }
+    },
+    "sources/items/Q345931.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q345931.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q345931.json",
+        "retrieved_at": "2026-12-16T17:41:53.558738+00:00",
+        "status": 200,
+        "size": 20754,
+        "sha256": "340e3dfe89fd5370fba8bc8fabbc6974407a323929169f3255cf0d8f08447a80"
+      }
+    },
+    "sources/items/Q351864.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q351864.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q351864.json",
+        "retrieved_at": "2026-12-16T17:41:54.557426+00:00",
+        "status": 200,
+        "size": 11522,
+        "sha256": "1b04845bb2e4b5a20c8d20bd878e7ae068df1cef031ca402356efaf78755aa16"
+      }
+    },
+    "sources/items/Q356154.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q356154.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q356154.json",
+        "retrieved_at": "2026-12-16T17:41:55.693897+00:00",
+        "status": 200,
+        "size": 16896,
+        "sha256": "48b650cd6e02ea24575c0fe102917062afc3426ece243270a6e66b9c0b2a3eda"
+      }
+    },
+    "sources/items/Q385080.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q385080.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q385080.json",
+        "retrieved_at": "2026-12-16T17:41:56.925990+00:00",
+        "status": 200,
+        "size": 53105,
+        "sha256": "2d837014fc3d796bd69562bba1378c19559540d4efb78399309b71e9ebed3101"
+      }
+    },
+    "sources/items/Q3881286.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q3881286.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3881286.json",
+        "retrieved_at": "2026-12-16T17:41:57.971673+00:00",
+        "status": 200,
+        "size": 19379,
+        "sha256": "ad512a25d829401ee073a6680ae7b1d6be7d57cf36ae464a3f423c834df6496a"
+      }
+    },
+    "sources/items/Q3984959.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q3984959.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3984959.json",
+        "retrieved_at": "2026-12-16T17:41:59.274909+00:00",
+        "status": 200,
+        "size": 15061,
+        "sha256": "9dbe2cb1a6034aa8140ef8f71e93572aab99d4efc26df5964e37adbb540f10b4"
+      }
+    },
+    "sources/items/Q399089.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q399089.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q399089.json",
+        "retrieved_at": "2026-12-16T17:42:00.422628+00:00",
+        "status": 200,
+        "size": 28467,
+        "sha256": "30a7e7756e1dfebfd5c90fe41f8139959fafd59cd7356971e955e80930570d12"
+      }
+    },
+    "sources/items/Q409381.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q409381.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q409381.json",
+        "retrieved_at": "2026-12-16T17:42:01.205288+00:00",
+        "status": 200,
+        "size": 15278,
+        "sha256": "f3a49bd7f20a38df3fdd07de466be5cff0f826d5b31c28020998613dfa10033b"
+      }
+    },
+    "sources/items/Q419720.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q419720.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q419720.json",
+        "retrieved_at": "2026-12-16T17:42:02.432454+00:00",
+        "status": 200,
+        "size": 44865,
+        "sha256": "773abe30f5f514f32af81081f99b925c3bc10754cf76507034a185450122aba6"
+      }
+    },
+    "sources/items/Q419905.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q419905.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q419905.json",
+        "retrieved_at": "2026-12-16T17:42:03.462168+00:00",
+        "status": 200,
+        "size": 18862,
+        "sha256": "a12c6a495d4d96c21df078abe933186384e6e47d676d84690495577bc1f26e54"
+      }
+    },
+    "sources/items/Q420361.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q420361.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q420361.json",
+        "retrieved_at": "2026-12-16T17:42:05.412471+00:00",
+        "status": 200,
+        "size": 25338,
+        "sha256": "7f6d2052fcd3061c02bd93de74212d4448c3693a4c8bc367413ef0a38117e105"
+      }
+    },
+    "sources/items/Q44147.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q44147.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q44147.json",
+        "retrieved_at": "2026-12-16T17:42:06.120134+00:00",
+        "status": 200,
+        "size": 16675,
+        "sha256": "639032b41ce08f4cbd3f2b8cb3a4ea0dd04ad195e485e8277e0f73b42d733be2"
+      }
+    },
+    "sources/items/Q451661.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q451661.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q451661.json",
+        "retrieved_at": "2026-12-16T17:37:02.016435+00:00",
+        "status": 200,
+        "size": 46822,
+        "sha256": "5e092cdf5a5ad8ddcc784be5470906cfe5ee280220bb01a67f04e4553dee7d16"
+      }
+    },
+    "sources/items/Q45180246.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q45180246.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q45180246.json",
+        "retrieved_at": "2026-12-16T17:42:07.124227+00:00",
+        "status": 200,
+        "size": 9958,
+        "sha256": "d078cd86502b1d55f02eaec8c76c226fb7aa3547b18eca8bb380e87e9f5e79dd"
+      }
+    },
+    "sources/items/Q4832207.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q4832207.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4832207.json",
+        "retrieved_at": "2026-12-16T17:42:08.194183+00:00",
+        "status": 200,
+        "size": 8051,
+        "sha256": "1ce4d4558d576b17814c14ea9a1a84d0c1a821f031178070f51e81b7929d34a1"
+      }
+    },
+    "sources/items/Q524318.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q524318.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q524318.json",
+        "retrieved_at": "2026-12-16T17:42:09.861532+00:00",
+        "status": 200,
+        "size": 45497,
+        "sha256": "f67bcbea1c11cd4cd4ed1ba195d8da74e48e28512a6d895b3a9b9e1a5022ef86"
+      }
+    },
+    "sources/items/Q5510489.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q5510489.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5510489.json",
+        "retrieved_at": "2026-12-16T17:42:10.421189+00:00",
+        "status": 200,
+        "size": 19476,
+        "sha256": "47a00720efa7b2dd883997df3b569bee4a85f2d5985612f0733e8dacb98b1d04"
+      }
+    },
+    "sources/items/Q55522799.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q55522799.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q55522799.json",
+        "retrieved_at": "2026-12-16T17:42:11.506452+00:00",
+        "status": 200,
+        "size": 1762,
+        "sha256": "67dfb9c3949cfc44c6bb6e6de5c58a35130a3aeaca1e27bcbaf248255a6177a8"
+      }
+    },
+    "sources/items/Q56604698.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q56604698.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q56604698.json",
+        "retrieved_at": "2026-12-16T17:42:12.598657+00:00",
+        "status": 200,
+        "size": 2948,
+        "sha256": "d0aeba09c3aa8a870dfe1a66baa0525e74d9605fec8b8fbe04ef7250bb6edcbf"
+      }
+    },
+    "sources/items/Q566667.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q566667.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q566667.json",
+        "retrieved_at": "2026-12-16T17:42:14.004226+00:00",
+        "status": 200,
+        "size": 15625,
+        "sha256": "82c39cfd6a5ca11e89caff3f7f67e3ddebb34c3995e0df5d549956c37d4a1561"
+      }
+    },
+    "sources/items/Q61055338.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q61055338.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q61055338.json",
+        "retrieved_at": "2026-12-16T17:42:14.805586+00:00",
+        "status": 200,
+        "size": 1632,
+        "sha256": "84abb25658ceeb3c663612f382ba706e756d2193d1f4e9c63cc1153263af1c9c"
+      }
+    },
+    "sources/items/Q6430416.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q6430416.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6430416.json",
+        "retrieved_at": "2026-12-16T17:42:15.920082+00:00",
+        "status": 200,
+        "size": 15923,
+        "sha256": "485bb693511e0563a34541d87ffeec95745bd23532dafb680c134a452b82bf62"
+      }
+    },
+    "sources/items/Q6446012.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q6446012.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6446012.json",
+        "retrieved_at": "2026-12-16T17:42:17.019709+00:00",
+        "status": 200,
+        "size": 11195,
+        "sha256": "5eb4ae4176cad63627a4ccb35ca910fc3662d3a7861c565909b1ee9864cd71b5"
+      }
+    },
+    "sources/items/Q65248397.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q65248397.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q65248397.json",
+        "retrieved_at": "2026-12-16T17:42:18.162123+00:00",
+        "status": 200,
+        "size": 1571,
+        "sha256": "d34d602a514fdccec68588b6d09960e91e434c276d07297ef989f38050b0adb0"
+      }
+    },
+    "sources/items/Q659.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q659.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q659.json",
+        "retrieved_at": "2026-12-16T17:42:19.415729+00:00",
+        "status": 200,
+        "size": 71810,
+        "sha256": "cf39ae23a117ac9b605a5c9c2585533ee6ad460b24d01d41d48a51a09407fa6a"
+      }
+    },
+    "sources/items/Q670712.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q670712.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q670712.json",
+        "retrieved_at": "2026-12-16T17:42:20.659751+00:00",
+        "status": 200,
+        "size": 36312,
+        "sha256": "266415f8684b953c71a51db50866f5c67836e0466a90428c3a3be1e0a9123f46"
+      }
+    },
+    "sources/items/Q6918049.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q6918049.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6918049.json",
+        "retrieved_at": "2026-12-16T17:42:21.450744+00:00",
+        "status": 200,
+        "size": 11572,
+        "sha256": "a5a15254bd915d5d96c13ab991c45e722830c4220cd05c78ea7cec919fa0ed1e"
+      }
+    },
+    "sources/items/Q6960307.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q6960307.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6960307.json",
+        "retrieved_at": "2026-12-16T17:42:22.565113+00:00",
+        "status": 200,
+        "size": 16899,
+        "sha256": "6fc3a8801aa46ea0082ac3fdfdd2bdb58a38ce168355736e96c53bc1e28299eb"
+      }
+    },
+    "sources/items/Q726418.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q726418.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q726418.json",
+        "retrieved_at": "2026-12-16T17:42:23.758523+00:00",
+        "status": 200,
+        "size": 44437,
+        "sha256": "e13ba4515a65212d147090126b0af706ac168edbaf655deeb48444e403171d0d"
+      }
+    },
+    "sources/items/Q746578.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q746578.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q746578.json",
+        "retrieved_at": "2026-12-16T17:42:24.839288+00:00",
+        "status": 200,
+        "size": 35972,
+        "sha256": "c83cbff68e95cd05fdee047c0d2e7fdee9c172f48ecf04a9b8b73b52291fa5c6"
+      }
+    },
+    "sources/items/Q7505795.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q7505795.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7505795.json",
+        "retrieved_at": "2026-12-16T17:42:26.170630+00:00",
+        "status": 200,
+        "size": 22564,
+        "sha256": "1f3586004d28ad1e3e4c4291c89a6eb6c5c4bd185c35ea1c4eadc6b30f182851"
+      }
+    },
+    "sources/items/Q76297376.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q76297376.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q76297376.json",
+        "retrieved_at": "2026-12-16T17:42:26.977095+00:00",
+        "status": 200,
+        "size": 1805,
+        "sha256": "4fdc14121e5750d5f99441fe033681270b7af756dc9d6efbada754a5675185c6"
+      }
+    },
+    "sources/items/Q7637161.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q7637161.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7637161.json",
+        "retrieved_at": "2026-12-16T17:42:28.354749+00:00",
+        "status": 200,
+        "size": 14361,
+        "sha256": "3ff028b637509565acca921ccbacc1ba7d79d6b74bb581040c1fded78d4bd41c"
+      }
+    },
+    "sources/items/Q766942.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q766942.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q766942.json",
+        "retrieved_at": "2026-12-16T17:42:29.477420+00:00",
+        "status": 200,
+        "size": 55193,
+        "sha256": "770626d180dc375896476305b395f1d810d880cf93f3c24e3729a34863d549f1"
+      }
+    },
+    "sources/items/Q775888.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q775888.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q775888.json",
+        "retrieved_at": "2026-12-16T17:42:30.639155+00:00",
+        "status": 200,
+        "size": 40186,
+        "sha256": "cd78e0f632571bf11da6564e35983a0c6dc657836c9c46d281562dd9305cccf1"
+      }
+    },
+    "sources/items/Q787035.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q787035.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q787035.json",
+        "retrieved_at": "2026-12-16T17:42:31.705280+00:00",
+        "status": 200,
+        "size": 24910,
+        "sha256": "66a891fbaee26d805a39ee1cd7c60e44be4ccf8e0328ed48881486d0cafb0493"
+      }
+    },
+    "sources/items/Q792819.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q792819.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q792819.json",
+        "retrieved_at": "2026-12-16T17:37:03.767409+00:00",
+        "status": 200,
+        "size": 50722,
+        "sha256": "bb2a05bec6747f729c10425e83dff93fd4ee62c47c81a5e3cd7a56f6b89f43fe"
+      }
+    },
+    "sources/items/Q8017707.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q8017707.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8017707.json",
+        "retrieved_at": "2026-12-16T17:42:32.533636+00:00",
+        "status": 200,
+        "size": 5158,
+        "sha256": "9cb2e003bb58523a00607fa73aa5aa636419dd9e40b7bf1a1e1611635b9a40b5"
+      }
+    },
+    "sources/items/Q8069257.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q8069257.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8069257.json",
+        "retrieved_at": "2026-12-16T17:42:33.684059+00:00",
+        "status": 200,
+        "size": 10139,
+        "sha256": "530daac0d9025a2553327c089fc5c585608ccd901be2f339de7a33a3ba380fbb"
+      }
+    },
+    "sources/items/Q8214186.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q8214186.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8214186.json",
+        "retrieved_at": "2026-12-16T17:42:35.103706+00:00",
+        "status": 200,
+        "size": 7413,
+        "sha256": "4dcb9d3149e03d20020e4dac32f7c1b51d48d732e9d8d2bc9dae429e92917b0e"
+      }
+    },
+    "sources/items/Q86740595.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q86740595.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q86740595.json",
+        "retrieved_at": "2026-12-16T17:42:35.866245+00:00",
+        "status": 200,
+        "size": 1610,
+        "sha256": "7d4bd5fb254b42aa6cf1c98b5c9019f3e970b8e7695c2d8a672e5958fe3c4e4e"
+      }
+    },
+    "sources/items/Q873590.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q873590.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q873590.json",
+        "retrieved_at": "2026-12-16T17:37:04.616176+00:00",
+        "status": 200,
+        "size": 42934,
+        "sha256": "9c353c53de416edad97521f6010a85c9a2428f3490acf556d543af2499e6c081"
+      }
+    },
+    "sources/items/Q931439.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q931439.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q931439.json",
+        "retrieved_at": "2026-12-16T17:42:37.028830+00:00",
+        "status": 200,
+        "size": 56897,
+        "sha256": "8be40bc378edf1622a290b033c6255ca88e74f38bc7acf50ab7ae763e19db4b9"
+      }
+    },
+    "sources/items/Q97178021.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q97178021.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q97178021.json",
+        "retrieved_at": "2026-12-16T17:42:38.085144+00:00",
+        "status": 200,
+        "size": 1507,
+        "sha256": "5945ae8c1234ed7c9366ef62202e773896ffc0fe6a0e821f16ac44cabf042bbb"
+      }
+    },
+    "sources/items/Q97178030.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q97178030.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q97178030.json",
+        "retrieved_at": "2026-12-16T17:42:39.160899+00:00",
+        "status": 200,
+        "size": 1507,
+        "sha256": "a02e0f6da387479c4d0cd10e62c4947fd49e6b2ca67751a46b91325105d9394b"
+      }
+    },
+    "sources/items/Q97378859.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q97378859.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q97378859.json",
+        "retrieved_at": "2026-12-16T17:42:40.288508+00:00",
+        "status": 200,
+        "size": 1797,
+        "sha256": "9318d63b11f54ae9c661b7d31803d7fe668be011ec2d23ba1532f41e36a2d15d"
+      }
+    },
+    "sources/items/Q97379145.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q97379145.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q97379145.json",
+        "retrieved_at": "2026-12-16T17:42:41.342579+00:00",
+        "status": 200,
+        "size": 1632,
+        "sha256": "6fc49ec9bb129718642bbb04dfdf1b95b0654b940dba07a7cd5ca291f3558923"
+      }
+    },
+    "sources/items/Q974969.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q974969.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q974969.json",
+        "retrieved_at": "2026-12-16T17:37:05.815810+00:00",
+        "status": 200,
+        "size": 37459,
+        "sha256": "fe769da74164499e7e1d3e84eaf57793acc2681b8188563c6da7e4ca782a0a76"
+      }
+    },
+    "sources/items/Q979774.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q979774.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q979774.json",
+        "retrieved_at": "2026-12-16T17:42:42.753082+00:00",
+        "status": 200,
+        "size": 33727,
+        "sha256": "84fb1e2340f847bdea120b7e453816932c540307abd2998d80dad03205f2a161"
+      }
+    },
+    "sources/items/Q981332.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/items/Q981332.json",
+      "licence": "CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q981332.json",
+        "retrieved_at": "2026-12-16T17:42:43.685516+00:00",
+        "status": 200,
+        "size": 33129,
+        "sha256": "fd5b9f9ab6275eadf9fd103e8cd3d1c223d49c972e4b57f4b785905c03624958"
+      }
+    },
+    "sources/rights/copyright_act.xml": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/rights/copyright_act.xml",
+      "licence": "Official legal text; Copyright Act article 13",
+      "receipt": {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000048",
+        "retrieved_at": "2026-12-15T19:14:27.308427+00:00",
+        "status": 200,
+        "size": 945280,
+        "sha256": "175e7c3bda1de44a747713629b9ef613258ef2fca202438e70ad611b4a014169"
+      }
+    },
+    "sources/rights/estat_gis_terms.html": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/rights/estat_gis_terms.html",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://www.e-stat.go.jp/gis-terms",
+        "retrieved_at": "2026-12-15T19:16:20.017519+00:00",
+        "status": 200,
+        "size": 130835,
+        "sha256": "cd6765bdbadb36ba9e49aed1e36d56fef861d2b9c8bf4283e9039c55eadc9526"
+      }
+    },
+    "sources/rights/geonames_terms.html": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/rights/geonames_terms.html",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://www.geonames.org/export/",
+        "retrieved_at": "2026-12-15T19:16:49.096397+00:00",
+        "status": 200,
+        "size": 30597,
+        "sha256": "09f4d7a73b4f36f201a19630b84c7530d66f9aea469c6c5e2de3bdfe3c487e7a"
+      }
+    },
+    "sources/rights/local_autonomy_act.xml": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/rights/local_autonomy_act.xml",
+      "licence": "Official legal text; Copyright Act article 13",
+      "receipt": {
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067",
+        "retrieved_at": "2026-12-15T19:14:25.770513+00:00",
+        "status": 200,
+        "size": 2657542,
+        "sha256": "9280005084db4f7ecd95ad0d3a8b635342634daa0f0dbce3c7a50d8fab6861ff"
+      }
+    },
+    "sources/wiki_discovery_probe.json": {
+      "path": "runs/specs/top15/jp_recall_fix/sources/wiki_discovery_probe.json",
+      "licence": "Discovery or rights evidence only; supplies no stored field",
+      "receipt": {
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&format=json&titles=%E5%8D%97%E7%AE%95%E8%BC%AA%E6%9D%91%7C%E9%98%BF%E5%8D%97%E7%94%BA",
+        "retrieved_at": "2026-12-16T17:36:14.236671+00:00",
+        "status": 200,
+        "size": 252,
+        "sha256": "022ecf11b8a82ddc50cd4b90f68434fe72a4958bc952839be2b96b1ee61d6ce2"
+      }
+    }
+  },
+  "proof_artifacts": {
+    "before_JP.json": {
+      "path": "runs/specs/top15/jp_recall_fix/before_JP.json",
+      "sha256": "729db3630cf4a9d017fa2ddf10d0025a3969d539112794c0f2d0f06e121438dc"
+    },
+    "after_JP.json": {
+      "path": "runs/specs/top15/jp_recall_fix/after_JP.json",
+      "sha256": "53b6b354cd762cb529fcdfa6d3efad2e5c17306953dc97d1e73df29e5efa5bac"
+    },
+    "reconciliation.json": {
+      "path": "runs/specs/top15/jp_recall_fix/reconciliation.json",
+      "sha256": "4ca71aa2ad5304ea838de5d1764d78d4be86ad557d3dce25e9276aed81e15115"
+    },
+    "boundary2020_checks.json": {
+      "path": "runs/specs/top15/jp_recall_fix/boundary2020_checks.json",
+      "sha256": "40d269f9fbd55fc14d2f4e713dc84bfb225de88338678c4d7e7bcc32d5509e39"
+    },
+    "holds.json": {
+      "path": "runs/specs/top15/jp_recall_fix/holds.json",
+      "sha256": "d2e2d1f5e2fb9c8bbf861f61c977f85ffda60a9ce6f55ae0737bb79a6c3a8a11"
+    },
+    "item_holds.json": {
+      "path": "runs/specs/top15/jp_recall_fix/item_holds.json",
+      "sha256": "5de25aebe0e118aa14127e8e83b3b4faafdcef835fea4cfc5b3c9acbad28a2ae"
+    },
+    "gates.json": {
+      "path": "runs/specs/top15/jp_recall_fix/gates.json",
+      "sha256": "cca4810582d51168dfa5af9fba005a5e17630169d1eb361e28177c6335ccd84a"
+    },
+    "recall_matches.json": {
+      "path": "runs/specs/top15/jp_recall_fix/recall_matches.json",
+      "sha256": "142eaeb3c3053582af1f23019bbcf195d0df5cbe50fe548ca6773a60e393b649"
+    },
+    "accepted_model_exact.md": {
+      "path": "runs/specs/top15/jp_recall_fix/accepted_model_exact.md",
+      "sha256": "6b244709242f61aab76f0afd453300bc765d0b1f9193ef038a5c6ac410133790"
+    },
+    "name_decisions.json": {
+      "path": "runs/specs/top15/jp_recall_fix/name_decisions.json",
+      "sha256": "cb19b0ad305b4da41633cad3a794e8e066b2fcb81b8354ca07c93a8161903649"
+    },
+    "pairing_changes.json": {
+      "path": "runs/specs/top15/jp_recall_fix/pairing_changes.json",
+      "sha256": "a2df6831678525487decc807d74766fae161e1b85472961c627a7f3727fef221"
+    }
+  },
+  "methods": {
+    "recall": "Unchanged sweep10 frozen normalization, <=5 km, distance/GeoNames-id/CSC-id greedy pairing; exact original 905 pairs retained.",
+    "identity": "Own literal P429 searched alongside names and point; exact official native and code; existing own items and codes cannot become new seats. Unproved cases held.",
+    "population": "Own-code own-name own-prefecture official Census 2020 total only. Government Standard Terms 2.0 expressly permit CC BY 4.0 compliance. No GeoNames population, containing totals or differing stored counts imported.",
+    "geometry": "Municipal own point strictly inside a valid original official 2020 census feature with its exact own code. EPSG:4326 point transformed to EPSG:6668. Older 2017 check-only polygons do not supply stored values.",
+    "names": "Own English Wikipedia title with qualifier dropped unless another master or added row in the same state has the bare name. Native remains the exact own Japanese label.",
+    "timezone": "timezonefinder 9.2.0 on each own point, with Asia/Tokyo confirmed separately for every new row."
+  },
+  "limits": "Unproved residuals are holds, not adopted exceptions or a demonstrated national source ceiling."
+}
