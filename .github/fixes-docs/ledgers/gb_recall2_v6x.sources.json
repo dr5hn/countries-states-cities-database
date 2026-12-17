@@ -1,0 +1,2884 @@
+{
+  "schema_version": 1,
+  "ledger": ".github/fixes-docs/ledgers/gb_recall2_v6x.jsonl",
+  "ledger_sha256": "565d263fe6fa6cfd3399bbb6da6b69a16ebc5ba28d3f735baa42f55df20ba195",
+  "sources": [
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/opname_csv_gb.zip",
+      "receipt": "runs/specs/top15/gb_recall2/sources/opname_csv_gb.zip.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original OS Open Names published populated-place points; OS/Royal Mail/National Statistics 2026 attribution",
+      "sha256": "81ee5ba2c96d8fe5ddbf83fb4f9928e8740563618c6c5eb9376280b399a74532"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/timezones.geojson.zip",
+      "receipt": "runs/specs/top15/gb_recall2/sources/timezones.geojson.zip.receipt.json",
+      "licence": "ODbL 1.0",
+      "role": "Point-in-zone check only; original retrieval time/status unavailable",
+      "sha256": "a75361c760d6de2fc95c63e97e0b1086d5dfe6fdb2bc6d96efeb3a94673aaa01"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/8c2b581cfe06_Register_of_Geographic_Codes_(June_2026)_UK.xlsx",
+      "receipt": "runs/specs/top15/gb_recall2/sources/8c2b581cfe06_Register_of_Geographic_Codes_(June_2026)_UK.xlsx.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Live authority and county register",
+      "sha256": "8c2b581cfe0613fc7367eb532d1d0cde2df63af02772f2cc5e17e8b32ceb8294"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5010697.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5010697.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "3a17ebcaf5e2fd9e8197cb35de8adb562b0c6ddd7779eda8d555fa41226af34e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_valley-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_valley-neighbourhood.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "28abc0abe0441b00057549b9e41530c301d1e84c73ce7d2827a94675cd8e1f38"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/f8a6c75bc019_lad_precision_00200.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/f8a6c75bc019_lad_precision_00200.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original January 2026 current authority geometry; point/state check",
+      "sha256": "f8a6c75bc019dd48e0b37d2c1c08d6fd4b9ffd668c702d638b1766afef8925d5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2740404.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2740404.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "b313ef7eea0b5a6981326bcec72dad88ac68e31a115a796582b9ce4a22de0d0e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wooburn_style_extraction.txt",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wooburn_style_extraction.txt.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "a25ba5e85155f49bfde5396ca2635a01131a7cb303e4bd9b49727814ff5d6c0e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_000.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_000.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish geometry",
+      "sha256": "21f3ec7a6f34ee94f688e7d97f7b9839234448c9c413f4fab3602c689ba1bae3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_01000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_01000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "April 2026 parish to LAD published relation",
+      "sha256": "1554e90b26879ca87c3d2084791142b3f1578f328311dc7384fecec23706ea66"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/043df4e2824c_lad_precision_00050.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/043df4e2824c_lad_precision_00050.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original January 2026 current authority geometry; point/state check",
+      "sha256": "043df4e2824ccde62b6b6915fe8dd51faf1af2b86f053cb45a07441181d031d9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2544871.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2544871.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "d3452720a1a0e6364aa148038067b558202b777f2f1733823757099157df622d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/willingham_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/willingham_council.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "23f06ca567b28e4c22ebf7b1bab77b35a3eaabf37cbc7ea365207d0a033545d1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_04000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_04000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "April 2026 parish to LAD published relation",
+      "sha256": "48e5a77ce92b9ccf0d85b49e0bd98987ec928cca9ded7e65f4d1bb2503937e6e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/6584418a8deb_lad_precision_00150.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/6584418a8deb_lad_precision_00150.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original January 2026 current authority geometry; point/state check",
+      "sha256": "6584418a8deb5bb0508c4d6d4611b8422920399bbfa182090c7353c38292d9d0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2530172.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2530172.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "7341cf91da97f43d9d3697885682ecec8440111009f332112c30ec0882caa296"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/willaston_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/willaston_council.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "fd2af769f206a72d05ce6accddd76c8fd8fc771814bcaf718e2f80419460bbab"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_08000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_08000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "April 2026 parish to LAD published relation",
+      "sha256": "ef68602ac7afa14b89a348d59dc6ae903fca53c93a00e1b19ad07f4488a871e0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/0d9c923a6df5_lad_precision_00000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/0d9c923a6df5_lad_precision_00000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original January 2026 current authority geometry; point/state check",
+      "sha256": "0d9c923a6df58810958166c3494e2d37a0aee3e51ae3f5aee1a9166bd74a77dc"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3492981.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3492981.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "c10843c9b0ec334eadfe9a1cc2d9e98635ee98013068901c0add2d5717bb3741"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_speke-garston-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_speke-garston-neighbourhood.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "40f53eab9356a0bdb31127709bdd02a4bd5bff3f5db01b49365556b39a4d6596"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2683611.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2683611.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "ebcdc2abc9f08e2836125bef56b9e62484d7c6bae9e4a0ec8cf76198d4e754bd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/north_wootton_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/north_wootton_council.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "77521267529b4bd7c76c06292f58e48961d560a769f3b8f3a6d3280c5dec8cc7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_030.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_030.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish geometry",
+      "sha256": "01c3b368512f8c43116e3d81f8169ac07a324864ff3dc786452f3aadd556d1be"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_09000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_09000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "April 2026 parish to LAD published relation",
+      "sha256": "5546156d71ae82bbeceea8b4a059cfc30b900488035e4f5df921565987121095"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3366058.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3366058.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "412eb4047461cff3f7a0da77936c2c57524a3e957b41875ada58b8317c8d25a1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/london_colney_style_extraction.txt",
+      "receipt": "runs/specs/top15/gb_recall2/sources/london_colney_style_extraction.txt.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "c6df314f9ecb15d13db7f32f3396add71add1fd8e398822f961e1c9f6733fdce"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_060.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_060.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish geometry",
+      "sha256": "e87be8810a0a20414b9983e7251d140b2565d49876f518a31ab5388c4fc08334"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_10000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_10000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "April 2026 parish to LAD published relation",
+      "sha256": "b23ecbd33b32620da8fad130e923e56eea2bf0b8014ff08d74227d9a12b59571"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1762721.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1762721.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "d752745f8e3999415dd5495529ba44b37f7fb229756927abb12974ec25bb3941"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/b2d8f01d8beb_nomis_population.csv",
+      "receipt": "runs/specs/top15/gb_recall2/sources/b2d8f01d8beb_nomis_population.csv.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Own parish/community population scope corroboration for the existing parent only; no new count imported",
+      "sha256": "b2d8f01d8beb17839ac4bf7402961c283bf2b1bcbc3928d578b60aa4d0c708e6"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1025780.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1025780.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Current literal own parent item and live parish code",
+      "sha256": "324e6de78b1f249ff27fe0c849b3ae7b175e0f07e5a7d119a9365b2ed65d8497"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2358899.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2358899.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "337953edb354f20f47f3328a65ab8aebd260ba32c48ae65e1b9359f2040b5579"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/grimston_gov.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/grimston_gov.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "16ee5c1ad72b618cebb45e46a78639d922d249dca83bdc953e7e4f7652042eda"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_090.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_090.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish geometry",
+      "sha256": "91f151cd292c18e9bc0608bc13b0047f76470b116964eb313c3c51fb11e465a7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5524303.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5524303.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "21dae1aa51daa558df83a6deab41361a29977f99ba939914c1dd61318f7fb8b7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2125254.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2125254.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "500ba2b9cbd6c82c64d6adf2fa46a2dcde7a670d59efbd0e5d45be74006295b3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/featherstone_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/featherstone_council.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "9bb1f7b4f18adb1fde31b14d689e4ce7f9dbfa69b9db454b59540bcb3b4627ce"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/163caab7ac67_lad_precision_00250.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/163caab7ac67_lad_precision_00250.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original January 2026 current authority geometry; point/state check",
+      "sha256": "163caab7ac670cd2eb5003effa865ed755659bc8106aab72ee47605e4b31cb3a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5439142.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5439142.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "eff713e6ec0129bf10b3806948c71d0403cc506d0c19154dbfc711773b474726"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_longmoor-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_longmoor-neighbourhood.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "d3344a1a78ce2b64d67bc85d9dd8765bc819624b08248c1f70546d5dc8e98a6c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5098625.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5098625.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "d6e8458ed840052cbcefe532609ae423cd144c5c86161e29315c4d2c210090a3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_fiveways-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_fiveways-neighbourhood.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "2a896a98d5c93a50eb9f851f72137e2b6c1a049e7f51ebc8a2461d44eaddb0a4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5066424.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5066424.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "8a907be65c93e3c3c2254f055f3b3493a2886863e1716487c5c17658b5231387"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/derby_chaddesden.pdf",
+      "receipt": "runs/specs/top15/gb_recall2/sources/derby_chaddesden.pdf.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "262d649e4c08b71890da92f50c231906daddfd8bebb004d30e470d2ad98db52b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3862780.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3862780.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "6cee974f8b767a103ed580540e28f915959f5d6c3e4c0b9c9686950e21aeeea4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q19924.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q19924.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Current literal own parent item and live parish code",
+      "sha256": "bc474f952cc108646ed0e119555b16da54683a68072f53b527702a7c6148f704"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_120.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_120.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish/community boundary",
+      "sha256": "fdcc429833a33daf6ca81ba292662e88287e5893815f42e8a0a597ce0ea1a0d4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/2e453cd0b86f_lad_precision_00100.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/2e453cd0b86f_lad_precision_00100.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original January 2026 current authority geometry; point/state check",
+      "sha256": "2e453cd0b86f5386300eef88cd4feda6d4671abf172a459178369fcf3ee6066f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7434058.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7434058.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "1a778da24b43674c4c705bfc48d203a2e6351fb86721e9fc2972d803fba4e0dd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3022297.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3022297.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Current literal own parent item and live parish code",
+      "sha256": "7de66f87520289fb21ffce7d6490e4f8e0b40a49a055565d935c3d7b8e8356c0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_150.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_150.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish/community boundary",
+      "sha256": "9baf2e48eb2266c51102d25cd86c4cf58c30476122b8fa965440a83127b8d1fa"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_00000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_00000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "April 2026 published parish/community LAD relation",
+      "sha256": "7e9c990c1d28f294faecb85bb41a1d5692467b43f8901259b77f9b6ecb034ad8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6423129.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6423129.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "83774f2415f6412b1bd435bfeaa2fdb35e9d679f00a413831656690c732075b7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_west-derby-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_west-derby-neighbourhood.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "4c52599742cf5b9f0e1d1da18733c2c45c53643c86239f81cdb8b11093a72644"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7085164.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7085164.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "c7840d5a4e84a791181cef80524cf13202824a09ca89283ed9a94c6f595f79b1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_newsham-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_newsham-neighbourhood.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "5f1a85ad193e1f1cb41465da9ea18b3601ecae930293e90faf74fc596b307628"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q15256495.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q15256495.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "3d3e16433254687bcece61215560a5ec80b7dd36183e6f24190830521fc339c7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_mather-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_mather-neighbourhood.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "e3454826b4fea503ae6dd5501565982e16960295e40369d5e8bf20f5e1fc550d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5527033.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5527033.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "b4cb11785d7a1e5973d2f0243472515e7767a28c88c2adee3f8644a4b5364f1b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3405637.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3405637.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "7cc74032954e99ea072ac3f5e8cfd79c0864727d2b315b51b48ad93a6b743aa7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2272537.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2272537.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Current literal own parent item and live parish code",
+      "sha256": "cffeb408d4cd601150d579d3e8a3b31e51c14d503eb782fe2e28d79528454c3e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_180.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_180.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish/community boundary",
+      "sha256": "9cd6e39993245b9cecb2663d3f53498b93a3f267e5a234e9163e8938d06226c9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/3e763a18ace3_lad_precision_00350.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/3e763a18ace3_lad_precision_00350.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original January 2026 current authority geometry; point/state check",
+      "sha256": "3e763a18ace3574d724b2c0582385f1f1be85d707951964022b7d6f4eb647874"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q55396062.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q55396062.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "15d0107b74d6121b31d5ae73946a6486344747735aa62dc1b1db17133d2d3ac4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2325465.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2325465.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "4cd615652f24e84dcc2916a7f0c0a8b269ab27dae98404260974c417164f1858"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/britwell_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/britwell_council.html.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "Own council style; no council point, count, geometry or prose imported",
+      "sha256": "f7ed86e56e899fe349532b97b910a99de8d63c7bef3d83058657d262c9417d57"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par24_points_210.geojson",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par24_points_210.geojson.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Original current-code parish geometry",
+      "sha256": "51caa50a4282611584d2d819b5448dc7940742d153586dceb052040160e1c65a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7837347.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7837347.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "f63f717c6bc3211628a2324c4b235c254645e87f5e2f5bbf9b661f109cd9e38e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q748777.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q748777.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Current literal own parent item and live parish code",
+      "sha256": "4a865876d057ac0d0f52b5da2a88da8b02d0b15bc198c20586db8fce471499a6"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7074270.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7074270.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Literal own item, labels, sitelink, classes, P836, P625 and P131",
+      "sha256": "faa87d4325f938685d2300f2aef40f3b378f597ef261f27c26da34f8d1be48dd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/derby_oakwood.pdf",
+      "receipt": "runs/specs/top15/gb_recall2/sources/derby_oakwood.pdf.receipt.json",
+      "licence": "Government category facts only; 16 December permission",
+      "role": "City-published own urban part; no electoral-ward extent or count imported",
+      "sha256": "1db809094b1da4b77e71e2abd235e72e559429d08f611e67b42e4c6bb762c734"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1972020.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1972020.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Current own label, article and identifier continuity",
+      "sha256": "9d46a5b61e7b4a6d8e191890b2208ad7c26ff43d759b6ee7d5a2ec2baef0b68e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/purfleet_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/purfleet_council.html.receipt.json",
+      "licence": "Government official name decision; factual citation only",
+      "role": "Same-entity official name change",
+      "sha256": "a85e26717f45916deea3e7d63199c2422d249535833987705866635a425b7e77"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_stanley-park-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_stanley-park-neighbourhood.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6f782e7a54b339153c568515ef58c1a333eba3c7489385afab4f76fecfbceaf4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_06000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_06000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "52b13f8dd608011d5b44b000023f2b2c959b4510ef1ede70971e54ada4d006d9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5377308.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5377308.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "73d3bff811a9f2c532b89065388426558bab175b309845709e044ca124583cef"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q305029.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q305029.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b2ce77b2fdba4ae5fcf259c1f191f4b077864f28629c60352e0873f0a215e91f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q54961.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q54961.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9b6ae5932b4d22749a7b6de87c6fb74249f795989a6835d471031da722d66cd9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q150217.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q150217.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3787d538c4d39b5a49c0d763ce7ef98af3690b77cb97664959266865cf536e2c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q83295.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q83295.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "db6104d0ba4381dd0982e401b785efc45ada57f4d24b106b3903845b08d3141f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q881185.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q881185.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bf5ba94d2d4a3e94edd692dc9d543dda4dd7c8b8320713aa56b44729b7cba531"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5250564.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5250564.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a26e7076095d470b22a848e00602702280d4b798981ae2edf49bbb23b68c51b3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q124394.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q124394.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9601d989aabddfa81fa41a07a876dd49f66f15483ee008ce58cb4ed3542f6e0a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6908050.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6908050.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ed4ec748d5444fc860cae7c7ed1024fd9c6531aa7ef9d8ea365988e1be13108e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5508521.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5508521.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f45a30bb22c6c7d2181a0687e5979dd868fd9b8502d1a9df978b2305d18329c1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2887044.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2887044.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "935db11ed37b8fc58a1dafe9044f9d5fd59109f4a8c2b0944e29f53bcb9df7c4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_07000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_07000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3ffd450553f2a380e447f05806b95c9bddb9097e5dbe8dbebcc189180f1347d4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2656985.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2656985.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "52715afd4acb81b34973a84be77a42816c96075e3c5507d5e1087dc81ff92818"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2596049.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2596049.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3e6b4975fb5e8ccefcfe3a6410593e798cc247c4ab43e1e3a865c69aa5403ff4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q747336.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q747336.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b0b079aa2a629d82b302d550d35d643a665c7c0731af46c7518da3197d65b25e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wooburn_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wooburn_council.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4beb7cab4fce91da499cb372e8f444dd132343fa006c4b56d6aa25c6b10e1415"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_north-docks-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_north-docks-neighbourhood.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2b0c41642041b3fdc0f543a1b4d9a14007f5f18083e29adc639a2db640b211d3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12123208.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12123208.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4c24996aca5668caf6f85a7e14e95965cd1f6935c71107ec72ee6758a9120d5d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1026182.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1026182.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "352b9febcdcb92f45e7f0e76873e2541ff9284b14b5d60e65ce808439f452c34"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2429969.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2429969.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "84bf2ad3a66d02a0ba9b40caca69b4448410b4099aa12137149996d8b70ff4ba"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q123627.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q123627.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "055e67f29ef3c32a31adc777324f548d90e5b27ac788ed6a64f334b01482270f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5476816.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5476816.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7d1673ba1a4f8bf5c9263080cee706ab7ad92b163c875a34f9b802083ce14f32"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2491525.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2491525.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8c3d1be3b64f7ab736e8a101d3cf6e8f52c23100f3f3628737eb981f0a7febcf"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1344227.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1344227.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e89c2a783523d44adb95dc53cc78b36cff3e19412565f96a2beec0aea70eba98"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q13129526.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q13129526.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "15538af496e6b23e2a8c95b6bf1608365a0d78332af034f6f504dc13cda1ef9d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2750829.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2750829.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ada0a8a938cd90c56ebc8f11707c22e56ce69e114f0764845e12bb5cfa867163"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q838920.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q838920.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "75e4266ef035bb3eef0e7555736684551c53a47aa5cf969f86525d20af01062f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q15253399.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q15253399.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7c76483d173b578287351d2f3855770e4ba4bbeac8e9e1bdb7e277e18095a862"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2633974.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2633974.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0dcde56508575057bdc0a95f296ae7b2905cffbbf3367ddeefa38eea37c15bb1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4956139.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4956139.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4893355931678c146affab5aa6a8a811718554375ab3dc1f84ef03f813e951ca"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_13353776.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_13353776.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ada2a601f24c7f102c6432340d6adca256996c391606174b387338725fe7cf7d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2655188.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2655188.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7b4ff1c47b2dd75386413b3ddce6ec8454bbc5a600ee03ea400e03835cada23d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q946533.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q946533.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "92d429197e3d96457fea8bf388c8a7e0405c07c9c4719f1a2948ecc33ebf1d86"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q19886.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q19886.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1b6e18c3bc7c98723e13396a2250d21ca3d7ea8b5306560c12f40e94aaf9d1ff"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_smithdown-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_smithdown-neighbourhood.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "94bcb8c25f538d6c3f031daf86cbced4f9ed0484eaf057897572abfb6c675433"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q149684.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q149684.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "47fd9cb373e9d4a6f2d84acd1396bc2cd6f28852ed90e2925295c7b64fb76e0b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2259685.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2259685.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "dbe78a394c432f9e416bc8aea9b18e6dbd3c6e9ebea6bf39549c424f4869d0d2"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2681239.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2681239.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bbfe5366ab9e6270dbe0720f347554b7d677506ab54c5b76a7f28220d09d7b6c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2360370.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2360370.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1adb69d1c13e51f54b68965e3fad8429aab5d3a1ba5a64997372d445dbb22bae"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3567517.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3567517.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9cc694fa8ae3337e9c7ba1a9bbd6d716dea6fcdd5238976afaf86508e96f3628"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q16995675.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q16995675.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7e3bbc1ab4db6bb8b9eaafd9a7e7f40f2451680b5ad79c93a0ebbca56b0814d4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5686631.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5686631.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "78a9d4d9b6f858e72a877bbded53c0ff8253c7db52f57e9a0ff8e0b483a97197"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_what-is-the-neighbourhood-model.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_what-is-the-neighbourhood-model.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f1511afa7ea26480f1b793d77ebd29fcc9d5dd53582cd376e8a237bcba8b5d6c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1942855.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1942855.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "da874905036f696996b3e53cf317ad4f950ed7767c9cb36bd5ec415dbc7654a7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7191746.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7191746.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "fed80bf252853a8aeca256c6cfdd2630478d1b0e36a13ec342c9cf87e880d9d2"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4804480.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4804480.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6b3ea6fe54ad91cc66515d24b560d95ad0d5d379b07ad0e0876ae6775bb25b11"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2090609.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2090609.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7b6404922de38ea459aaf401a65dfe0c7df6007c01aecb4d383c8d656fa8d632"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5767639.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5767639.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "15fbe72a4ec37a6032a0a2b6cb62c5caf6cacb89f9079f62845892f773e1b4db"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q11801326.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q11801326.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e3b5cf83b5938830f2abf450fa3c4ae1686af853b0a6842e0b87258cd7570cb0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2651021.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2651021.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0e00649cdecb5b5b5f11c7ab02451492359fffb456509c7a0e0e8d3c29c28e65"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7229381.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7229381.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "967e5ad5c8dbd3fe9de8636439ab096ca689c90be56d883cb7640a7d68fd2bbe"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7595645.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7595645.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "63caab752b95a9d2b865a9afc718c584c361811cbb49e5b0cfc480d517617b05"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5666599.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5666599.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2debf7c943a6510d5e8f312b534a22e72e080c5732dabd44810d46fd8a97c1e1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_parks-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_parks-neighbourhood.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "453ad344caff88648e0a87ceab1a102c96bad17d09d9c977223c1e7f3df0ed75"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7074126.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7074126.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "389d54c16ef7b32f56e93cf2277c28dc028f536debd21078f8a2f0726955c023"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/os_names_classes.body",
+      "receipt": "runs/specs/top15/gb_recall2/sources/os_names_classes.body.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "779fb982d0f99581a611ff83cc3cf0d24bcff5b1bb6358b8fddba9b516fcdc4d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3567916.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3567916.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8735e263e2cf5a444169dbc62a6000c62107f047898cf0e689426b84decabff0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q20713184.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q20713184.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "903e37352eb87bb43ba1c65d2a6b37ee1a26076c233137f1556e6f27a56a4bdc"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2646434.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2646434.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6d17afda4ce1d422592f3cce04bd8d8663b0666bda9958bfb684fa05395344cf"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q32515.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q32515.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7c1534430fd4c6afdc277a0d6b4d2e0b6fa192611d00b504c2ea6fb471be2e82"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7593800.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7593800.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "32463210ca129eaec7c3bda4369b124ebf6a455551ef3d787ec21655db0732ac"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7984951.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7984951.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9c1a45322e44c49d3aff909916dd06b6290acf23b34806958311eace851c16c2"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6797248.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6797248.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9bef31bd987cc8ac7450ddca2d71527c780cb3c14d5d1cf63723ffc01e80fff8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/london_colney_www.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/london_colney_www.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4a586acd5daed7b88905a8aced529425221354dc0fef2e71902aa9f9fa07e301"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2652908.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2652908.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3a08619b913a2c866a8d7734001cb7502af4b8b57294821bfe74bd83fb6dc9a8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q15059271.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q15059271.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8fbc71ab21db650bc80e6366e6f4ffabf1cd9980c386b2606b1d02543435a12a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q843868.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q843868.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2a0747f71f11c715d74309a389cc09eb0669c22508bf1b9311c002e44d2f5d73"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7619071.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7619071.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "cab3542aa9fc92ec177e8a1d7330e33cc03c15cc4878cf33780cac815cd46fff"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1077513.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1077513.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c998adbbace2ca6e1671f26899bc7e578c909fabaacc417cefa829557504610b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2648511.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2648511.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5c2762b8e26b4fd3ab9a10fe4de9bb33564968fc03bdc8ca171dc8ec618f0c6a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q30678467.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q30678467.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1111dfc2716031b545781754dbba0ce9fd6f545d9d1c79384ee44e3bfdbd0197"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2571279.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2571279.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "513e82d7cbf093eca7b4728b3d6c7ea13cada8860f6f7d62db3bdd407b856cd1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2660578.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2660578.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f684be363f7aa287f3ce124609d3916fb1ffe201ef9ae193eaf52de7ea5aed6c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q886899.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q886899.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0f8e80682e4c7eb7b869083b5bd0e826e40dd34f9f5f927f50d8f367f8a0f5d9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5099264.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5099264.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7464faead8c14ad03392bd4eb13c3f6da561e9b639b1e2dba54566d4d18c576f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7244808.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7244808.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6def75303a6a3d73e5e69c57386e97bfab4eb14d0fb66e7b80dc6bc9d153512a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2652085.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2652085.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c927a2579f32a37b6b70d5e04d4a0c70cbdc848672a053ad03154e19197932bd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2641216.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2641216.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "39e10823434be8f71244ea2439c2da1680a906eb93eb493e2890c6bf4d11d451"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q11790869.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q11790869.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d8a7f51b1a13f8d5926ef576a8344e904789062b14f0bba7cb2f83fbda4288a7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2649671.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2649671.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5870a50431903f1374c0cf886b5144737076bf896f4d9108b133939b37fe04f4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12750100.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12750100.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ada2a601f24c7f102c6432340d6adca256996c391606174b387338725fe7cf7d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q26485501.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q26485501.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "620b6d6ec38d58e00884620de6375ef3e1651e3f159d1d4db201b89a3c49a856"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_8741036.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_8741036.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "78143e1046d1a2f73b4e4cfd9b028932376b926d7893252a60257b78d9bf017a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_13546077.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_13546077.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "cf893fd2f2d5007a0b27153f7c6592aae476d197fc7210378c5ef74d562cea7f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wooburn_directory.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wooburn_directory.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "730c3d6c82e09830ff9c0eda89f409fd8b02a10e4c38447fad72568c221bed2e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q496368.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q496368.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ee444cd543ac3888d6a451096bd9a5665e59a62cf54c16786a9bd1588839258f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2482914.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2482914.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "005df63ed403b970f1a0ba868e8e361b29af32e13874901e2a4b1999d89ea0aa"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2153507.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2153507.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "dcc19633b84b0b505d1b67bbe8d1c1e882d717b087a5dd83c7fd3972c99669b3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q146696.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q146696.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c32571b16def8130607fb9536d88539fae5e133acb18786c55570a1c1b8de6e0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q149830.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q149830.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1b7cc4752c86517c1c3d654165c390096e3f8b52d463cd2ce642c4ced7226bfe"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_06000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_06000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "52b13f8dd608011d5b44b000023f2b2c959b4510ef1ede70971e54ada4d006d9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q19777.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q19777.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9d7ca99175d15f7faf93fef752419ae99cb498ffc0787b0d56bba775407ed496"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3660658.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3660658.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b1fd9c875049b018cc71bcc927541d6a828204d186e64ecef34f9617e3cb689a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3367868.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3367868.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9093bc2ed17b89f998e753c22b10e1110fcd50d3bdfba3f952cc5924319c811e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7998381.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7998381.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1afea863d6f77256f20584820ee7154309bda53a6f8f9374d7de3ca58c43ec3c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_11550900.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_11550900.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "37ef9b38875bb1d5c7e8579e87b5b85b2a11f41ef5abb5695e2a7236b99d82e6"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q804946.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q804946.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "44bf354e43799f8656fca68fd830fd43171f2704483b9df00f860b530ec71d21"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7777445.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7777445.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e663abf9b2e29f1e7c2183c4c9912b08c33663bd09c9f8f4d231af4392eba6eb"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5686581.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5686581.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "73fb0833cae78a5b889a69985e6aa73dd6efe3a79c9910b5ae9316496bcb7e17"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q122607.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q122607.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0a1627af452dd43d99e86923833fbee7f9b42e03e50329c4b0f4ac4e6813c344"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q748514.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q748514.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "091e7f9eb4abb7a57d02f0bac8f06a5aa8f3b5929a54da44a2536c2795ca2556"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2690370.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2690370.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1a4419aaac0a29661af7a9b1c09e43ed8dc123325b96c5971b37a7ac381a9cb3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q550424.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q550424.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b2cbd7891b5136362119c1408646db4552ea5318fd0373aba053db1f563689aa"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1814214.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1814214.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f79853265631c1b19199b051aca117663b25cece82852a27973c7a603e145dd3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4956739.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4956739.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "103bce028b25e54e35f65b5d34cfad20b49846c969554096344233b6a1086312"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2652265.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2652265.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e549045d8ed3b27c27f41b4de5d7ebfe6377e4d3c8db162b62a4f07e20d22454"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2456238.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2456238.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f1cdc375130b2cbe61489585b1169f8c4dd5fcdc05b287456acdf34a05d80395"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5296126.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5296126.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c90ea667af819bf1663910cfa719d9669a1d3180a397c3442d168dfb1342b428"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_layer.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_layer.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "11d667e7259957782f5d91d4fa6b1ceac659b89561310d2dff2893325d989fff"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q645720.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q645720.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "fb0a9703267c9383e4293b7ad75a1216f5d14ec882556a355fd0c1a058dc6bf1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2647598.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2647598.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ac75eccd305ef30f3390630674f4f6687f625a85f06d7b43c049b7d5cf6476ab"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6139010.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6139010.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3d36d82179560dfd189300c428e69f0370e5e47f628d83dac5bb5acd6bcab378"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3403573.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3403573.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6694bf4e87acf9adafe7dbb8b23a776e14c7683e94b2b4b1975095e41625fc13"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/ivington_parish.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/ivington_parish.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "06e3288f82d082be1b5ea9d196426a62076424fdf22ee1d762280be325cd1e6b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4672999.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4672999.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "344ac66a80c827fd987acc39457ee7a4816c033bc931a238ffb9c578d9b543bd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q122909.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q122909.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "439f0a7f71f8947030b09372fc816d576752ebf6e103a6d0abbd6497d4468443"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3396948.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3396948.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "604ff7042cbd51ba95a3087fcff5c1e32ccc1366839e4dc092b21dbd2368afc5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_9730993.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_9730993.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5ed203f798a9cad73c8b3b0d783b0d5d3cf1ffe5c9ae9ff24d4c9297665255d1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7498884.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7498884.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "48861891de518af901ef5e9dce032ab473aaf2a8d9929e8f2a813aae246052ce"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5524307.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5524307.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1f77d9c2cbab88d86507c7956b04e5b4e1e6e40a39cd2d5b39be0037f22b61fe"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q32504.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q32504.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bdffff9ef4b19530ba8e666b526b009e0a259fae74f238ce04300cba54b78f52"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q9285781.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q9285781.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "80dd8521c4f1f0f99a80b056526065bd1e63bc088035babeb88327b2fa18f256"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6184854.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6184854.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7305ac5314b88a4f5b4f51c7adc73e1bcc9546c546d7345cb2b2e249a3b72c06"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2598.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2598.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7c477522188b8305b30ecc9502acaf919eeaa2d0293522a310af7fb6e0855622"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q55950735.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q55950735.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "016e3531ff81433d435d11c27a413e3982f3961d2aa5229e19693e29e4f3f7c5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7113431.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7113431.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "09074e26bb5a3350cd4cd126962df1dbb8fee9d97be72732eb3dba0b41081821"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2651285.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2651285.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f8746b757dc18a50cdba5ce7991ab5ca5c1f532116a9c17d394e7b017fc41e55"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4499107.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4499107.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "699d7db5a19bd72d95911104b2fab67ec32d4d5bee893cd2f26a93916e5b33d5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_city-centre-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_city-centre-neighbourhood.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4331f3f52f4c0fc2b1828b5713f33949fb7da81842d27f53e882f2648d41ebd8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1235919.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1235919.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c7b57c375531415cceb04f10adc776e933a84bd51da15880d986c871aa3a28a3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7498666.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7498666.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "97fe9c33af9670ec8052f80e2ac43476b8f662383c55d16178f2ea16bc6f7d15"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q503375.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q503375.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a0391d8b277e2170aaeb886b5edfab1f0c0b8b48ac842a8bbfccd38b2251b135"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12266201.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12266201.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "68bb06e1f40790baa7859c5edfd2eecedbaed37e225adc3b4cd8ed500b6a0664"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/tintagel_parish.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/tintagel_parish.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "56740ddac51807f8592a3a7dfe8ee1f7137ed0d32717432dc162894e18b25dfa"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3811339.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3811339.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5e9e63604ff9fa22d67e35c2ada8c2f676ad204fce4ac88ead433c51c50fdcc2"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6410915.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6410915.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "78297c012e949b7387227dc6d493901c21d766c8a36145e55f47f3bb3a4b15e8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2678895.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2678895.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0d535e6ba1e964c4584607cb25c650c6d1fe49e7540841765590881dc111b759"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2175536.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2175536.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ba771ef104a3e7e460e9c3657853ec948bba874acad75478e13311bd1e1577e6"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2655593.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2655593.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4a65aa8ee1ce2e5602da15a3c793f0abf1872dbbf5158a214474212db54c89ee"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12264768.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12264768.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "dc4fa11df64b07530d4e556e10085e897dd41585da3f39f201a359bb980723b8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3398389.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3398389.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "92bbfe1acbe067bbf2dc21927d6299bd7a4923442f6536c4be83714a6424c359"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2651246.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2651246.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ce68743e0e056b1317a662b130b9f58729e7c901b5153b20e5d837981a93f0fc"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1925826.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1925826.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d838d04101ed070bc89691f3f5c44029feb38e04b52e98a93691e0de68e6e099"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q985762.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q985762.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2ac06f8a091c15c41b32031ca1f83cb7d8696f7639d56a2448b128fe9aa2e518"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q210476.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q210476.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4763b4ac9ca0c221ec48c8e18b2efbecd81d45781d9d6f1a59fc82c359024490"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7417104.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7417104.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "17d833e2e0062b6cc85a8c80c019e4f0e34a68b494dd482beb4c480be0d4bc46"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4610613.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4610613.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8e6ecbc8a025004ac7bb38def14e83d67eed378e84c6de6b6c24c05aea653087"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q122912.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q122912.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d7f574466e298bf2334fa279d32476af12d0ebb818a0d116841ef775604ab49b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q146346.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q146346.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "58c51cbf046d60bbff01978e30b16dafe360c5bd60c833f2ed368c76149fae57"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1615257.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1615257.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "778038a86daf5f446253ae8f6e438f4134e8043d4555add6595ecc96f5109edb"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2509310.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2509310.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "718322556785f357cfea44aec02c442ce8fd0e5e01d50d8bddb8cb5cfb31890a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_04000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_04000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "48e5a77ce92b9ccf0d85b49e0bd98987ec928cca9ded7e65f4d1bb2503937e6e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1951434.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1951434.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e18a0f9e351273802e3f34557a6e71bda98e1669781579b9e22856352a805adf"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12750096.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12750096.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ada2a601f24c7f102c6432340d6adca256996c391606174b387338725fe7cf7d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5509858.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5509858.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "da8d1a5a3806f2902f4571fec38752ad388e00ecf0fff906b5db7d27323e788b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1032451.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1032451.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6a979e1e9573c378f7cae8d830efff2203012e097bda8dbf0e0fa7f10659ada0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2640600.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2640600.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f1a95a3f778e4eca6c99ca5842dd96b3700c2f800a3f35b50194d902f98389b3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7074415.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7074415.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8c69863712849e7692cfac1e022ed95f5af7c65c52dc1a1dff0cc393ca233d54"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5641377.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5641377.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "69e95c40d2534d20d5e0e4567c119c33673ef5be98babeebdd70db56c5d737f8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7492513.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7492513.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "60758f0d094408817ee0c9624f9834eb69ef96ef6e2897766f9bad6506d41650"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2656296.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2656296.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "86a73cab3432a5e779214f97e9fedcbaa8674db1fb85926a98009a492d6c2885"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/grimston_leics_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/grimston_leics_council.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a1e3f958eecdb915f0e4bbdd7327d0a04880df811a6fed8c528cd1feb7efcb0e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7621950.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7621950.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5facb4b40dc9e7d5d22738281baff0b752a00326f1a6781138d68fe9da70535b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_05000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_05000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0236254be94218e7acd16ec3b61d5048cdf5e2db214e1a196ad2f8e1de94d0ac"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q988761.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q988761.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5be9d8ebf3d5d158797cfa5197e0c72ce24eefd08e6b46e4323f6626e2d5a01a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4831398.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4831398.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a80fac82735c72e15d9ef31ec9e1c270d28816015d6c25e0bfbb4f6848fa728d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2647262.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2647262.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "aa3e8e1d3023a18de2e3aa40700c7c2bc57921b80048b215cdb24980ea95b33d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q20713747.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q20713747.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "37b3dc2ffc2d472f1118e9b6eb0ef5202ae65a9cc853a4f4bda35b0cb9d2eb49"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12264266.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12264266.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5172e672b6ddf0226c8f9c4bc2df531dbda14051c1bf25a067beb623d9159f37"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7196210.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7196210.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7628654dc25aab7387be5c96293fed132e37c0ad3323be77c547012df7697235"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6949111.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6949111.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5c2ae5e43022fe2bdcb22e2332ce166513b0c6ece5af4247df34bb665824b40b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2297044.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2297044.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5ba4ec22ca7ea923d9a1984d18e9b54fba7d69d932d00a825151b952c5aba8dd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2637418.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2637418.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5c9d9ae2f52911808ff7e08688d08587520a772a504a8c0e349047590139479a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1617071.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1617071.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ffa72c3b5e9067bf3104a42d491c8741c00f79a440b603cc81a54df5c60f55f9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_7303831.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_7303831.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a835ae2e281a56efa9d243ef3f1f3ecbe21d5d7731bceb44a1a7adb553fb3104"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1992321.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1992321.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0b3388624a0d1752c918e7895e51e72a147c2d693d65b506ba367108eb749f4b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7570814.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7570814.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "66a6ebe0217dde83ae05509658e6de6fa877944b72e0ad3e9047ea101b7767c6"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_11549414.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_11549414.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "35a2dcfd7b55c92261170430bcbe27ac592bb6ad901f791cce5f0c8585d6a8b5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q104863246.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q104863246.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b174bb1c18244486d5a86dca07ec0f9241f2cf440375859ee7b2a78dbd30ea68"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12196125.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12196125.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5a5cfea6fdb4e8c7fc9ab4dec983934675a16f22ab6ffeabf2a205c83dc6d6d0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7372218.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7372218.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9c232e284f7ba6a9d148473fdb7a6758651adf1f026118f446f43a4e44b0d0c3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5179793.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5179793.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5ec1f58a4e12dc965cdd8fe84c3eb8d213e7361f42c7536ac395a08319fa0d1f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1910635.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1910635.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5ecbd09405796552251c6d521b22f5c28c21f3c618ab1ee4854ec7dbffeb82fe"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3399484.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3399484.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e41db09f5919157d80713d2bca69494b452817bd6f3ad4eba57db78b74c4865f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7057205.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7057205.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "eb7202e81e760cab1bf0bd023c320e19bd66f4263ea00ab4be7439c542d6eeb8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1532492.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1532492.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "55afbe86fe945f5a74f2f98d9e677f7002d7ba0dfd72be54754068e8bda741fd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7232527.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7232527.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d46d7434361bd910f1de16f2adcfe27792137bfbfe01ff168419cf7dc0b50a0a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1792879.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1792879.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "30efda1b71436355c51e338231a3f5f839f0a3235f6d98f206b7850efa8bbf13"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q207201.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q207201.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0cb806c189eebe7a7483b4a83acce766c3d5c88f3a1e31a4f33caad3810278c7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q643160.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q643160.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6d590ac96376f3e85da4701109f3ebdb6ff0bee17c426393dc0f47bd733eed66"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2795960.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2795960.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3983ac10eb7c16dbb72010548faa04c0995333b755269f4d3942f62a54439cba"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1329355.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1329355.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ad32de95faa759078477f45e621372d002949860e4029a14ceabdffb43561824"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1158064.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1158064.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9fe3052c3afb06938a06af66920ef3ba7eaf378f830d7ee30964a6f3037eb8a7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_08000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_08000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ef68602ac7afa14b89a348d59dc6ae903fca53c93a00e1b19ad07f4488a871e0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q122835.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q122835.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "55fb48f8a5daff312718640648d4d9dcc8a7c4ea1522c1f08fbb352b308f1e2f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2665397.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2665397.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "dbb9160256708beec7c524a26a1bbfa756364e890101bc09f23aca197095f256"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q146774.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q146774.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "12b2da93bbb5d58bba3df721c55abbcdc1d6d042fa04402bd89a83c42bdab6dd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/ogl.body",
+      "receipt": "runs/specs/top15/gb_recall2/sources/ogl.body.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/grimston_directory.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/grimston_directory.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e34e569775072811cb4c470a0c4d22f1142a959156959124b8fdbeb3bb3fdfbd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q8032138.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q8032138.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6ea203aab42376d5a13da4de9f2e11534dc311d0b677d68cb62e0e2deb750c0f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3778007.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3778007.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c22ebb903ed1b3bd9e0ef10800051d19d5885a5c7fed5ab1a4c9737061de06ea"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2641213.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2641213.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c2afc61790c579d15e37a3c4291047ddf2e01c65934947c7255c60f9e75c4626"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q213560.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q213560.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3bb0d2399ab1b2351f54c6016a3fdfa35f6defc7ebc1e9c1d668cde6d4175d2a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/london_colney_council.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/london_colney_council.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e84cd783ea92273b4483a507e7f64a319eefd4e969c71f384e128e9c696e6b2a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2500974.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2500974.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7a5c6ae29f56f2d201c4391f6c81a438ad849db49acd1ce9078c4b6818b2bd85"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7050427.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7050427.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d5ae49e7c8f500ceb705cc1573a9259ab7b8abbf1a00b5862af7a6049cc339c3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12750095.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12750095.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3588bb585f57769dde53eabb053277a87c2cd8402d7d44eb942a3042fa0b9c3c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6389431.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6389431.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "57bf33b2fb0bc358a19e75a0fa2205949cbeb4bc4fd2005e40f55e7dc06984b1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6672525.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6672525.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0af2152524d92615d5a124ead066ffac63f9958c28ba7077c49cbfaa42421c0b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2646850.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2646850.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bb0092e5768f6f9ee2eea2c00e0dae8ee1a059453bc6c0b3b89ab2ab487cd63d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2640091.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2640091.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "54c2f2e5900c514a5f1f9a8ace8e494e67f31926a5cc5cb09c76d083d0d18101"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6470814.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6470814.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1fc3d6df639bc9772038e5588dc5b98d35991b5b61cd48ff8123623c72c67655"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5646331.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5646331.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "4aefa36b52e904966b1a7bbaedc5bf20e32a65d86fbaa9b1ca6179cd45a97a1f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q123947.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q123947.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e1b598ddf31c35a4b7ae70546b60166438ca48bc4865d770a33aba78e4df8aaa"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3986424.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3986424.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "53e40e0d1f82514abe7ea6fe501044af6e0f7eb40f75eedeba0ca2cf070933ce"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q23891238.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q23891238.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "95359a8388406dfc1cbfc3ab79bb51ff0d35a480a9c0ffc6dec36b9988ee3180"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2634502.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2634502.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bfc440c3e66a4ea26aabe572365ef61116da26f954fc98f56b4226c7efce2420"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5881537.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5881537.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "eaebd3e7e893a4c531d1dc8fb94d568f4de6598fac302e25aaee677549bbf3de"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2284627.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2284627.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ca3fbe46e5ad8980f443049511d3ee6ff5414b25b3230105f90900dd336d17e0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q123229.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q123229.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "81663cf701383101ee5ef3db54c62ebd8f597a0ee291d8408e870191a0a2a4b0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_11000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_11000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a8a95c4fca09ca1304789dfb643502c4440b802626f4eadbe4fec8c6c16a32e4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2216536.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2216536.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bd5c3ba2912aad3f0ed840082e102e97e6451421c4e3f495a07e2f17d005881a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5743495.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5743495.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "eb49aa41d144cbe25e4ece5f6f1b45b7c3ee2db7d316fe3b26e4dad67fd49b23"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q122584.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q122584.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b2417e1552f7a954df2c51c2b6a8b1dc8b4f4a0e3cc7b873018698f3f8c1504d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2491351.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2491351.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "648630cd4971d963ad5aa387a193b6032001e09f9cdfec5ec4f41c45401a412c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6773885.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6773885.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "cb762179484c5a0d3cfb32ad639b0afe468e925e29456e38c6a45ed670b7fd6a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2646742.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2646742.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8670cdbc7867040fe37c1208bed35197415678ba3a6f93787d3a3c58343fb41e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q108167724.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q108167724.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "237db5fc81621ffd0afe9f8a0966e8d713ec9953b31737e4be2e78b6ae4f513e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1921431.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1921431.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2998150eb66762013f5ab45e84571b9796b69d56cb775fa6e3304265b5b05a1a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q608406.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q608406.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ff5bbc3fcabbd6bce7a430d45b58abca13cb183879e99d20b8c8971acbe8edbb"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q149662.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q149662.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9f1bc66d2c3280e06d4c3e0235ca348bf48b5843079d3881a23dbcb213f452bc"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2920346.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2920346.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e6ef784762b92bf69f6b6204e97812f4af4c486644540683b0cb3d064525d9c7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_00000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_00000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7e9c990c1d28f294faecb85bb41a1d5692467b43f8901259b77f9b6ecb034ad8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_10000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_10000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b23ecbd33b32620da8fad130e923e56eea2bf0b8014ff08d74227d9a12b59571"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1453578.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1453578.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0a8531d494589a9695507ae1c0360f6700c2b5720e2669d328b42762e62042f9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q146702.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q146702.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c0ab2b61d0092e2bd5dd2e89692dfc10003235e1aeb0828ceb7c1ad5ccf60fad"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1740301.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1740301.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a2a791e268f4b955044d99369154ec443e78ff6b270cba4bcbd99f91f1c9c66f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2144907.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2144907.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8589497d1433957c014841758e2b412ed715a16aaf68f606b984b835ae25f93d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q9303655.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q9303655.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "77c6d713764503a73df2f5435d7de22c017beb9f4eb033a253474fe54828bd42"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q24826.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q24826.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c7098ae1db184b11bfb0f8c1b2127dcb9088566906b3c16f8f74591de5a6aead"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_10345364.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_10345364.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5a69d45562d8a51a48684732d9d59db2fa835b993b32d199444ad33a42d6d460"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q146667.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q146667.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "952a250e60e309d6b80331d3fd53c8c15bfc1da106d9eb658ee2eafb07d4da0b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q15262592.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q15262592.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "cd4f8766aacf29336656b92268c3cef767c78bcb79b76dc017847f77044b74b0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q123360.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q123360.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1db83fa69b74ee27915a8883b78600ff03f82b2f5aa8c676992e332e77fde630"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3635466.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3635466.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6b90390b3b44d933786b776321a6fd5de29f08fafceee6eca9f57269eca50eae"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_11550772.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_11550772.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bf0c99fa70fec98cf9214b9a168d2bbf60b365ef736dc6ce0dc39f37819acfd2"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2650209.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2650209.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "538e9f1ff6741f76ac546392138d95ec97c2c921ec384a3d2db72cdc0587e075"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3080673.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3080673.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0626b506e8eb4c17d4b7a637b9a67aaf7ec9697aa269a96e824322b492d950c8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7113351.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7113351.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "fab50ef980698fe408ab0940f7673996867df96b05a29c84aa4612520c8fe9e8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2321784.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2321784.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "70854d0448a78d77ccc149eea2be4fb7599a8d25619d2717d8a4ae9b8d4ddf01"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2528228.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2528228.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "050dd85c66843634e1a8a97f988d7c43424be6c6c6bcb731e7a7ce0b60ec2ac8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7416166.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7416166.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "22a233f03122645dcb498d20001f25a6793d459d4247ce66fb1a4b38d2b3541a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q56612915.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q56612915.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2d73cd5e6e9d45dfc71d878539dec28c46ba84c4d1a1be6247947bda8a612afd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3996002.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3996002.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1fe91e1b967d6d24f155d28cd0bd8b278af225f8d112f9471574dfb91b3ba898"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_13354228.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_13354228.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c99b7e848b59769347e8a3744d41f609327af06ad122ca0dbe1e1a5ef6049c7b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/featherstone_directory.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/featherstone_directory.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a4c04e5496660632efe41b22f4d64ea6a24b1cbe662765264258e30bb45f229d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q42851190.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q42851190.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "afede006c1d80758c9a9f0b122c33b2b760f23b009a433bd9c05b60930470889"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6820621.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6820621.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "765c619f9c2712059f0876c0b95f6a05c811917cfc2ec48654edbb40cdc0cb02"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_03000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_03000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d0cc88dfc98d6aa1a0269da5c14b098858301dfa33ede4afd80eeefcdebc8a3b"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q123605.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q123605.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "52dd8b4f14ac34578c01f5b6c4b6d6fd493b29ae12d84949400dd7f82f09843f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2746137.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2746137.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6acc4c10447faa618f474151f4f5444c60f692090d8293db47a626ad84a73583"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q26318324.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q26318324.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8ca506182e248835ef9095c1f409eacf96033cf8055da24dee8f06044ee42d3c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q17650664.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q17650664.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a546a29e83120aff2ce165afe7aae544427692e02f7e730598a76f609c770d4d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7263471.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7263471.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "656e11645c6828dc214f7ddbe73c48ae5936554821f2bbcabdcc981efc21220e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5505278.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5505278.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3b82c10a50e3cb4920f7afe9c8b6bec5c1e9ec165f1ead7ec8db3ba3cbf6b214"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2057625.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2057625.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "31b453baeebd5e128ef791cb68e90ce726f1280a8a7cf731179f12b2170fcd67"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q6415752.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q6415752.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3fbba974202a486d846a0cee5fb0331811ac661d28eb571834a27b7820294b21"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_broadway-neighbourhood.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_broadway-neighbourhood.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3d891f1205a8f519c2f49475d6d83f4ac2ce3f1661b62c768d6cc727149370e7"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12750093.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12750093.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "6b5d0f965a5d394bf9e9dcbb0e81c717be0774074441ca7a05ba81e64c640918"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_11592108.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_11592108.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0794268676601a721406b808837b3a6a898d142783b671a85e37d4580e9a2aae"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7011906.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7011906.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1fa54875115f73c4ef18313c7ec5a5f13ec4549f70ca4821b97b237a4a496b4f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_02000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_02000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d6c5e689c3d1f3abfa00da915ddd0f533a0c046e3d33815cd9e934c5b25d95f8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7592789.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7592789.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ad646812ab969e90856d183e27e438105e7939608760799371b7ec8763c46191"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q15221505.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q15221505.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f2f19194f4136bfd89d8936f9a9b978f9ea0f979265bb37c09e33c6e2a0b2d9e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q43475.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q43475.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "1a9c72668b2a55965d72db0e025ec13871b15fdded342fe0ff902f8a4587bdfe"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2530557.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2530557.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9d6358a2837377771199ab92930d9c570eb169438cac146b48e8eb44b7dac473"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2652229.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2652229.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c551188361aec451ab294e27ea2f5ded398a245d94a50f869c726e949bb21dd5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q24286057.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q24286057.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "568cd2769451c39e3e32c688e519f7b5d09eaae9734a6e7dc254cab198bc3bed"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2612131.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2612131.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0d6830548225cbb0050af2d4a3f60a3ce98834cff6cc68c74f2fbe6580f42228"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5101746.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5101746.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9d2902d4c180779cf8cee1ad9239da0d2eadd0a6d75ef72b839538c438611318"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7498766.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7498766.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2cdc0a637676561a87ce8a9059a8ed8ae7ce536cc892956c93b16dfd8a361fb1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_count.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_count.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e6a31510dc888bd15b5dc5a71f0fba67ee39cb267224dd5d44b09836e15646a0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2656837.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2656837.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "92f0fbbd689b2b711bd663e76e5257512f312841d37bd0a717bab26d0e8f6d6e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q149669.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q149669.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c35a7f6d36fb2b864d79f6acfa4d06f98dd2bb2c2d07451d40b9e5c26dbde3ba"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q65073065.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q65073065.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7b651aaf9ac35ae9231ed60e2d5c735faeccdf6cc3560e20a6cacd786a3a2f25"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5524315.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5524315.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "077e6ec6c9eae4287a609e1607e85fc143a54bbdd7a462f5d31c07cc37f36677"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5429868.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5429868.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f45ccf82d3fce1461d3b2848f2a67ca578d4ac854571f45da6cd754d1e866595"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7378807.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7378807.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e8318add19627c4fe0026d5288cc3b28822e8a8d1aae9f57dae4c137c0bd46d1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/london_colney_directory.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/london_colney_directory.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f7a0a974ab11eb554f2339151713db7c28988d556e017f003418021898f3c4b8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2454407.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2454407.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "240b6d7734a136fecb9dbf6aef6079bc219404b5289aaa712194c8f4e42c7d38"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2637935.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2637935.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "57cc783e3e35de631974f31577bc1cc641542ca1db0decf5ac51c1f538119d5f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7227719.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7227719.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f15bc6c7b470d2b293a8fb81b29babb33fa3e47a2621c47df0fb43d0f70b62fb"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2137632.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2137632.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ec476108d06d70af8721e7d90a2ed98116d203fdc2c14086d3b4645ae3242ff9"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2636826.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2636826.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "83f77a7792d1d3908eb865bad7f1c90f2b008a173e53137771e3db61d0dfd738"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q914040.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q914040.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "cb5bde495ddfd6b7ba79cbd9ebf7be4d8af0fd3051666522ab6720e42a531199"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/scissett_parish.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/scissett_parish.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e34e569775072811cb4c470a0c4d22f1142a959156959124b8fdbeb3bb3fdfbd"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7138051.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7138051.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "152c926559ff2f91c2d2e55337cb1438094350bba89f1ad3609e4780fc5310a6"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1015005.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1015005.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "50c595ad011cd36e0d24b9da57e2f627f5354c421b8459db99a5b9dee021f79c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4889774.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4889774.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "afb2e027b74cfd98ebf4557ba7787e47049ef1c361d50a76db052dec9d450f99"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q22676642.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q22676642.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "3807bb9ea183dd1b9693dcfb940d98fcdf22a633fbebe46cb4b93a3bf44f0910"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1432670.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1432670.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "eafaed4d5ccae442793b5d7651517fd84bc6dd8c79c18a2d605d9acfb40d8d9f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q149716.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q149716.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9bdee399cd6985c7005744df5e152d7a904b02e47e21e0b2d3f30876035a1d4c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/grimston_style_extraction.txt",
+      "receipt": "runs/specs/top15/gb_recall2/sources/grimston_style_extraction.txt.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a1b029554e234779c5c3d590bbfd4bff1effd84a9c8be4fe7842c563b3befbad"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q27811435.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q27811435.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "9562e73438b7195652064a3cb5192f3b40f4cc2da5f0f65675d1803cc0fbc644"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q123624.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q123624.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "66f7f4ce984fd567a9a5b70d09d668a3c2c05593429526bc0c95e1526ca0a00d"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q5599013.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q5599013.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "769b86fd187d53d05a96d8753f33071fef749635c5be2b2cdcb32a2e34d6daa1"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2571386.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2571386.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "ca73221dfd92673e7e28bb80262e53e679341b71d8e560b64f7e9d487abe89a2"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q146335.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q146335.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "8c342ccb92e06f2feacbb151c9d496244387471ea5a215cfae3733ed07101f0c"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1880083.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1880083.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f30bddeded4c3da8128aeb3609ce17aeb40ca4472a8d9810cb610a240c4d1c87"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q4131.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q4131.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b2e9465528d20da01bc2bf2ee6f0e0b3a95be0638785972d83cb0557afdda347"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3785237.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3785237.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2cb5673c28581f89a2179569678a17462ae2d34f206c691e8400c480f49ac3c3"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1785211.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1785211.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2c4c8942243bc7465014242e5212cd9dfc8c9fd0a60b4330d50d2dc35a0f17ab"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q665346.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q665346.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e9410d73b34d4bc410353dcd07aa06f7d2c0ba0de51dade5b0bb6333c679b82a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q149691.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q149691.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "89b9d3759c299162374e25d13d5decdabe1e4999a1d0c164640563e5e7b61284"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2640777.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2640777.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "b523e23fa3b8f578257584fcb2d479b7ee5ab297129ec764bba0f53cf4076828"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q939617.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q939617.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2d9cb4f004834e9af9b7f4d639b9fa0c4ab52961c033747f521c779bc1257142"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q3633577.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q3633577.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0023be86ed8e8aa98d8ea218e51bb476da3e6376e6ac4dc6a12fa441e9d5641a"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_7116367.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_7116367.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2b7eedf971a0d655ac7b3d1099154785c376462c05657a69f9efacda16f4dd53"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q18125.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q18125.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "5c347dde6e1456aa4388e2f14bbbdc215fe21451de00a4327774dcaad4b85272"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/par26_full_02000.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/par26_full_02000.json.receipt.json",
+      "licence": "Open Government Licence v3.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d6c5e689c3d1f3abfa00da915ddd0f533a0c046e3d33815cd9e934c5b25d95f8"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q1992780.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q1992780.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "7a9c16ce396f6c6ddfba55b233b093d479d569b5aca821ba5861b9fcffd5790e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q988495.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q988495.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "f6fa6659098b2ff9198a226b0b530d34c27d2afb1b34fceed099cc000b91745e"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2642814.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2642814.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "04a2cb62091a3b2fa7f84ce3199d3a5aefca6dafad6138ee15318ac2728a6cca"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_neighbourhoods.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_neighbourhoods.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "c0e7b74dfbd1e1d8203b9b889a3dc0ca16039126e3d142bf4738d4ac9ecbdb06"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/liverpool_valley.html",
+      "receipt": "runs/specs/top15/gb_recall2/sources/liverpool_valley.html.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "28abc0abe0441b00057549b9e41530c301d1e84c73ce7d2827a94675cd8e1f38"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2636714.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2636714.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d4959162d917b3db44bb328d5ebade7553119bde6908e121e66b11f2998d1c6f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q7640600.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q7640600.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "0eb4f7b18e984d421ff9fd4c1cea26682719e57444462488d52f017f3090bf89"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q8033348.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q8033348.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "d768419608e03fe76f7abd43ffbc27eb135a46c6030b59d59878985134d79cc4"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_2655980.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_2655980.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "10bf26b77cfc633ef51bc2d6632df21ab213d3e390df307b351084ab5a36bd48"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/wiki_search_12750102.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/wiki_search_12750102.json.receipt.json",
+      "licence": "Discovery or checking only; no field imported unless individually named above",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2382b177fc3cbef9cad4867d717a2d23b132e54b9cb261c5f061df114483c2e6"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q19935.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q19935.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "dd53d8f45b3b6b207351c584e201dc855dc296a100ee9cac347a0043c77dcbd5"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q676136.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q676136.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "2d341a77bcc67f54fce439ebd3b2614124ceb5e803ba731e87ff38f719cfe0f0"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q180209.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q180209.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "e722b47b634929aa13b9bb224d10af6f29571f10a84d074d57ea6e1385705e80"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q2218451.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q2218451.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "bf844db59a9ec35cbf330adcc3836d99371ff5c11f1900178197807d0bf29e0f"
+    },
+    {
+      "path": "runs/specs/top15/gb_recall2/sources/Q22313054.json",
+      "receipt": "runs/specs/top15/gb_recall2/sources/Q22313054.json.receipt.json",
+      "licence": "CC0 1.0",
+      "role": "Retained retrieval/discovery, including failures; use only as its status and role permit",
+      "sha256": "a15f89ce3cafc430261a700e4002dff546f9f35f130bea2014bb7ddb09a82363"
+    }
+  ]
+}
