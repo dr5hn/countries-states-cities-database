@@ -158260,8 +158260,10 @@ I add five required upazila counties, IDs 15500–15504, and link Sonārgaon 164
 
 ## Japan: missing municipalities and named places (jp_recall_v6x)
 
-I add 70 current municipalities and 1 named settlements with their own identities and licensed points. I preserve all existing rows. I use each municipality's own MIC code, official local name and 2020 census boundary. I retain the accepted Japan class and level mapping.
+I add 69 current municipalities and 1 named settlement, preserving all 1,235 existing rows. I drop 39 Wikipedia qualifiers and retain 0 for same-state bare-name collisions. I hold Ayase (proposed ID 213533) as a duplicate of 63279 for separate reconciliation.
 
-Frozen recall becomes 969/1,947; all 905 original pairings remain. I hold 978 unmatched features. The additive ledger and source registry record each admitted identity, own-area population where available, source terms and per-point time zone. No previously passing sweep10 gate falls below its pass mark.
+Frozen recall becomes 975/1,947; all 905 original pairings remain. I hold 972 unmatched features. No previously passing sweep10 gate falls below its pass mark. Type coverage is 1305/1305; local-type coverage is 1053/1305; level coverage is 1040/1305.
 
-Rollback: revert the added rows and this additive ledger; existing row IDs and values are unchanged.
+Ledger SHA-256: `a2b0b6222480c5c9a30d43f9e2ad69451af0628cbb6ec6c894ae7de38c5c0849`. Source registry SHA-256: `3178431e3737f831ee7bdaf0a0a59e69c7436ca63695ae63239f50d898d23ea5`. Evidence paths are relative to the audit folder.
+
+Rollback: revert the additions and additive ledger; existing IDs and values remain unchanged.
