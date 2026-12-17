@@ -158273,3 +158273,11 @@ Frozen recall becomes 975/1,947; all 905 original pairings remain. I hold 972 un
 Ledger SHA-256: `a2b0b6222480c5c9a30d43f9e2ad69451af0628cbb6ec6c894ae7de38c5c0849`. Source registry SHA-256: `3178431e3737f831ee7bdaf0a0a59e69c7436ca63695ae63239f50d898d23ea5`. Evidence paths are relative to the audit folder.
 
 Rollback: revert the additions and additive ledger; existing IDs and values remain unchanged.
+
+## gb_recall2_v6x: Britain recall
+
+I reconcile all 223 frozen misses against existing rows, own items, aliases and the full contribution history. I correct the current native name on Purfleet 51004 to Purfleet-on-Thames, preserving its own English article title and every other field. I add 25 proved missing places with IDs 215400–215424. I hold 197 cases with individual causes.
+
+I copy the accepted UK/Scotland model in TYPE_FIELD.md. The 8 principal settlements follow their independently proved parish or town-council style and current parish/district hierarchy. The 6 smaller places link only to represented parishes/communities whose own scope is independently admitted. For Liverpool 50337 and Derby 49269, the 11 specifically named city-published parts use the documented rule-6 urban-containment model, one level below their city. No ward count or boundary is copied as a suburb. No new population is admitted. Missing own-part observations remain missing.
+
+Original OS Open Names points (OGL v3.0) or literal own Wikidata P625 (CC0 1.0) are checked inside their current unit and state and against the timezone polygon. Points have eight decimals. No polygon-derived representative point is used. No existing ledger changes. Evidence: `.github/fixes-docs/ledgers/gb_recall2_v6x.jsonl` and its `.sources.json`.

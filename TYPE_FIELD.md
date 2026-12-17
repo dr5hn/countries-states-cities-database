@@ -775,3 +775,61 @@ This package implements five upazila counties and five containing-county links. 
 The cn_classes_v6x ledger retains existing territorial identities. Exact own and parent code/name bindings are checked against MCA’s official 2023 county-and-above list. Prefecture and county city categories use `市`; statutory urban districts use `区`. Other own local categories retain their attested terms. Depth follows the China model above. Own county counterparts are permitted; otherwise the deepest proved represented county is used. Parent links require the immediate represented city-table unit and adjacent depth. Deferred components remain held.
 
 Township values and links rest on the third-party uiwjs/province-city-china mirror of MCA’s tree at a708f0df0ebdb68f09f5fcf6345367f7d5e9a7dc. The mirror alone does not supply independent own category proof. All 213 township candidates remain held in this package. No category is filled from a name suffix or a seat role.
+
+## United Kingdom: parish settlements and named urban parts
+
+From `TYPE_FIELD.md:405–409`:
+
+> ### United Kingdom (Scotland)
+>
+> A Scottish NRS locality (own S19 code) sits at level 3: Scotland (level 1), council area (level 2), locality
+> (level 3). Historic parishes are not a current tier, so they do not add a level. Only the level changes; type and
+> links are kept, and village status is not inferred from the locality code.
+
+From `FIX_1643_SUMMARY.md:88376–88393`:
+
+> - **164 counties** in the new `contributions/counties/GB.json` (ids 7966–8129): every two-tier district in England,
+>   92 non-metropolitan districts and 72 boroughs, `administrative district` at level 3 under their county (England
+>   1, county 2), from the ONS Register of Geographic Codes (E07 codes). Unitary authorities, metropolitan districts,
+>   London boroughs, Welsh principal areas, Scottish council areas and Northern Ireland districts are already ISO states.
+> - **1509 places typed**, each through its own Wikidata item's GSS code (P836) for its civil parish or community, the
+>   current register name and parent district, and its point inside that parish:
+>   - 9 `city` on the government list of places with city status (Bangor, Chichester, Ely, Hereford, Lichfield, Ripon, Salisbury, Truro, Wells; Bangor is Bangor in
+>     Gwynedd);
+>   - 512 `town`, parishes or Welsh communities whose council is a town council;
+>   - 988 `village`, civil parishes (932, `type_local` civil parish) and Welsh communities (56, `type_local`
+>     community) whose council is a parish, community or village council or a parish meeting (Marr).
+>
+>   Each parish's council style is taken from its district's official directory of parish and town councils
+>   (ModernGov and council lists), the council's own site or another official mention, with the council name kept as
+>   evidence; the first review found town councils typed village (Borough Green, Costessey, Meltham ...), so every one
+>   was checked. (Valley and Wick are Welsh community councils; Crickhowell's town council is in the Powys directory.)
+>   Level 4 in a two-tier district (736, linked by `county_id`: 736), level 3 in a unitary area (773).
+
+From `FIX_1643_SUMMARY.md:100761–100770`:
+
+> **697 records typed** from the official statistical place layers, each by its own item's code or exact name with its
+> point inside the layer's polygon and not inside a live civil parish or Welsh community: ONS Built-up Areas 2022 for
+> England and Wales, and 22 built-up area sub-divisions from the 2011 edition; NRS Settlements and Localities 2020 for
+> Scotland; NISRA settlements 2015 for Northern Ireland. A built-up area or settlement is a town or village by the
+> layer's own size classification, a locality or sub-division inside a larger place is a section with `parent_id` to that
+> place's record (21 links), and places with city status by letters patent are cities (the Cabinet Office list).
+> 119 link to their district's county record. The review moved 303 records whose point lies in a live parish (259 in
+> England) or a Welsh town or community council (44, e.g. Beaumaris, Builth Wells, Llanrwst) back to held, for a
+> council-style round: their council's style decides their type.
+
+From `FIX_1643_SUMMARY.md:108552–108557`:
+
+> **340 records typed** by their council's official style: 322 the parish's main settlement or the whole parish (name
+> match with the council, point inside the parish by the ONS boundary), and 18 smaller settlements linked as sections: a town council `town / town`, a parish council
+> `village / parish`, a Welsh community council `village / community`, a parish meeting without a council `village /
+> parish meeting`; a smaller place inside a parish is a `section` (no official local term, so no type_local) with
+> `parent_id` to the parish's record (18 links).
+> 161 link to their district's county record. Level is one below the unit directly above.
+
+
+These are the accepted source-specific conventions. A parish's principal named settlement may follow its independently verified council style. This does not establish an exclusive parish population scope. A smaller settlement uses a proved represented parish or community parent, with level exactly one below it; an own parish code on a mixed settlement item alone is insufficient proof of that parent's scope.
+
+For Liverpool (city row 50337, level 3) and Derby (city row 49269, level 3), the exact new named urban parts in gb_recall2_v6x use ADMINISTRATIVE_STRUCTURE rule 6. Their city publishes them as parts of itself. They are sections at level 4 with that city's row as parent. This is the per-city urban-containment exception to statutory depth, not a new nationwide neighbourhood tier. The city's service neighbourhoods and electoral wards are independent geographies; none of their boundaries or counts is substituted for the own named place. Current official parish records confirm that neither authority has a live parish. No official local term is imported for these parts.
+
+A built-up-area class is usable only outside live civil parishes and Welsh communities and only with the own statistical scope. A point district cannot replace the complete multi-district relation of a BUA. Scottish localities keep the accepted S19 level-3 convention; historic parishes add no tier.
