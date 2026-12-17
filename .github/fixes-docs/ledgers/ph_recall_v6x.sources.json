@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "title": "ph_recall",
+  "base_commit": "bf1522ed46e2d99221fdd695377f82d17c2c861c",
+  "ledger": ".github/fixes-docs/ledgers/ph_recall_v6x.jsonl",
+  "ledger_sha256": "0b62a7838f3110045f79108c6031153755f36f29c904b6104a9c7a0a8fa088b8",
+  "counts": {
+    "existing_fixed": 6,
+    "added": 0,
+    "held": 693,
+    "before_R": 3516,
+    "after_R": 3522,
+    "denominator_R": 4215
+  },
+  "method": "Same component-city identity: unchanged own literal QID, exact P988 current/correspondence PSGC code, City/CC register row, own province, unchanged point and item point inside unrepaired original own polygon. Names use own English labels with article qualifiers omitted only where no other row in the same state has the bare name. Native fields unchanged. Frozen exact name/native matcher, settlement exclusions, 5 km tolerance and greedy ordering unchanged.",
+  "sources": [
+    {
+      "path": "sources/PSGC_2Q2026.xlsx",
+      "licence": "PSA CC BY 4.0",
+      "receipt": {
+        "url": "https://psa.gov.ph/system/files/scd/PSGC-2Q-2026-Publication-Datafile.xlsx",
+        "retrieved_at": "2026-10-08T19:45:08.478866+00:00",
+        "status": null,
+        "size": 3250889,
+        "sha256": "31892bc2bdde3ea0682562d9412b5bab4d45a0be5e5a5b4f6c9d7714b94bca5d"
+      }
+    },
+    {
+      "path": "sources/Q1719.json",
+      "licence": "Wikidata CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1719.json",
+        "retrieved_at": "2026-12-16T17:34:47.198315+00:00",
+        "status": 200,
+        "size": 256883,
+        "sha256": "c61c07cb55657bac37cf00dc94a79fb5c39be6ac6bbe6fbb30923c1ad22596e2"
+      }
+    },
+    {
+      "path": "sources/Q205956.json",
+      "licence": "Wikidata CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q205956.json",
+        "retrieved_at": "2026-12-16T17:34:54.030072+00:00",
+        "status": 200,
+        "size": 259946,
+        "sha256": "feb826385863e5adbe23b6b76eb3e74048c1b88a60a7717031c146d2339f24ef"
+      }
+    },
+    {
+      "path": "sources/Q2180.json",
+      "licence": "Wikidata CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2180.json",
+        "retrieved_at": "2026-12-16T17:34:48.257449+00:00",
+        "status": 200,
+        "size": 265310,
+        "sha256": "d0dcb2088e19a141fc0e1b0ce48e6fd9aa17718ceb623ed70124df2d9e44a474"
+      }
+    },
+    {
+      "path": "sources/Q2187.json",
+      "licence": "Wikidata CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2187.json",
+        "retrieved_at": "2026-12-16T17:34:49.505939+00:00",
+        "status": 200,
+        "size": 261045,
+        "sha256": "975976f108121b711a8112f91fa7c120f7b21dc573adf6b5912a052be820adb1"
+      }
+    },
+    {
+      "path": "sources/Q542154.json",
+      "licence": "Wikidata CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q542154.json",
+        "retrieved_at": "2026-12-16T17:34:51.254082+00:00",
+        "status": 200,
+        "size": 266468,
+        "sha256": "fd527b308e36195ab3a9a8c055a97e84e04ff0e91fbce3009bd27d758953e1c7"
+      }
+    },
+    {
+      "path": "sources/Q55740.json",
+      "licence": "Wikidata CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q55740.json",
+        "retrieved_at": "2026-12-16T17:34:46.054724+00:00",
+        "status": 200,
+        "size": 276206,
+        "sha256": "68e050093a3f97e71a0153cdcd0d066affb739779a1957795d0742c84a02fd8f"
+      }
+    },
+    {
+      "path": "sources/Q583137.json",
+      "licence": "Wikidata CC0 1.0",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q583137.json",
+        "retrieved_at": "2026-12-16T17:34:52.979306+00:00",
+        "status": 200,
+        "size": 267632,
+        "sha256": "0fbe4d1d8ff8775f984ff0f4fbe9c8395e93c8c674fb1657aea60ccdb4f41c0a"
+      }
+    },
+    {
+      "path": "sources/cities1000.zip",
+      "licence": "GeoNames CC BY 4.0",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/cities1000.zip",
+        "retrieved_at": "2026-11-14T08:12:04.457147+00:00",
+        "status": null,
+        "size": 11095530,
+        "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+      }
+    },
+    {
+      "path": "sources/phl_admin_boundaries.shp.zip",
+      "licence": "COD-AB OCHA/PSA/NAMRIA/ITOS CC BY 3.0 IGO",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/caf116df-f984-4deb-85ca-41b349d3f313/resource/4e4067d6-3fc8-4d2c-91ea-330c3d4f8e8e/download/phl_admin_boundaries.shp.zip",
+        "retrieved_at": "2026-10-08T19:42:03.225525+00:00",
+        "status": null,
+        "size": 928515157,
+        "sha256": "6497ef01aea9439c1d457f73a23369767f7c4e649c6e67439cc88636c74e2a7e"
+      }
+    }
+  ],
+  "gates": {
+    "before": {
+      "W": {
+        "n": 3922,
+        "d": 4374,
+        "target": 0.95,
+        "share": 0.8966620941929584,
+        "status": "fail"
+      },
+      "P": {
+        "n": 3287,
+        "d": 4374,
+        "target": 0.95,
+        "share": 0.7514860539551897,
+        "status": "fail"
+      },
+      "T": {
+        "n": 4374,
+        "d": 4374,
+        "target": 0.99,
+        "share": 1.0,
+        "status": "pass"
+      },
+      "L": {
+        "n": 3523,
+        "d": 4374,
+        "target": 0.99,
+        "share": 0.8054412437128486,
+        "status": "fail"
+      },
+      "D": {
+        "n": 3523,
+        "d": 4374,
+        "target": 0.99,
+        "share": 0.8054412437128486,
+        "status": "fail"
+      },
+      "R": {
+        "n": 3516,
+        "d": 4215,
+        "target": 0.99,
+        "share": 0.8341637010676156,
+        "status": "fail"
+      },
+      "C": {
+        "n": 0,
+        "d": 0,
+        "invalid_stored": 0,
+        "target": 0.99,
+        "share": null,
+        "status": "exception"
+      },
+      "H": {
+        "n": 1776,
+        "d": 1925,
+        "invalid_stored": 0,
+        "invalid_ids": [],
+        "target": 0.99,
+        "share": 0.9225974025974026,
+        "status": "fail"
+      },
+      "Z": {
+        "n": 3516,
+        "d": 3516,
+        "iana": 4374,
+        "all_rows": 4374,
+        "target": 0.999,
+        "share": 1.0,
+        "status": "pass"
+      },
+      "S": {
+        "n": 60,
+        "d": 60,
+        "wrong_values": 0,
+        "method": "Sweep10 frozen sample; every sampled complete row unchanged from before to after; zero demonstrated wrong values.",
+        "target": 1,
+        "share": 1.0,
+        "status": "pass"
+      }
+    },
+    "after": {
+      "W": {
+        "n": 3922,
+        "d": 4374,
+        "target": 0.95,
+        "share": 0.8966620941929584,
+        "status": "fail"
+      },
+      "P": {
+        "n": 3287,
+        "d": 4374,
+        "target": 0.95,
+        "share": 0.7514860539551897,
+        "status": "fail"
+      },
+      "T": {
+        "n": 4374,
+        "d": 4374,
+        "target": 0.99,
+        "share": 1.0,
+        "status": "pass"
+      },
+      "L": {
+        "n": 3523,
+        "d": 4374,
+        "target": 0.99,
+        "share": 0.8054412437128486,
+        "status": "fail"
+      },
+      "D": {
+        "n": 3523,
+        "d": 4374,
+        "target": 0.99,
+        "share": 0.8054412437128486,
+        "status": "fail"
+      },
+      "R": {
+        "n": 3522,
+        "d": 4215,
+        "target": 0.99,
+        "share": 0.8355871886120997,
+        "status": "fail"
+      },
+      "C": {
+        "n": 0,
+        "d": 0,
+        "invalid_stored": 0,
+        "target": 0.99,
+        "share": null,
+        "status": "exception"
+      },
+      "H": {
+        "n": 1776,
+        "d": 1925,
+        "invalid_stored": 0,
+        "invalid_ids": [],
+        "target": 0.99,
+        "share": 0.9225974025974026,
+        "status": "fail"
+      },
+      "Z": {
+        "n": 3522,
+        "d": 3522,
+        "iana": 4374,
+        "all_rows": 4374,
+        "target": 0.999,
+        "share": 1.0,
+        "status": "pass"
+      },
+      "S": {
+        "n": 60,
+        "d": 60,
+        "wrong_values": 0,
+        "method": "Sweep10 frozen sample; every sampled complete row unchanged from before to after; zero demonstrated wrong values.",
+        "target": 1,
+        "share": 1.0,
+        "status": "pass"
+      }
+    },
+    "pairings_preserved": 3516,
+    "gains": [
+      [
+        1690039,
+        145455
+      ],
+      [
+        1702540,
+        83454
+      ],
+      [
+        1708522,
+        143972
+      ],
+      [
+        1708824,
+        143966
+      ],
+      [
+        1719251,
+        145881
+      ],
+      [
+        1728523,
+        81441
+      ]
+    ],
+    "passing_gate_regressions": []
+  },
+  "holds": {
+    "path": "holds.csv",
+    "sha256": "25d327d1af97f7164f4c707cc0685ae6bce02ccbaf16feef5cbe8dd058746b39",
+    "source_routes_exhausted": false
+  },
+  "model": {
+    "path": "accepted_model_proof.md",
+    "sha256": "9e0834c6beb1224c28e36d23aa20a520b67e61d0f7e6f6eb655198a225580d18"
+  },
+  "existing_ledgers_changed": false,
+  "stored_points_changed": 0,
+  "stored_population_changed": 0,
+  "new_ids_used": [],
+  "licences": "Only own English labels copied from Wikidata CC0 1.0. PSA CC BY 4.0 and original COD-AB CC BY 3.0 IGO retained as identity and containment proof; existing source credits unchanged."
+}
