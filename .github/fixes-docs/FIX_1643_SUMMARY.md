@@ -158258,6 +158258,12 @@ These are proposed branch rules; the two urban municipality variants need the of
 
 I add five required upazila counties, IDs 15500–15504, and link Sonārgaon 164478, Mirzāpur 164482, Chhātak 164487, Nālchiti 164488 and Savar 165920. I preserve all 80 original city identities and fields except these five county links. I hold all 80 local-class and depth decisions and all 181 frozen recall misses. I add no city and copy no population. The 52 frozen pairings stay unchanged. The source ledger is [bd_model_v6x.jsonl](ledgers/bd_model_v6x.jsonl) with its [source registry](ledgers/bd_model_v6x.sources.json). No exception is adopted.
 
+## China cn_classes register and links
+
+MCA’s official 2023 county list supports 1551 class/depth admissions. This package changes 1569 existing rows, including 1551 local types, 0 levels, 824 county links and 18 parent fields. It clears all 18 invalid stored parent edges; null replacements remain unresolved. It adds and removes no rows. Legacy held components remain atomic.
+
+The 17 non-matching official pairs and all 213 township candidates remain held. Township values and links rest on the third-party uiwjs/province-city-china mirror of MCA’s tree, and independent own category proof is incomplete. The ledger records all field-specific holds.
+
 ## Japan: missing municipalities and named places (jp_recall_v6x)
 
 I add 69 current municipalities and 1 named settlement, preserving all 1,235 existing rows. I drop 39 Wikipedia qualifiers and retain 0 for same-state bare-name collisions. I hold Ayase (proposed ID 213533) as a duplicate of 63279 for separate reconciliation.

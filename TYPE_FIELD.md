@@ -769,3 +769,9 @@ These are proposed branch rules; the two urban municipality variants need the of
 
 
 This package implements five upazila counties and five containing-county links. No city class or depth is admitted without the separate own-identity and official branch proof. District-versus-seat holds remain explicit. See [.github/fixes-docs/ledgers/bd_model_v6x.jsonl](.github/fixes-docs/ledgers/bd_model_v6x.jsonl).
+
+## China cn_classes category register
+
+The cn_classes_v6x ledger retains existing territorial identities. Exact own and parent code/name bindings are checked against MCA’s official 2023 county-and-above list. Prefecture and county city categories use `市`; statutory urban districts use `区`. Other own local categories retain their attested terms. Depth follows the China model above. Own county counterparts are permitted; otherwise the deepest proved represented county is used. Parent links require the immediate represented city-table unit and adjacent depth. Deferred components remain held.
+
+Township values and links rest on the third-party uiwjs/province-city-china mirror of MCA’s tree at a708f0df0ebdb68f09f5fcf6345367f7d5e9a7dc. The mirror alone does not supply independent own category proof. All 213 township candidates remain held in this package. No category is filled from a name suffix or a seat role.
