@@ -158301,3 +158301,7 @@ Four existing Gera Gemeindeteile receive their own literal main-residence count 
 ## DR Congo: four individual legal classes
 
 Uvira (17290), Kasaji (153949) and Kipushi (164530) are `city / ville / 2`. Kambove (164531) is `municipality / commune / 3`, retaining territory county 14210. Decrees 13/029 and 13/020, current individual provincial confirmations, the signed Kipushi ministerial order of 22 May 2026 and the CENI commune list supply individual class facts. Organic Law 10/011 article 2 supplies the complete branches. The new `cd_close_v6x` ledger and registry cover all four edits, 48 existing class holds and 34 frozen recall holds. L and D rise from 33/85 to 37/85. No rows are added; points, populations and CD-P83 remain unchanged. Masina has retained population statements for 1984 and 2004; the latest is pre-2010, so its population hold remains.
+
+## German remaining population routes (de_p_rest_v6x)
+
+Three existing Dortmund compound districts receive their own keyed literal 2023 main-residence totals under dl-de/by-2-0. Original points are unchanged and fall inside their own named municipal polygons. The ledger records three changes and 338 holds across seven route families. No component totals are summed and no exception is adopted.
