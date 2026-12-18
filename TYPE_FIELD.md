@@ -715,8 +715,12 @@ own named populated-place point inside its regency, with no conflicting own item
 Seven retained cities-table keys (97523, 97863, 98593, 99099, 99658,
 101211, 105883) represent their own district territories, not their seats.
 Their own Wikidata P31 district class (CC0) maps to `county`; the keys,
-points, items and relationships stay unchanged. Existing null levels and
-missing local classes remain unproved, with no depth exemption. Unlike
+points, items and relationships stay unchanged. Their null levels remain
+unproved, with no depth exemption. Of the seven, only 101211 now has its
+local class, `район`, from its own OKATO code in
+[ru_build1_v6x.jsonl](.github/fixes-docs/ledgers/ru_build1_v6x.jsonl); the
+other six local classes remain unproved. The same package gives 32 more
+administrative district rows `county / район` in the same way. Unlike
 Japan's geographic Rishiri Gun, Russian administrative districts do have
 an administrative tier; null here records missing evidence, not no tier.
 The existing settlement filter excludes `county`. The exact own-item
