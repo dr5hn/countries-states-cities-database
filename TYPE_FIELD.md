@@ -857,3 +857,27 @@ I fill 59 exact unique named 2020 census table-2 populations. I leave other popu
 Frozen recall rises from 1102/1,947 to 1184/1,947. All 1102 prior pairs remain. The source registry retains exactly the cited evidence; row_gate_impacts.json records each new row's W/P/L/D/H numerator, denominator and percentage-point effect. No passing sweep11 gate falls below its mark. Rollback removes these additions, this new ledger/registry and these documentation sections.
 
 I pin `jp_recall3_v6x.sources.json` to SHA-256 `43e4c1bcde6abb99e0607cc762dd82c3e210dd0791da4f20b5bc90d66b93d98c`. Source bodies and terms remain in `runs/specs/top15/jp_recall3_fix/`.
+
+## Egypt: proposed civil units and urban parts (16 December plan)
+
+
+The county, village, hayy and shiyakha branches below are proposals from the 16 December plan and are not yet applied. This package applies only the city category on 65 rows (51 existing rows and 14 additions); complete legal depths remain held.
+
+Legal source: Local Administration Law43/1979,art.1, including the official [Law50/1981 replacement text](https://media.mof.gov.eg/mof-prd/217_3d873503c3.pdf) published in the Official Gazette25 June1981. It names governorates,marakiz,cities,ahya and villages and permits a governorate to be one city. The [original Gazette scan catalogued here](https://manshurat.org/node/13261) is a primary legal text hosted by a legal archive, not an open licence for that archive's prose. Check later amendments and unit-creation decisions. [IP Law82/2002,art.141](https://www.wipo.int/wipolex/en/legislation/details/22066) excludes official documents, including laws/regulations/decisions, from copyright: statutory legal-text basis, not a general CAPMAS licence. Qism/shiyakha statistical/police classifications require the applicable official CAPMAS/MOI codebook or creation decision; **Law43 does not, by itself, declare every qism a municipal hayy**.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| Governorate / محافظة | states | ISO governorate1 |
+| Rural markaz / مركز | counties | `administrative district / مركز /2` |
+| Nonmunicipal qism / قسم | counties | `administrative district / قسم`, usually2; only where the own official codebook establishes that intermediate scope; not inferred from transliteration “district” |
+| Basic city / مدينة directly under governorate; under markaz | cities | `city / مدينة /2` direct;3 under a verified markaz. Do not replace a markaz key with its seat |
+| Exact one-city governorate counterpart | cities, only if own equal scope proved | `city / مدينة /1`; never infer this for the physical/metro Cairo or Alexandria item from a same-name governorate total |
+| Basic village local unit / قرية; separate dependent village | cities | `municipality / قرية /3` below markaz for the governing unit; physical `village / قرية` at its own proven depth. A subordinate village/hamlet gets its own branch, not the whole local-unit identity |
+| Municipal urban hayy / حي | cities | `section / حي`, one below its own verified municipal city, or official direct-governorate branch2 with cross-table parent. Where Law43's one-city-governorate scope is proved, its city's equivalent branch is1→2 |
+| Statistical shiyakha / شياخة under qism | cities | `section / شياخة /3` on the governorate→qism→shiyakha branch, county parent; add a different depth only with an actually proved intervening unit |
+| Named nonstatutory urban neighbourhood | cities | `section /` officially attested own neighbourhood term; parent and depth remain held unless legal ancestry or a separately documented city urban-containment model proves them |
+
+The model keeps basic municipalities out of counties while allowing nonmunicipal markaz/qism units. It does **not** equate qism,hayy,shiyakha,urban locality or metro area. New-town authorities under [Law59/1979](https://manshurat.org/node/251) require their own current creation/boundary/attachment decisions, not a generic markaz parent. Like France and the Philippines, a section may be a statutory governed unit; it need not be an informal suburb.
+
+
+Applied scope: this package admits only the own-category facts and genuine own-place additions listed in `eg_model_v6x.jsonl`. A branch in this table is a constraint, not evidence that a particular row follows it. No one-city-governorate equivalence or urban-containment exception is adopted. No qism is treated as a municipal hayy. Unproved depths, intervening counties and eight section parents remain held. Population remains open.
