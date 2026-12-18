@@ -158289,3 +158289,7 @@ I rename 346 existing rows and correct 354 natives. I change 3192 translation va
 Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `a1af33da46314fcaa34583d831881d6e7f2010cb1fb618a25b8c34484b149407`. Source registry SHA-256: `0484490e9ab3f33b2f667b49990598a49f574a1586b3f6b94fa65cec634e0fe4`.
 
 Rollback: revert this field patch and its additive ledger and events together.
+
+## Germany parent routes: Bremen-Nord
+
+I add the statutory Bremen-Nord Stadtbezirk at level 3 under Bremen city at level 2. Burglesum and Vegesack retain their own Stadtteil class and level 4 and link to Nord. The official division regulation and municipal centre plan establish this intervening tier. The ledger de_h_finish_v6x retains all 55 route adjudications, including 53 holds.

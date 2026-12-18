@@ -837,3 +837,7 @@ A built-up-area class is usable only outside live civil parishes and Welsh commu
 ## Japan name corrections (jp_names_fix_v6x)
 
 I retain the existing class, local type, level and hierarchy for every row. English name normalization and official MIC native names do not reclassify an entity. I hold unproved identities and leave geographic districts unchanged. The ledger records every changed field and every native audit hold.
+
+## Germany parent routes: Bremen-Nord
+
+I add the statutory Bremen-Nord Stadtbezirk at level 3 under Bremen city at level 2. Burglesum and Vegesack retain their own Stadtteil class and level 4 and link to Nord. The official division regulation and municipal centre plan establish this intervening tier. The ledger de_h_finish_v6x retains all 55 route adjudications, including 53 holds.
