@@ -845,3 +845,15 @@ I add the statutory Bremen-Nord Stadtbezirk at level 3 under Bremen city at leve
 ## DR Congo: four individual legal classes
 
 Uvira (17290), Kasaji (153949) and Kipushi (164530) are `city / ville / 2`. Kambove (164531) is `municipality / commune / 3`, retaining territory county 14210. Decrees 13/029 and 13/020, current individual provincial confirmations, the signed Kipushi ministerial order of 22 May 2026 and the CENI commune list supply individual class facts. Organic Law 10/011 article 2 supplies the complete branches. The new `cd_close_v6x` ledger and registry cover all four edits, 48 existing class holds and 34 frozen recall holds. L and D rise from 33/85 to 37/85. No rows are added; points, populations and CD-P83 remain unchanged. Masina has retained population statements for 1984 and 2004; the latest is pre-2010, so its population hold remains.
+
+## Japan named town areas: jp_recall3_v6x
+
+I add 82 distinct named places on their own ABR composite town IDs, complete official names and prefectures, with GeoNames CC BY 4.0 points inside their same-named 2020 census small areas. I add 7 sections and 75 localities. No existing row or ledger changes.
+
+For the 7 sections only, I apply Local Autonomy Act [article 260](https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067). Each literal ABR record has machiaza_type 1 and status_flg 1. The Digital Agency [official category list](https://www.digital.go.jp/policies/base_registry_address/csv-format-change/summary) names category 1 `大字・町`; the retained snapshot's status 1 means a town or aza under the Act. I copy that exact category, without guessing 大字 versus 町 from a suffix. Each has a proved immediate level-2 municipality row, so I use `section / 大字・町 / 3` and its parent_id. The ledger records each full ABR record and parent. This applies only to these seven rows, not all Japan town areas. Where the immediate parent is unproved or unrepresented, I use locality with empty type_local, level and parent_id. I do not skip a ward.
+
+I fill 59 exact unique named 2020 census table-2 populations. I leave other population fields empty, including ambiguous splits and combined/suppressed scopes. I bind 5 own Wikidata items by exact native name, own-area point and official municipal ancestry in the same prefecture. Missing optional fields do not hold an identity.
+
+Frozen recall rises from 1102/1,947 to 1184/1,947. All 1102 prior pairs remain. The source registry retains exactly the cited evidence; row_gate_impacts.json records each new row's W/P/L/D/H numerator, denominator and percentage-point effect. No passing sweep11 gate falls below its mark. Rollback removes these additions, this new ledger/registry and these documentation sections.
+
+I pin `jp_recall3_v6x.sources.json` to SHA-256 `43e4c1bcde6abb99e0607cc762dd82c3e210dd0791da4f20b5bc90d66b93d98c`. Source bodies and terms remain in `runs/specs/top15/jp_recall3_fix/`.
