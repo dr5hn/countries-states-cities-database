@@ -158382,3 +158382,18 @@ Rollback: revert this field patch, parent additions, additive ledger, source reg
 55 populated places receive local categories and municipal levels after own-code or independently proved own administrative place identity, exact official name, subject, own point and complete current classifier chain checks. Every followed annulment branch is retained, including unresolved branches. Official documents supply individual class facts under Civil Code article 1259(6)(1). 38 county links use proved existing county codes or linked same-code siblings. 0 immediate city-table parent links are added.
 
 Names, translations, points, populations, item identifiers and all frozen recall pairings remain unchanged. The combined ru_build1_v6x ledger covers all 5269 existing rows. 1681 rows still lack a local class or municipal depth. Regional equivalence, current reform and missing-parent dependencies remain open; no new exception is adopted.
+
+## DE and PL translations
+
+I fill translations on 5 DE rows and 501 PL rows from each row's own Wikidata labels. I keep the existing language keys and copy labels exactly. Every other field stays unchanged.
+
+I leave 4 rows unfilled. Godziszów Trzeci (202384): wrong or unproved place class; Dominów (202767): missing Earth point or point far from row; Piszczac (213146): no own wikiDataId; Rychtal (213147): no own wikiDataId.
+
+Every sweep11 gate has the same numerator, denominator and residual IDs before and after. Frozen recall pairings and hierarchy cohorts also stay unchanged.
+
+| Country | W | P | T | L | D | C | H | R | Z |
+|---|---|---|---|---|---|---|---|---|---|
+| DE | 7336/7601 | 6403/7601 | 7601/7601 | 7279/7601 | 7279/7601 | 7079/7097 | 951/1004 | 7178/7236 | 7178/7178 |
+| PL | 4983/5066 | 4429/5066 | 5066/5066 | 4986/5066 | 4986/5066 | 4888/4888 | 2701/2720 | 2484/2509 | 2484/2484 |
+
+The tr_fill_v6x ledger records 506 changed rows and 4 holds. Its source registry retains exactly the evidence cited by the decisions. Missing language labels stay absent.
