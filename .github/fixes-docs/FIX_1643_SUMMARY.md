@@ -158305,3 +158305,15 @@ Uvira (17290), Kasaji (153949) and Kipushi (164530) are `city / ville / 2`. Kamb
 ## German remaining population routes (de_p_rest_v6x)
 
 Three existing Dortmund compound districts receive their own keyed literal 2023 main-residence totals under dl-de/by-2-0. Original points are unchanged and fall inside their own named municipal polygons. The ledger records three changes and 338 holds across seven route families. No component totals are summed and no exception is adopted.
+
+## Japan named town areas: jp_recall3_v6x
+
+I add 82 distinct named places on their own ABR composite town IDs, complete official names and prefectures, with GeoNames CC BY 4.0 points inside their same-named 2020 census small areas. I add 7 sections and 75 localities. No existing row or ledger changes.
+
+For the 7 sections only, I apply Local Autonomy Act [article 260](https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067). Each literal ABR record has machiaza_type 1 and status_flg 1. The Digital Agency [official category list](https://www.digital.go.jp/policies/base_registry_address/csv-format-change/summary) names category 1 `大字・町`; the retained snapshot's status 1 means a town or aza under the Act. I copy that exact category, without guessing 大字 versus 町 from a suffix. Each has a proved immediate level-2 municipality row, so I use `section / 大字・町 / 3` and its parent_id. The ledger records each full ABR record and parent. This applies only to these seven rows, not all Japan town areas. Where the immediate parent is unproved or unrepresented, I use locality with empty type_local, level and parent_id. I do not skip a ward.
+
+I fill 59 exact unique named 2020 census table-2 populations. I leave other population fields empty, including ambiguous splits and combined/suppressed scopes. I bind 5 own Wikidata items by exact native name, own-area point and official municipal ancestry in the same prefecture. Missing optional fields do not hold an identity.
+
+Frozen recall rises from 1102/1,947 to 1184/1,947. All 1102 prior pairs remain. The source registry retains exactly the cited evidence; row_gate_impacts.json records each new row's W/P/L/D/H numerator, denominator and percentage-point effect. No passing sweep11 gate falls below its mark. Rollback removes these additions, this new ledger/registry and these documentation sections.
+
+I pin `jp_recall3_v6x.sources.json` to SHA-256 `1286e109fdaa8eb4b942882798f0d56fdadd720ae1bf1ed39e6325473f8ec600`. Source bodies and terms remain in `runs/specs/top15/jp_recall3_fix/`.
