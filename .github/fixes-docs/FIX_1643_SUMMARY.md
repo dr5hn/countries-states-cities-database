@@ -158316,4 +158316,4 @@ I fill 59 exact unique named 2020 census table-2 populations. I leave other popu
 
 Frozen recall rises from 1102/1,947 to 1184/1,947. All 1102 prior pairs remain. The source registry retains exactly the cited evidence; row_gate_impacts.json records each new row's W/P/L/D/H numerator, denominator and percentage-point effect. No passing sweep11 gate falls below its mark. Rollback removes these additions, this new ledger/registry and these documentation sections.
 
-I pin `jp_recall3_v6x.sources.json` to SHA-256 `1286e109fdaa8eb4b942882798f0d56fdadd720ae1bf1ed39e6325473f8ec600`. Source bodies and terms remain in `runs/specs/top15/jp_recall3_fix/`.
+I pin `jp_recall3_v6x.sources.json` to SHA-256 `43e4c1bcde6abb99e0607cc762dd82c3e210dd0791da4f20b5bc90d66b93d98c`. Source bodies and terms remain in `runs/specs/top15/jp_recall3_fix/`.
