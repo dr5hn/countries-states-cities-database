@@ -1361,7 +1361,7 @@
   ],
   "model": "runs/specs/top15/in_hier2_fix/evidence/plan_country_models.csv",
   "snapshot": "LGD retained 12 October 2026 release. Historical HTTP time/status unavailable, left null.",
-  "parent_disposition": "Structurally invalid stored links cleared with explicit unresolved-parent reasons. Membership leads and frozen obligations remain.",
+  "parent_disposition": "parent link kept; valid once Mumbai or Navi Mumbai is classified",
   "attribution": {
     "LGD": "Ministry of Panchayati Raj, Government of India. Local Government Directory, 12 October 2026 official ULB and district registers. Category and path facts reproduced with acknowledgement under the accepted 16 December decision.",
     "Census": "Office of the Registrar General & Census Commissioner, India. Census 2011 PCA. Government Open Data Licence - India.",
@@ -1417,5 +1417,9 @@
       "path": "runs/specs/top15/in_hier2_fix/evidence/frozen/sample_IN.json",
       "sha256": "997cb8e746a79bf168ff97b36b3d9519e3abbafb54f8ff1cbc4e2a343911db50"
     }
-  ]
+  ],
+  "ledger": {
+    "manifest": ".github/fixes-docs/ledgers/in_hier2_fix_v6x.jsonl",
+    "sha256": "62f30f445d4f0db4916e5118cba2b7520f2d7c76603bd2f5bfb4d48fb68c3a2b"
+  }
 }
