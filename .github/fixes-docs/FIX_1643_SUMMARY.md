@@ -158366,3 +158366,11 @@ The federal 1995 Gazette articles 49–52 are historical numbering. The retained
 Legal-text sources: [Federal Constitution](https://fjli.gov.et/Tedocs/E83/C/PROCLAMATION%20OF%20THE%20CONSTITUTION%20OF%20THE%20FEDERAL%20DEMOCRATIC%20REPUBLIC%20OF%20ETHIOPIA.pdf), [official regional/charter index](https://fjli.gov.et/Tedocs/E83C.php), [Oromia 195/2015](https://bssco.gov.et/seera/labsii/Labsii%20lak%20195%20bara%202008.pdf), [December amendment scan](https://newbusinessethiopia.com/wp-content/uploads/2026/12/Ethiopia-Constitutional_Amendment_Dec3-2026.pdf). The source registry `et_model_v6x.sources.json` records each cited source's URL, size, SHA-256 and licence; the source bodies are kept outside this repository. Copyright Proclamation 410/2004 art. 5(b) covers official legal texts, not ESS tables or geometry.
 
 Ethiopia's parent-link gate stays at 0 of 7. This package sets none of those seven links, and the ledger does not list them separately. A future positive structural decision requires the actual immediate unit and county chain with an own open point, not the absence of a municipal row. No current city link or scope is inferred from a zone item.
+
+## Britain: local classes and immediate parish links
+
+I update 44 existing rows and add 15 parish or community parents. I fill 27 local terms and four levels, set 17 parent links and one county link, and correct two standard types. I preserve existing names, translations and points.
+
+ONS geographic codes, boundaries and council categories establish each admitted unit and link. Wikidata supplies the new parents' own names and CC0 points. Evidence is recorded in `ledgers/gb_scope_links_v6x.jsonl` and its source registry. I hold 721 rows with unresolved fields, including eight built-up-area classifications whose stored points lie in live parishes or Welsh communities. All 17 planned multi-district cases retain their whole-area scope.
+
+Rollback: revert this field patch, parent additions, additive ledger, source registry and migration events together.
