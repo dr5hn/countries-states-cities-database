@@ -158297,3 +158297,7 @@ I add the statutory Bremen-Nord Stadtbezirk at level 3 under Bremen city at leve
 ## German municipal own-part populations (de_p_counts_v6x)
 
 Four existing Gera Gemeindeteile receive their own literal main-residence count and reference year 2021 from the municipal CC BY table. Zons receives its own 2025 register total from Stadt Dormagen under dl-de/zero-2-0. The 444-row ledger records five changes and 439 holds. Counts are never summed across parts.
+
+## DR Congo: four individual legal classes
+
+Uvira (17290), Kasaji (153949) and Kipushi (164530) are `city / ville / 2`. Kambove (164531) is `municipality / commune / 3`, retaining territory county 14210. Decrees 13/029 and 13/020, current individual provincial confirmations, the signed Kipushi ministerial order of 22 May 2026 and the CENI commune list supply individual class facts. Organic Law 10/011 article 2 supplies the complete branches. The new `cd_close_v6x` ledger and registry cover all four edits, 48 existing class holds and 34 frozen recall holds. L and D rise from 33/85 to 37/85. No rows are added; points, populations and CD-P83 remain unchanged. Masina has retained population statements for 1984 and 2004; the latest is pre-2010, so its population hold remains.
