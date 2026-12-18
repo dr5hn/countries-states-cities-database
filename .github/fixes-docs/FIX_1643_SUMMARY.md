@@ -158374,3 +158374,11 @@ I update 44 existing rows and add 15 parish or community parents. I fill 27 loca
 ONS geographic codes, boundaries and council categories establish each admitted unit and link. Wikidata supplies the new parents' own names and CC0 points. Evidence is recorded in `ledgers/gb_scope_links_v6x.jsonl` and its source registry. I hold 721 rows with unresolved fields, including eight built-up-area classifications whose stored points lie in live parishes or Welsh communities. All 17 planned multi-district cases retain their whole-area scope.
 
 Rollback: revert this field patch, parent additions, additive ledger, source registry and migration events together.
+
+## Russia: own administrative identity and municipal classification
+
+91 existing rows change. 33 administrative districts receive their own district classification and literal official local term from an exact own OKATO code, Russian name, subject, official district category and own point within 2 km. Their municipal depths remain unproved. Related municipal codes do not establish equivalence.
+
+55 populated places receive local categories and municipal levels after own-code or independently proved own administrative place identity, exact official name, subject, own point and complete current classifier chain checks. Every followed annulment branch is retained, including unresolved branches. Official documents supply individual class facts under Civil Code article 1259(6)(1). 38 county links use proved existing county codes or linked same-code siblings. 0 immediate city-table parent links are added.
+
+Names, translations, points, populations, item identifiers and all frozen recall pairings remain unchanged. The combined ru_build1_v6x ledger covers all 5269 existing rows. 1681 rows still lack a local class or municipal depth. Regional equivalence, current reform and missing-parent dependencies remain open; no new exception is adopted.
