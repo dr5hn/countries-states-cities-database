@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "ledger": "jp_names_fix_v6x",
-  "ledger_sha256": "b652224b5e1d7fa1d87582592b2f0d1c27088f1557a0a6d69604655074e83c82",
+  "ledger_sha256": "a1af33da46314fcaa34583d831881d6e7f2010cb1fb618a25b8c34484b149407",
   "base": "f58d4f04be7cd5230229f7f937d692d0e92869bb",
   "counts": {
-    "renamed": 357,
-    "natives_fixed": 356,
-    "held": 229,
-    "suffix_held": 1,
-    "changed_rows": 676,
-    "translations": 3298,
+    "renamed": 346,
+    "natives_fixed": 354,
+    "translations": 3192,
+    "changed_rows": 665,
+    "held": 240,
+    "suffix_held": 6,
+    "rows": 1305,
     "recall_before": 975,
     "recall_after": 1102,
     "pairings_added": 127,
-    "rows": 1305,
-    "proved": 1058
+    "proved": 1047
   },
   "sources": {
     "sources/archive/cities1000.zip": {
@@ -7296,9 +7296,10 @@
     "translations": "Only exact old-English values change; use own language label when present, otherwise the new English name."
   },
   "proof_artifacts": {
-    "native_audit.json": "7e5ec314603b56af1293a5c7452d1db75ffbb35921891f09904a0fc905fb90ba",
-    "name_decisions.json": "feede391d595fff2d3334c642eedef1eeabfd52b2b20942b5bb596dad9a941fd",
+    "native_audit.json": "52c78f8ee708472896807cd2ff98018ec12baf761e96ff02b66747490f28f243",
+    "name_decisions.json": "26ac7b8e2c481672e9444a4a3961c0658052c0741fcf9c704820c9f3aa5a3746",
     "pairing_changes.json": "709fa9058ebf8ddb1874ad68330a82e48918a1d8545435ed911ddbb36612a7d6",
-    "gates.json": "9b5ece1b61bb934b6ea8dae9ca611f410c4a915e9bf34a2af473a729294f7aed"
+    "gates.json": "7f82ba9079ac45db6f2311a6eb8570897582536a3de044ab3010a096fadc9625",
+    "duplicate_pairs.json": "afdf2bfffd9482cd668096851f54620e37f3908bc2dac08d81aa45ff10aba36a"
   }
 }

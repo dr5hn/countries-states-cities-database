@@ -158284,8 +158284,8 @@ Original OS Open Names points (OGL v3.0) or literal own Wikidata P625 (CC0 1.0) 
 
 ## Japan: English names and official natives (jp_names_fix_v6x)
 
-I rename 357 existing rows and correct 356 natives. I change 3298 translation values and retain all 1305 rows. I hold 229 rows, including one outside its own city and 1 suffixed English name. District rows remain unchanged.
+I rename 346 existing rows and correct 354 natives. I change 3192 translation values and retain all 1305 rows. I hold 240 rows, including one outside its own city and 6 suffixed English names. District rows remain unchanged.
 
-Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `b652224b5e1d7fa1d87582592b2f0d1c27088f1557a0a6d69604655074e83c82`. Source registry SHA-256: `4360f79307e4c6af7007234ab6cae0a16544f715949422a6922a252477fa6db1`.
+Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `a1af33da46314fcaa34583d831881d6e7f2010cb1fb618a25b8c34484b149407`. Source registry SHA-256: `0484490e9ab3f33b2f667b49990598a49f574a1586b3f6b94fa65cec634e0fe4`.
 
 Rollback: revert this field patch and its additive ledger and events together.
