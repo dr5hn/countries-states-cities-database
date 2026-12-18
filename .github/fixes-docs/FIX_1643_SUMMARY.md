@@ -158281,3 +158281,11 @@ I reconcile all 223 frozen misses against existing rows, own items, aliases and 
 I copy the accepted UK/Scotland model in TYPE_FIELD.md. The 8 principal settlements follow their independently proved parish or town-council style and current parish/district hierarchy. The 6 smaller places link only to represented parishes/communities whose own scope is independently admitted. For Liverpool 50337 and Derby 49269, the 11 specifically named city-published parts use the documented rule-6 urban-containment model, one level below their city. No ward count or boundary is copied as a suburb. No new population is admitted. Missing own-part observations remain missing.
 
 Original OS Open Names points (OGL v3.0) or literal own Wikidata P625 (CC0 1.0) are checked inside their current unit and state and against the timezone polygon. Points have eight decimals. No polygon-derived representative point is used. No existing ledger changes. Evidence: `.github/fixes-docs/ledgers/gb_recall2_v6x.jsonl` and its `.sources.json`.
+
+## Japan: English names and official natives (jp_names_fix_v6x)
+
+I rename 346 existing rows and correct 354 natives. I change 3192 translation values and retain all 1305 rows. I hold 240 rows, including one outside its own city and 6 suffixed English names. District rows remain unchanged.
+
+Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `a1af33da46314fcaa34583d831881d6e7f2010cb1fb618a25b8c34484b149407`. Source registry SHA-256: `0484490e9ab3f33b2f667b49990598a49f574a1586b3f6b94fa65cec634e0fe4`.
+
+Rollback: revert this field patch and its additive ledger and events together.

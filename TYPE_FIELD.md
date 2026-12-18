@@ -833,3 +833,7 @@ These are the accepted source-specific conventions. A parish's principal named s
 For Liverpool (city row 50337, level 3) and Derby (city row 49269, level 3), the exact new named urban parts in gb_recall2_v6x use ADMINISTRATIVE_STRUCTURE rule 6. Their city publishes them as parts of itself. They are sections at level 4 with that city's row as parent. This is the per-city urban-containment exception to statutory depth, not a new nationwide neighbourhood tier. The city's service neighbourhoods and electoral wards are independent geographies; none of their boundaries or counts is substituted for the own named place. Current official parish records confirm that neither authority has a live parish. No official local term is imported for these parts.
 
 A built-up-area class is usable only outside live civil parishes and Welsh communities and only with the own statistical scope. A point district cannot replace the complete multi-district relation of a BUA. Scottish localities keep the accepted S19 level-3 convention; historic parishes add no tier.
+
+## Japan name corrections (jp_names_fix_v6x)
+
+I retain the existing class, local type, level and hierarchy for every row. English name normalization and official MIC native names do not reclassify an entity. I hold unproved identities and leave geographic districts unchanged. The ledger records every changed field and every native audit hold.
