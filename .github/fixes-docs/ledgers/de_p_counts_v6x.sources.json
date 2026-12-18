@@ -1,0 +1,2777 @@
+{
+  "schema_version": 1,
+  "base_commit": "f938dae1b15f2381be416886157393a13bdf204c",
+  "evidence_root": "runs/specs/top15/de_p_counts",
+  "ledger_sha256": "a4743b7c7f34aeeba5d386262bcf62c80b41445d4ef502dcb6e48cfdc59bc84a",
+  "sources": {
+    "Gera": {
+      "publisher": "Stadt Gera, Bereich Statistik und Geoinformation",
+      "licence": "Creative Commons Attribution",
+      "licence_id": "cc-by",
+      "licence_version": "unspecified by publisher",
+      "data": "runs/specs/top15/de_p_counts/evidence/gera_parts.csv",
+      "metadata": "runs/specs/top15/de_p_counts/evidence/gera_parts.json",
+      "data_receipt": {
+        "url": "https://opendata.gera.de/dataset/03a6cbc6-0849-4df6-bfc2-90fbce394836/resource/daefdf57-9d13-4d22-8452-8c550b6bf05b/download/gera_gemeindeteile_2022.csv",
+        "retrieval_time": "2026-12-18T12:09:32.434371+00:00",
+        "status": 200,
+        "size": 5209,
+        "sha256": "b67d773a9dd6969a534c11cdadf79ab38fc3aa2111d17d350ab06d36eb815055"
+      },
+      "metadata_receipt": {
+        "url": "https://opendata.gera.de/api/3/action/package_search?q=Gemeindeteile&rows=100",
+        "retrieval_time": "2026-12-18T12:08:21.381385+00:00",
+        "status": 200,
+        "size": 2276,
+        "sha256": "652fcbee00578dc380acf3f98d42ab8844af8d9aaa9fd9aac728983c3c12edd0"
+      },
+      "attribution": "Stadt Gera, Bereich Statistik und Geoinformation; Gemeindeteile; 31 December 2021; main-residence population"
+    },
+    "Dormagen": {
+      "publisher": "Stadt Dormagen",
+      "licence": "Datenlizenz Deutschland – Zero – Version 2.0",
+      "data": "runs/specs/top15/de_p_counts/evidence/municipal/Dormagen_28.data",
+      "metadata": "runs/specs/top15/de_p_counts/evidence/dormagen_meta.json",
+      "data_receipt": {
+        "url": "https://opendata.rhein-kreis-neuss.de/api/v2/catalog/datasets/dormagen-einwohnerzahlen-stadt-dormagen-nach-stadtteilen/exports/csv?use_labels=true",
+        "retrieval_time": "2026-12-18T12:15:34.344565+00:00",
+        "status": 200,
+        "size": 1354,
+        "sha256": "e2bbf00062aa628e3cd9bf3a444d12a5b8281acdf5b90070bb66dd47a79d32d5"
+      },
+      "metadata_receipt": {
+        "url": "https://opendata.rhein-kreis-neuss.de/api/v2/catalog/datasets/dormagen-einwohnerzahlen-stadt-dormagen-nach-stadtteilen",
+        "retrieval_time": "2026-12-18T12:16:52.960916+00:00",
+        "status": 200,
+        "size": 6315,
+        "sha256": "d5c821772e6407a9b4690cb1cadc7cc67f97a88d1ec14b9b524244be857970be"
+      }
+    }
+  },
+  "cities": {
+    "Aachen": {
+      "ids": [
+        208291
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/0.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Aarbergen": {
+      "ids": [
+        208428
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/1.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Abtsteinach": {
+      "ids": [
+        29751
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/2.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Aldenhoven": {
+      "ids": [
+        29220
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/3.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Altenberg": {
+      "ids": [
+        208264
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/4.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Altenburg": {
+      "ids": [
+        208201,
+        208237
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/5.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Altomünster": {
+      "ids": [
+        28273
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/6.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Am Mellensee": {
+      "ids": [
+        29297
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/7.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Am Ohmberg": {
+      "ids": [
+        24145,
+        25655
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/8.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Amt Wachsenburg": {
+      "ids": [
+        26348
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/9.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Argenbühl": {
+      "ids": [
+        208437,
+        208438,
+        208440
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/10.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Aschheim": {
+      "ids": [
+        208242
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/11.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Aue-Bad Schlema": {
+      "ids": [
+        23724
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/12.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Auma-Weidatal": {
+      "ids": [
+        23739
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/13.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bad Friedrichshall": {
+      "ids": [
+        208139,
+        208217,
+        208240,
+        208305,
+        208310
+      ],
+      "settled": 0,
+      "held": 5,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/14.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bad Grund (Harz)": {
+      "ids": [
+        23896,
+        25498,
+        30317
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/15.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bad Kreuznach": {
+      "ids": [
+        23838
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/16.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bad Liebenstein, Stadt": {
+      "ids": [
+        23828,
+        29082
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/17.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bad Liebenzell": {
+      "ids": [
+        208179
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/18.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bad Wildungen": {
+      "ids": [
+        28558
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/19.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Banzkow": {
+      "ids": [
+        27475
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/20.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Barchfeld-Immelborn": {
+      "ids": [
+        26379
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/21.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Barsinghausen": {
+      "ids": [
+        24869,
+        25631,
+        25672
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/22.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bebra": {
+      "ids": [
+        24304
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/23.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Beelitz": {
+      "ids": [
+        25169
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/24.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Belgern-Schildau": {
+      "ids": [
+        28945
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/25.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bernried": {
+      "ids": [
+        24464
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/26.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Beverstedt": {
+      "ids": [
+        24219,
+        27175
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/27.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Blankenfelde-Mahlow": {
+      "ids": [
+        208248,
+        208258,
+        208300
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/28.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bochum": {
+      "ids": [
+        26258,
+        208130
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/29.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bonn": {
+      "ids": [
+        208158,
+        208168
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/30.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bottrop": {
+      "ids": [
+        208273
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/31.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Braunschweig": {
+      "ids": [
+        24090,
+        208131,
+        208137,
+        208144,
+        208159,
+        208181,
+        208223,
+        208274,
+        208292
+      ],
+      "settled": 0,
+      "held": 9,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/32.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Brilon": {
+      "ids": [
+        23597
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/33.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Brotterode-Trusetal": {
+      "ids": [
+        24347
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/34.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bruchhausen-Vilsen": {
+      "ids": [
+        25000
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/35.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Burbach": {
+      "ids": [
+        208118,
+        208134,
+        208173,
+        208208
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/36.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Burg Stargard": {
+      "ids": [
+        27140
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/37.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Burscheid": {
+      "ids": [
+        208212
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/38.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Butjadingen": {
+      "ids": [
+        163985
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/39.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Bühl": {
+      "ids": [
+        28180
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/40.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Büren": {
+      "ids": [
+        208127
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/41.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Büttelborn": {
+      "ids": [
+        208199
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/42.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Chemnitz": {
+      "ids": [
+        26132,
+        30357
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/43.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Colditz": {
+      "ids": [
+        30518
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/44.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Cremlingen": {
+      "ids": [
+        24644
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/45.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Darmstadt": {
+      "ids": [
+        208121
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/46.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Delitzsch": {
+      "ids": [
+        24793
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/47.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dielheim": {
+      "ids": [
+        26271
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/48.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dippoldiswalde": {
+      "ids": [
+        28994
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/49.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Doberschau-Gaußig": {
+      "ids": [
+        208439
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/50.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dobin am See": {
+      "ids": [
+        28586
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/51.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dormagen": {
+      "ids": [
+        208418
+      ],
+      "settled": 1,
+      "held": 0,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/52.json",
+      "licence": "Datenlizenz Deutschland – Zero – Version 2.0"
+    },
+    "Dornburg": {
+      "ids": [
+        208430
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/53.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dornburg-Camburg": {
+      "ids": [
+        24520
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/54.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dorsten": {
+      "ids": [
+        208296
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/55.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Drebach": {
+      "ids": [
+        28911,
+        29833
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/56.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Drei Gleichen": {
+      "ids": [
+        25561,
+        29146,
+        29997
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/57.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dresden": {
+      "ids": [
+        208197
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/58.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Duisburg": {
+      "ids": [
+        26175,
+        27380
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/59.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dummerstorf": {
+      "ids": [
+        26547
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/60.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dunningen": {
+      "ids": [
+        29148
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/61.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Döbeln": {
+      "ids": [
+        208239
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/62.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Dürrröhrsdorf-Dittersbach": {
+      "ids": [
+        24815
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/63.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ebersbach-Neugersdorf": {
+      "ids": [
+        27736
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/64.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ebertsheim": {
+      "ids": [
+        28675
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/65.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Emden": {
+      "ids": [
+        208162
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/66.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Erbach": {
+      "ids": [
+        25069
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/67.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Esens": {
+      "ids": [
+        163984
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/68.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Fehmarn": {
+      "ids": [
+        24409
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/69.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Feldkirchen-Westerham": {
+      "ids": [
+        29809
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/70.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Finnentrop": {
+      "ids": [
+        23918,
+        208192,
+        208228
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/71.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Floh-Seligenthal": {
+      "ids": [
+        28221
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/72.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Flöha": {
+      "ids": [
+        25131
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/73.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Friedrichroda": {
+      "ids": [
+        25065,
+        25175
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/74.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Garbsen": {
+      "ids": [
+        23727
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/75.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Geestland": {
+      "ids": [
+        24754
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/76.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Geithain": {
+      "ids": [
+        27643
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/77.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Geldern": {
+      "ids": [
+        208202
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/78.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Gemünden am Main": {
+      "ids": [
+        208293
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/79.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Gera": {
+      "ids": [
+        208114,
+        208138,
+        208157,
+        208188,
+        208191,
+        208247
+      ],
+      "settled": 4,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/80.json",
+      "licence": "CC BY"
+    },
+    "Gerstungen": {
+      "ids": [
+        26962
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/81.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Glashütte": {
+      "ids": [
+        28559
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/82.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Goch": {
+      "ids": [
+        208161
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/83.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Grabfeld": {
+      "ids": [
+        26471
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/84.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Grebenstein": {
+      "ids": [
+        29715
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/85.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Greiz": {
+      "ids": [
+        208160,
+        208204
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/86.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Grimma": {
+      "ids": [
+        25650,
+        25656,
+        27551,
+        27677
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/87.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Gronau (Leine), Stadt": {
+      "ids": [
+        23922,
+        24081
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/88.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Groß-Gerau": {
+      "ids": [
+        208132,
+        208241,
+        208260
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/89.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Großefehn": {
+      "ids": [
+        27479
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/90.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Großenhain": {
+      "ids": [
+        30277,
+        30462
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/91.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Gröditz": {
+      "ids": [
+        27655
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/92.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Gründau": {
+      "ids": [
+        25834,
+        208423,
+        208427,
+        208429,
+        208441
+      ],
+      "settled": 0,
+      "held": 5,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/93.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Grünhain-Beierfeld": {
+      "ids": [
+        23992,
+        25739
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/94.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Grünhainichen": {
+      "ids": [
+        24260,
+        208133
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/95.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Gusborn": {
+      "ids": [
+        26659
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/96.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Günzburg": {
+      "ids": [
+        30032
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/97.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Gütersloh": {
+      "ids": [
+        208227
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/98.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Haag in Oberbayern": {
+      "ids": [
+        208321
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/99.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Haan": {
+      "ids": [
+        208281
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/100.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Haiger": {
+      "ids": [
+        208154,
+        208194,
+        208215,
+        208230,
+        208269
+      ],
+      "settled": 0,
+      "held": 5,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/101.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Halsbrücke": {
+      "ids": [
+        27871
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/102.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Hamminkeln": {
+      "ids": [
+        27375
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/103.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Hannover": {
+      "ids": [
+        208287,
+        208303,
+        208317,
+        208322,
+        208323,
+        208324,
+        208325,
+        208328
+      ],
+      "settled": 0,
+      "held": 8,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/104.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Hartha": {
+      "ids": [
+        25458
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/105.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Harztor": {
+      "ids": [
+        26365,
+        27870
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/106.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Helmstedt": {
+      "ids": [
+        24492
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/107.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Hennef": {
+      "ids": [
+        29422,
+        208140
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/108.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Herborn": {
+      "ids": [
+        27419
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/109.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Herbrechtingen": {
+      "ids": [
+        24222
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/110.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Heringen": {
+      "ids": [
+        23737,
+        29801
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/111.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Herrnhut": {
+      "ids": [
+        25678
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/112.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Homberg": {
+      "ids": [
+        26314
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/113.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Horn-Bad Meinberg": {
+      "ids": [
+        23834,
+        26264
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/114.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Husum": {
+      "ids": [
+        29011
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/115.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Hörsel": {
+      "ids": [
+        26320,
+        27355
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/116.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Hörstel": {
+      "ids": [
+        24131,
+        24761
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/117.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Hüttenberg": {
+      "ids": [
+        26319
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/118.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ichenhausen": {
+      "ids": [
+        28630
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/119.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ilmtal-Weinstraße": {
+      "ids": [
+        28207
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/120.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Jena": {
+      "ids": [
+        208115,
+        208124,
+        208190,
+        208250
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/121.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Jettingen": {
+      "ids": [
+        29764
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/122.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Kaarst": {
+      "ids": [
+        208135
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/123.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Kehl": {
+      "ids": [
+        208304
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/124.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Kiel": {
+      "ids": [
+        208214,
+        208226
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/125.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Kirchlengern": {
+      "ids": [
+        208149
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/126.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Klingenberg": {
+      "ids": [
+        27969,
+        28383
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/127.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Klingenthal": {
+      "ids": [
+        30539
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/128.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Korntal-Münchingen": {
+      "ids": [
+        26724
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/129.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Krummhörn": {
+      "ids": [
+        208425,
+        208433
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/130.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Kölleda": {
+      "ids": [
+        25692
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/131.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Königsee": {
+      "ids": [
+        28732
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/132.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Küstriner Vorland": {
+      "ids": [
+        27266
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/133.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Lalendorf": {
+      "ids": [
+        30042
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/134.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Langenau": {
+      "ids": [
+        208270
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/135.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Lauter-Bernsbach": {
+      "ids": [
+        24069,
+        26982
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/136.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Laußig": {
+      "ids": [
+        26729
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/137.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Laußnitz": {
+      "ids": [
+        26305
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/138.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Lehrte": {
+      "ids": [
+        23691
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/139.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Leinefelde-Worbis": {
+      "ids": [
+        30404
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/140.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Leisnig": {
+      "ids": [
+        24196
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/141.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Leverkusen": {
+      "ids": [
+        28116
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/142.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Lichtenstein": {
+      "ids": [
+        29763
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/143.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Losheim am See": {
+      "ids": [
+        24336
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/144.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Lossatal": {
+      "ids": [
+        25137,
+        26194
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/145.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ludwigshafen am Rhein": {
+      "ids": [
+        25371
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/146.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Lugau": {
+      "ids": [
+        208308
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/147.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Löhnberg": {
+      "ids": [
+        29185
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/148.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Löhne": {
+      "ids": [
+        28001
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/149.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Lörrach": {
+      "ids": [
+        208213,
+        208252,
+        208271,
+        208286
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/150.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Malente": {
+      "ids": [
+        27760
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/151.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Marburg an der Lahn": {
+      "ids": [
+        208129
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/152.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Marienberg": {
+      "ids": [
+        28336
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/153.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Markneukirchen": {
+      "ids": [
+        25054
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/154.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Markranstädt": {
+      "ids": [
+        25689
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/155.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Markt Indersdorf": {
+      "ids": [
+        208171
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/156.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Meine": {
+      "ids": [
+        23465
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/157.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Melle": {
+      "ids": [
+        27721
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/158.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Memmingen": {
+      "ids": [
+        23645,
+        24928,
+        29380
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/159.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Mengen": {
+      "ids": [
+        25011
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/160.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Mettlach": {
+      "ids": [
+        28128,
+        28818
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/161.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Meuselwitz": {
+      "ids": [
+        30335
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/162.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Mickhausen": {
+      "ids": [
+        27622
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/163.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Mittelangeln": {
+      "ids": [
+        28892
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/164.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Mittelherwigsdorf": {
+      "ids": [
+        208167
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/165.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Mohlsdorf-Teichwolframsdorf": {
+      "ids": [
+        27501,
+        29547
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/166.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Moormerland": {
+      "ids": [
+        208426
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/167.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Moosinning": {
+      "ids": [
+        24902
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/168.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Muldenhammer": {
+      "ids": [
+        25878,
+        29524
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/169.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Munich": {
+      "ids": [
+        24215
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/170.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Mühlhausen": {
+      "ids": [
+        29142
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/171.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "München, Landeshauptstadt": {
+      "ids": [
+        28230
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/172.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Nesse-Apfelstädt": {
+      "ids": [
+        23673,
+        26390,
+        27712
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/173.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Nettetal": {
+      "ids": [
+        208309
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/174.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Neu-Isenburg": {
+      "ids": [
+        208117
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/175.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Neuenkirchen-Vörden": {
+      "ids": [
+        208446
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/176.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Neuhaus am Rennweg": {
+      "ids": [
+        29378
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/177.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Neukieritzsch": {
+      "ids": [
+        24660,
+        27125
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/178.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Neumünster": {
+      "ids": [
+        208122,
+        208141,
+        208224,
+        208235,
+        208329,
+        208330,
+        208331
+      ],
+      "settled": 0,
+      "held": 7,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/179.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Neuried": {
+      "ids": [
+        208431,
+        208442
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/180.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Niederkrüchten": {
+      "ids": [
+        208234
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/181.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Niestetal": {
+      "ids": [
+        208432
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/182.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Nobitz": {
+      "ids": [
+        28815
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/183.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Nordstemmen": {
+      "ids": [
+        26127
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/184.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Northeim": {
+      "ids": [
+        26143
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/185.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Obersulm": {
+      "ids": [
+        208419,
+        208420,
+        208435,
+        208443
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/186.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Oederan": {
+      "ids": [
+        25216
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/187.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Oeversee": {
+      "ids": [
+        28859
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/188.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ottweiler": {
+      "ids": [
+        27245
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/189.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Pausa-Mühltroff": {
+      "ids": [
+        27603
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/190.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Pegau": {
+      "ids": [
+        26651
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/191.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Perl": {
+      "ids": [
+        208312
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/192.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Petershagen": {
+      "ids": [
+        208164
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/193.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Pforzheim": {
+      "ids": [
+        25118
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/194.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Pfungstadt": {
+      "ids": [
+        208216,
+        208231
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/195.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Preußisch Oldendorf": {
+      "ids": [
+        23807
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/196.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Pulheim": {
+      "ids": [
+        208222
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/197.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Pulsnitz": {
+      "ids": [
+        27993
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/198.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Rackwitz": {
+      "ids": [
+        30525
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/199.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Raschau-Markersbach": {
+      "ids": [
+        27284,
+        28477
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/200.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Regensburg": {
+      "ids": [
+        28560
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/201.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Reichenbach/Vogtland": {
+      "ids": [
+        27552
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/202.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Reken": {
+      "ids": [
+        26662,
+        208272,
+        208299
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/203.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Reutlingen": {
+      "ids": [
+        29206
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/204.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Rheinmünster": {
+      "ids": [
+        25588
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/205.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Riedstadt": {
+      "ids": [
+        208120,
+        208193,
+        208220,
+        208232,
+        208249
+      ],
+      "settled": 0,
+      "held": 5,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/206.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Rosenbach/Vogtl.": {
+      "ids": [
+        27373,
+        29488
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/207.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Roßwein": {
+      "ids": [
+        27877
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/208.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ruhla": {
+      "ids": [
+        29574
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/209.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Runkel": {
+      "ids": [
+        29350
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/210.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Römhild": {
+      "ids": [
+        25511,
+        27470
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/211.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Rüdesheim am Rhein": {
+      "ids": [
+        208265
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/212.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Rüsselsheim": {
+      "ids": [
+        208196
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/213.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schauenburg": {
+      "ids": [
+        27329
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/214.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schefflenz": {
+      "ids": [
+        208444,
+        208445,
+        208448
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/215.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schirgiswalde-Kirschau": {
+      "ids": [
+        24566,
+        26644
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/216.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schmalkalden": {
+      "ids": [
+        24305,
+        30185
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/217.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schmallenberg": {
+      "ids": [
+        23797,
+        208257
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/218.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schortens": {
+      "ids": [
+        29230
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/219.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schramberg": {
+      "ids": [
+        29559
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/220.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schwanewede": {
+      "ids": [
+        208175
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/221.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schwarzatal": {
+      "ids": [
+        27446
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/222.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schwarzenberg": {
+      "ids": [
+        28415
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/223.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schwentinental": {
+      "ids": [
+        26656,
+        28454
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/224.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schwerin": {
+      "ids": [
+        26947,
+        27773,
+        30222
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/225.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schöffengrund": {
+      "ids": [
+        26973,
+        29050
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/226.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Schönberg": {
+      "ids": [
+        28278
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/227.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Selfkant": {
+      "ids": [
+        208422
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/228.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Sinsheim": {
+      "ids": [
+        208211
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/229.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Solms": {
+      "ids": [
+        24433,
+        27834,
+        27967
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/230.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Sondershausen": {
+      "ids": [
+        28934
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/231.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Sonnenstein": {
+      "ids": [
+        30127
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/232.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Stadland": {
+      "ids": [
+        208424
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/233.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Stadtallendorf": {
+      "ids": [
+        27853
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/234.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Stapel": {
+      "ids": [
+        29500
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/235.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Stuttgart": {
+      "ids": [
+        208295,
+        208316
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/236.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Sundhagen": {
+      "ids": [
+        24282
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/237.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Sylt": {
+      "ids": [
+        26553,
+        29616,
+        30213,
+        208178
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/238.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Südbrookmerland": {
+      "ids": [
+        208447
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/239.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Südeichsfeld": {
+      "ids": [
+        26126,
+        26535
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/240.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Südheide": {
+      "ids": [
+        29768
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/241.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Teterow": {
+      "ids": [
+        28214
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/242.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Thedinghausen": {
+      "ids": [
+        27527
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/243.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Tiefenbach, Passau": {
+      "ids": [
+        25923
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/244.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Tonna": {
+      "ids": [
+        208434
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/245.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Torgau": {
+      "ids": [
+        30510
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/246.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Trebur": {
+      "ids": [
+        208266,
+        208311
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/247.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Trier": {
+      "ids": [
+        208146,
+        208238
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/248.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Uebigau-Wahrenbrück": {
+      "ids": [
+        29718
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/249.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Uetze": {
+      "ids": [
+        24721,
+        26296
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/250.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Ulm": {
+      "ids": [
+        208283
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/251.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Unstruttal": {
+      "ids": [
+        29259
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/252.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Unterwellenborn": {
+      "ids": [
+        26504
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/253.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Visselhövede": {
+      "ids": [
+        208123
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/254.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Vogtei": {
+      "ids": [
+        26943,
+        27839,
+        27974
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/255.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Vogtsburg": {
+      "ids": [
+        28026
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/256.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Vordorf": {
+      "ids": [
+        28588
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/257.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wachtberg": {
+      "ids": [
+        208163,
+        208174,
+        208189,
+        208259
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/258.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Walzbachtal": {
+      "ids": [
+        26466,
+        30452
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/259.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wanzleben-Börde": {
+      "ids": [
+        208421
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/260.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Warstein": {
+      "ids": [
+        208261
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/261.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wedemark": {
+      "ids": [
+        208436
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/262.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wegberg": {
+      "ids": [
+        208262,
+        208268,
+        208279,
+        208315
+      ],
+      "settled": 0,
+      "held": 4,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/263.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Weimar": {
+      "ids": [
+        208142,
+        208145,
+        208225,
+        208298,
+        208302
+      ],
+      "settled": 0,
+      "held": 5,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/264.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Weinstadt": {
+      "ids": [
+        30104
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/265.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Weiterstadt": {
+      "ids": [
+        208155,
+        208219,
+        208255
+      ],
+      "settled": 0,
+      "held": 3,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/266.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wendeburg": {
+      "ids": [
+        27368,
+        27703
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/267.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Werdau": {
+      "ids": [
+        27057
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/268.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wiedemar": {
+      "ids": [
+        30538
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/269.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wiesbaden": {
+      "ids": [
+        208150,
+        208169,
+        208198,
+        208205,
+        208229,
+        208306
+      ],
+      "settled": 0,
+      "held": 6,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/270.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wietmarschen": {
+      "ids": [
+        208186
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/271.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wilhelmshaven": {
+      "ids": [
+        25147
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/272.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Willich": {
+      "ids": [
+        208177
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/273.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Winterberg": {
+      "ids": [
+        208153
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/274.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Witten": {
+      "ids": [
+        208148
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/275.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wittlich": {
+      "ids": [
+        27730
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/276.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wolfsburg": {
+      "ids": [
+        24646,
+        30217
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/277.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wrestedt": {
+      "ids": [
+        29317,
+        30250
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/278.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Wurster Nordseeküste": {
+      "ids": [
+        24748,
+        27922
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/279.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Zeulenroda-Triebes": {
+      "ids": [
+        29667,
+        30498
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/280.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Zittau": {
+      "ids": [
+        26167,
+        28966
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/281.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Zweibrücken": {
+      "ids": [
+        28658
+      ],
+      "settled": 0,
+      "held": 1,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/282.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Zwickau": {
+      "ids": [
+        25917,
+        30126
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/283.json",
+      "licence": "No exact stored-value supplier admitted"
+    },
+    "Zwönitz": {
+      "ids": [
+        24734,
+        26263
+      ],
+      "settled": 0,
+      "held": 2,
+      "catalogue": "runs/specs/top15/de_p_counts/evidence/catalogues_city/284.json",
+      "licence": "No exact stored-value supplier admitted"
+    }
+  }
+}

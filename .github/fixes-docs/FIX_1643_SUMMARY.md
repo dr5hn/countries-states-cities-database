@@ -158293,3 +158293,7 @@ Rollback: revert this field patch and its additive ledger and events together.
 ## Germany parent routes: Bremen-Nord
 
 I add the statutory Bremen-Nord Stadtbezirk at level 3 under Bremen city at level 2. Burglesum and Vegesack retain their own Stadtteil class and level 4 and link to Nord. The official division regulation and municipal centre plan establish this intervening tier. The ledger de_h_finish_v6x retains all 55 route adjudications, including 53 holds.
+
+## German municipal own-part populations (de_p_counts_v6x)
+
+Four existing Gera Gemeindeteile receive their own literal main-residence count and reference year 2021 from the municipal CC BY table. Zons receives its own 2025 register total from Stadt Dormagen under dl-de/zero-2-0. The 444-row ledger records five changes and 439 holds. Counts are never summed across parts.
