@@ -2763,6 +2763,11 @@ GeoNames, https://download.geonames.org/export/dump/ , CC BY 4.0, https://creati
 Ethiopia COD-AB research, et_model_v6x
 Source: CSA (Central Statistics Agency) + Regional Bureau of Finance and Economic Development (BoFED), OCHA/HDX, Ethiopia - Subnational Administrative Boundaries.
 https://data.humdata.org/dataset/cod-ab-eth
-Licence: Creative Commons Attribution3.0 IGO, https://creativecommons.org/licenses/by/3.0/igo/legalcode
-Changes: candidate selection, containment and boundary-validity checks only; no geometry repair, coordinate derivation or stored dataset values admitted. Licence sections3(a)–(b) permit reproduction/distribution/adaptations with changes identified; section4 requires attribution, source/licence notices and no implied endorsement.
-The boundaries and names shown and the designations used on this data do not imply official endorsement or acceptance by the United Nations. Reference to contested areas is understood within the context of the Pretoria Agreement, Article10,2022.
+Licence: Creative Commons Attribution 3.0 IGO, https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Changes: candidate selection, containment and boundary-validity checks only; no geometry repair, coordinate derivation or stored dataset values admitted. Licence sections 3(a)–(b) permit reproduction/distribution/adaptations with changes identified; section 4 requires attribution, source/licence notices and no implied endorsement.
+The boundaries and names shown and the designations used on this data do not imply official endorsement or acceptance by the United Nations. Reference to contested areas is understood within the context of the Pretoria Agreement, Article 10, 2022.
+
+Ethiopia city charters, et_model_v6x
+Source: Addis Ababa City Government Revised Charter Proclamation 361/2003, as amended, https://fjli.gov.et/Tedocs/E83/C/ADDIS%20ABABA%20CITY%20GOVERNMENT%20REVISED%20CHARTER.pdf (SHA-256 a8c9e8d9839e817681cc18d889862a80b287b82c213d3c4506d3de2243fddd94), and Dire Dawa Government Charter Proclamation 416/2004, https://fjli.gov.et/Tedocs/E83/C/DIRE%20DAWA%20GOVERNMENT%20CHARTER%20PROCLAMATION.pdf (SHA-256 6f80718519c4853094eaeadb53ca546531004ec7588dbc4e974773f53c726920), both as published on fjli.gov.et.
+Basis: official legal texts, which Copyright Proclamation 410/2004 art. 5(b) excludes from copyright protection.
+Use: each charter supplies the type, type_local and level of its own city row, Addis Ababa (38587) and Dire Dawa (38622). No population, coordinate or table is copied. The source registry et_model_v6x.sources.json records each source's URL, size, SHA-256 and licence.
