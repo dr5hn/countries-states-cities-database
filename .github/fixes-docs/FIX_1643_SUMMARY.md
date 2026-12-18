@@ -158341,3 +158341,28 @@ The model keeps basic municipalities out of counties while allowing nonmunicipal
 
 
 Applied scope: this package admits only the own-category facts and genuine own-place additions listed in `eg_model_v6x.jsonl`. A branch in this table is a constraint, not evidence that a particular row follows it. No one-city-governorate equivalence or urban-containment exception is adopted. No qism is treated as a municipal hayy. Unproved depths, intervening counties and eight section parents remain held. Population remains open.
+
+## Ethiopia: regional model research (et_model_v6x)
+
+This package records the plan's regional model and row-specific holds. **Only the two chartered whole-city classifications are adopted.** All 180 identities, including the 34 stored zone rows, are preserved. Addis Ababa (38587) and Dire Dawa (38622) become `city / ከተማ / 1`; 178 existing classifications remain held. No county placement, county row or structural H correction is adopted. No zone is reinterpreted as its seat. The following table is a proposed branch crosswalk, not a certification of those rows.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| Regional state; Addis/Dire Dawa administration | states | Preserve current national/ISO exception categories, local official term such as ክልል, 1; “Contested” is never a fifteenth state |
+| Zone / ዞን under a region | counties | `administrative district / ዞን / 2`; local official language may require another term |
+| Nonmunicipal woreda / ወረዳ under zone | counties | `administrative district / ወረዳ / 3`; special/direct-region woreda 2 when its own legal instrument proves the skipped zone |
+| Incorporated urban town/city administration | cities | `municipality /` exact regional official urban-administration category; 3 below zone or 2 directly below region. A physical town is separately `city`, `town` or `locality` only when its own class/chain is proved |
+| Rural kebele basic local unit | cities | `municipality / ቀበሌ / 4` on region→zone→nonmunicipal-woreda→kebele branch; 3 after a direct-region woreda. This is a proposed basic-unit placement requiring the region's operative constitution/code binding |
+| Urban kebele / ward; sub-city | cities | `section /` exact official term; one below its verified immediate municipality/sub-city, not all at 4 |
+| Addis whole city / sub-city / lowest urban unit | cities | Whole city `city / ከተማ / 1` only for the chartered scope; sub-city `section / ክፍለ ከተማ / 2`; lowest unit 3 only from operative law. The 2003 charter says kebele; current woreda terminology/changes need later instruments, not an automatic substitution |
+| Dire Dawa whole city / qebele | cities | Charter whole city 1; charter qebele `section /` own official term, 2; later changes/urban versus rural scope must be checked |
+| Physical settlement inside a rural basic unit | cities | Own proved `city`, `town`, `village` or `locality`, one below that actual unit; no countrywide depth inferred from a PPL record |
+
+
+Oromia requires the revised regional Constitution art. 45 and zone/district/kebele chapters (arts. 70 onward), with its express power to establish other structures. Urban Proclamations 65/2003 and 116/2006 are repealed by 195/2015; no old urban category is applied here. Addis Ababa requires Charter 361/2003 and amendments 408/2004 and 1094/2018; 311/2003 is not used. Dire Dawa requires Charter 416/2004 and current urban/rural scope. Harari uses its own regional constitution; neither the Oromia chain nor a uniform town depth is imposed. Sidama, South West, South and Central Ethiopia require their own operative constitutions and the 2023 state-reform concordance; pre-SNNPR scope is not current proof. Contested ET99 creates no state.
+
+The federal 1995 Gazette articles 49–52 are historical numbering. The retained December 2026 amendment transcription maps old 49 to consolidated 48 and old 50–52 to 49–51, and inserts a new local-administration provision after old 50(4). The original amendment scan pages 6, 7 and 22 were visually checked against the 1995 text and the separate transcription: old 49 becomes consolidated 48; old 50–52 become 49–51. Old 49 gains the federal-city title and Dire Dawa provisions; old 50 gains a new paragraph 5 supporting region-specific local administrations. This does not impose a universal zone/woreda/town chain. The whole-city classifications use their own charter scope, reaffirmed by the 2023 executive laws; lower urban tiers remain held. The separate transcription is not used as an authenticated consolidated Gazette.
+
+Legal-text sources: [Federal Constitution](https://fjli.gov.et/Tedocs/E83/C/PROCLAMATION%20OF%20THE%20CONSTITUTION%20OF%20THE%20FEDERAL%20DEMOCRATIC%20REPUBLIC%20OF%20ETHIOPIA.pdf), [official regional/charter index](https://fjli.gov.et/Tedocs/E83C.php), [Oromia 195/2015](https://bssco.gov.et/seera/labsii/Labsii%20lak%20195%20bara%202008.pdf), [December amendment scan](https://newbusinessethiopia.com/wp-content/uploads/2026/12/Ethiopia-Constitutional_Amendment_Dec3-2026.pdf). The source registry `et_model_v6x.sources.json` records each cited source's URL, size, SHA-256 and licence; the source bodies are kept outside this repository. Copyright Proclamation 410/2004 art. 5(b) covers official legal texts, not ESS tables or geometry.
+
+Ethiopia's parent-link gate stays at 0 of 7. This package sets none of those seven links, and the ledger does not list them separately. A future positive structural decision requires the actual immediate unit and county chain with an own open point, not the absence of a municipal row. No current city link or scope is inferred from a zone item.
