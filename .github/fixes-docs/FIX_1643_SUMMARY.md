@@ -158425,3 +158425,7 @@ Businga (17240) is `municipality / commune / 3`. Decree 13/023 article 10(11) ex
 ## Bangladesh: individual municipal categories and official-name holds
 
 I classify 16 independently identified towns as paurashavas from their current LGD category entries. I assign level 4 to nine existing and two added municipalities with official upazila concordances. I correct two own GeoNames points, add four municipalities and apply seven exact 2022 municipal census cells, five existing and two added. I hold Nageswari, Morrelgonj, Gafargaon and Badarganj because their admitting LGD roster entries supply no official English name. The remaining additions retain their order. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository. Remaining scope and branch holds stay individual.
+
+## City translations: qualifiers and type words removed, follow-up
+
+I clean 2,762 city translation values on 2,448 rows in 5 country files that the first pass left: 138 bracketed gmina endings on Polish rows, 2,548 type words already removed from the same row's other languages, 56 type words on rows skipped before, and 20 qualifiers or type words on Nepal's rows added in #2506. I keep 196 uncertain or own-name values unchanged. The tr_clean2_v6x ledger records every before and after value and row hash. No migration events are added.
