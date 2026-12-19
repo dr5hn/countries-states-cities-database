@@ -158411,3 +158411,9 @@ Sources: Wikidata contributors, CC0 1.0, https://creativecommons.org/publicdomai
 ## City translations: qualifiers and type words removed
 
 I remove trailing bracket qualifiers from 1,191 city translations, replace 57 copied comma-qualified names with the bare name, remove 53 trailing comma qualifiers and remove 3,496 leading type words or disambiguation numbers that the name does not have, on 2,976 rows in 30 country files, including Nepal. I keep type words and numbers that belong to the name, descriptive labels and uncertain renderings, holding 11,940 values unchanged. No fit score or replacement label is used. The tr_clean_v6x ledger records these translation-only changes; no migration events are added.
+
+## Germany: 1990 territory proof and own-part populations
+
+The de_st_pop2_v6x ledger fills 181 Sachsen-Anhalt populations from each own ARIS unit on 30 September 2026 after checking current whole-former-municipality scope and the official since-1990 territorial-change and code-bridge tables. It holds 32 targets: 7 with unproved own scope, 17 with territorial change, and 8 without a qualified own unit. These checking sources supply no stored value. Dobien receives no Reinsdorf total. Five Wetterau counts remain the separately published 1 January 2026 cells, credited to Wetteraukreis-Der Kreisausschuss under its declared CC BY licence without a version.
+
+ARIS qualifies as an official estimate based on each unit’s own register count; only blocked residents are distributed proportionally. The publisher confirmed in writing on 16 Dec 2026. The blocked share remains unknown; exact reconciliation of all 218 municipality totals to 1,367 published units does not measure it. Only population and population_year change. No migration events are added. The source registry records URL, retrieval time, status, size, SHA-256 and licence for each cited read; evidence files stay outside the repository.
