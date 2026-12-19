@@ -158429,3 +158429,12 @@ I classify 16 independently identified towns as paurashavas from their current L
 ## City translations: qualifiers and type words removed, follow-up
 
 I clean 2,762 city translation values on 2,448 rows in 5 country files that the first pass left: 138 bracketed gmina endings on Polish rows, 2,548 type words already removed from the same row's other languages, 56 type words on rows skipped before, and 20 qualifiers or type words on Nepal's rows added in #2506. I keep 196 uncertain or own-name values unchanged. The tr_clean2_v6x ledger records every before and after value and row hash. No migration events are added.
+
+## Pakistan: completed source actions and proved field fills
+
+I add 162 own Wikidata items using their literal GeoNames codes, own points and settlement classes. I record 22 exact 2023 municipal population observations from [UNdata](https://data.un.org/Host.aspx?Content=UNdataUse), preserving differing figures and attributing UNdata. I classify Muzaffarabad and Mirpur as city / Municipal Corporation under AJK Local Government Act section 5(1)(f).
+
+I change 182 existing rows and add two classification events. I preserve unresolved county links, levels and parents. I adopt no exception.
+W rises from 293/491 to 455/491; P rises from 0/491 to 22/491; L rises from 276/491 to 278/491. C stays 0/276, D 272/491, H 0/4 and R 419/532. UNdata supplies exact own city-proper final 2023 census observations; the both-sexes total includes transgender persons. Official urban category entries are scope checks only. No differing population is replaced. The source registry records URL, retrieval time, status, size, SHA-256 and licence; source files remain outside the repository. The remaining source and scope limitations are documented; no country exception is adopted.
+
+I hold rows 85504, 85639, 85641 and 85682 because each own item has no P31. Their wikiDataId values remain as on master.

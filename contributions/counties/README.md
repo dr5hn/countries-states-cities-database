@@ -51,3 +51,5 @@ Import order is regions → subregions → countries → states → counties →
 are flat `json/counties.json`; every export format provides a separate counties dataset. Reverse sync preserves
 existing contribution field order, omitted nullable fields, and trailing-newline style while adding IDs. Older
 inputs with no counties table or source file remain supported.
+
+Pakistan: divisions, districts, tehsils and other official intervening units belong in this dataset below their ISO 3166-2 province or territory. County parents follow each unit's current legal branch; source ADM numbers do not establish national depth. A city links to its own containing county, while its parent_id remains a cities-table link.
