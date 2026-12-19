@@ -2824,3 +2824,38 @@ Pakistan — 27 Balochistan council category facts (pk_finish5_v6x)
 Source: Balochistan Local Government and Rural Development Department, Local Councils Election Cell, Detail of Local Councils (District-wise). https://lgrd.gob.pk/local-councels-elections-cell/ (retrieved 19 December 2026 UTC).
 Terms/source: https://lgrd.gob.pk/local-councels-elections-cell/ — individual official category facts only; no general open licence or prescribed credit wording asserted. Credit: Local Government and Rural Development Department, Government of Balochistan. Corroborating Quetta pages: https://lgrd.gob.pk/metropolitan-corporation-quetta/ and https://lgrd.gob.pk/meeting-regarding-comprehensive-planning-for-the-four-recently-established-town-municipal-corporations-and-172-urban-union-councils-in-district-quetta/ (same fact-only basis).
 Changes: type and type_local, where different, for rows 85353 Barkhan, 85360 Bela, 85385 Chaman, 85406 Dalbandin, 85416 Dera Bugti, 85432 Duki, 85442 Gadani, 85465 Harnai, 85495 Jiwani, 85507 Kalat, 85548 Khuzdar, 85584 Loralai, 85586 Mach, 85599 Mastung, 85651 Ormara, 85658 Pasni, 85672 Quetta, 85721 Sibi, 85727 Sohbatpur, 85731 Surab, 85755 Turbat, 85760 Usta Muhammad, 85761 Uthal, 85773 Ziarat, 165444 Dera Murad Jamali, 85552 Kohlu, 174118 Hub. No populations, names, points or bulk tables are copied.
+
+
+pk_districts_v6x — Pakistan district records and links
+Dataset: Pakistan administrative boundaries (COD-AB), version 01; humanitarian edition 11 September 2024, resource updated 18 December 2026.
+Data: https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/65ca8eca-f530-41c7-ba74-460881fc66eb/download/pak_admin_boundaries.geojson.zip
+Terms: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Credit: World Food Programme (WFP CO), Pakistan administrative boundaries, distributed by OCHA / Humanitarian Data Exchange, CC BY 3.0 IGO.
+Changes: CSC selected districts, crosswalked P-codes and ISO states, checked scope and containment, and linked settlements; no endorsement implied.
+Rows/fields: county ids 17000–17061, district identity, state grouping and scope; city ids 85329, 85330, 85333, 85334, 85336, 85337, 85338, 85339, 85340, 85341, 85343, 85344, 85345, 85346, 85347, 85349, 85351, 85354, 85355, 85359, 85363, 85364, 85366, 85367, 85369, 85370, 85371, 85373, 85377, 85378, 85380, 85382, 85383, 85386, 85387, 85388, 85389, 85390, 85392, 85393, 85394, 85399, 85400, 85403, 85407, 85408, 85409, 85411, 85414, 85421, 85425, 85426, 85428, 85429, 85431, 85433, 85434, 85435, 85438, 85439, 85440, 85441, 85446, 85447, 85448, 85449, 85451, 85452, 85453, 85455, 85460, 85461, 85462, 85464, 85466, 85467, 85469, 85470, 85471, 85473, 85476, 85477, 85480, 85482, 85483, 85484, 85485, 85486, 85488, 85492, 85496, 85499, 85500, 85503, 85505, 85506, 85508, 85510, 85512, 85513, 85517, 85519, 85520, 85522, 85524, 85525, 85526, 85527, 85528, 85529, 85532, 85534, 85536, 85538, 85539, 85541, 85542, 85545, 85546, 85547, 85555, 85557, 85558, 85559, 85560, 85561, 85564, 85567, 85573, 85580, 85582, 85583, 85587, 85589, 85592, 85593, 85594, 85595, 85596, 85597, 85598, 85601, 85603, 85606, 85607, 85608, 85609, 85613, 85616, 85617, 85619, 85620, 85621, 85622, 85624, 85626, 85631, 85632, 85633, 85636, 85639, 85641, 85642, 85644, 85647, 85651, 85652, 85653, 85655, 85657, 85659, 85660, 85662, 85663, 85664, 85665, 85667, 85670, 85676, 85678, 85681, 85685, 85686, 85687, 85689, 85694, 85697, 85701, 85705, 85709, 85712, 85714, 85715, 85719, 85722, 85729, 85733, 85734, 85736, 85738, 85741, 85744, 85745, 85746, 85747, 85750, 85751, 85752, 85753, 85754, 85756, 85762, 85768, 85769, 85770, 143765, 143767, 143770, 143771, 143774, 143779, 143780, 165443, 165445, 165448, 165450, 165454, 165455, 165463, 168148, 174119, 174120, county_id. No COD polygon centroid is copied as a point.
+
+Dataset: GeoNames Pakistan daily extract, retained 19 December 2026.
+Data: https://download.geonames.org/export/dump/PK.zip
+Terms: https://creativecommons.org/licenses/by/4.0/ ; https://www.geonames.org/export/
+Credit: GeoNames (www.geonames.org), CC BY 4.0.
+Changes: CSC selected each district's own ADM2 feature and formatted its coordinates to eight decimals, without moving the point.
+Rows/fields: county ids 17000–17061 except 17059, latitude and longitude; administrative-feature identities used to verify settlement county_id.
+
+Dataset: English Wikipedia own district articles, retrieved 20 December 2026 (India time).
+Data: https://en.wikipedia.org/wiki/Districts_of_Pakistan and the own article URLs enumerated in the pk_districts_v6x source registry.
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors, CC BY-SA 4.0; article histories identify contributors.
+Changes: CSC retained own English district titles, removed trailing disambiguators, and compared individual administrative scope facts.
+Rows/fields: county ids 17000–17061, name; own district administrative rosters corroborate scope. No table or population is imported.
+
+Dataset: Wikidata; individual own items in pk_districts_v6x source registry.
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata contributors, CC0.
+Rows/fields: county 17059 latitude and longitude from own Q112805 P625 (CC0), bound by its exact English district sitelink; wikiDataId for this own district item or where own P1566 equals the district's GeoNames ADM2 feature; direct P131 corroborates the specifically recorded near-edge settlement link.
+
+Dataset: timezone-boundary-builder 2026e (check only); IANA zone.tab.
+Data: https://github.com/evansiroky/timezone-boundary-builder/releases/tag/2026e ; https://data.iana.org/time-zones/tzdb/zone.tab
+Terms: https://opendatacommons.org/licenses/odbl/1-0/ ; https://data.iana.org/time-zones/tzdb/LICENSE
+Credit: timezone-boundary-builder contributors and OpenStreetMap contributors; IANA time zone database.
+Rows/fields: county ids 17000–17061, timezone Asia/Karachi; each own point checked inside its timezone polygon and PK's zone.tab entry.
