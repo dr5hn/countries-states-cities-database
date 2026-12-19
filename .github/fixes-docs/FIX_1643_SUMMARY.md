@@ -158382,3 +158382,20 @@ Rollback: revert this field patch, parent additions, additive ledger, source reg
 55 populated places receive local categories and municipal levels after own-code or independently proved own administrative place identity, exact official name, subject, own point and complete current classifier chain checks. Every followed annulment branch is retained, including unresolved branches. Official documents supply individual class facts under Civil Code article 1259(6)(1). 38 county links use proved existing county codes or linked same-code siblings. 0 immediate city-table parent links are added.
 
 Names, translations, points, populations, item identifiers and all frozen recall pairings remain unchanged. The combined ru_build1_v6x ledger covers all 5269 existing rows. 1681 rows still lack a local class or municipal depth. Regional equivalence, current reform and missing-parent dependencies remain open; no new exception is adopted.
+
+## DE and PL translations
+
+I fill translations on 5 DE and 501 PL rows following the repository's #1643 translation rule: the verified own-item label, disambiguators and extra leading type words removed, checked against the record name; otherwise the name for Latin-script languages, otherwise omit the key. German names that differ match the own item's German Wikipedia title.
+
+I use 3879 labels as is, clean 284, replace 66 with the record name and leave out 35. Missing source labels remain absent. I hold Dominów (202767), Godziszów Trzeci (202384), Piszczac (213146) and Rychtal (213147). No other field or row changes.
+
+Every sweep11 numerator, denominator, residual ID, invalid-stored set, frozen recall pairing and hierarchy cohort stays unchanged.
+
+| Country | W | P | T | L | D | C | H | R | Z |
+|---|---|---|---|---|---|---|---|---|---|
+| DE | 7336/7601 | 6403/7601 | 7601/7601 | 7279/7601 | 7279/7601 | 7079/7097 | 951/1004 | 7178/7236 | 7178/7178 |
+| PL | 4983/5066 | 4429/5066 | 5066/5066 | 4986/5066 | 4986/5066 | 4888/4888 | 2701/2720 | 2484/2509 | 2484/2484 |
+
+The tr_fill_v6x ledger records 506 changes and four holds. Its source registry tr_fill_v6x.sources.json records each cited Wikidata read (URL, retrieval time, status, size, SHA-256 and licence); the evidence files themselves are kept outside this repository. Revert the patch to roll back; no IDs change.
+
+The fixed sweep11 semantic sample S remains 60/60 in both DE and PL; changed sample translations follow the same verified own-item rule. No sample is redrawn.
