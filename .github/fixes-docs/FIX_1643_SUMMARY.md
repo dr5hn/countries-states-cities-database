@@ -158399,3 +158399,11 @@ Every sweep11 numerator, denominator, residual ID, invalid-stored set, frozen re
 The tr_fill_v6x ledger records 506 changes and four holds. Its source registry tr_fill_v6x.sources.json records each cited Wikidata read (URL, retrieval time, status, size, SHA-256 and licence); the evidence files themselves are kept outside this repository. Revert the patch to roll back; no IDs change.
 
 The fixed sweep11 semantic sample S remains 60/60 in both DE and PL; changed sample translations follow the same verified own-item rule. No sample is redrawn.
+
+## Russia frozen recall reconciliation
+
+Corrected 22 existing populated-place rows from their own Wikidata identities, literal official OKTMO codes, Russian names and subjects. English names follow own English article titles or own item labels. Seven Volgograd populated places receive their own settlement categories and proper names. Wrong stored points are replaced by literal active own CC0 coordinates. Translations use attested own unqualified labels or aliases where available; otherwise the existing master value is retained, or the language is omitted. No settlement is added and no frozen population is imported.
+
+Frozen recall changes from 4402/4619 to 4423/4619, a net gain of 21. There are 0 lost pairs. 196 frozen features remain unresolved. No exception is adopted. Every frozen feature has an individual reconciliation and next route. Official current-reform, missing-identity, own containment and complete addition routes remain open. The existing population disposition and six settled timezone comparator decisions remain in force.
+
+Sources: Wikidata contributors, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ . GeoNames frozen benchmark, CC BY 4.0, https://www.geonames.org/export/ . Official OKTMO category facts, official-document exclusion under Civil Code article 1259(6)(1). No geometry or official population is imported. Evidence and migration pins are recorded in ru_recall_v6x.jsonl and its source registry.
