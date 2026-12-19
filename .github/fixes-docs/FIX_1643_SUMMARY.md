@@ -158407,3 +158407,7 @@ Corrected 22 existing populated-place rows from their own Wikidata identities, l
 Frozen recall changes from 4402/4619 to 4423/4619, a net gain of 21. There are 0 lost pairs. 196 frozen features remain unresolved. No exception is adopted. Every frozen feature has an individual reconciliation and next route. Official current-reform, missing-identity, own containment and complete addition routes remain open. The existing population disposition and six settled timezone comparator decisions remain in force.
 
 Sources: Wikidata contributors, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ . GeoNames frozen benchmark, CC BY 4.0, https://www.geonames.org/export/ . Official OKTMO category facts, official-document exclusion under Civil Code article 1259(6)(1). No geometry or official population is imported. Evidence and migration pins are recorded in ru_recall_v6x.jsonl and its source registry.
+
+## City translations: qualifiers and type words removed
+
+I remove trailing bracket qualifiers from 1,191 city translations, replace 57 copied comma-qualified names with the bare name, remove 53 trailing comma qualifiers and remove 3,496 leading type words or disambiguation numbers that the name does not have, on 2,976 rows in 30 country files, including Nepal. I keep type words and numbers that belong to the name, descriptive labels and uncertain renderings, holding 11,940 values unchanged. No fit score or replacement label is used. The tr_clean_v6x ledger records these translation-only changes; no migration events are added.
