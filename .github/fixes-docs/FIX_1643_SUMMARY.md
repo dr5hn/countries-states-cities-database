@@ -158385,15 +158385,17 @@ Names, translations, points, populations, item identifiers and all frozen recall
 
 ## DE and PL translations
 
-I fill translations on 5 DE rows and 501 PL rows from each row's own Wikidata labels. I keep the existing language keys and copy labels exactly. Every other field stays unchanged.
+I fill translations on 5 DE and 501 PL rows following the repository's #1643 translation rule: the verified own-item label, disambiguators and extra leading type words removed, checked against the record name; otherwise the name for Latin-script languages, otherwise omit the key. German names that differ match the own item's German Wikipedia title.
 
-I leave 4 rows unfilled. Godziszów Trzeci (202384): wrong or unproved place class; Dominów (202767): missing Earth point or point far from row; Piszczac (213146): no own wikiDataId; Rychtal (213147): no own wikiDataId.
+I use 3879 labels as is, clean 284, replace 66 with the record name and leave out 35. Missing source labels remain absent. I hold Dominów (202767), Godziszów Trzeci (202384), Piszczac (213146) and Rychtal (213147). No other field or row changes.
 
-Every sweep11 gate has the same numerator, denominator and residual IDs before and after. Frozen recall pairings and hierarchy cohorts also stay unchanged.
+Every sweep11 numerator, denominator, residual ID, invalid-stored set, frozen recall pairing and hierarchy cohort stays unchanged.
 
 | Country | W | P | T | L | D | C | H | R | Z |
 |---|---|---|---|---|---|---|---|---|---|
 | DE | 7336/7601 | 6403/7601 | 7601/7601 | 7279/7601 | 7279/7601 | 7079/7097 | 951/1004 | 7178/7236 | 7178/7178 |
 | PL | 4983/5066 | 4429/5066 | 5066/5066 | 4986/5066 | 4986/5066 | 4888/4888 | 2701/2720 | 2484/2509 | 2484/2484 |
 
-The tr_fill_v6x ledger records 506 changed rows and 4 holds. Its source registry retains exactly the evidence cited by the decisions. Missing language labels stay absent.
+The tr_fill_v6x ledger records 506 changes and four holds. Its source registry tr_fill_v6x.sources.json records each cited Wikidata read (URL, retrieval time, status, size, SHA-256 and licence); the evidence files themselves are kept outside this repository. Revert the patch to roll back; no IDs change.
+
+The fixed sweep11 semantic sample S remains 60/60 in both DE and PL; changed sample translations follow the same verified own-item rule. No sample is redrawn.
