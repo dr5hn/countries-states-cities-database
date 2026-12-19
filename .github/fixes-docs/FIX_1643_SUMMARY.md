@@ -158441,7 +158441,7 @@ I hold rows 85504, 85639, 85641 and 85682 because each own item has no P31. Thei
 
 ## Nigeria: remaining source routes and own values
 
-652 existing records receive independently bound own Wikidata items. GeoNames original own keys and the national external-identifier index are checked independently of English articles; literal item classes, independently checked own ancestry and separate current INEC keys distinguish LGAs from settlements. No existing item is replaced.
+652 existing records receive independently bound own Wikidata items. GeoNames original own keys and the national external-identifier index are checked independently of English articles; literal item classes, independently checked own ancestry and separate current INEC keys distinguish LGAs from settlements. Fourteen settlement items have no class statement (for example Anchau 76772, Q49277174, and Kumo 76993, Q49277778); each is bound instead by its exact GeoNames feature code, its own name and its original point, as the ledger's own_scope_class_note records. No existing item is replaced.
 
 Seven empty LGA populations receive their own July 2020 US Census Bureau BTOTL estimates from the previously admitted CC BY 4.0 edition. A dated IOM report supplies the Tarmua/Tarmuwa identity check only. Bori and Umundugba retain their settlement categories and receive proved level-3 immediate LGA branches. Only those two classification decisions add identity events. No rows are added or removed. School location wording for Obudu and Ikom is retained as a lead; it does not prove the current legal category.
 
