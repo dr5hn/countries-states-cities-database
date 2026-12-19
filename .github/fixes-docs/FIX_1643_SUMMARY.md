@@ -158438,3 +158438,11 @@ I change 182 existing rows and add two classification events. I preserve unresol
 W rises from 293/491 to 455/491; P rises from 0/491 to 22/491; L rises from 276/491 to 278/491. C stays 0/276, D 272/491, H 0/4 and R 419/532. UNdata supplies exact own city-proper final 2023 census observations; the both-sexes total includes transgender persons. Official urban category entries are scope checks only. No differing population is replaced. The source registry records URL, retrieval time, status, size, SHA-256 and licence; source files remain outside the repository. The remaining source and scope limitations are documented; no country exception is adopted.
 
 I hold rows 85504, 85639, 85641 and 85682 because each own item has no P31. Their wikiDataId values remain as on master.
+
+## Nigeria: remaining source routes and own values
+
+652 existing records receive independently bound own Wikidata items. GeoNames original own keys and the national external-identifier index are checked independently of English articles; literal item classes, independently checked own ancestry and separate current INEC keys distinguish LGAs from settlements. Fourteen settlement items have no class statement (for example Anchau 76772, Q49277174, and Kumo 76993, Q49277778); each is bound instead by its exact GeoNames feature code, its own name and its original point, as the ledger's own_scope_class_note records. No existing item is replaced.
+
+Seven empty LGA populations receive their own July 2020 US Census Bureau BTOTL estimates from the previously admitted CC BY 4.0 edition. A dated IOM report supplies the Tarmua/Tarmuwa identity check only. Bori and Umundugba retain their settlement categories and receive proved level-3 immediate LGA branches. Only those two classification decisions add identity events. No rows are added or removed. School location wording for Obudu and Ikom is retained as a lead; it does not prove the current legal category.
+
+GeoNames and original GRID3 2020 are CC BY 4.0; original OCHA is CC BY 3.0 IGO; OAD is CC BY 4.0; Wikidata is CC0. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. The files stay outside the repository. Unsettled rows remain held; no new denominator exception is adopted.
