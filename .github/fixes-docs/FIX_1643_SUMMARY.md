@@ -158450,3 +158450,11 @@ GeoNames and original GRID3 2020 are CC BY 4.0; original OCHA is CC BY 3.0 IGO; 
 ## Nigeria: 135 own-LGA populations and two own items corrected
 
 135 proved LGA records replace inherited town counts or older figures with exact U.S. Census Bureau July 2020 Age-Sex BTOTL estimates and population_year 2020. Old values, introducing commits, complete row hashes and exact cells are in ng_tail2_v6x. Maiduguri, Port Harcourt and Shomolu remain unchanged. Dawakin Kudu and Dawakin Tofa receive their exclusive own LGA items: INEC own-office pages explicitly pair Dawaki and Dawakin spellings. No identity events are added. Existing USCB edition attribution applies. The registry records each read: URL, retrieval time, status, size, SHA-256 and licence; files stay outside the repository.
+
+## Pakistan: 36 municipal categories from AJK and Balochistan
+
+I correct type and type_local for 36 existing own settlements using the AJK Local Government notification of 14 October 2022 and the Balochistan Local Councils Election Cell district-wise category list. Original GeoNames settlement keys bind 34 places; Hub and Kohlu use their own stored settlement Wikidata keys. Utal is an explicit own alias of Uthal. The accepted Pakistan mapping makes corporations city and committees town. I add 36 classification events and no counties. I hold levels and county/parent links without a complete current branch.
+
+The [ledger](ledgers/pk_finish5_v6x.jsonl) records exact before/after values and row hashes; its source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. The source files stay outside the repository. I credit both official category sources in SOURCES.txt. Direct official-index discovery replaces blocked search-engine discovery; remaining rows and actions are reviewed separately and no exception is adopted.
+
+I fill four own Wikidata items without P31 using their exact original GeoNames P1566 codes, own names and P625 points within 5 km, with no other contribution row holding the items. The proposal changes 39 rows and 72 fields, with 36 classification events. Item fills alone add no identity events.
