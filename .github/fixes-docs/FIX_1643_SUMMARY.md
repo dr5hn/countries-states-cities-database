@@ -158551,6 +158551,12 @@ I link 37 additional unchanged settlements and retain all 232 previous links. C 
 
 The new county row is canonical for each district. Administrative-role duplicate city rows 85757 Umarkot, 85640 Nawabshah are retained until the next major version. I add no identity events for county additions or county_id fills. The pk_districts3_v6x ledger records complete before/after rows, hashes and individual proofs; its registry records each read's URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository.
 
+## India: eight eponymous principal-place ULB classifications (in_ulb_v6x)
+
+I classify Banswada, Kuppam, Manthani, Peddapalli, Podili, Narsampet, Nakrekal and Kothakota as municipality at level 3. Podili retains the independently corroborated local category nagar panchayat; the other seven take municipality. Each row has its own 2011 Census code, an explicit LGD village-to-land-region and land-region-to-ULB coverage chain in its own state/district/subdistrict, and current municipal corroboration without an unresolved merger or category conflict. This applies the accepted India model to the eponymous principal place; it does not equate historical and municipal extents or a covered ward with the whole municipality.
+
+I retain the independently proved district county links and leave population scope, names, points, translations and Wikidata identity unchanged. No rows are added. Twelve of the twenty current ULB binding candidates remain held for missing or conflicting coverage, merger notices or unresolved categories. Each changed row receives one classification event. The in_ulb_v6x ledger stores before/after rows, field changes and hashes. Its registry records each read: URL, retrieval time, status, size, SHA-256 and licence; evidence files stay outside the repository. LGD evidence is the retained 12 October 2026 edition; live export requires CAPTCHA.
+
 ## China own-item and population families
 
 I finish the official-code and exact Chinese-name/parent item joins and the proved-own-item population edition. I update 589 existing rows with independently admitted scalar values. The [cn_items2_v6x ledger](ledgers/cn_items2_v6x.jsonl) records each value and its own-unit proof. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. No rows are added and no classes or hierarchy links change.
