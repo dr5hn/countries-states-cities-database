@@ -3118,3 +3118,303 @@ Dataset: GeoNames Russia dump, used for own-feature alias and duplicate/history 
 Data: https://download.geonames.org/export/dump/RU.zip
 Terms: https://creativecommons.org/licenses/by/4.0/
 Credit: GeoNames, https://www.geonames.org/
+
+Digital Agency ABR category code list (jp_finish_v6x)
+Dataset: Official town-master category definitions, code 1: 大字・町.
+Data: https://www.digital.go.jp/policies/base_registry_address/csv-format-change/summary
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Source: Digital Agency, processed by CSC. PDL 1.0 / CC BY 4.0 compatible; no endorsement.
+Supplies: type_local on the 17 section rows of jp_finish_v6x (63501, 63757, 63973, 64006, 64073, 64317, 64488, 64733, 64737, 220206, 220216, 220222, 220224, 220225, 220226, 220227, 220352); category mapping for their section type. MIC municipality 63418 is not among them.
+
+Japan Local Autonomy Act, article 260 (jp_finish_v6x)
+Dataset: Official legal text, Act 67 of 1947, retained consolidation.
+Data: https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067
+Terms: https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000048 (Copyright Act article 13: official legal text excluded from copyright)
+Credit: Source: e-Gov, Local Autonomy Act article 260; individual statutory town-area category facts applied by CSC.
+Supplies: statutory town-area mapping on the 17 section rows of jp_finish_v6x (63501, 63757, 63973, 64006, 64073, 64317, 64488, 64733, 64737, 220206, 220216, 220222, 220224, 220225, 220226, 220227, 220352). No coordinate or population supplied.
+
+Digital Agency Address Base Registry (jp_finish_v6x)
+Dataset: Complete town master.
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Source: Digital Agency Address Base Registry, processed for CSC. PDL 1.0, CC BY 4.0 compatible; no endorsement.
+Supplies: 17 proved section type/type_local values (the rows listed above) and their immediate municipality relationships; the municipalities 63418 and 220232 use MIC instead; added cities 220200-220231 native names and categories, their parent relationships where proved, and their names except the own-English-article name on 220226.
+
+GeoNames (jp_finish_v6x)
+Dataset: cities1000, frozen complete reference edition.
+Data: https://download.geonames.org/export/dump/cities1000.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, CC BY 4.0; CSC selects own named features and formats points to eight decimals.
+Supplies: added cities 220200-220231 own coordinates; unchanged original features checked for existing rows.
+
+Statistics Bureau of Japan, 2020 Population Census table 2 (jp_finish_v6x)
+Data: https://www.e-stat.go.jp/gis/statmap-search?type=1
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Statistics Bureau of Japan, 2020 Population Census, processed by CSC. Government Standard Terms 2.0, CC BY 4.0 compatible.
+Supplies: population and population_year only for the exact own-row cells listed below. Census geography is used for own-area checking only.
+
+Wikidata own-place items (jp_finish_v6x)
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q671040.json (and the other own-item reads listed below).
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata, CC0; own identities verified by CSC.
+Supplies: verified wikiDataId bindings: 63973 Q35730158, 64006 Q3317299, 64317 Q11490891, 64488 Q49369170, 64733 Q49371929, 63418 Q671040, 220206 Q11480708, 220216 Q11613640, 220224 Q11434643, 220225 Q11434712, 220226 Q11537734, 220232 Q1350724; also cities 220226 and 220232 names from their own English sitelink titles, dropping unused trailing qualifiers; city 220232 coordinates from its own P625; other item coordinates are checks only.
+
+Ministry of Internal Affairs and Communications, Japanese local-government code roster (jp_finish_v6x)
+Data: https://www.soumu.go.jp/main_content/000925835.xlsx
+Terms: https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html
+Credit: Source: Ministry of Internal Affairs and Communications, processed by CSC; PDL 1.0 / CC BY 4.0 compatible, no endorsement.
+Supplies: cities 63418 and 220232 native, type, type_local and level, matched by their own codes 143821 and 465054 and their own current extents.
+220200 sources/finish2_table2_36.csv line 1585
+220201 sources/finish2_table2_43.csv line 3238
+220202 sources/finish2_table2_37.csv line 943
+220203 sources/finish2_table2_16.csv line 3669
+220205 sources/finish2_table2_22.csv line 5005
+220206 sources/finish2_table2_13.csv line 461
+220207 sources/finish2_table2_16.csv line 3670
+220208 sources/finish2_table2_06.csv line 3813
+220209 sources/finish2_table2_08.csv line 4774
+220210 sources/finish2_table2_01.csv line 20560
+220211 sources/finish2_table2_01.csv line 21450
+220212 sources/finish2_table2_01.csv line 20631
+220213 sources/finish2_table2_01.csv line 23480
+220214 sources/finish2_table2_01.csv line 24237
+220215 sources/finish2_table2_01.csv line 20775
+220217 sources/finish2_table2_40.csv line 8541
+220218 sources/finish2_table2_36.csv line 1628
+220219 sources/finish2_table2_36.csv line 1635
+220220 sources/finish2_table2_30.csv line 1707
+220221 sources/finish2_table2_46.csv line 1606
+220223 sources/finish2_table2_22.csv line 5119
+220224 sources/finish2_table2_13.csv line 2736
+220225 sources/finish2_table2_13.csv line 2737
+220226 sources/finish2_table2_13.csv line 2073
+220227 sources/finish2_table2_12.csv line 2030
+220228 sources/finish2_table2_12.csv line 6551
+220229 sources/finish2_table2_12.csv line 6565
+220230 sources/finish2_table2_43.csv line 2965
+220231 sources/finish2_table2_01.csv line 20593
+
+Statistics Bureau of Japan, 2020 Population Census b01_01 (jp_finish_v6x)
+Dataset: Population and households, current municipalities, 2020-10-01.
+Data: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Statistics Bureau of Japan, 2020 Population Census; processed by CSC. Government Standard Terms 2.0 / CC BY 4.0 compatible.
+Supplies: city 220232 population 11858 and population_year 2020, exact H4028, current municipality 46505, 屋久島町; not an old-territory or subarea total.
+
+Narusawa locality (jp_finish_v6x)
+Dataset: Digital Agency retained complete town master; GeoNames full Japan; Statistics Bureau 2020 Population Census table 2, Yamanashi.
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Data: https://download.geonames.org/export/dump/JP.zip
+Data: https://www.e-stat.go.jp/gis/statmap-search?type=1
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Terms: https://creativecommons.org/licenses/by/4.0/
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Digital Agency Address Base Registry, PDL 1.0; GeoNames, CC BY 4.0; Statistics Bureau of Japan, 2020 Population Census, Government Standard Terms 2.0, CC BY 4.0 compatible; processed by CSC, no endorsement.
+Supplies: city 220233 name/native from complete own ABR record 194298/0000102; coordinates from own GeoNames feature 10799597; population 1711 and population_year 2020 from physical CSV line 1466, municipality 19429, area 0010, level 2, unsuppressed/uncombined total column 11.
+
+Wikidata own Japan items (jp_finish_v6x)
+Dataset: Wikidata literal own items, original GeoNames feature identities.
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: Wikidata structured data CC0; GeoNames CC BY 4.0.
+Supplies: wikiDataId and own English Wikipedia title where present for cities 63251, 63360, 63362, 63376, 63415, 63428, 63441, 63448, 63494, 63501, 63513, 63526, 63553, 63561, 63575, 63596, 63620, 63675, 63689, 63693, 63697, 63704, 63705, 63708, 63709, 63712, 63720, 63734, 63757, 63759, 63767, 63799, 63829, 63840, 63847, 63849, 63873, 63883, 63915, 63917, 63931, 63938, 63950, 63955, 63958, 63968, 63989, 64021, 64036, 64042, 64073, 64081, 64088, 64112, 64119, 64135, 64147, 64154, 64190, 64202, 64211, 64232, 64235, 64255, 64258, 64311, 64318, 64329, 64332, 64335, 64347, 64351, 64352, 64361, 64362, 64365, 64372, 64378, 64444, 64456, 64463, 64465, 64468, 64482, 64499, 64510, 64524, 64533, 64543, 64551, 64556, 64559, 64581, 64586, 64589, 64618, 64625, 64640, 64649, 64658, 64663, 64681, 64683, 64692, 64693, 64712, 64736, 64747, 213582, 213620, 213633. GeoNames original own codes, names and points validate identity; original stored points retained.
+Katsuren-haebaru 63757: section / 大字・町 from Digital Agency Address Base Registry category 1/status 1, PDL 1.0, and Local Autonomy Act article 260; parent Uruma 64600 and level 3 from own code 472131. Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip ; terms: https://www.digital.go.jp/policies/base_registry_address_tos ; credit: Source Digital Agency, processed by CSC, no endorsement.
+
+Existing current Japan municipalities (jp_finish_v6x)
+Dataset: MIC current local-government code roster; Statistics Bureau 2020 Population Census table 1-1; GeoNames original own features; Wikidata own items.
+Data: https://www.soumu.go.jp/main_content/000925835.xlsx
+Terms: https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html
+Data: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0
+Terms: https://www.e-stat.go.jp/terms-of-use
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Source MIC, PDL 1.0; Statistics Bureau, Government Standard Terms 2.0, CC BY 4.0 compatible; GeoNames, CC BY 4.0; Wikidata, CC0; processed by CSC, no endorsement.
+Supplies: cities 63840, 63950, 63989, 64088, 64255, 64311, 64362, 64589, 64640; official native and exact current class/local type/level from MIC; own English title and renamed-row Japanese/Simplified Chinese labels from Wikidata; population/year only on safe equal/empty exact own census cells. Original own GeoNames points are retained.
+63840 population unchanged
+63950 population unchanged
+63989 population unchanged
+64088 population unchanged
+64255 H855
+64311 H62
+64362 population unchanged
+64589 population unchanged
+64640 H1915
+
+Current Japan municipalities (jp_finish_v6x)
+Dataset: MIC current local-government code roster; GeoNames complete Japan; Wikidata literal own items; Statistics Bureau 2020 Population Census table 1-1.
+Data: https://www.soumu.go.jp/main_content/000925835.xlsx
+Terms: https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Data: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0
+Terms: https://www.e-stat.go.jp/terms-of-use
+Credit: Source: MIC, PDL 1.0; GeoNames, CC BY 4.0; Wikidata, CC0; Statistics Bureau of Japan, 2020 Population Census, Government Standard Terms 2.0, CC BY 4.0 compatible; processed by CSC, no endorsement.
+Supplies: cities 220234, 220235, 220236, 220237, 220238, 220239, 220240, 220241, 220242, 220243, 220244, 220245, 220246, 220247, 220248, 220249, 220250, 220251, 220252, 220253, 220254, 220255, 220256, 220257, 220258, 220259, 220260, 220261, 220262, 220263, 220264, 220265, 220266, 220267, 220268, 220269, 220270, 220271, 220272, 220273, 220274, 220275, 220276, 220277, 220278, 220279, 220280, 220281, 220282, 220283, 220284, 220285, 220286, 220287, 220288, 220289, 220290, 220291, 220292, 220293, 220294, 220295, 220296, 220297, 220298, 220299, 220300, 220301, 220302, 220303, 220304, 220305, 220306, 220307, 220308, 220309, 220310, 220311, 220312, 220313, 220314, 220315, 220316, 220317, 220318, 220319, 220320, 220321, 220322, 220323, 220324, 220325, 220326, 220327, 220328, 220329, 220330, 220331, 220332, 220333, 220334, 220335, 220336, 220337, 220338, 220339, 220340, 220341, 220342, 220343, 220344, 220345, 220346, 220347; MIC native, fallback name and exact class/local type/level; own English Wikipedia title where present and wikiDataId from Wikidata; own GeoNames points except the explicitly listed own Wikidata P625 alternatives below; exact census cell population/year where present.
+220234 sources/finish3_JP.zip H1494
+220235 sources/finish3_JP.zip H2696
+220236 sources/finish3_JP.zip H2932
+220237 sources/finish3_JP.zip H1486
+220238 sources/finish3_JP.zip H2744
+220239 sources/finish5_items/Q1156290.json H3236
+220240 sources/finish3_JP.zip H3912
+220241 sources/finish3_JP.zip H3784
+220242 sources/finish3_JP.zip H4034
+220243 sources/finish3_JP.zip H3589
+220244 sources/finish3_JP.zip H3904
+220245 sources/finish5_items/Q1205014.json H3129
+220246 sources/finish3_JP.zip H634
+220247 sources/finish3_JP.zip H1099
+220248 sources/finish3_JP.zip H4069
+220249 sources/finish3_JP.zip H1702
+220250 sources/finish3_JP.zip H3755
+220251 sources/finish3_JP.zip H1352
+220252 sources/finish3_JP.zip H1356
+220253 sources/finish3_JP.zip H2694
+220254 sources/finish3_JP.zip H1287
+220255 sources/finish3_JP.zip H3673
+220256 sources/finish3_JP.zip H2828
+220257 sources/finish3_JP.zip H3911
+220258 sources/finish3_JP.zip H2402
+220259 sources/finish3_JP.zip H3128
+220260 sources/finish3_JP.zip H3913
+220261 sources/finish3_JP.zip H3921
+220262 sources/finish3_JP.zip H4074
+220263 sources/finish3_JP.zip H3906
+220264 sources/finish3_JP.zip H3492
+220265 sources/finish3_JP.zip H2842
+220266 sources/finish5_items/Q633422.json H3675
+220267 sources/finish3_JP.zip H110
+220268 sources/finish3_JP.zip H307
+220269 sources/finish3_JP.zip H737
+220270 sources/finish3_JP.zip H408
+220271 sources/finish3_JP.zip H1225
+220272 sources/finish5_items/Q1203689.json H1214
+220273 sources/finish3_JP.zip H1210
+220274 sources/finish3_JP.zip H486
+220275 sources/finish3_JP.zip H625
+220276 sources/finish3_JP.zip H407
+220277 sources/finish3_JP.zip H136
+220278 sources/finish3_JP.zip H144
+220279 sources/finish5_items/Q1355506.json H227
+220280 sources/finish3_JP.zip H252
+220281 sources/finish3_JP.zip H139
+220282 sources/finish3_JP.zip H180
+220283 sources/finish3_JP.zip H126
+220284 sources/finish3_JP.zip H169
+220285 sources/finish3_JP.zip H149
+220286 sources/finish3_JP.zip H257
+220287 sources/finish3_JP.zip H342
+220288 sources/finish3_JP.zip H115
+220289 sources/finish3_JP.zip H259
+220290 sources/finish3_JP.zip H237
+220291 sources/finish3_JP.zip H238
+220292 sources/finish3_JP.zip H96
+220293 sources/finish3_JP.zip H256
+220294 sources/finish3_JP.zip H204
+220295 sources/finish3_JP.zip H241
+220296 sources/finish3_JP.zip H120
+220297 sources/finish3_JP.zip H162
+220298 sources/finish3_JP.zip H150
+220299 sources/finish3_JP.zip H192
+220300 sources/finish3_JP.zip H146
+220301 sources/finish5_items/Q1355583.json H226
+220302 sources/finish3_JP.zip H176
+220303 sources/finish3_JP.zip H240
+220304 sources/finish3_JP.zip H164
+220305 sources/finish3_JP.zip H156
+220306 sources/finish3_JP.zip H134
+220307 sources/finish3_JP.zip H137
+220308 sources/finish3_JP.zip H219
+220309 sources/finish3_JP.zip H142
+220310 sources/finish3_JP.zip H239
+220311 sources/finish3_JP.zip H119
+220312 sources/finish3_JP.zip H122
+220313 sources/finish3_JP.zip H123
+220314 sources/finish3_JP.zip H116
+220315 sources/finish3_JP.zip H138
+220316 sources/finish3_JP.zip H574
+220317 sources/finish3_JP.zip H94
+220318 sources/finish3_JP.zip H160
+220319 sources/finish3_JP.zip H415
+220320 sources/finish3_JP.zip H105
+220321 sources/finish3_JP.zip H155
+220322 sources/finish3_JP.zip H165
+220323 sources/finish3_JP.zip H311
+220324 sources/finish3_JP.zip H172
+220325 sources/finish3_JP.zip H154
+220326 sources/finish3_JP.zip H132
+220327 sources/finish3_JP.zip H3908
+220328 sources/finish3_JP.zip H716
+220329 sources/finish3_JP.zip H3519
+220330 sources/finish3_JP.zip H1830
+220331 sources/finish3_JP.zip H258
+220332 sources/finish3_JP.zip H236
+220333 sources/finish3_JP.zip H2189
+220334 sources/finish3_JP.zip H2184
+220335 sources/finish3_JP.zip H2185
+220336 sources/finish3_JP.zip H2186
+220337 sources/finish3_JP.zip H2195
+220338 sources/finish3_JP.zip H2187
+220339 sources/finish3_JP.zip H3507
+220340 sources/finish3_JP.zip H1969
+220341 sources/finish3_JP.zip H1968
+220342 sources/finish3_JP.zip H1950
+220343 sources/finish3_JP.zip H1000
+220344 sources/finish3_JP.zip H3039
+220345 sources/finish3_JP.zip H135
+220346 sources/finish3_JP.zip H4089
+220347 sources/finish3_JP.zip H1540
+
+Official Japan named parts and own-name crosswalk (jp_finish_v6x)
+Dataset: Digital Agency Address Base Registry complete town master; Statistics Bureau 2020 census small-area table 2; GeoNames complete Japan; Wikidata literal own items; Local Autonomy Act article 260.
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Data: https://www.e-stat.go.jp/
+Terms: https://www.e-stat.go.jp/terms-of-use
+Data: https://download.geonames.org/export/dump/JP.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Data: https://www.wikidata.org/wiki/Special:EntityData/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Data: https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067
+Terms: https://laws.e-gov.go.jp/
+Credit: Source Digital Agency, PDL 1.0; Statistics Bureau of Japan, Government Standard Terms 2.0, CC BY 4.0 compatible; GeoNames, CC BY 4.0; Wikidata, CC0; law text under Japanese Copyright Act article 13; processed by CSC, no endorsement.
+Supplies: cities 220348, 220349, 220350, 220351, 220352, 220353, 220354, 220355, 220356, 220357; complete ABR official native and fallback name, exact class/local type/level/parent where proved, exact original own GeoNames latitude/longitude, own Wikidata item where proved, exact own census population/year where proved. ABR Roman/full Japanese names also prove own-name identity on the new current municipalities listed above.
+220348 4723 None
+220349 2511 None
+220350 population empty None
+220351 3622 None
+220352 population empty None
+220353 2856 Q55523184
+220354 2244 None
+220355 3095 None
+220356 1385 None
+220357 490 Q72929283
+
+Yamagata existing municipality point (jp_finish_v6x)
+Dataset: Wikidata literal own item Q773311.
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q773311.json
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata structured data CC0.
+Supplies: city 64640 latitude and longitude from its own P625, independently checked inside N03 21215; current identity/name/category and census fields are attributed in the existing municipalities block.
+
+Japan named town-area fallback and romanised names (jp_finish_v6x)
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Source Digital Agency, PDL 1.0 / CC BY 4.0 compatible; processed by CSC, no endorsement.
+Supplies: own ABR romanised names for city 63701 and cities 220200, 220203, 220205, 220206, 220207, 220208, 220209, 220210, 220211, 220212, 220215, 220216, 220217, 220220, 220221, 220222, 220223, 220224, 220225, 220227, 220228, 220229, 220230, 220231, 220348, 220349, 220350, 220351, 220352, 220353, 220354, 220355, 220356, 220357. Full Japanese native names retained. All 101 reviewed town areas use locality with empty type_local, level and parent_id because their own immediate municipality or ward is unproved or unrepresented.
+
+Japan own name readings and translations (jp_finish_v6x)
+Data: https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip
+Terms: https://www.digital.go.jp/policies/base_registry_address_tos
+Credit: Digital Agency, PDL 1.0; romanisation by CSC, no endorsement.
+Supplies: name for cities 220201, 220202, 220204, 220213, 220214, 220218, 220219, 220233 from their own official kana; complete native retained.
+Data: https://www.wikidata.org/wiki/Wikidata:Licensing
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata contributors, CC0.
+Supplies: fitting own-item translations for cities 63513, 63675, 63938, 64088, 64311, 64618, 64640; name fallback for Latin-script keys, unproved other keys omitted. City 63701 has no own item: Latin-script name fallback only.
