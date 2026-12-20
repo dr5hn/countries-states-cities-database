@@ -158553,4 +158553,4 @@ The new county row is canonical for each district. Administrative-role duplicate
 
 ## China own-item and population families
 
-I finish the official-code and exact Chinese-name/parent item joins and the proved-own-item population edition. I update 591 existing rows with independently admitted scalar values. The [cn_items2_v6x ledger](ledgers/cn_items2_v6x.jsonl) records each value and its own-unit proof. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. No rows are added and no classes or hierarchy links change.
+I finish the official-code and exact Chinese-name/parent item joins and the proved-own-item population edition. I update 589 existing rows with independently admitted scalar values. The [cn_items2_v6x ledger](ledgers/cn_items2_v6x.jsonl) records each value and its own-unit proof. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. No rows are added and no classes or hierarchy links change.
