@@ -158532,3 +158532,13 @@ The in_reg_v6x ledger records complete before and after rows and their hashes. I
 ## Russia: continued exact county links and bulk own identities
 
 I change 134 existing rows and add 39 settlements, with 114 county-link fields (87 existing fills and 27 links in additions). I use each settlement’s own English Wikipedia title, otherwise its own English Wikidata label, otherwise BGN/PCGN romanisation, retaining a Latin qualifier only for a same-subject bare-name collision. I preserve official Russian native names and empty translations in additions. I record 123 classification events and hold 17 rows for own-identity reconciliation at their unchanged origin/master values. I retain Manaskent. I record the before and after rows, field-level values and canonical hashes in ru_finish_v6x, with an exact cited-source registry and every event pin.
+
+## Japan: independent own-place fields (jp_finish_v6x)
+
+I preserve exact own municipal and census proofs, licensed GeoNames points and independently proved additions. I emit 19 existing-row classification events and no events for additions or pure value changes.
+
+### Japan own scopes and immediate-parent fallback
+
+I change 119 existing rows and add 158 places. I accept 250 and reject 720 of 970 own-item targets. I leave Nokan unbound because the proposed item is an elementary school; Hondomachi-hondo and Kamogata remain unbound because the proposed items are whole former municipalities. I classify all 101 reviewed town areas as locality with empty type_local, level and parent_id because their immediate municipality or ward is unproved or unrepresented. I do not skip a ward. I use the own ABR romanised name for 34 additions without a proved own English article, preserving each complete Japanese native.
+
+I retranslate all eight nonempty maps among the nine renamed existing rows using fitting own-item labels without trailing qualifiers, with the current name for Latin-script keys without a fitting label and no unproved other keys. Kamogata has no own item. I romanise eight further additions from their own official ABR kana readings in title case without macrons, preserving every complete Japanese native. I drop no addition. My totals remain 119 changed existing rows, 158 additions and 277 ledger entries.
