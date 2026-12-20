@@ -158500,3 +158500,7 @@ Five secondary code joins and Curug Wetan are rejected where the named evidence 
 ## Ledger record and registry corrections (#2453)
 
 I correct the Hubei and Liaoning hold reasons and duplicate fields, add the historical Pishin and Zhob holds with their later #2516 settlement, update the Philippines merged-event note, correct Besch’s quoted table line, pin Buseck’s own-item revision, describe Japan’s eleven duplicate holds with unchanged names, complete the two German source registries, align the DR Congo credits and category-source wording, and refresh dependent file hashes including the stale Japan population event pin. No contribution row, event decision or row hash changes.
+
+## China cn_reg official register family
+
+I fill row-bound MCA 2023 local categories independently of held linked depth components. I change 311 existing rows: 147 county_id, 306 type_local, 1 level. Row 19644 (native 淮安市) is held: its code binds 淮安区, whose suffix differs from the row's own native name. Contributor rows in the four municipality pull requests remain unchanged. The cn_reg_v6x ledger records each change and its official code/name/parent binding. All 213 pinned township-mirror rows and current county/parent obligations have an exact accepted or rejected dataset-edition outcome. Independent township category evidence and population work remain open.
