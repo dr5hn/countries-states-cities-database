@@ -158490,3 +158490,9 @@ The city rows 38696 Sheka and 38634 Gedeo describe the same two zones as county 
 20 missing towns use their own item and linked own article names/native spellings, exact GN code, own licensed point and current state boundary, with duplicate checks. No addition needs P1705 or a complete depth chain; no population is copied. Raw H stays0/7; no absence waiver is adopted. Population and unresolved dossiers remain open.
 
 [Official regional legal index](https://fjli.gov.et/Tedocs/E83C.php); [Sheka current roster](https://en.wikipedia.org/wiki/Sheka_Zone). The source registry records URL, retrieval time, status, size, SHA-256 and licence; retained source files remain outside the repository.
+
+## Indonesia: four own-feature village categories (id_recheck_v6x)
+
+Four existing populated-place keys receive their own current village category and level 4: Besuki, Laikit, Ngoro and Terbanggi Besar. Their exact GeoNames features, own Wikidata claims and current decree rows bind the category. Laikit retains its legacy name. Ngoro's separate ADM4 feature is disclosed and does not replace its original populated-place point. The deepest proved represented parents are their regency counties; city parent_id remains null. Names, translations, population and points are unchanged.
+
+Five secondary code joins and Curug Wetan are rejected where the named evidence does not establish equal scope. Curug gets no new row or recall pairing. Four classification events record the existing-key decisions. The new ledger records before/after rows and proofs; its source registry records each read, URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository. Revert this contribution to restore the four rows and their events together.
