@@ -2928,3 +2928,25 @@ Boundary check data: https://github.com/evansiroky/timezone-boundary-builder/rel
 Terms: https://data.iana.org/time-zones/tzdb/LICENSE ; https://opendatacommons.org/licenses/odbl/1-0/
 Credit: IANA tz database contributors (public domain); timezone-boundary-builder and OpenStreetMap contributors, available under the Open Database License.
 Rows and fields: counties 18000, cities 219400, cities 219401, cities 219402, cities 219403, cities 219404, timezone. Only the Indonesian zone.tab identifiers are stored; no timezone boundary geometry is imported.
+
+
+Ethiopia classifications, own places and Sheka county — et_finish3_v6x
+Dataset: ESS Population Size of Towns by Sex, Region, Zone and Weredas, July2023.
+Data: https://ess.gov.et/wp-content/uploads/2023/09/Population-Size-of-Towns-by-Sex-as-of-July-2023.pdf ; category facts checked only against the archived own Town cells cited per row.
+Terms: reference-only government statistical edition, no open bulk grant asserted; category checks under the accepted factual-reference model.
+Credit: Ethiopian Statistical Service. Supplies statistical town classification only for 106 existing rows and 18 additions listed in et_finish3_v6x. No population or bulk roster copied.
+Dataset: GeoNames Ethiopia extract. Data: https://download.geonames.org/export/dump/ET.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, CC BY4.0. Supplies own GeoNames points for additions in cities219600–219619 except Injibara, and counties18500–18501; own feature bindings retained.
+Dataset: Wikidata EntityData; Wikipedia own town articles, Sheka Zone, Gedeo Zone and Bule woreda articles.
+Data: https://www.wikidata.org/wiki/Special:EntityData/ ; https://en.wikipedia.org/wiki/Sheka_Zone ; https://en.wikipedia.org/wiki/Gedeo_Zone ; https://en.wikipedia.org/wiki/Bule_(woreda)
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing (CC0); https://en.wikipedia.org/wiki/Wikipedia:Copyrights (CC BY-SA4.0).
+Credit: Wikidata contributors; Wikipedia contributors, linked article URLs and retained source hashes in et_finish3_v6x. Facts/place names only. Supplies own-item IDs, own English article names and native spellings for cities219600–219619; counties18500–18501 own article names; own-item fills cities38672,38689; own CC0 Injibara P625 point; same-entity name qualification Asosa (woreda), city38596.
+Dataset: Ethiopia COD-AB administrative boundaries, CSA and Regional BoFED, OCHA/HDX.
+Data: https://data.humdata.org/dataset/cod-ab-eth
+Terms: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Credit: CSA, Regional Bureau of Finance and Economic Development, OCHA/HDX; CC BY3.0 IGO. Boundaries and names do not imply UN endorsement or acceptance. Supplies current state/code and containment checks, including own named statistical town-record category checks for Tarcha, Bale Hawassa and Gununo; no polygon coordinate or centroid copied.
+Dataset: South Ethiopia and Southwest Ethiopia Constitutions; Oromia urban Proclamation195/2015.
+Data: https://fjli.gov.et/Tedocs/E83C.php
+Terms: Copyright Proclamation410/2004 art5(b), https://www.wipo.int/wipolex/en/legislation/details/5306
+Credit: respective Regional States, Federal Justice and Law Institute; official legal text excluded from copyright, no prescribed credit wording. Supplies territorial categories/depth for cities38634,38696,38716 and counties18500–18501, and local town terminology; no population/names/points copied.
