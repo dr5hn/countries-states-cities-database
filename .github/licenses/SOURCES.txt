@@ -2981,3 +2981,37 @@ Terms: https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html
 Rights: PRC Copyright Law Article 5(1), official administrative category facts. No named open licence for unrelated values.
 Credit: Ministry of Civil Affairs of the People's Republic of China, 2023 edition.
 Rows and fields: cn_reg_v6x.jsonl lists each of the 311 existing China city rows and its changed local category, depth or own county link. No population or point values copied.
+
+
+Philippines own census and municipality classifications - ph_finish_v6x
+Dataset: Philippine Statistics Authority, 2024 Census of Population (POPCEN), reference 1 July 2024; PSGC 2Q2026.
+Data: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president
+Category data: https://psa.gov.ph/system/files/scd/PSGC-2Q-2026-Publication-Datafile.xlsx
+Terms: https://psa.gov.ph/terms-of-use (Creative Commons Attribution 4.0).
+Credit: Source: Philippine Statistics Authority. Own observations and classifications selected and mapped to CSC rows; no PSA endorsement.
+Population/year rows: 81304, 82051, 82766, 84908, 85189, 81243, 82478, 144059, 84745, 85047, 154853, 82803, 82812, 82860, 81617.
+Classification rows: 81304, 81493, 81617, 81700, 82326, 82379, 82763, 82791, 82803, 82812, 82860, 83012, 83041, 83169, 83746, 84339, 84701, 84745, 84908, 85047, 85062, 144059, 144290, 154853. Fields: type, type_local, level, parent_id as listed in the ledger. Original OCHA COD-AB/PSA/NAMRIA/ITOS polygons (CC BY 3.0 IGO) are used only to verify identity.
+
+Wikidata structured entity data - ph_finish_v6x
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q7124124.json
+Terms: https://creativecommons.org/publicdomain/zero/1.0/ (CC0 1.0).
+Credit: Wikidata contributors; CC0 requires no attribution. Own identifiers and identity evidence selected by CSC.
+Row: 144263. Field: wikiDataId. Municipal identity evidence for rows 144059, 84745, 85047, 154853, 82803, 82812, 82860, 81617.
+
+GeoNames Philippines dump - ph_finish_v6x
+Data: https://download.geonames.org/export/dump/PH.zip
+Terms: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, CC BY 4.0; name aliases checked by CSC against original own points.
+Rows: 85047, 81617. Attested names support municipality classification; coordinates are unchanged.
+
+Additional own observations - ph_finish_v6x
+Dataset: PSA POPCEN2024 and PSGC 2Q2026; Wikidata structured entity data.
+Population/year rows: 84389, 154483, 81745, 82618, 82632, 82832, 82926, 161638. Official classification rows: 154483, 81745, 82632; fields type, type_local, level and parent_id as applicable, supplied by the PSA PSGC. Data and terms as in the PSA block above. Credit: Source: Philippine Statistics Authority; CSC selected own cells.
+Own CC0 Wikidata points: Sagnay 84389 (Q208937) and General Mariano Alvarez 154483 (Q62638). Data: https://www.wikidata.org/wiki/Special:EntityData/Q208937.json and https://www.wikidata.org/wiki/Special:EntityData/Q62638.json
+Terms: https://creativecommons.org/publicdomain/zero/1.0/ Credit: Wikidata contributors; no attribution required by CC0.
+GeoNames identity checks also support the added own-item assignments; dataset URL, terms and credit are in the GeoNames block above. Fields: wikiDataId.
+Additional own item rows: 81244 (Q31465477), 81745 (Q28854838), 82201 (Q31537116), 82618 (Q28833145), 82632 (Q28921962), 82726 (Q94618538), 82832 (Q28864629), 82926 (Q28873863), 83253 (Q31812021), 83972 (Q31461798), 83994 (Q31462374), 84168 (Q31476633), 161638 (Q1017325). Data: https://www.wikidata.org/wiki/Special:EntityData/Q31465477.json for the named items. Terms: CC0 1.0 as linked above.
+
+Canonical own names - ph_finish_v6x
+Dataset: PSA PSGC 2Q2026 official own names (CC BY 4.0) and Wikidata own English articles and language labels (CC0 1.0). Data and terms URLs are in the PSA and Wikidata blocks above. Credit: Source: Philippine Statistics Authority; Wikidata contributors. CSC selects own names and removes administrative qualifiers.
+Rows and fields: 81243: native; 81617: name, native, translations; 81745: name, native, translations; 82618: name, native, translations; 82632: name, native, translations; 82803: name, translations; 82812: name, native, translations; 82832: name, native, translations; 82860: name, translations; 82926: name, native, translations; 84168: name, native, translations; 84389: name, native, translations; 84745: native; 85047: name, native, translations; 144059: native; 154483: native; 154853: name, native, translations.
