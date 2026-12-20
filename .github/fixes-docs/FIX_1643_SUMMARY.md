@@ -158508,3 +158508,17 @@ I fill row-bound MCA 2023 local categories independently of held linked depth co
 ## Philippines: own census, items and immediate parents (ph_finish_v6x)
 
 I add 23 own 2024 POPCEN population years and change 19 population values. I set 14 own Wikidata items. I classify original municipalities and barangays through own items, PSGC codes, attested names and raw own polygons, and link barangays to their immediate adjacent parents. Sagnay and General Mariano Alvarez use their own CC0 Wikidata points inside their own raw polygons. Ambuclao and Dulian use explicit historical correspondence and literal own census cells. I admit each field independently and preserve dated observations. 27 classification events cover every changed class, depth or parent. I use own English article titles or official own names and update translations only on renamed rows. No exception is adopted. The ph_finish_v6x registry records URL, retrieval time, status, size, SHA-256 and licence; evidence files remain outside the repository.
+
+## gb_finish_v6x: original place categories, complete branches and census years
+
+I fill 40 Welsh community local categories from each own current W04 code, original valid polygon, unchanged point and the official register category. I assess the category independently of the unresolved council style and level. I retain two exact 2011 own BUASD reference-year fills and fill the empty Letchworth population and its 2021 reference year from its exact own 2022-geography BUA census cell.
+
+I fill 4 Scottish locality categories by each exact original name and unchanged point inside its original NRS S19 polygon, independently of unresolved current council branches.
+
+I finish every row query in the complete OS Open Names and July 2024 Index of Place Names products. Their named-point records do not prove a missing local category, complete territorial branch, immediate parent, county scope or independent missing identity on the accepted field bars. I retain the unresolved fields and the other route families as open work. I adopt no exception. The gb_finish_v6x ledger and source registry record the guarded rows and each cited read: URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository.
+
+Rollback: revert these field changes, ledger, source registry, credits and classification events together.
+
+I finish all 1,390 U1 register and whole-area relation actions, joining all relevant RGC sheets including W06. I admit each proved field independently. The exact ledger records 73 changed rows, 68 classification events, and the original code/name, polygon, live parish overlap and complete published branch for each additional field. I also finish every P1, P2 and P3 action against the complete PP002, 2021 BUA and KS101EW products. I admit the safe own Letchworth cell after its statistical scope is proved, and retain each unsafe or unproved-area observation. I admit every independently proved local term, complete current depth and county link in the ledger, without waiting for another field. The remaining U5, U6, U7 and own-item U8 bulk products remain open.
+
+The final package changes 73 existing rows. Field totals are county_id 3, level 51, population 1, population_year 3, type_local 68. Current May 2026 parish coverage is checked independently of original polygon scope. Live RGC records take precedence over terminated historical rows of the same official code; the histories remain in the dossiers.
