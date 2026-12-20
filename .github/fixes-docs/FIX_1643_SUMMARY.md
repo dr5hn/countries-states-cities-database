@@ -158286,7 +158286,7 @@ Original OS Open Names points (OGL v3.0) or literal own Wikidata P625 (CC0 1.0) 
 
 I rename 346 existing rows and correct 354 natives. I change 3192 translation values and retain all 1305 rows. I hold 240 rows, including one outside its own city and 6 suffixed English names. District rows remain unchanged.
 
-Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `e8c94082261d84d6f22b99e0d7a424201e36f2402cf373535b47a27c536d29f9`. Source registry SHA-256: `e466507de8042f9ac7e1500c656938202a48a3125048e9cb893481fffd8258e6`.
+Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `a1af33da46314fcaa34583d831881d6e7f2010cb1fb618a25b8c34484b149407`. Source registry SHA-256: `0484490e9ab3f33b2f667b49990598a49f574a1586b3f6b94fa65cec634e0fe4`.
 
 Rollback: revert this field patch and its additive ledger and events together.
 
@@ -158496,6 +158496,14 @@ The city rows 38696 Sheka and 38634 Gedeo describe the same two zones as county 
 Four existing populated-place keys receive their own current village category and level 4: Besuki, Laikit, Ngoro and Terbanggi Besar. Their exact GeoNames features, own Wikidata claims and current decree rows bind the category. Laikit retains its legacy name. Ngoro's separate ADM4 feature is disclosed and does not replace its original populated-place point. The deepest proved represented parents are their regency counties; city parent_id remains null. Names, translations, population and points are unchanged.
 
 Five secondary code joins and Curug Wetan are rejected where the named evidence does not establish equal scope. Curug gets no new row or recall pairing. Four classification events record the existing-key decisions. The new ledger records before/after rows and proofs; its source registry records each read, URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository. Revert this contribution to restore the four rows and their events together.
+
+## Japan: English names and official natives (jp_names_fix_v6x)
+
+I rename 346 existing rows and correct 354 natives. I change 3192 translation values and retain all 1305 rows. I hold 240 rows, including one outside its own city and 6 suffixed English names. District rows remain unchanged.
+
+Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `e8c94082261d84d6f22b99e0d7a424201e36f2402cf373535b47a27c536d29f9`. Source registry SHA-256: `e466507de8042f9ac7e1500c656938202a48a3125048e9cb893481fffd8258e6`.
+
+Rollback: revert this field patch and its additive ledger and events together.
 
 ## Ledger record and registry corrections (#2453)
 
