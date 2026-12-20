@@ -3418,3 +3418,38 @@ Data: https://www.wikidata.org/wiki/Wikidata:Licensing
 Terms: https://creativecommons.org/publicdomain/zero/1.0/
 Credit: Wikidata contributors, CC0.
 Supplies: fitting own-item translations for cities 63513, 63675, 63938, 64088, 64311, 64618, 64640; name fallback for Latin-script keys, unproved other keys omitted. City 63701 has no own item: Latin-script name fallback only.
+
+
+pk_districts3_v6x — additional Pakistan district records and links
+Dataset: Pakistan administrative boundaries COD-AB, humanitarian edition 11 September 2024 (resource update 18 December 2026 is not a new boundary edition).
+Data: https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/65ca8eca-f530-41c7-ba74-460881fc66eb/download/pak_admin_boundaries.geojson.zip
+Terms: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Credit: World Food Programme (WFP CO), Pakistan administrative boundaries, distributed by OCHA / Humanitarian Data Exchange, CC BY 3.0 IGO.
+Changes: CSC selected districts, crosswalked state grouping, checked current scope and original containment. No endorsement implied.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], identity/state grouping/scope; cities [85350, 85361, 85372, 85391, 85413, 85415, 85424, 85443, 85472, 85494, 85514, 85518, 85523, 85531, 85533, 85554, 85569, 85612, 85615, 85618, 85630, 85634, 85666, 85669, 85679, 85692, 85693, 85695, 85704, 85706, 85707, 85723, 85725, 85739, 85743, 85765, 165461], county_id. No polygon centroid is copied.
+
+Dataset: GeoNames Pakistan daily extract, retained 19 December 2026.
+Data: https://download.geonames.org/export/dump/PK.zip
+Terms: https://creativecommons.org/licenses/by/4.0/ ; https://www.geonames.org/export/
+Credit: GeoNames (www.geonames.org), CC BY 4.0.
+Changes: CSC selected own ADM2 features and formatted coordinates to eight decimals.
+Rows/fields: counties [22504, 22505, 22506, 22507, 22508], latitude/longitude and own feature identity.
+
+Dataset: English Wikipedia own district/member articles.
+Data: https://en.wikipedia.org/wiki/Districts_of_Pakistan ; individual own article URLs in pk_districts3_v6x registry.
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors, CC BY-SA 4.0; article histories identify contributors.
+Changes: CSC retained own English titles, removed trailing disambiguators and compared individual administrative facts; no population or government table copied.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], name and district scope/category facts.
+
+Dataset: Wikidata individual own district items.
+Data: https://www.wikidata.org/wiki/Special:EntityData/ ; own item URLs in pk_districts3_v6x registry.
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata contributors, CC0.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22509, 22510], latitude/longitude from own P625; counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], wikiDataId from exact own English district sitelink or exact P1566 of own ADM2 feature, as individually recorded.
+
+Dataset: IANA zone.tab; timezone-boundary-builder 2026e (containment check only).
+Data: https://data.iana.org/time-zones/tzdb/zone.tab ; https://github.com/evansiroky/timezone-boundary-builder/releases/tag/2026e
+Terms: https://data.iana.org/time-zones/tzdb/LICENSE ; https://opendatacommons.org/licenses/odbl/1-0/
+Credit: IANA time zone database; timezone-boundary-builder contributors and OpenStreetMap contributors.
+Rows/fields: counties [22500, 22501, 22502, 22503, 22504, 22505, 22506, 22507, 22508, 22509, 22510], timezone Asia/Karachi, checked at each own rounded point.
