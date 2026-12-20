@@ -158504,3 +158504,9 @@ I correct the Hubei and Liaoning hold reasons and duplicate fields, add the hist
 ## China cn_reg official register family
 
 I fill row-bound MCA 2023 local categories independently of held linked depth components. I change 311 existing rows: 147 county_id, 306 type_local, 1 level. Row 19644 (native 淮安市) is held: its code binds 淮安区, whose suffix differs from the row's own native name. Contributor rows in the four municipality pull requests remain unchanged. The cn_reg_v6x ledger records each change and its official code/name/parent binding. All 213 pinned township-mirror rows and current county/parent obligations have an exact accepted or rejected dataset-edition outcome. Independent township category evidence and population work remain open.
+
+## India: own-code register classifications (in_reg_v6x)
+
+I classify 93 existing records using their own Census codes and original designations, joined to the LGD national category and hierarchy registers of 12 October 2026. Each field is admitted independently under the accepted India model. The local category does not require the original 2011 designation to equal the later LGD designation. No population or point is copied. No row is added.
+
+The in_reg_v6x ledger records complete before and after rows and their hashes. Its source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. Source files stay outside the repository. The live national LGD export requires a CAPTCHA, so this is an explicitly dated retained-edition build. Further register and section research remains open; no national exception is adopted.
