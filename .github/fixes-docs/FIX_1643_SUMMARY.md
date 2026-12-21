@@ -158572,3 +158572,7 @@ I update 76 existing places. I admit each field independently from its own origi
 I record the terminal outcomes for the own-item, original subdivision, NRS, NISRA and literal census-reference bulk joins. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 50 identity events.
 
 Rollback: revert these fields, ledger, registry, credits and classification events together.
+
+## Philippines: original identities and recall features (ph_fin2_v6x)
+
+I settle 230 existing records and add 297 barangays through their own PSGC entries and original GeoNames features. I add 511 own 2024 total census observations and three own GeoNames point corrections. I preserve the master depth of ten children whose complete independent-city branch is unsettled. I clear 23 unproved or municipal identifiers on settled barangays. I rename 24 existing records, updating translations only to own-language labels and retaining other existing values with qualifier cleanup. Added names use own English Wikipedia titles or official PSGC names. I include 38 classification events. The ph_fin2_v6x registry records URL, retrieval time, status, size, SHA-256 and licence; evidence files remain outside the repository.
