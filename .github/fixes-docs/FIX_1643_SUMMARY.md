@@ -158576,3 +158576,7 @@ Rollback: revert these fields, ledger, registry, credits and classification even
 ## Philippines: original identities and recall features (ph_fin2_v6x)
 
 I settle 230 existing records and add 297 barangays through their own PSGC entries and original GeoNames features. I add 511 own 2024 total census observations and three own GeoNames point corrections. I preserve the master depth of ten children whose complete independent-city branch is unsettled. I clear 22 unproved or municipal identifiers on settled barangays. I rename 24 existing records, updating translations only to own-language labels and retaining other existing values with qualifier cleanup. Added names use own English Wikipedia titles or official PSGC names. I include 37 classification events. The ph_fin2_v6x registry records URL, retrieval time, status, size, SHA-256 and licence; evidence files remain outside the repository.
+
+## China cn_fin1 class and hierarchy family
+
+I update 632 existing China records with independently proved categories, hierarchy depth and deepest represented county links. The [cn_fin1_v6x ledger](ledgers/cn_fin1_v6x.jsonl) records each row decision. Immediate parents require represented identities at adjacent depth. Held linked groups keep their old depths. I add 50 canonical prefecture county rows; their same-unit city rows are disclosed duplicates retained until the next major version. Township path facts retain their third-party mirror provenance. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
