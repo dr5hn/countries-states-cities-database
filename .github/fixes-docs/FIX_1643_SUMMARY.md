@@ -158567,7 +158567,7 @@ I reconcile 145 existing populated-place identities, clear the unproved 64,323 p
 
 ## gb_fin2_v6x: Britain bulk source joins
 
-I update 76 existing places. I admit each field independently from its own original identity, exact official code or name, original polygon, current branch or literal census cell. Field totals are county_id 6, level 31, population 20, population_year 28, state_code 14, state_id 14, type 14, type_local 29, wikiDataId 5. I keep the accepted source-specific local terms and preserve original place scope.
+I update 76 existing places. I admit each field independently from its own original identity, exact official code or name, original polygon, current branch or literal census cell. Field totals are county_id 6, level 31, population 22, population_year 30, state_code 14, state_id 14, type 14, type_local 29, wikiDataId 5. I keep the accepted source-specific local terms and preserve original place scope.
 
 I record the terminal outcomes for the own-item, original subdivision, NRS, NISRA and literal census-reference bulk joins. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 50 identity events.
 
