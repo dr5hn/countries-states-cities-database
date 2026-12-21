@@ -158586,3 +158586,7 @@ I update 632 existing China records with independently proved categories, hierar
 I add 77 urban municipalities and rename 12 existing places. I bind Waling, Malangwa and Bhadrapur to their own municipal Wikidata items after matching their GeoNames identifiers, points and districts; three classification events record the decisions. I use the official Latin-script names Golbazar and Changunarayan and retain their Nepali native names. I preserve all 77 district rows and add no population or county. The roster has 292 of 293 units represented; Nagarain remains held.
 
 The [np_fin2_v6x ledger](ledgers/np_fin2_v6x.jsonl) records each decision. Its [source registry](ledgers/np_fin2_v6x.sources.json) records the URL, retrieval time, status, size, SHA-256 and licence for each cited read.
+
+## China cn_fin2 recall discovery
+
+I add 486 distinct current towns after completing the frozen recall-discovery joins. The [cn_fin2_v6x ledger](ledgers/cn_fin2_v6x.jsonl) records their own identity, independently admitted fields and licensed points. Township paths retain the named third-party uiwjs mirror provenance. 5 represented places also receive independently proved own-article names. All other existing values, contributor packages and prior frozen pairings are preserved. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
