@@ -4160,3 +4160,31 @@ GeoNames rows: 82845, 83607, 84406, 221400, 221401, 221402, 221403, 221404, 2214
 Wikidata rows: 81245, 81305, 81920, 82039, 82278, 82511, 82883, 83759, 83838, 83840, 83909, 83995, 84072, 84781, 84937, 85137, 85141, 144282, 144852, 221407, 221408, 221414, 221415, 221422, 221423, 221431, 221452, 221453, 221454, 221460, 221474, 221509, 221550, 221553, 221556, 221557, 221562, 221563, 221570, 221571, 221586, 221589, 221608, 221612, 221619, 221622, 221626, 221633, 221653, 221654, 221671, 221672, 221675, 221676, 221689, 221693. Fields: wikiDataId.
 Wikidata rows: 81245, 81305, 81397, 82039, 82278, 82511, 82883, 83115, 83489, 83511, 83759, 83838, 83840, 83909, 83954, 83995, 84072, 84308, 84412, 84781, 84937, 85137, 85141, 144852. Fields: name, translations.
 PSA rows: 221431, 221566, 221607. Fields: name (official fallback).
+
+
+China cn_fin1_v6x — Ministry of Civil Affairs 2023 county-and-above code register
+Data: https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html
+Terms: https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html
+Credit: Ministry of Civil Affairs of the People's Republic of China, 2023 edition.
+Rights: PRC Copyright Law Article 5(1), official administrative facts.
+Rows and fields: cn_fin1_v6x.jsonl enumerates 682 changed or added city and county rows and their supplied fields.
+
+Wikidata structured data — cn_fin1_v6x
+Data: https://www.wikidata.org/wiki/Special:EntityData/Q735428.json
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Credit: Wikidata contributors. CC0 1.0 requires no attribution.
+Rows and fields: cn_fin1_v6x.jsonl enumerates literal own-town type and type_local statements, and the own CC0 points and English Wikipedia title sitelinks for new county rows 24500 through 24549.
+
+uiwjs/province-city-china tree mirror — cn_fin1_v6x
+Data: https://github.com/uiwjs/province-city-china/tree/a708f0df0ebdb68f09f5fcf6345367f7d5e9a7dc
+Terms: https://github.com/uiwjs/province-city-china/blob/a708f0df0ebdb68f09f5fcf6345367f7d5e9a7dc/LICENSE
+Credit: uiwjs/province-city-china contributors, MIT repository; upstream official hierarchy facts, no blanket upstream licence asserted.
+Rows and fields: township depth and explicit county parent paths enumerated in cn_fin1_v6x.jsonl; mirror alone supplies no own category.
+
+Timezone checks and IANA identifiers — cn_fin1_v6x
+Data: https://github.com/evansiroky/timezone-boundary-builder
+Terms: https://opendatacommons.org/licenses/odbl/1-0/
+Credit: timezone-boundary-builder contributors; OpenStreetMap contributors, ODbL 1.0.
+Rows and fields: new county timezone identifiers checked by own point in the country zones listed in IANA zone.tab (public domain).
+IANA data: https://data.iana.org/time-zones/tzdb/zone.tab
+IANA terms: https://data.iana.org/time-zones/tzdb/LICENSE
