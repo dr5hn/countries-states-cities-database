@@ -158560,3 +158560,7 @@ I retain the independently proved district county links and leave population sco
 ## China own-item and population families
 
 I finish the official-code and exact Chinese-name/parent item joins and the proved-own-item population edition. I update 589 existing rows with independently admitted scalar values. The [cn_items2_v6x ledger](ledgers/cn_items2_v6x.jsonl) records each value and its own-unit proof. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. No rows are added and no classes or hierarchy links change.
+
+## Russia: final per-row feature histories and village population
+
+I reconcile 145 existing populated-place identities, clear the unproved 64,323 population on Repyovsky village Rossosh (101004), and add nine distinct settlements. I use each place’s own English Wikipedia title, otherwise BGN/PCGN romanisation of its official Russian name. I retain Latin qualifiers only for same-subject bare-name collisions, official Russian native names and empty translations in additions. I record 137 classification events and all 155 before/after rows with canonical hashes in ru_fin2_v6x. The exact source registry records URLs, retrieval times, statuses, sizes, SHA-256 and licences; evidence files remain outside the repository.
