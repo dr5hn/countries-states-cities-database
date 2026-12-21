@@ -158580,3 +158580,9 @@ I settle 230 existing records and add 297 barangays through their own PSGC entri
 ## China cn_fin1 class and hierarchy family
 
 I update 632 existing China records with independently proved categories, hierarchy depth and deepest represented county links. The [cn_fin1_v6x ledger](ledgers/cn_fin1_v6x.jsonl) records each row decision. Immediate parents require represented identities at adjacent depth. Held linked groups keep their old depths. I add 50 canonical prefecture county rows; their same-unit city rows are disclosed duplicates retained until the next major version. Township path facts retain their third-party mirror provenance. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
+
+## Nepal: municipal item bindings and official Latin names
+
+I add 77 urban municipalities and rename 12 existing places. I bind Waling, Malangwa and Bhadrapur to their own municipal Wikidata items after matching their GeoNames identifiers, points and districts; three classification events record the decisions. I use the official Latin-script names Golbazar and Changunarayan and retain their Nepali native names. I preserve all 77 district rows and add no population or county. The roster has 292 of 293 units represented; Nagarain remains held.
+
+The [np_fin2_v6x ledger](ledgers/np_fin2_v6x.jsonl) records each decision. Its [source registry](ledgers/np_fin2_v6x.sources.json) records the URL, retrieval time, status, size, SHA-256 and licence for each cited read.

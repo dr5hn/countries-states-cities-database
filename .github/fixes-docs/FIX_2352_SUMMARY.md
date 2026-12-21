@@ -13,3 +13,12 @@ The ministry supplies identity and official category. Wikidata supplies CC0 stru
 The package records 22 classification events for existing rows. Added rows have no migration events. Per-unit decisions and evidence references are in [the ledger](ledgers/np_cities_v6x.jsonl) and [source registry](ledgers/np_cities_v6x.sources.json).
 
 Sources: [official ministry roster](https://mofaga.gov.np/local-contact), [GeoNames data and licence](https://download.geonames.org/export/dump/), and [Nepal administrative boundaries](https://data.humdata.org/api/3/action/package_show?id=cod-ab-npl).
+
+
+## Nepal: remaining urban units and English names
+
+I add 77 urban municipalities and rename 12 existing places using their own English article names. Bhadrapur, Waling and Malangwa are bound to existing rows by their exact shared GeoNames identifiers, names and districts. I bind their wikiDataId values to their own accepted-class municipal items and correct their municipality categories in three classification events. Janakpur remains row 212302; Chhireshwarnath receives a separate row. All 77 district rows remain unchanged.
+
+The official roster and own items establish 292 of the 293 urban units. Nagarain remains held because its own item has no accepted municipal class. P131 is checked without requiring a direct district statement. 33 additions use literal own Wikidata P625; 44 use own GeoNames ADM3 features, all inside their own districts. No county or population is added. Names without an English article use the official Latin-script names Golbazar and Changunarayan from the municipalities’ own websites, with trailing municipal type words removed. I retain their Nepali native names.
+
+The [np_fin2_v6x ledger](ledgers/np_fin2_v6x.jsonl) records the decisions. Its [source registry](ledgers/np_fin2_v6x.sources.json) records each cited read's URL, retrieval time, status, size, SHA-256 and licence. Evidence files are retained separately.
