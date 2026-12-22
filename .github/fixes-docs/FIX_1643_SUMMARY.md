@@ -158697,3 +158697,13 @@ For each one, the stored figure is on the Wikidata item of the other place, and 
 - **20 are cleared** (AR 3, BO 2, GR 2, HN 4, RU 7, US 2), because I don't yet hold an official count for the unit the row is declared as.
 
 The [world_owner3_v6x ledger](ledgers/world_owner3_v6x.jsonl) lists every row, the place its figure belonged to and its own counts. No migration events change.
+
+## Honduras 2024 municipal populations
+
+I update 107 Honduran municipalities to the national statistics office's (INE) 2024 population estimate. Distrito Central, the capital's municipality, goes from 1,157,509 to 1,342,325. Each stored figure was the municipality's own 2013 census count, without its year.
+
+That match is also the proof that each row is the municipality. Every row is already typed as a municipio, and I match it to INE's table by department and name. The Wikidata item of 53933 (Distrito Central) calls it the capital district; INE lists it as municipality HN0801.
+
+I leave 46 other municipality rows as they are. Their stored figure isn't the 2013 census count, they have no item, their item has no 2013 census count, or INE's table has no match by name.
+
+The [hn_pop_v6x ledger](ledgers/hn_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
