@@ -158614,3 +158614,11 @@ This package changes 118 rows: 3 filled, 1 dated and 114 replaced. P moves from 
 ## Japan: own named-area populations (jp_pop3_v6x)
 
 I fill population and population_year on 40 existing named areas using exact official usual-resident census cells from 2010 onward. Each is the single independent top cell with the complete official name in its municipality; no component sum, containing municipality or former-territory total is used. Each filled section count is below its municipality. I preserve all identity fields and add no migration events. The compact ledger and source registry retain before/after hashes and edition receipts. Source credits are grouped once per supplying census edition.
+
+## gb_pop5_v6x: Britain populations by own declared unit
+
+I replace 35 figures, date 12 matching figures and fill 1 empty population from own Census 2021 cells. I bind declared parishes and Welsh communities through their own item, accepted class and P836 to PP002 on its December 2022 boundaries. I use whole 2021 BUA cells for independently scoped physical settlements, including Carlisle and the separate Wrexham city. I retain the published nearest-five BUA counts. No subdivision count supplies a different declared unit.
+
+I retain 32 of the 80 reverted rows with unresolved scope or own-cell evidence, including Leicester, whose own item is the city while the TS001 cell is the separate unitary authority. I hold both rows of all 11 child-parent clashes: no own child-section census cell resolves those comparisons. I retain their exact figures and years and record each missing binding. No changed row or child of a changed parent equals or exceeds its parent. Only population and population_year change; no identity event is added. P rises from 3158 to 3206 of 4078.
+
+The compact gb_pop5_v6x ledger records each changed row and its source paths. Its registry records URL, retrieval time, status, size, SHA-256 and licence for each cited read. Evidence files remain outside the repository. Rollback reverts these population fields, the new ledger and registry, credits and this section.
