@@ -158686,3 +158686,14 @@ Each stored point lies inside its municipio. The published type stays `city` unt
 #2552 cleared populations that belonged to other places with the same name. I give six of those places their own official count. Five Russian towns get Rosstat's 2015 count for the settlement alone, matched by the OKTMO code on their own item: 97655 (Ardatov, 8,782), 99064 (Kirovsk, 27,250), 99334 (Krasnoslobodsk, 9,713), 101070 (Safonovo, 43,477) and 102721 (Zheleznogorsk, 84,860). 143007 (Buena Vista, Puerto Rico) gets the Census Bureau's 2020 count of 1,253, matched by GNIS code. Its Wikidata item states 1,067, which is the count of another Buena Vista.
 
 Seven places from #2552 stay empty. The six Philippine rows (144279, 144286, 144492, 145299, 145459, 154534) carry items or points that disagree about which place they are. 149547 (Morningside, Pittsburgh) has only an unsourced 2010 figure. The [world_owner2_v6x ledger](ledgers/world_owner2_v6x.jsonl) lists the six filled rows. No migration events change.
+
+## 42 more populations copied from same-spelled places
+
+#2552 corrected places that stored the population of a same-spelled place elsewhere in the country. I found 42 more in six countries. For example, 98337 (Dubna, near Moscow) stored 5,972 people, which is the count of a Dubna in Tula region. Its own count is 75,176.
+
+For each one, the stored figure is on the Wikidata item of the other place, and every count on the row's own item is more than 1.5 times larger or smaller.
+
+- **22 get their own official count.** Ten Russian places get Rosstat's 2015 count for the settlement, matched by the OKTMO code on their own item. Twelve Honduran municipalities get the 2024 estimate of the national statistics office (INE), matched by department and name. INE spells 53878 (Cabañas, Copán) as Cabana.
+- **20 are cleared** (AR 3, BO 2, GR 2, HN 4, RU 7, US 2), because I don't yet hold an official count for the unit the row is declared as.
+
+The [world_owner3_v6x ledger](ledgers/world_owner3_v6x.jsonl) lists every row, the place its figure belonged to and its own counts. No migration events change.
