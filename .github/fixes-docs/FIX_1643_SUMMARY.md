@@ -158675,7 +158675,7 @@ I hold 143220 (Toa Baja) because its stored point falls in Dorado, and 24 more p
 
 ## Puerto Rico municipios with two rows
 
-I mark 25 more Puerto Rico places as municipios (`type_local` `municipio`, level 2) and give each its own 2020 census count. Seven had a wrong or missing figure: Río Grande stored 724 people instead of 47,060, and Naranjito, Orocovis, Sabana Grande and Maricao stored 0.
+I mark 25 more Puerto Rico places as municipios (`type_local` `municipio`, level 2) and give each its own 2020 census count. Seven had a wrong or missing figure: Río Grande stored 724 people instead of 47,060, Naranjito, Orocovis, Sabana Grande and Maricao stored 0, and Rincón and San Germán had no population.
 
 24 of them have two rows, such as 143031 (Ciales) and 143032 (Ciales Municipio). The row marked here is the older one, and its own Wikidata item is the municipio, with the municipio's GNIS code and the Census Bureau's 2020 count. The other row stays unchanged as a disclosed duplicate for v7. The 25th, 143199 (San Germán Municipio), is the only row for its municipio.
 
