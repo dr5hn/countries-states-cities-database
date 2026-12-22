@@ -158619,6 +158619,10 @@ I retain 32 of the 80 reverted rows with unresolved scope or own-cell evidence, 
 
 The compact gb_pop5_v6x ledger records each changed row and its source paths. Its registry records URL, retrieval time, status, size, SHA-256 and licence for each cited read. Evidence files remain outside the repository. Rollback reverts these population fields, the new ledger and registry, credits and this section.
 
+## Japan: own named-area populations (jp_pop3_v6x)
+
+I fill population and population_year on 40 existing named areas using exact official usual-resident census cells, 36 from the 2020 census and 4 from the 2025 census. Each is the area's own published top cell; no component sum, containing municipality or former-territory total is used. For Kakunodate (63675) the 2020 table prints the neighbouring areas with the same short name, so its cell is identified by its code, which the 2015 table names. Ubagai (222345) takes the 2025 count, because its 2010 count also covered the area that is now 祖母井南. Each filled section count is below its municipality. I preserve all identity fields and add no migration events. The compact ledger and source registry retain before/after hashes and edition receipts. Source credits are grouped once per supplying census edition.
+
 ## China retained 2020 resident population observations
 
 I fill 106 empty populations, replace 222 figures and date 398 matching figures from own CC0 Wikidata statements. Each matches its recorded own-unit 2020 resident census cell. I hold 155 admissions after rechecking retained evidence and parent populations. I also clear five undated child figures (20368, 157157, 157202, 159722 and 159873), because each equals or exceeds the 2020 census total of the unit it belongs to. The [cn_pop_v6x ledger](ledgers/cn_pop_v6x.jsonl) records the decisions; its registry records URL, retrieval time, status, size, SHA-256 and licence. No identity fields or migration events change.
