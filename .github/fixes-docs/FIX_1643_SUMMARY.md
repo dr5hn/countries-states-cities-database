@@ -158613,7 +158613,7 @@ This package changes 118 rows: 3 filled, 1 dated and 114 replaced. P moves from 
 
 ## Japan: own named-area populations (jp_pop3_v6x)
 
-I fill population and population_year on 40 existing named areas using exact official usual-resident census cells from 2010 onward. Each is the single independent top cell with the complete official name in its municipality; no component sum, containing municipality or former-territory total is used. Each filled section count is below its municipality. I preserve all identity fields and add no migration events. The compact ledger and source registry retain before/after hashes and edition receipts. Source credits are grouped once per supplying census edition.
+I fill population and population_year on 40 existing named areas using exact official usual-resident census cells, 36 from the 2020 census and 4 from the 2025 census. Each is the area's own published top cell; no component sum, containing municipality or former-territory total is used. For Kakunodate (63675) the 2020 table prints the neighbouring areas with the same short name, so its cell is identified by its code, which the 2015 table names. Ubagai (222345) takes the 2025 count, because its 2010 count also covered the area that is now 祖母井南. Each filled section count is below its municipality. I preserve all identity fields and add no migration events. The compact ledger and source registry retain before/after hashes and edition receipts. Source credits are grouped once per supplying census edition.
 
 ## gb_pop5_v6x: Britain populations by own declared unit
 
