@@ -158712,7 +158712,7 @@ The [hn_pop_v6x ledger](ledgers/hn_pop_v6x.jsonl) lists every row. No identity f
 
 I give the last 46 Honduran municipalities without a dated population the national statistics office's (INE) 2024 estimate. All 165 rows typed as a municipio now have one. Siguatepeque, for example, goes from 43,141 to 119,954.
 
-Each row's point lies inside its municipality on INE's boundaries, which is how #1884 and #1957 typed them. The 2024 figure is between 0.97 and 1.75 times the municipality's own 2013 census count in every case.
+Each row's point lies inside its municipality on INE's boundaries, which is how #1884 and #1957 typed them. The 2024 figure is between 1.01 and 1.42 times the municipality's own 2013 census count in every case.
 
 What the stored figure was:
 
