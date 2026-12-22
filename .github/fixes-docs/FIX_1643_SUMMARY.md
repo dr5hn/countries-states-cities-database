@@ -158723,3 +158723,15 @@ What the stored figure was:
 - **5** held a figure I can't trace: 53848 (Alubarén), 53915 (Concepción del Norte), 54297 (Santa Cruz), 54317 (Siguatepeque), 54368 (Yamaranguila). Each municipality's 2013 count is more than twice as large.
 
 The [hn_pop2_v6x ledger](ledgers/hn_pop2_v6x.jsonl) lists every row and what its stored figure was. INE's table on HDX numbers a few municipalities differently from INE's own codes, so I match by department and name and record both codes. No identity fields or migration events change.
+
+## China: 12 more 2020 census populations; five Russian towns corrected
+
+I give 12 Chinese cities their 2020 census population. #2550 held them because I couldn't reach an official document showing the same figure. I have now found one for each: for example, the [Anshan bulletin](http://tjj.anshan.gov.cn/html/TJJ/202106/0162398367816467.html) gives Haicheng 1,067,905 people, where we stored 191,651. Three were zero, two were wrong and seven only lacked the year.
+
+The stored value is each city's own dated [Wikidata CC0 statement](https://creativecommons.org/publicdomain/zero/1.0/). The bulletins only confirm it. Seven come from government sites. The other five are copies: Luoding, Holingol and Fengzhen from local public accounts on The Paper (Fengzhen's is the Ulanqab table reposted by the Xinghe County court), and Karamay and Turpan from China News Service's copy of the Xinjiang figures.
+
+I also correct five Russian towns that stored the count of a same-spelled place elsewhere in Russia: 99067 (Kirovskiy), 99290 (Krasnoarmeysk), 100572 (Pavlovsk), 101435 (Sokol), 105969 (Zheleznodorozhnyy). Each gets its own 2015 count from Rosstat.
+
+Ten Chinese rows stay held. For Lufeng (157512) the city's own bulletin says 1,221,634, not Wikidata's 1,235,827. For Tonghua (20190) Wikidata's figure adds Meihekou, which the Jilin bulletin counts separately. For the other eight I still have no official document I can open.
+
+The [cn_pop5_v6x ledger](ledgers/cn_pop5_v6x.jsonl) lists every row. No identity fields or migration events change.
