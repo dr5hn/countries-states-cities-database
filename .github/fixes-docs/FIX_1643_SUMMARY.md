@@ -158735,3 +158735,17 @@ I also correct five Russian towns that stored the count of a same-spelled place 
 Ten Chinese rows stay held. For Lufeng (157512) the city's own bulletin says 1,221,634, not Wikidata's 1,235,827. For Tonghua (20190) Wikidata's figure adds Meihekou, which the Jilin bulletin counts separately. For the other eight I still have no official document I can open.
 
 The [cn_pop5_v6x ledger](ledgers/cn_pop5_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 84 points moved into their own unit, 81 more 2020 census populations
+
+I move 84 Chinese places back inside their own county, district or city, and give 81 places their 2020 census population.
+
+**Points.** 71 of the 84 are in Anhui, where the stored points had drifted, mostly to the west. The other 13 are scattered. Two sat on a different place with the same English spelling: Anyuan in Pingxiang (158461) was in Anyuan County, Ganzhou, and Xiangcheng in Xuchang (158056) was in Xiangcheng, Zhoukou. Seda in Sichuan (159291) was 456 km from its true point. Each stored point lay at least 1 km outside the unit's outline. Each new point is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) point and lies inside it. Counted against the GeoNames list used in #1643, China loses no match and gains five.
+
+**Populations.** 18 were empty, 58 already had the right figure without a year, and 5 were wrong: 157187 Yi'an (402,062 to 227,493), 157213 Tianchang (61,292 to 603,780), 159110 Yonghe (1,286 to 49,946), 159658 Wuchuan (907,354 to 95,869), 159668 Haibowan (218,427 to 339,155). The stored value is each place's own Wikidata statement dated 2020. A 2020 census table shows the same number for the same unit, and every table I used adds up to its city total.
+
+Some tables come from the city itself: Chuzhou government's own bulletin, Internet Archive copy; Fuyang government's own table, Internet Archive copy; Hohhot statistics bureau's own bulletin; Shuozhou statistics bureau's own bulletin; Tongling statistics bureau's own bulletin; Wuhai government's own bulletin; Xinzhou government's own bulletin, Internet Archive copy. The others are copies or reports: Taiyuan Evening News (太原晚报) report of the bulletin on The Paper; copy of the Anqing bulletin posted on Sohu by 福气满满的圈子; copy of the Bozhou statistics bureau's bulletin posted on NetEase by 指间网络传媒; copy of the Hefei table posted on Sohu by the account 第一楼市; copy of the Huangshan table posted on Sohu by 中部城市生活指南; copy of the Jinzhong bulletin posted on Sohu by 新鲜事r update; copy of the Linfen bulletin, credited to 临汾日报, posted on NetEase; copy of the Lu'an bulletin posted on Sohu by 中部城市生活指南; copy of the Lu'an bulletin posted on Sohu by 天南地北金寨人; figures for Changfeng posted on The Paper by the county's account 幸福长丰. They only confirm the number.
+
+**Left alone.** Eleven more points lie within 1 km of their boundary, too close to call against these outlines. Thirteen populations wait because the census counted a development zone or scenic area apart from the district around it, so the figure may not match the whole place: ten urban districts in Hohhot, Hefei, Anqing and Chuzhou, plus Tumed Left Banner, Chaohu and Wutai. I also left out every place in the open China pull requests from other contributors.
+
+The [cn_pop6_v6x ledger](ledgers/cn_pop6_v6x.jsonl) lists every row. No identity fields or migration events change.
