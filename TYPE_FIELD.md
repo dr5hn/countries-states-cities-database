@@ -227,6 +227,11 @@ only when its own item is classed as a municipio and its own GNIS code equals th
 county code. This review (#1643, `us_ld_v6x`) covers Cidra, Gurabo, Hatillo, Lajas, Las Piedras,
 Maunabo, San Lorenzo, Santa Isabel and Villalba, plus Rio Lajas, the one `locality / comunidad / 3`.
 The nine municipios leave the settlement filter below.
+A second review (#1643, `pr_muni_v6x`) proves 28 more by the same rule, San Juan, Caguas, Carolina and
+Arecibo among them. They carry `type_local` `municipio` and level 2 but keep their published type
+`city` until v7. Most have no separate row for their town, so retyping them now would drop Puerto
+Rico's main cities from the settlement filter, and a filter change waits for a major release.
+Select Puerto Rico's municipios by `type_local = 'municipio'`, not by `type`.
 Other Puerto Rico rows remain held until their municipio or town identity is proved.
 Under contract 6, reviewed US territorial units use `municipality`, with their legal
 category in `type_local`: `town`, `township`, `charter township` or `plantation`.
