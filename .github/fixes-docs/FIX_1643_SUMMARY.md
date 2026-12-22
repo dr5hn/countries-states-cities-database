@@ -158707,3 +158707,19 @@ That match is also the proof that each row is the municipality. Every row is alr
 I leave 46 other municipality rows as they are. Their stored figure isn't the 2013 census count, they have no item, their item has no 2013 census count, or INE's table has no match by name.
 
 The [hn_pop_v6x ledger](ledgers/hn_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## Honduras 2024 populations for the remaining municipalities
+
+I give the last 46 Honduran municipalities without a dated population the national statistics office's (INE) 2024 estimate. All 165 rows typed as a municipio now have one. Siguatepeque, for example, goes from 43,141 to 119,954.
+
+Each row's point lies inside its municipality on INE's boundaries, which is how #1884 and #1957 typed them. The 2024 figure is between 1.01 and 1.42 times the municipality's own 2013 census count in every case.
+
+What the stored figure was:
+
+- **13** held the municipality's own 2013 census count, without its year.
+- **15** held the count of one settlement, often the main town. Bonito Oriental had 3,732, against 28,427 in the 2013 census.
+- **7** held the count of the same-named municipality in another department.
+- **6** had no figure, or zero.
+- **5** held a figure I can't trace: 53848 (Alubarén), 53915 (Concepción del Norte), 54297 (Santa Cruz), 54317 (Siguatepeque), 54368 (Yamaranguila). Each municipality's 2013 count is more than twice as large.
+
+The [hn_pop2_v6x ledger](ledgers/hn_pop2_v6x.jsonl) lists every row and what its stored figure was. INE's table on HDX numbers a few municipalities differently from INE's own codes, so I match by department and name and record both codes. No identity fields or migration events change.
