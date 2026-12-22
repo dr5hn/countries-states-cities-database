@@ -158765,3 +158765,21 @@ Official documents: Changzhi statistics bureau's own bulletin, Internet Archive 
 **Left alone.** I hold back places whose published count may not match the whole unit. Xi'an's total includes part of the Xixian New Area shared with Xianyang. Hefei, Anqing, Chuzhou, Hohhot, Neijiang and Dazhou count development zones or new areas apart from the districts around them, and Bengbu seems to. Huanghua waits because Bohai New Area is counted apart. Gaoyang's count leaves out one township, and three units in Yangquan have lent or borrowed villages. Xingping (158807) stays undated because its stored 494,887 is the 2010 count: its own bulletin gives 463,254 for 2020. I also left out every place in the open China pull requests from other contributors.
 
 The [cn_pop7_v6x ledger](ledgers/cn_pop7_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 57 more 2020 census populations, 10 borrowed figures cleared
+
+I give 57 Chinese places their 2020 census population and clear 10 figures that belonged to other places. China goes from 1,212 to 1,269 places with a dated population, out of 4,590.
+
+**New and corrected figures.** 9 were empty, 41 already had the right figure without a year, and 7 were wrong: 19675 Huizhou (2,900,113 to 6,042,852), 20422 Zhangjiakou (692,602 to 4,118,908), 149269 Lianyungang (2,001,009 to 4,599,360), 157669 Baisha (8,077 to 164,699), 158748 Yushu (141,308 to 425,199), 159297 Xichang (966,000 to 955,041), 159713 Genhe (120,942 to 71,437).
+
+**Cleared figures.** An old import matched populations by English spelling, so these rows carried another place's count: 19999 Puyang 浦阳 (3,772,088), 20164 Taizhou 台州 (4,512,762), 157254 Jin'an 晋安 (829,236), 157307 Jianyang 建阳 (1,117,265), 157788 Huai'an 怀安 (4,556,230), 158637 Qianshan 千山 (441,224), 158641 Xinfu 新抚 (577,089), 158650 Mingshan 明山 (254,632), 158962 Donggang 东港 (568,566), 159537 Xingning 兴宁 (779,411). For nine of them I checked the place's own 2020 count, and it's different. The tenth, 19999 Puyang, showed more people than the county it belongs to. They stay empty because no openly licensed figure is proved for them here.
+
+**Rows that share a Wikidata item.** In 48 cases another row carries the same item. The figure goes only to the row declared as the official unit, and the other row stays as it is. In two of them, 157202 徽州 and 157157 鸠江 in Anhui, the other row is a different place that carries the wrong item. I'll correct those items separately. This is how merged rows such as 19436 Datong were handled. Where both rows are declared as the same city, I left both alone.
+
+**Short names.** 7 autonomous counties and prefectures are stored under a short native name, such as 陵水 for 陵水黎族自治县. Each one's own official code, outline and map point prove which unit it is.
+
+**Sources.** The stored value is each place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document shows the same number for the same unit. I also tested 19 tables, and in each one the parts add up to the total.
+
+Official documents: Changsha statistics bureau's own bulletin, Internet Archive copy; Chengdu statistics bureau's own bulletin; Hainan statistics bureau's own bulletin, Internet Archive copy; Hebei statistics bureau's own bulletin; Henan's own 2020 census yearbook on the provincial government's file server; Hulunbuir statistics bureau's own bulletin; Jiangsu statistics bureau's own bulletin, printed in its 2020 census yearbook; Jiangxi statistics bureau's own bulletin, Internet Archive copy; Jilin statistics bureau's own 2020 census yearbook; Qingdao government's own bulletin; Shandong statistics bureau's own bulletin; Tongren government's own bulletin; Yantai statistics bureau's own bulletin; Zhangjiakou's own bulletin; Zhejiang city bulletins reprinted in the Jinhua statistics bureau's own 2020 census report, Internet Archive copy; Zhejiang statistics bureau's own bulletin. Copies: copy of the Linfen bulletin posted on NetEase; copy of the Xiangxi table posted on Sohu; and 21 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm or rule out a number.
+
+The [cn_pop8_v6x ledger](ledgers/cn_pop8_v6x.jsonl) lists every row. No identity fields or migration events change.
