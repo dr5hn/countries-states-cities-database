@@ -231,6 +231,9 @@ A second review (#1643, `pr_muni_v6x`) proves 28 more by the same rule, San Juan
 Arecibo among them. They carry `type_local` `municipio` and level 2 but keep their published type
 `city` until v7. Most have no separate row for their town, so retyping them now would drop Puerto
 Rico's main cities from the settlement filter, and a filter change waits for a major release.
+A third review (#1643, `pr_muni2_v6x`) adds 25 on the same terms. For 24 of them a second, later row such as
+`Ciales Municipio` names the same municipio. The row with the proved own item is the municipio; the
+other keeps its values and waits for v7 as a disclosed duplicate, listed in the ledger.
 Select Puerto Rico's municipios by `type_local = 'municipio'`, not by `type`.
 Other Puerto Rico rows remain held until their municipio or town identity is proved.
 Under contract 6, reviewed US territorial units use `municipality`, with their legal
