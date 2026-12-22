@@ -158662,3 +158662,13 @@ I keep 144231 (Malinao, Bohol), whose own item reports the same 49,570, and 8126
 No Puerto Rico place had a dated population. I give 135 their own 2020 census count: 126 census-designated places and 9 municipios. For 121 the stored figure was right and only lacked its year. I replace 14 wrong figures, such as 143198 (San Antonio, 2,232 people), which stored the 1,434,625 people of San Antonio, Texas.
 
 Each count is the place's own CC0 Wikidata statement and equals the Census Bureau's 2020 count for the same unit. The item's own GNIS code is the Census unit's code, and each row is already described as that kind of unit. For 76 rows Wikidata has merged the stored item into the main item for the same community; the ledger records the merged item and I leave the stored id as it is. I hold 143155 (Palomas) because its item carries another place's Census code. Most of the other rows, including San Juan, need their type settled first. The [pr_pop_v6x ledger](ledgers/pr_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## Puerto Rico municipios
+
+I type 28 Puerto Rico places as `municipality / municipio / 2` under the rule in TYPE_FIELD.md, and give each its own 2020 census count. San Juan had no population and now has 342,259. Carolina stored 286 people instead of 154,815, and Salinas stored 163,542 instead of 25,789.
+
+Each place's own Wikidata item is classed as a municipio, carries the municipio's GNIS code and holds the same 2020 count as the Census Bureau. Each stored point lies inside that municipio.
+
+The settlement filter in TYPE_FIELD.md dropped every US `municipality` row. Most Puerto Rico municipios have no separate town row, so I changed the filter to keep them. This also brings back the nine typed earlier.
+
+I hold 143220 (Toa Baja) because its stored point falls in Dorado, and 24 more places because each has a second row for the same municipio. The [pr_muni_v6x ledger](ledgers/pr_muni_v6x.jsonl) lists every row. No migration events change.

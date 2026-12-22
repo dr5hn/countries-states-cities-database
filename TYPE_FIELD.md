@@ -226,7 +226,8 @@ A Puerto Rico municipio is a county equivalent (LSAD 13), typed `municipality / 
 only when its own item is classed as a municipio and its own GNIS code equals the Census
 county code. This review (#1643, `us_ld_v6x`) covers Cidra, Gurabo, Hatillo, Lajas, Las Piedras,
 Maunabo, San Lorenzo, Santa Isabel and Villalba, plus Rio Lajas, the one `locality / comunidad / 3`.
-The nine municipios leave the settlement filter below.
+A second review (#1643, `pr_muni_v6x`) types 28 more, San Juan, Caguas, Carolina and Arecibo among them.
+Most municipios have no separate row for their town, so the settlement filter below keeps them.
 Other Puerto Rico rows remain held until their municipio or town identity is proved.
 Under contract 6, reviewed US territorial units use `municipality`, with their legal
 category in `type_local`: `town`, `township`, `charter township` or `plantation`.
@@ -241,7 +242,7 @@ GNIS populated-place names alone do not establish legal incorporation or authori
 a containing town's population.
 
 **Upgrade the settlement filter:** also exclude US `municipality` rows, including
-`municipality / town`. A unit's population includes its contained settlements; do
+`municipality / town`, but keep Puerto Rico's municipios. A unit's population includes its contained settlements; do
 not add the unit and place totals together. This rule changes in v6.0.0. The
 [review ledger](.github/fixes-docs/ledgers/v6_contract.jsonl) binds each retyped NY row to #2170's
 creation record, Census county subdivision and unchanged full row.
@@ -525,7 +526,8 @@ WHERE (
     'abandoned', 'historical', 'destroyed', 'religious', 'historical_capital'
   )
 )
-AND (country_code NOT IN ('CU', 'MX', 'GR', 'VN', 'US') OR type IS NULL OR type <> 'municipality')  -- CU/MX/GR/VN/US municipality = territory
+AND (country_code NOT IN ('CU', 'MX', 'GR', 'VN', 'US') OR type IS NULL OR type <> 'municipality'
+     OR (country_code = 'US' AND state_code = 'PR'))  -- CU/MX/GR/VN/US municipality = territory; keep Puerto Rico's municipios
 AND (country_code <> 'GR' OR type IS NULL OR type <> 'administrative district')  -- GR regional unit
 AND NOT (country_code = 'NL' AND name LIKE 'Gemeente %')  -- NL municipal territory beside its town
 AND latitude IS NOT NULL
@@ -549,7 +551,8 @@ const EXCLUDED_TYPES = new Set([
 
 const settlements = cities.filter(
   (c) => !EXCLUDED_TYPES.has(c.type)
-    && !(['CU', 'MX', 'GR', 'VN', 'US'].includes(c.country_code) && c.type === 'municipality') // CU/MX/GR/VN/US municipality = territory
+    && !(['CU', 'MX', 'GR', 'VN', 'US'].includes(c.country_code) && c.type === 'municipality'
+      && !(c.country_code === 'US' && c.state_code === 'PR')) // CU/MX/GR/VN/US municipality = territory; keep Puerto Rico's municipios
     && !(c.country_code === 'GR' && c.type === 'administrative district') // GR regional unit
     && !(c.country_code === 'NL' && c.name.startsWith('Gemeente ')) // NL municipal territory beside its town
     && c.latitude != null && c.longitude != null
