@@ -158590,3 +158590,11 @@ The [np_fin2_v6x ledger](ledgers/np_fin2_v6x.jsonl) records each decision. Its [
 ## China cn_fin2 recall discovery
 
 I add 486 distinct current towns after completing the frozen recall-discovery joins. The [cn_fin2_v6x ledger](ledgers/cn_fin2_v6x.jsonl) records their own identity, independently admitted fields and licensed points. Township paths retain the named third-party uiwjs mirror provenance. 5 represented places also receive independently proved own-article names. All other existing values, contributor packages and prior frozen pairings are preserved. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
+
+## gb_fin3_v6x: Britain own places and original scopes
+
+I update 8 existing places and add 169 independently missing own places. I admit each field independently from its own original identity, exact official code or name, original polygon, current branch or literal census cell. Field totals are latitude 2, longitude 2, name 1, parent_id 2, population 1, population_year 1, translations 1, type 1, type_local 4. I keep the accepted source-specific local terms and preserve original place scope.
+
+I use openly licensed official council-style mentions, own GeoNames features, current local categories and literal own census cells. I preserve the identity of every place. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 6 identity events.
+
+Rollback: revert these fields, ledger, registry, credits and classification events together.
