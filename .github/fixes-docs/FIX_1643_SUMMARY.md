@@ -158638,3 +158638,9 @@ I fill 8 empty populations, replace 36 figures and date 74 matching figures from
 ## Japan 2025 census counts for 34 places dated 2020
 
 I move 34 populations from the 2020 census to the 2025 census. The jp_pop3_v6x package used 2020 first, although the 2025 small-area tables also list these places. Each 2025 figure is a single unflagged total for the same municipality, area code and full name as the 2020 one, and nothing is summed. 64190 (小郡下郷) and 64724 (大原) keep their 2020 counts, because parts of both areas became separate districts before 2025 and the newer figure covers less ground. The [jp_pop4_v6x ledger](ledgers/jp_pop4_v6x.jsonl) records the decisions. Only population and population_year change.
+
+## China 2020 populations where two rows share an item, and figures copied from another place
+
+I fill 4 empty populations, replace 15 figures and date 45 matching figures from own CC0 Wikidata statements: 15 prefectures and 49 county-level cities. In each case two rows carry the same item, but only one is declared as the unit that the item's official code names. The other is an old untyped import with no level, and it stays unchanged. Each amount equals the unit's own resident count in an official 2020 census document. I hold 22 rows because no official document I could reach shows the same figure.
+
+I also clear 45 undated figures that belong to a different place. An old import joined populations by English spelling alone, so 158586 (集安, Jilin) stored the 4,469,176 people of 吉安 in Jiangxi, and 158307 (桂阳, Hunan) stored the 5,987,018 people of 贵阳 in Guizhou. Each cleared figure is exactly the 2020 census count already stored and dated for a place in another province with the same English spelling. The [cn_pop4_v6x ledger](ledgers/cn_pop4_v6x.jsonl) names the owner of every cleared figure. No identity fields or migration events change.
