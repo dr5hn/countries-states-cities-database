@@ -158672,3 +158672,11 @@ Each place's own Wikidata item is classed as a municipio, carries the municipio'
 They keep their published type `city` until v7. Most have no separate town row, so typing them `municipality` now would drop San Juan and other main cities from the settlement filter, and DATA_VERSIONING.md keeps filter changes for a major release.
 
 I hold 143220 (Toa Baja) because its stored point falls in Dorado, and 24 more places because each has a second row for the same municipio. The [pr_muni_v6x ledger](ledgers/pr_muni_v6x.jsonl) lists every row. No migration events change.
+
+## Puerto Rico municipios with two rows
+
+I mark 25 more Puerto Rico places as municipios (`type_local` `municipio`, level 2) and give each its own 2020 census count. Seven had a wrong or missing figure: Río Grande stored 724 people instead of 47,060, and Naranjito, Orocovis, Sabana Grande and Maricao stored 0.
+
+24 of them have two rows, such as 143031 (Ciales) and 143032 (Ciales Municipio). The row marked here is the older one, and its own Wikidata item is the municipio, with the municipio's GNIS code and the Census Bureau's 2020 count. The other row stays unchanged as a disclosed duplicate for v7. The 25th, 143199 (San Germán Municipio), is the only row for its municipio.
+
+Each stored point lies inside its municipio. The published type stays `city` until v7, as for the 28 above. The [pr_muni2_v6x ledger](ledgers/pr_muni2_v6x.jsonl) lists every row and its duplicate. No migration events change.
