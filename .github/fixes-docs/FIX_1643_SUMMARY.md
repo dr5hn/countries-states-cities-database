@@ -158665,10 +158665,10 @@ Each count is the place's own CC0 Wikidata statement and equals the Census Burea
 
 ## Puerto Rico municipios
 
-I type 28 Puerto Rico places as `municipality / municipio / 2` under the rule in TYPE_FIELD.md, and give each its own 2020 census count. San Juan had no population and now has 342,259. Carolina stored 286 people instead of 154,815, and Salinas stored 163,542 instead of 25,789.
+I mark 28 Puerto Rico places as municipios (`type_local` `municipio`, level 2) under the rule in TYPE_FIELD.md, and give each its own 2020 census count. San Juan had no population and now has 342,259. Carolina stored 286 people instead of 154,815, and Salinas stored 163,542 instead of 25,789.
 
 Each place's own Wikidata item is classed as a municipio, carries the municipio's GNIS code and holds the same 2020 count as the Census Bureau. Each stored point lies inside that municipio.
 
-The settlement filter in TYPE_FIELD.md dropped every US `municipality` row. Most Puerto Rico municipios have no separate town row, so I changed the filter to keep them. This also brings back the nine typed earlier.
+They keep their published type `city` until v7. Most have no separate town row, so typing them `municipality` now would drop San Juan and other main cities from the settlement filter, and DATA_VERSIONING.md keeps filter changes for a major release.
 
 I hold 143220 (Toa Baja) because its stored point falls in Dorado, and 24 more places because each has a second row for the same municipio. The [pr_muni_v6x ledger](ledgers/pr_muni_v6x.jsonl) lists every row. No migration events change.
