@@ -158656,3 +158656,9 @@ The import that joined China's populations by English spelling did the same in o
 I give 16 of them their own census count: seven Australian councils (2021) and nine US places (2020). Each count is a CC0 Wikidata statement that the Australian Bureau of Statistics or the US Census Bureau confirms for the same code. I clear the other 15 until their own count is confirmed for the unit the row describes. San Juan is one of them, because the municipality has 342,259 people, the urban area has 322,854, and the row doesn't say which it is.
 
 I keep 144231 (Malinao, Bohol), whose own item reports the same 49,570, and 81266 (Angat), which sits on the same point as its namesake. The [world_owner_v6x ledger](ledgers/world_owner_v6x.jsonl) names the owner of every figure. No identity fields or migration events change.
+
+## Puerto Rico 2020 census populations
+
+No Puerto Rico place had a dated population. I give 135 their own 2020 census count: 126 census-designated places and 9 municipios. For 121 the stored figure was right and only lacked its year. I replace 14 wrong figures, such as 143198 (San Antonio, 2,232 people), which stored the 1,434,625 people of San Antonio, Texas.
+
+Each count is the place's own CC0 Wikidata statement and equals the Census Bureau's 2020 count for the same unit. The item's own GNIS code is the Census unit's code, and each row is already described as that kind of unit. For 76 rows Wikidata has merged the stored item into the main item for the same community; the ledger records the merged item and I leave the stored id as it is. I hold 143155 (Palomas) because its item carries another place's Census code. Most of the other rows, including San Juan, need their type settled first. The [pr_pop_v6x ledger](ledgers/pr_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
