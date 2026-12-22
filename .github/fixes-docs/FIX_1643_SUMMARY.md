@@ -158598,3 +158598,7 @@ I update 8 existing places and add 169 independently missing own places. I admit
 I use openly licensed official council-style mentions, own GeoNames features, current local categories and literal own census cells. I preserve the identity of every place. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 6 identity events.
 
 Rollback: revert these fields, ledger, registry, credits and classification events together.
+
+## Japan: complete own named-area joins (jp_fin2_v6x)
+
+I change 196 existing rows and add 410 independently proved named places and municipalities (156 named areas, 254 municipalities). I retain 185 classification events and 433 own resident population/year observations. Review held 17 observations (15 named findings and 2 additional same-class cases); existing population/year cells return exactly to base and added held cells are empty. No cells are summed. One existing population-only row leaves the package. Complete ABR keys, original own GeoNames or Wikidata points, accepted municipal kinds and represented immediate-parent mappings remain independently supported. Census hierarchy codes do not determine administrative depth. The compact ledger and source registry record each remaining change; source credits are grouped once per edition.
