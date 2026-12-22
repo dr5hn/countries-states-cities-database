@@ -158783,3 +158783,19 @@ I give 57 Chinese places their 2020 census population and clear 10 figures that 
 Official documents: Changsha statistics bureau's own bulletin, Internet Archive copy; Chengdu statistics bureau's own bulletin; Hainan statistics bureau's own bulletin, Internet Archive copy; Hebei statistics bureau's own bulletin; Henan's own 2020 census yearbook on the provincial government's file server; Hulunbuir statistics bureau's own bulletin; Jiangsu statistics bureau's own bulletin, printed in its 2020 census yearbook; Jiangxi statistics bureau's own bulletin, Internet Archive copy; Jilin statistics bureau's own 2020 census yearbook; Qingdao government's own bulletin; Shandong statistics bureau's own bulletin; Tongren government's own bulletin; Yantai statistics bureau's own bulletin; Zhangjiakou's own bulletin; Zhejiang city bulletins reprinted in the Jinhua statistics bureau's own 2020 census report, Internet Archive copy; Zhejiang statistics bureau's own bulletin. Copies: copy of the Linfen bulletin posted on NetEase; copy of the Xiangxi table posted on Sohu; and 21 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm or rule out a number.
 
 The [cn_pop8_v6x ledger](ledgers/cn_pop8_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: own Wikidata items for 12 places
+
+12 Chinese places carried another place's Wikidata item. I give each one its own.
+
+**Ten seat towns.** These rows carried the item of the city around them: 19463 东村, 19500 方亭, 19565 关口, 19695 简城, 19707 剑南, 19849 临邛, 19882 雒城, 19932 那大, 20147 索河, 20408 玉潭. Each town's own item has the same name, a code inside that city, names the city as its parent, and sits within 4 km of the stored point.
+
+**Two Anhui districts.** 157202 徽州 (Huizhou District) carried the item of 惠州, a city in Guangdong. 157157 鸠江 (Jiujiang District) carried the item of 九江, a city in Jiangxi. Only the English spelling is the same. Their Japanese names were the other cities' too, so I corrected those from the items' own labels.
+
+**Huizhou District's point and population.** Its stored point was about 5 km outside the district, so the item's own point replaces it. It also gets its 2020 count, 96,162, from the item's dated statement. The Huangshan city census table shows the same number, and the table's parts add up to its total. China goes from 1,269 to 1,270 places with a dated population, out of 4,590.
+
+**Not changed.** Jiujiang District's point still needs a better source: its stored point is outside the district, and so is the item's, by about 600 m. Other rows still carry another place's item, such as 19973 盘山, 19708 建设 and 20287 溪美. They stay as they are until each one is tied to its own item, and I haven't counted them all. Undated populations on the seat towns are untouched, including 19565 关口, whose 1,380,000 looks like the whole city's figure.
+
+**Sources.** Every stored value comes from [Wikidata, CC0](https://creativecommons.org/publicdomain/zero/1.0/). Unit outlines and the census table only confirm it.
+
+The [cn_items3_v6x ledger](ledgers/cn_items3_v6x.jsonl) lists every row. No classes, parent links or migration events change.
