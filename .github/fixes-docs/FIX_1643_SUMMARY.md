@@ -158680,3 +158680,9 @@ I mark 25 more Puerto Rico places as municipios (`type_local` `municipio`, level
 24 of them have two rows, such as 143031 (Ciales) and 143032 (Ciales Municipio). The row marked here is the older one, and its own Wikidata item is the municipio, with the municipio's GNIS code and the Census Bureau's 2020 count. The other row stays unchanged as a disclosed duplicate for v7. The 25th, 143199 (San Germán Municipio), is the only row for its municipio.
 
 Each stored point lies inside its municipio. The published type stays `city` until v7, as for the 28 above. The [pr_muni2_v6x ledger](ledgers/pr_muni2_v6x.jsonl) lists every row and its duplicate. No migration events change.
+
+## Own counts for six cleared places
+
+#2552 cleared populations that belonged to other places with the same name. I give six of those places their own official count. Five Russian towns get Rosstat's 2015 count for the settlement alone, matched by the OKTMO code on their own item: 97655 (Ardatov, 8,782), 99064 (Kirovsk, 27,250), 99334 (Krasnoslobodsk, 9,713), 101070 (Safonovo, 43,477) and 102721 (Zheleznogorsk, 84,860). 143007 (Buena Vista, Puerto Rico) gets the Census Bureau's 2020 count of 1,253, matched by GNIS code. Its Wikidata item states 1,067, which is the count of another Buena Vista.
+
+Seven places from #2552 stay empty. The six Philippine rows (144279, 144286, 144492, 145299, 145459, 154534) carry items or points that disagree about which place they are. 149547 (Morningside, Pittsburgh) has only an unsourced 2010 figure. The [world_owner2_v6x ledger](ledgers/world_owner2_v6x.jsonl) lists the six filled rows. No migration events change.
