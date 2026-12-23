@@ -158845,3 +158845,21 @@ I give 359 more Chinese places their 2020 census population and move 33 map poin
 **Held back.** A district goes in only when its city's full table adds up from official districts and counties alone. Where a city counts a development zone apart, or I have no full table, I hold its districts. That leaves out 137 districts whose number was confirmed. I also hold 15 counties, nearly all because a listed zone may have been cut from them.
 
 The [cn_pop11_v6x ledger](ledgers/cn_pop11_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 245 more 2020 census populations, proved by whole-city sums
+
+I give 245 more Chinese places their 2020 census population. China goes from 2,093 to 2,338 places with a dated population, out of 4,590. 144 of them are urban districts and 63 are in Xinjiang.
+
+**What is new in the proof.** Earlier packages needed a census document that prints the place's own number. Many city bulletins count a development zone apart, so their district figure is smaller than the whole district. Here I check the whole city instead. The dated 2020 Wikidata counts of every official district and county in the city add up exactly to the city's printed census total. So nothing is left over for a zone, and each count covers its whole unit. The individual counts are not printed in a document I hold for every row. 16 of them are, with the same number. For 17 rows the city's bulletin prints a smaller number, because it lists a zone apart from the district. For example, it gives 赤坎区 390,300 without the zone, and the whole district has 414,539.
+
+**The sums.** 66 cities add up on their own. 6 Xinjiang prefectures add up once the city that the region governs directly is counted, for example 双河市 (54,731) in 博尔塔拉. Two pairs add up together because a zone lies across them: 白山 and 延边 with the 长白山 zone (61,146), and 深圳 and 汕尾. The ledger lists every unit, item and count behind each sum.
+
+**What changes.** 117 rows already had the right figure and get its year. 101 were empty. 27 had a different figure, which the 2020 count replaces: 157446 宝安 (2,301 to 4,476,554), 158625 中山 (4,418,060 to 388,564), 157496 惠城 (74,349 to 2,090,578), 158453 红谷滩 (2,357,839 to 555,755), 157445 南山 (9,732 to 1,795,826), 159464 鄞州 (375,292 to 1,588,187), 157541 湘桥 (1,750,945 to 575,795), 159598 平南 (62,483 to 1,104,273), 157544 榕城 (1,899,394 to 931,868), 159492 长兴 (63,753 to 673,776), 158673 海州 (744,773 to 234,029), 157452 香洲 (923,235 to 1,384,317), 158145 张湾 (6,590 to 431,859), 159928 于田 (664,906 to 257,038), 157511 陆河 (636,400 to 249,242), 158680 白塔 (687,890 to 359,401), 158361 六合 (636,400 to 946,563), 158175 华容 (553,800 to 256,834), 157483 茂南区 (1,307,802 to 1,035,411), 158178 掇刀 (632,954 to 430,532), 158675 太平 (3,000 to 142,171), 157387 合水 (650 to 135,908), 159948 额敏 (57,782 to 188,642), 158780 印台 (217,509 to 133,940), 158952 泰山 (907,744 to 837,374), 158176 鄂城 (668,727 to 695,697), 158141 铁山 (15,669 to 41,907).
+
+**Rows and items.** As in #2567, the place's own item is on its row in the counties file. I match the two by official name, class, official code and map outline.
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 53 census bulletins and table images. 53 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+**Held back.** Cities whose units don't add up to the printed total stay undated for now, such as Wuhan, Xi'an and Suzhou.
+
+The [cn_pop12_v6x ledger](ledgers/cn_pop12_v6x.jsonl) lists every row. No identity fields or migration events change.
