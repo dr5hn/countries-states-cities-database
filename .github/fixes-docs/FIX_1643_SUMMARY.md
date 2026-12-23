@@ -158827,3 +158827,21 @@ I give 139 more Chinese places their 2020 census population. China goes from 1,5
 **Held back.** Some cities count a development zone apart from their districts, so a district's figure may not cover the whole district. I hold the districts of every such city, and of cities whose own table I couldn't find. That leaves out 106 districts whose number was confirmed, in cities such as Suzhou, Lanzhou and Nanjing.
 
 The [cn_pop10_v6x ledger](ledgers/cn_pop10_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 359 more 2020 census populations and 33 map points
+
+I give 359 more Chinese places their 2020 census population and move 33 map points that were outside their own place. China goes from 1,734 to 2,093 places with a dated population, out of 4,590. 149 of the 359 are urban districts.
+
+**Where the figures come from.** This works like #2565 and #2566. The place's own Wikidata item is on its row in the counties file. I match the two by official name, class, official code and map outline, and use the item's dated 2020 statement.
+
+**What changes in the populations.** 215 rows already had the right figure and get its year. The other 144 get their count: 110 were empty and 34 had a different figure. The largest corrections are 159461 江北 (3,731,203 to 488,885), 19370 昌平 (93,174 to 2,269,487), 157079 丰台 (7,230 to 2,019,764), 19439 大兴 (104,904 to 1,993,591), 19409 楚雄彝族自治州 (631,530 to 2,416,747), 158231 岳麓 (28,014 to 1,526,641), 19499 房山 (97,026 to 1,312,778), 20126 顺义 (117,623 to 1,324,044). The ledger lists them all.
+
+**What changes in the points.** 33 stored points were at least 1 km outside the place's outline. Each is replaced by the item's own Wikidata point, which lies inside. The furthest were 159405 泸西 (498.8 km), 157682 栾城 (388.8 km), 157334 城关 (230.5 km). 3 of these rows get only the new point, because their population isn't confirmed yet.
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement. For each population, a 2020 census document prints the same number for the same unit. I used 63 documents: 7 official bulletins and yearbooks, and 56 bulletins and tables reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 241 of the rows. 38 rows are confirmed by Yunnan's own 2020 census yearbook. The documents only confirm a number.
+
+**Tables saved as images.** Many city bulletins print their table as an image. For 138 rows I read the table by eye. For 159 rows, text recognition read the 34 tables, and I accept a table only when its parts add up exactly to its total.
+
+**Held back.** A district goes in only when its city's full table adds up from official districts and counties alone. Where a city counts a development zone apart, or I have no full table, I hold its districts. That leaves out 137 districts whose number was confirmed. I also hold 15 counties, nearly all because a listed zone may have been cut from them.
+
+The [cn_pop11_v6x ledger](ledgers/cn_pop11_v6x.jsonl) lists every row. No identity fields or migration events change.
