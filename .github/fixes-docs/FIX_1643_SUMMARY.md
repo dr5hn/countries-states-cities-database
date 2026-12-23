@@ -158913,3 +158913,22 @@ I give 43 more Chinese places their 2020 census population. China goes from 2,50
 **Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The 16 census bulletins and table images are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
 
 The [cn_pop15_v6x ledger](ledgers/cn_pop15_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 17 more 2020 census populations, places whose point check failed or could not run
+
+I give 17 more Chinese places their 2020 census population. China goes from 2,550 to 2,567 places with a dated population, out of 4,590. My earlier packages skipped these rows because the point check failed or could not run.
+
+**How each figure is proved.** This works like #2568. The dated 2020 Wikidata counts of every official unit in the prefecture add up exactly to its printed census total. For 沙湾, the prefecture's sum also counts 胡杨河, a city Xinjiang governs directly.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The point check differs from earlier packages in three ways.
+- 6 rows have a point less than 1 km outside the unit's simplified outline, and the item's own point is inside it: 157169 大通, 157200 屯溪, 157206 祁门, 157236 涡阳, 157309 光泽, 159596 港南.
+- 9 units changed name, class or code recently, so I hold no outline for them. Their stored point is less than 1 km from the item's own point: 157566 水城, 158786 凤翔, 158867 旬阳, 159298 会理市, 159389 禄丰, 159548 横州, 159801 米林, 159813 错那, 159947 沙湾.
+- 2 rows had a point more than 1 km outside the outline. I replace it with the item's own point, which is inside: 157312 建瓯 (19 km out), 159225 叙州 (11 km out).
+
+**What changes.** 11 rows already had the right figure and get its year. 4 were empty. 2 had a different figure, which the 2020 count replaces: 157169 大通 (6,902 to 165,671), 159548 横州 (909,400 to 896,099).
+
+**Left out.** 龙海 and 长泰 each have two rows, so I leave all four alone. 157595 黔西 has no outline and its point is about 10 km from the item's, so it waits too.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 12 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+The [cn_pop16_v6x ledger](ledgers/cn_pop16_v6x.jsonl) lists every row. No identity fields or migration events change.
