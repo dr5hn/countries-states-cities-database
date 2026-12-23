@@ -106,6 +106,21 @@ jobs:
               existingContent = fs.readFileSync(changelogPath, 'utf8');
             }
 
+            // GitHub cannot list the files of a pull request whose diff is too large to generate (#2023, #2026). Compare
+            // the contributions/ folder before and after its merge commit instead, which needs no diff.
+            const dataFilesFromTrees = async (pr) => {
+              const { data: commit } = await github.rest.git.getCommit({ owner, repo, commit_sha: pr.merge_commit_sha });
+              const folder = async (sha) => {
+                const { data } = await github.rest.git.getTree({ owner, repo, tree_sha: `${sha}:contributions`, recursive: '1' });
+                if (data.truncated) throw new Error('the contributions/ listing was cut short');
+                return new Map(data.tree.filter((f) => f.type === 'blob').map((f) => [`contributions/${f.path}`, f.sha]));
+              };
+              const before = await folder(commit.parents[0].sha);
+              const after = await folder(pr.merge_commit_sha);
+              return [...after].filter(([name, sha]) => before.get(name) !== sha)
+                .map(([filename]) => ({ filename, status: before.has(filename) ? 'modified' : 'added' }));
+            };
+
             const entries = [];
             for (const pr of mergedSince(changelogSince)) {
               // Skip if already in changelog
@@ -119,7 +134,7 @@ jobs:
                   owner, repo,
                   pull_number: pr.number,
                   per_page: 100,
-                });
+                }).catch(() => dataFilesFromTrees(pr));
                 dataFiles = files.filter(
                   (f) => f.filename.startsWith('contributions/') && f.filename.endsWith('.json')
                 );

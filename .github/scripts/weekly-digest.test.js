@@ -12,8 +12,9 @@ const SCRIPT = WORKFLOW.split('          script: |\n')[1].split('\n').map((line)
 const daysAgo = (n) => new Date(Date.now() - n * 24 * 60 * 60 * 1000).toISOString();
 
 // Runs the step. `closed` are closed pull requests, newest update first, each with its `files`; pages hold 100 items,
-// as on GitHub. Returns the changelog written (null if none), the warnings and how many closed pages were read.
-async function run({ closed, changelog = '# Changelog\n\n## 2000-01\n- old\n', failFiles = [] }) {
+// as on GitHub. `failFiles` are the ones whose file list fails, and `trees` gives the contributions/ folder at a commit
+// ({ path: hash }) for the fallback. Returns the changelog written (null if none), the warnings and how many closed pages were read.
+async function run({ closed, changelog = '# Changelog\n\n## 2000-01\n- old\n', failFiles = [], trees = {} }) {
   const calls = { written: null, warnings: [], closedPages: 0, digest: null };
   const list = async ({ state }) => ({ data: state === 'open' ? [] : closed.slice(0, 100) });
   const listFiles = async ({ pull_number: n }) => ({ data: filesOf(n).slice(0, 100) });
@@ -25,6 +26,16 @@ async function run({ closed, changelog = '# Changelog\n\n## 2000-01\n- old\n', f
     rest: {
       pulls: { list, listFiles, create: async () => ({ data: { number: 1 } }), merge: async () => {} },
       issues: { listForRepo: async () => ({ data: [] }) },
+      git: {
+        getCommit: async ({ commit_sha: sha }) => ({ data: { parents: [{ sha: `${sha}-parent` }] } }),
+        getTree: async ({ tree_sha: name, recursive }) => {
+          assert.equal(recursive, '1');
+          const tree = trees[name.replace(/:contributions$/, '')];
+          if (!tree) throw new Error('Not Found');
+          return { data: { truncated: Boolean(tree.truncated),
+            tree: Object.entries(tree).map(([path, sha]) => ({ type: 'blob', path, sha })) } };
+        },
+      },
     },
     paginate: async (method, params, mapFn = (res) => res.data) => {
       const all = method === listFiles ? filesOf(params.pull_number) : closed;
@@ -92,6 +103,21 @@ test('a failed file lookup is logged and does not stop the rest', async () => {
   const calls = await run({ closed: [pr(3, 1), pr(2, 1)], failFiles: [3] });
   assert.deepEqual(listed(calls), [2]);
   assert.match(calls.warnings.join('\n'), /#3/);
+});
+
+test('a pull request whose diff is too large is read from the folder before and after its merge', async () => {
+  const trees = { 'm2-parent': { 'postcodes/PT.json': 'a', 'cities/PT.json': 'c', 'README.md': 'r' },
+    m2: { 'postcodes/PT.json': 'b', 'cities/PT.json': 'c', 'README.md': 's', 'counties/PT.json': 'n' } };
+  const calls = await run({ closed: [pr(2, 1, [], { merge_commit_sha: 'm2' })], failFiles: [2], trees });
+  assert.match(calls.written, /PR \[#2\].*: Added counties, Updated postcodes \(PT\) \(by @someone\)/);
+  assert.ok(!calls.warnings.some((w) => w.includes('#2')));
+});
+
+test('a folder listing that GitHub cut short is not trusted', async () => {
+  const trees = { 'm2-parent': { 'cities/PT.json': 'a' }, m2: { 'cities/PT.json': 'b', truncated: true } };
+  const calls = await run({ closed: [pr(2, 1, [], { merge_commit_sha: 'm2' })], failFiles: [2], trees });
+  assert.equal(calls.written, null);
+  assert.match(calls.warnings.join('\n'), /#2.*cut short/);
 });
 
 test('a closed pull request that was never merged is not listed', async () => {
