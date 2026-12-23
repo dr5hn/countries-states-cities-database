@@ -158879,3 +158879,19 @@ I give 109 more Chinese places their 2020 census population. China goes from 2,3
 **Held back.** I leave out rows whose item has two different 2020 counts, rows whose figure is already dated on another row, and cities stored twice.
 
 The [cn_pop13_v6x ledger](ledgers/cn_pop13_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 60 more 2020 census populations, cities completed by reading missing items
+
+I give 60 more Chinese places their 2020 census population. China goes from 2,447 to 2,507 places with a dated population, out of 4,590. 25 of them are urban districts, 4 are prefectures and the rest are counties and county-level cities.
+
+**How each figure is proved.** This works like #2568 and #2569. The dated 2020 Wikidata counts of every official district and county in a city add up exactly to the city's printed census total. Many cities fell short before only because one unit's Wikidata item had never been read. I looked those items up by official code. Most rows here come from 19 cities and prefectures that add up. A prefecture row gets the printed total itself.
+
+**Counties beside a counted zone.** 8 rows are in 6 cities whose bulletin counts a development zone apart. There, the units and the named zones together add up exactly to the printed total. I date only counties and county-level cities away from the zone: 157799 丰宁, 157801 围场, 158077 内乡, 158079 社旗, 158375 丰县, 158428 宝应, 158595 长岭, 158934 青州市. For all 8, the bulletin prints the same number for the county itself. I leave out the city's districts, and counties a zone may have been cut from.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. 44 items are on the matching row in the counties file, and 7 rows carry the item themselves. I don't add items to rows here. Most of these places don't have their own number printed in a document I hold. 20 of them do, with the same number. For 2 the city's bulletin prints a smaller number, because it lists a zone apart.
+
+**What changes.** 22 rows already had the right figure and get its year. 29 were empty. 9 had a different figure, which the 2020 count replaces: 158165 襄城 (973,197 to 475,611), 159408 金平 (777,024 to 331,377), 158639 岫岩 (71,614 to 413,007), 159325 石林 (9,404 to 240,827), 158375 丰县 (1,140,872 to 935,200), 19805 老河口市 (253,112 to 420,495), 159410 河口 (241,317 to 101,971), 20243 武夷山 (137,133 to 259,668), 159279 康定 (100,000 to 126,785).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 23 census bulletins and table images, all of them copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+The [cn_pop14_v6x ledger](ledgers/cn_pop14_v6x.jsonl) lists every row. No identity fields or migration events change.
