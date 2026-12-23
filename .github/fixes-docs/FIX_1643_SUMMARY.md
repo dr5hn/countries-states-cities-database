@@ -158970,3 +158970,30 @@ I give 23 more Chinese counties and county-level cities their 2020 census popula
 **Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 10 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
 
 The [cn_pop18_v6x ledger](ledgers/cn_pop18_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 35 more 2020 census populations, proved by sums across neighbouring cities or by a printed number
+
+I give 35 more Chinese places their 2020 census population. China goes from 2,609 to 2,644 places with a dated population, out of 4,590. 23 of them are urban districts.
+
+**12 places in 西安 and 咸阳.** Each city's own bulletin moves people between the two because of a new area that spans them, so neither city adds up alone. Together they do. The dated 2020 Wikidata counts of every official unit in both cities add up to 17,166,620. That is exactly the printed totals of 西安 (12,952,907), 咸阳 (3,959,842) and 杨陵 (253,871). The places are 新城, 碑林, 莲湖, 灞桥, 未央, 雁塔, 高陵, 鄠邑, 周至, 秦都, 渭城, 泾阳. 咸阳's bulletin prints lower numbers for 秦都 (491,631), 渭城 (303,516) and 泾阳 (241,675), because 西安's total includes the new area's 咸阳 part. The stored counts cover the whole official unit.
+
+**6 places in 沈阳.** 辽宁's bulletin counts a zone between 沈阳 and 抚顺 apart. The units of both cities add up to 10,931,465, which is exactly the printed 沈阳 (9,027,781), 抚顺 (1,731,864) and zone (171,820). The places are 和平, 沈河, 皇姑, 沈北新区, 于洪, 康平.
+
+**湘西 and 凤凰.** The eight units of 湘西 add up exactly to the 2,488,105 that 湖南's bulletin prints. The prefecture row gets that total.
+
+**11 places with their own printed line.** A census bulletin prints the same number beside the name.
+- 兰州's bulletin says its new area runs towns from 永登 and 皋兰, so its five districts lose no one to it.
+- The bulletins of 临沂 and 常德 say outright that 河东, 莒南, 武陵, 汉寿 and 桃源 include their zones.
+- 怀化 counts only 洪江管理区 apart. I judge 鹤城 to be away from it by where it lies. I read that table by eye, and its lines add up exactly to the printed total.
+
+**4 places with a census bulletin of their own.** 晋江, 辉县, 夏津, 龙港. Each bulletin prints the same number for the whole county or city. 晋江 and 龙港 each have two 2020 counts on Wikidata (2,061,551 and 2,061,600, and 464,695 and 464,732), and I use the one the bulletin prints.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. I don't add items to rows here.
+
+**What changes.** 13 rows already had the right figure and get its year. 16 were empty. 6 had a different figure, which the 2020 count replaces: 158767 莲湖 (9,600,000 to 1,019,102), 19744 晋江 (1,416,151 to 2,061,551), 158612 和平 (353,903 to 730,785), 158765 新城 (297,825 to 617,986), 158797 渭城 (521,368 to 480,334), 158327 鹤城 (714,400 to 712,584).
+
+**Left out.** 长安, 大东 and 浑南 fail the item or point check. For 兴平 the sum supports Wikidata's 494,887, but its own bulletin prints 463,254 for 2020 and gives 494,887 as the 2010 count, so I leave it undated.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 13 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop19_v6x ledger](ledgers/cn_pop19_v6x.jsonl) lists every row. No identity fields or migration events change.
