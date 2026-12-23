@@ -158799,3 +158799,17 @@ The [cn_pop8_v6x ledger](ledgers/cn_pop8_v6x.jsonl) lists every row. No identity
 **Sources.** Every stored value comes from [Wikidata, CC0](https://creativecommons.org/publicdomain/zero/1.0/). Unit outlines and the census table only confirm it.
 
 The [cn_items3_v6x ledger](ledgers/cn_items3_v6x.jsonl) lists every row. No classes, parent links or migration events change.
+
+## China: 325 more 2020 census populations, through the counties file
+
+I give 325 Chinese places their 2020 census population. China goes from 1,270 to 1,595 places with a dated population, out of 4,590.
+
+**Where the figures come from.** These rows had no Wikidata item, so earlier rounds passed over them. The item is on the row for the same place in our counties file. I match the two by official name, class, official code and map outline, and use the item's own dated 2020 statement. The city rows don't get the item themselves, because the counties file already carries it.
+
+**What changes.** 191 rows already had the right figure and get its year. 108 were empty. 26 had a different figure, which the 2020 count replaces: 158932 临朐 (299,646 to 806,314), 159352 昌宁 (790,676 to 319,858), 159425 祥云 (1,800 to 406,642), 157684 正定 (193,524 to 549,321), 159406 元阳 (26,352 to 359,155), 159841 平罗 (9,658 to 274,206), 157401 宕昌 (6,857 to 254,944), 19990 浦城 (59,832 to 297,719), 158147 郧西 (153,657 to 371,012), 158859 汉阴 (66,926 to 240,188), 158209 通城 (593,629 to 426,288), 157400 文县 (31,339 to 196,906), 157405 徽县 (39,643 to 189,888), 157402 康县 (27,027 to 162,418), 158998 惠民 (436,042 to 569,975), 158852 米脂县 (12,167 to 141,324), 159438 盈江 (253,694 to 292,508), 157768 曲阳 (553,772 to 573,975), 159797 墨脱 (3,157 to 14,889), 158363 高淳 (420,429 to 429,173), 157760 定兴 (505,845 to 512,765), 157758 涞水 (311,445 to 315,753), 157770 顺平 (266,078 to 269,678), 157759 阜平 (190,540 to 194,004), 157764 涞源 (245,464 to 248,890), 157765 望都 (231,062 to 233,790).
+
+**Sources.** The stored value is always the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document prints the same number for the same unit. I used 154 documents: 36 official bulletins, 3 copies posted on The Paper, and 115 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 190 of the rows. They only confirm a number.
+
+**Held back.** I left out 21 confirmed rows. Ten are districts in cities whose table counts a development zone apart, so the figure may not cover the whole district. Ten more are left out because a zone listed apart may have been cut from them, or the table's zones need a closer look, such as 永登 beside Lanzhou New Area. The last, 158428 宝应, has a second row for the same county.
+
+The [cn_pop9_v6x ledger](ledgers/cn_pop9_v6x.jsonl) lists every row. No identity fields or migration events change.
