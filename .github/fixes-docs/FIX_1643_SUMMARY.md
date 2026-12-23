@@ -158932,3 +158932,23 @@ I give 17 more Chinese places their 2020 census population. China goes from 2,55
 **Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 12 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
 
 The [cn_pop16_v6x ledger](ledgers/cn_pop16_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 2020 census populations for 19 towns
+
+I give 19 Chinese towns their 2020 census population. China goes from 2,567 to 2,586 places with a dated population, out of 4,590.
+
+**Why each figure needs a second check.** Many town counts on Wikidata name no source, and some are wrong. For example, 练塘 in Shanghai has 58,429 there, but the district's census bulletin prints 53,929. So I use a town's count only when something else confirms it.
+
+**14 towns whose own number is printed.** A 2020 census bulletin prints the same number beside the town's name. Ten are in 腾冲, two in 东莞 and two in 中山. The 中山 figures are on the city statistics bureau's own page, kept by the Internet Archive. The other two tables are images, so I read them by eye. The 腾冲 bulletin still calls 北海 and 清水 townships (乡), and they are towns (镇) now.
+
+**5 towns proved by their county.** 223607 涛源镇, 223648 东回镇, 223649 惠民镇, 223656 程海镇, 223657 石龙坝镇. The 2020 counts of every town and township in 永胜, 华坪 and 澜沧 add up exactly to that county's own census count, which is already in this database.
+
+**How each row is matched.** The item is a town by its nine-digit official code, and its Chinese name is the row's name. The row's point is at most 2.0 km from the item's point. 18 rows already carry that item. 20101 石龙 has none, and I don't add one here.
+
+**What changes.** 15 rows were empty. 1 already had the right figure and gets its year. 3 had an older figure, which the 2020 count replaces: 20101 石龙镇 (109,733 to 144,762), 164577 石碣镇 (246,960 to 282,255), 164580 南头镇 (130,370 to 158,234).
+
+**Left out.** 20469 朱家角 is confirmed too, but a contributor's open pull request changes that row, so I don't touch it. 勐阿 and 弄璋 have a count on Wikidata, but the towns in their counties fall short of the county total, and I hold no document that prints either number.
+
+**Sources.** Every stored value is the town's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The two table images are copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop17_v6x ledger](ledgers/cn_pop17_v6x.jsonl) lists every row. No identity fields or migration events change.
