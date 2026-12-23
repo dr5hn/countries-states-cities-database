@@ -159060,3 +159060,56 @@ I give 53 more Chinese places their 2020 census population. China goes from 2,64
 **Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 34 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
 
 The [cn_pop20_v6x ledger](ledgers/cn_pop20_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 21 more 2020 census populations, for cities listed twice
+
+I give 21 more Chinese cities that appear twice their 2020 census population. China goes from 2,697 to 2,718 places with a dated population, out of 4,590.
+
+Each of these cities has two or three rows with the same Wikidata item, and none had a dated population. One row gets the dated figure. The others are unchanged and stay as known duplicates until v7.
+
+**Which row gets the figure.** It is the row that describes the whole city. For the 15 county-level cities, and for 濮阳 and 中山, that is the newer row. For 承德, 佛山, 六安 and 新乡 it is the older row, because the districts and counties sit under it and no unit sits under the newer one. 中山 has four rows under its older row too, but that row holds a town-sized 342,306, while the newer one already held a whole-city figure. So the newer row gets the count, and those four links stay as they are.
+
+| Row, now dated | City | 2020 census | Other rows, unchanged | Their figures |
+|---|---|---|---|---|
+| 19385 | 承德 | 3,354,444 | 19386 承德地区 | none |
+| 19514 | 佛山 | 9,498,863 | 19515 佛山市 | none |
+| 19895 | 六安 | 4,393,699 | 157330 六安 | 1,644,344 |
+| 20308 | 新乡 | 6,251,929 | 20309 新乡市 | none |
+| 20452 | 中山市 | 4,418,060 | 20451 中山 | 342,306 |
+| 158046 | 濮阳 | 3,772,088 | 20000 濮阳城关镇, 20001 濮阳市 | none, none |
+| 158069 | 义马市 | 135,819 | 20373 义马 | 82,509 |
+| 158206 | 武穴 | 676,264 | 20240 武穴 | 220,661 |
+| 158226 | 潜江 | 886,547 | 20008 潜江 | 179,079 |
+| 158250 | 湘乡 | 730,103 | 20257 湘乡 | 87,592 |
+| 158262 | 耒阳 | 1,140,675 | 19808 耒阳 | 129,116 |
+| 158379 | 邳州 | 1,462,563 | 19987 邳州 | 343,421 |
+| 158392 | 张家港 | 1,432,044 | 20420 张家港 | 1,447,600 |
+| 158440 | 靖江 | 663,408 | 19734 靖江 | 663,408 |
+| 158561 | 公主岭 | 862,313 | 19557 公主岭 | 140,909 |
+| 158757 | 德令哈市 | 88,227 | 19448 德令哈 | none |
+| 158923 | 莱阳 | 794,986 | 19792 莱阳 | 169,594 |
+| 158949 | 曲阜 | 621,971 | 20037 曲阜 | 85,144 |
+| 159097 | 原平 | 413,922 | 20391 原平 | 82,883 |
+| 159420 | 景洪 | 642,737 | 19733 景洪 | 642,737 |
+| 159742 | 锡林浩特市 | 349,953 | 20285 锡林浩特 | 120,965 |
+
+**How each number is proved.** A 2020 census bulletin prints the same number as the item.
+- For 承德, 佛山, 六安, 新乡, 中山市, 濮阳, 潜江, it is the total in the place's own bulletin.
+- For the other 14, it is the line beside the city's name in the bulletin of the prefecture above it. Some of these bulletins count development zones apart. I judge from where the cities lie that no zone takes people from them.
+- I read the tables for 武穴, 湘乡, 耒阳, 曲阜 and 义马 by eye, and every line of each adds up exactly to its printed total.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline.
+
+**What changes.** 15 rows already had the right figure and get its year. 6 had a different figure, which the 2020 count replaces: 19385 承德 (449,325 to 3,354,444), 19895 六安 (1,644,344 to 4,393,699), 158226 潜江 (179,079 to 886,547), 20452 中山市 (3,841,873 to 4,418,060), 158069 义马市 (82,509 to 135,819), 158392 张家港 (1,447,600 to 1,432,044).
+
+**Left out.**
+- 仙桃: its own bulletin prints 1,134,715, but Wikidata says 1,268,715.
+- 洪江: its bulletin counts a zone inside the city apart.
+- 寿光: a neighbouring zone may take people from it.
+- 邹城 and 淮安: the item's point lies outside the unit.
+- 通化: its item has two 2020 counts.
+- 龙海: I hold no outline to check the item's point against.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 21 census documents, 19 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com) and 2 are Internet Archive copies of the official bulletins of 忻州 and 中山. They only confirm a number.
+
+The [cn_pop21_v6x ledger](ledgers/cn_pop21_v6x.jsonl) lists every row. No identity fields or migration events change.
