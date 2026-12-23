@@ -158952,3 +158952,21 @@ I give 19 Chinese towns their 2020 census population. China goes from 2,567 to 2
 **Sources.** Every stored value is the town's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The two table images are copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
 
 The [cn_pop17_v6x ledger](ledgers/cn_pop17_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 23 more 2020 census populations, counties whose own number is printed
+
+I give 23 more Chinese counties and county-level cities their 2020 census population. China goes from 2,586 to 2,609 places with a dated population, out of 4,590.
+
+**How each figure is proved.** A 2020 census bulletin prints the same number beside the place's name. For 20 of them the table is an image, so I read the whole table by eye and checked that its lines add up exactly to the printed city total. The other 3 are in 海西, where the bulletin prints them as text. My earlier packages missed most of the image tables because I had not saved those images.
+
+**Development zones.** Several of these cities count a development zone apart from their counties. For 蚌埠, the bulletin's urban total equals its four districts plus its two zones, so no county loses people to a zone. For the other cities I judge the counties to be away from the zones by where they lie. I leave out counties where a zone may have been cut from the county, such as 昌黎, 五台, 沙河, 沧县, 成安 and 临漳. I also leave out 磁县, because its bulletin prints 440,728 and its item says 426,345.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. 3 rows carry the item themselves. I don't add items to rows here.
+
+**What changes.** 10 rows already had the right figure and get its year. 13 were empty. None had a different figure.
+
+**Left out.** 肇州, 肇源, 镇赉, 义马, 德令哈 and 锡林浩特 each have two undated rows, so I leave them alone. 固镇 carries another place's item.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 10 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop18_v6x ledger](ledgers/cn_pop18_v6x.jsonl) lists every row. No identity fields or migration events change.
