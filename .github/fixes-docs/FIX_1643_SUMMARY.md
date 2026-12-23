@@ -159113,3 +159113,49 @@ Each of these cities has two or three rows with the same Wikidata item, and none
 **Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 21 census documents, 19 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com) and 2 are Internet Archive copies of the official bulletins of 忻州 and 中山. They only confirm a number.
 
 The [cn_pop21_v6x ledger](ledgers/cn_pop21_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 21 more 2020 census populations, from places' own bulletins and printed lines
+
+I give 21 more Chinese places their 2020 census population. China goes from 2,718 to 2,739 places with a dated population, out of 4,590.
+
+**How each number is proved.** A 2020 census document prints the same number as the place's Wikidata item.
+- For 8 places it is the total in a census bulletin of their own: 南阳, 昌都, 黔西南布依族苗族自治州, 徐水, 市北, 洞头, 玉林, 山南.
+- For the other 13 it is the line beside the name in the bulletin or census table of the city above: 琼山, 黄陂, 新洲, 利川, 津市, 兴化, 开原, 博山, 富阳, 椒江, 黄岩, 路桥, 大武口. Some of these documents count development zones apart. I judge from where the places lie that none of those zones takes people from them.
+
+**Places that appear twice.** 17 of these places have a second row for the same unit, and neither row had a dated population. The dated figure goes on the row that describes the whole unit. That is the newer row, except for 昌都, where the older row is the prefecture and the newer one is stored as a city. The other rows are unchanged and stay as known duplicates until v7.
+
+| Row, now dated | Place | 2020 census | Other row, unchanged | Its figure |
+|---|---|---|---|---|
+| 20003 | 昌都 | 760,966 | 20004 昌都市 | none |
+| 157606 | 黔西南布依族苗族自治州 | 3,015,112 | 20009 黔西南布依族苗族自治州 | none |
+| 157647 | 琼山 | 655,553 | 20034 琼山 | 87,657 |
+| 158136 | 黄陂 | 1,151,644 | 19654 黄陂 | 57,554 |
+| 158137 | 新洲 | 860,377 | 20317 新洲 | 78,767 |
+| 158217 | 利川 | 750,670 | 19834 利川 | 120,587 |
+| 158294 | 津市 | 212,739 | 19748 津市 | 82,906 |
+| 158442 | 兴化 | 1,128,204 | 20294 兴化 | 105,918 |
+| 158697 | 开原 | 460,927 | 19771 开原 | 112,462 |
+| 158900 | 博山 | 410,643 | 19348 博山 | 153,596 |
+| 159455 | 富阳 | 832,017 | 19526 富阳 | 70,183 |
+| 159519 | 椒江 | 826,074 | 19710 椒江 | 470,804 |
+| 159520 | 黄岩 | 707,453 | 19662 黄岩 | none |
+| 159521 | 路桥 | 628,934 | 19891 路桥 | none |
+| 159649 | 玉林 | 5,796,766 | 20398 玉林 | none |
+| 159832 | 山南 | 354,035 | 20074 山南市 | none |
+| 159839 | 大武口 | 298,292 | 19438 大武口 | 131,880 |
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. I don't add items to rows here.
+
+**What changes.** 10 rows already had the right figure and get its year. 11 were empty. No row had a different figure.
+
+**Left out.**
+- 玉泉: its bulletin says it leaves out part of the district.
+- 永年: three of its townships are left out of the 2010 figure it compares with, so I can't be sure of its area.
+- 蜀山 and 琅琊: their cities count development zones apart, and those zones may hold part of the district's people.
+- 莲池, 广阳, 抚宁, 路北, 开平, 曹妃甸, 任泽, 南和, 沙市, 双阳, 姜堰, 寿光, 兖州 and 长清: I couldn't rule out the same problem.
+
+**洞头.** Its own bulletin gives 148,807. The city's table prints 107,027 because it lists 灵昆, a subdistrict of 洞头 run by a zone, on a separate line of 41,780. The two add up to 148,807.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 18 census documents, 13 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com), 4 come from the sites of 恩施, 台州, 淄博 and 海口, and 1 is an Internet Archive copy of 黔西南's official bulletin. They only confirm a number.
+
+The [cn_pop22_v6x ledger](ledgers/cn_pop22_v6x.jsonl) lists every row. No identity fields or migration events change.
