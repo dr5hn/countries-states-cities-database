@@ -159159,3 +159159,33 @@ I give 21 more Chinese places their 2020 census population. China goes from 2,71
 **Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 18 census documents, 13 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com), 4 come from the sites of 恩施, 台州, 淄博 and 海口, and 1 is an Internet Archive copy of 黔西南's official bulletin. They only confirm a number.
 
 The [cn_pop22_v6x ledger](ledgers/cn_pop22_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 14 district populations cleared because a development zone is left out
+
+I clear the 2020 population of 14 Chinese districts, because each figure leaves out people who live in the district. China goes from 2,739 to 2,725 places with a dated population, out of 4,590.
+
+**What was wrong.** Some cities count a development zone on a line of its own in the census table. The zone's streets still belong to a district, so that district's printed figure is too low. Earlier packages dated these 14 rows before I checked for this.
+
+| Row | District | Figure cleared | Zone counted apart | Its people | Its streets and towns in this district |
+|---|---|---|---|---|---|
+| 157156 | 弋江 | 422,620 | 安徽芜湖三山经济开发区 | 184,553 | 5 of 5 |
+| 157899 | 龙凤 | 290,827 | 大庆高新技术产业开发区 | 233,779 | 1 of 2 |
+| 157965 | 中原 | 962,642 | 郑州高新技术产业开发区 | 546,226 | 2 of 5 |
+| 157989 | 涧西 | 509,962 | 洛阳高新技术产业开发区 | 208,845 | 2 of 3 |
+| 158001 | 新华 | 336,957 | 平顶山市城乡一体化示范区 | 128,195 | 2 of 4 |
+| 158002 | 卫东 | 315,705 | 平顶山高新技术产业开发区 | 53,555 | 1 of 2 |
+| 158011 | 文峰 | 386,084 | 安阳高新技术产业开发区 | 193,017 | 3 of 3 |
+| 158047 | 华龙 | 607,028 | 濮阳经济技术开发区 | 260,477 | 6 of 7 |
+| 158061 | 召陵 | 400,875 | 漯河经济技术开发区 | 98,176 | 2 of 2 |
+| 158072 | 卧龙 | 866,748 | 南阳高新技术产业开发区 | 226,911 | 2 of 3 |
+| 158084 | 梁园 | 631,325 | 豫东综合物流产业聚集区 | 139,093 | 2 of 3 |
+| 158084 | 梁园 | 631,325 | 河南商丘经济开发区 | 176,334 | 3 of 3 |
+| 158113 | 驿城 | 756,859 | 河南驻马店经济开发区 | 268,684 | 1 of 5 |
+| 159664 | 九原 | 245,190 | 包头稀土高新技术产业开发区 | 184,127 | 2 of 3 |
+| 159683 | 科尔沁 | 718,665 | 通辽经济技术开发区 | 203,143 | 5 of 5 |
+
+**How I know.** For the ten Henan districts, the province's 2020 census yearbook prints the district and the zone on separate lines. For 弋江, 龙凤, 九原 and 科尔沁, the city's census bulletin does; I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com), and three of those tables are images read by machine. I then looked up each zone's streets in the civil affairs town list to see which district holds them.
+
+**Limits.** The two street lists are third-party copies and may be newer than 2020. Some streets of a zone aren't in the civil affairs list, and some zones reach into more than one district, so I don't add a zone's people to a district's figure. The rows stay empty until a count for the whole district is found.
+
+The [cn_zone_v6x ledger](ledgers/cn_zone_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
