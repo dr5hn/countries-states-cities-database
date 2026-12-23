@@ -158895,3 +158895,21 @@ I give 60 more Chinese places their 2020 census population. China goes from 2,44
 **Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 23 census bulletins and table images, all of them copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
 
 The [cn_pop14_v6x ledger](ledgers/cn_pop14_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 43 more 2020 census populations, counties and the cities Xinjiang governs directly
+
+I give 43 more Chinese places their 2020 census population. China goes from 2,507 to 2,550 places with a dated population, out of 4,590. 2 of them are urban districts and the rest are counties and county-level cities.
+
+**24 counties whose own number is printed.** A 2020 census bulletin prints the same number beside the place's name. For 16 of them the table is an image, so I read it by eye. Five are run directly by Hainan province. Most of the others are in cities that count a development zone apart. I judge these counties to be away from the zone by where it lies, and for 巢湖 the bulletin says its zone is included. I leave out counties such as 黄骅, where a zone may have been cut from the county.
+
+**13 places proved by a whole-city sum.** As in #2568, the dated 2020 counts of every official unit in the prefecture add up exactly to its printed census total. 2 of these are in 通化, where the bulletin prints 通化 (1,302,778) and 梅河口 (509,336) separately, and the units add up to both together.
+
+**6 cities that Xinjiang governs directly.** 北屯, 铁门关, 双河, 可克达拉, 昆玉, 胡杨河. Each is counted inside the prefecture around it. The prefecture's printed total, less its own counties, leaves exactly the city's own count.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. 33 items are on the matching row in the counties file, and 8 rows carry the item themselves. I don't add items to rows here.
+
+**What changes.** 11 rows already had the right figure and get its year. 26 were empty. 6 had a different figure, which the 2020 count replaces: 157294 南安 (9,994 to 1,517,514), 158975 蒙阴 (65,889 to 485,252), 158288 安乡 (57,769 to 427,412), 158335 芷江 (408,487 to 307,661), 159964 北屯 (104,811 to 20,414), 159966 双河 (7,498 to 54,731).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The 16 census bulletins and table images are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop15_v6x ledger](ledgers/cn_pop15_v6x.jsonl) lists every row. No identity fields or migration events change.
