@@ -159202,3 +159202,26 @@ I clear the 2020 population of 25 Chinese districts, counties and county-level c
 **Limits.** The two street lists are third-party copies and may be newer than 2020. Some streets of a zone aren't in the civil affairs list, and some zones reach into more than one place, so I don't add a zone's people to any figure. The rows stay empty until a count for the whole place is found.
 
 The [cn_zone_v6x ledger](ledgers/cn_zone_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
+
+## China: 6 more populations cleared because a zone is left out
+
+I clear 6 more Chinese populations that leave out people living in the place, for the same reason as the 25 I cleared before. Five of them have no year. The sixth, 湖滨, is dated 2020, so China goes from 2,714 to 2,713 places with a dated population, out of 4,590.
+
+**What was wrong.** Some census tables count a development zone or special area separately, although some of its streets or towns belong to a district, county or city next to it. The figure printed for that place is then too low.
+
+| Row | Place | Figure cleared | Year | Counted apart | Its people | Its streets and towns in this place |
+|---|---|---|---|---|---|---|
+| 157207 | 琅琊 | 268,430 | none | 滁州经济技术开发区 | 141,870 | 2 of 3 |
+| 157243 | 宣州 | 671,209 | none | 宣城市经济开发区 | 106,576 | 2 of 3 |
+| 157816 | 黄骅市 | 484,313 | none | 沧州渤海新区 | 153,135 | 1 of 5 |
+| 158065 | 湖滨 | 284,641 | 2020 | 河南三门峡经济开发区 | 42,041 | 1 of 1 |
+| 158338 | 洪江 | 341,706 | none | 怀化市洪江管理区 | 57,004 | 6 of 6 |
+| 159086 | 五台 | 216,178 | none | 五台山风景名胜区 | 17,050 | 3 of 3 |
+
+**How I know.** Each stored figure is exactly the number printed for the place, with the zone on a line of its own. 湖滨's comes from Henan's 2020 census yearbook. 琅琊's and 五台's come from their city's bulletin on the city government's site, read from Internet Archive copies. For 宣州, 黄骅市 and 洪江 I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com); the last two are table images. The civil affairs town list shows which place holds each zone's streets, except for 湖滨: 向阳街道, the zone's only listed street, isn't in that list, so I placed it with OpenStreetMap, where its point is inside 湖滨.
+
+**How I looked.** I compared the zones in the statistics codes with every undated Chinese row that has a figure and one official code of its own. 宣州 has no Wikidata item to give it a code; the review of the earlier package pointed it out. 12 more rows (19626, 157162, 157164, 157190, 157223, 157776, 157971, 158039, 158054, 158094, 158103 and 158284) also hold a street of a zone, but no document I have prints their stored figure beside a zone counted apart, so I leave them.
+
+**Limits.** The two street lists are third-party copies and may be newer than 2020, and the map is today's. Some zones reach into more than one place, so I don't add a zone's people to any figure. The statistics codes don't list every zone, so there may be more places like these. The rows stay empty until a count for the whole place is found.
+
+The [cn_zone2_v6x ledger](ledgers/cn_zone2_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
