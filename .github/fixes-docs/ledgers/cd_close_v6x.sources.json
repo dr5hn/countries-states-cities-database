@@ -1,0 +1,1276 @@
+{
+  "schema_version": 1,
+  "ledger_name": "cd_close_v6x",
+  "base_commit": "f938dae1b15f2381be416886157393a13bdf204c",
+  "ledger_unused_on_base": true,
+  "ledger_sha256": "a99465da879d877a8fd420eb7ad571c02d91cde97ef9b1bbc45c660a5918fdf2",
+  "sources": {
+    "cd_close/decrees2013.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_close/evidence/decrees2013.pdf",
+      "licence": null,
+      "use": "Individual class facts only; no points, populations or bulk table",
+      "receipt": {
+        "url": "https://droitcongolais.info/files/Decrets-13-juin-2013.pdf",
+        "retrieved_at": "2026-12-18T08:06:01.297726+00:00",
+        "status": 200,
+        "size": 1807351,
+        "sha256": "ee52e10a0cec112cab1ce4e7d5fea958b8bc083e2dace25c241833e4a9ff5c75"
+      }
+    },
+    "cd_close/CD_law_10011.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_close/evidence/CD_law_10011.pdf",
+      "licence": null,
+      "use": "Individual complete province-to-ville branch",
+      "receipt": {
+        "url": "https://www.leganet.be/Legislation/Droit%20Public/Administration.ter/Loi.10.011.18.05.2010.pdf",
+        "retrieved_at": "2026-12-18T08:06:12.063259+00:00",
+        "status": 200,
+        "size": 71260,
+        "sha256": "c2359fdabdcd93d52c57c5e0092d0adbb13b43bec94d3b54523edda0119ceda7"
+      }
+    },
+    "cd_close/CD_law_08016_official.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_close/evidence/CD_law_08016_official.pdf",
+      "licence": null,
+      "use": "Ville definition and local entity framework",
+      "receipt": {
+        "url": "https://www.relation-parlement.gouv.cd/uploads/textes/68f8f48941e2d_Loi%20organique%20n%C2%B0%2008-016%20du%2007%20octobre%202008%20portant%20composition%2C%20organisation%20et%20fonctionnement%20des%20Entit%C3%A9s%20Territoriales%20D%C3%A9centralis%C3%A9es%20et%20leurs%20rapports%20avec%20l%27Etat%20et%20les%20Provinces%20VF.pdf",
+        "retrieved_at": "2026-12-18T08:06:10.841999+00:00",
+        "status": 200,
+        "size": 1057693,
+        "sha256": "54d2e098cef3b01aec852ac222a6c84d30e76c1f1c4d8a952e402e4ffed95c04"
+      }
+    },
+    "cd_close/uvira.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_close/evidence/uvira.html",
+      "licence": null,
+      "use": "Current individual Uvira legal status confirmation",
+      "receipt": {
+        "url": "https://sudkivu.cd/territoire-uvira-ville",
+        "retrieved_at": "2026-12-18T08:06:08.949055+00:00",
+        "status": 200,
+        "size": 135064,
+        "sha256": "7b054e38bf2199f9499d5eedbfcee0b12a366076bd353e37bcfa2eafb1772132"
+      }
+    },
+    "cd_close/lualaba_villes.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_close/evidence/lualaba_villes.html",
+      "licence": null,
+      "use": "Current individual Kasaji legal status confirmation",
+      "receipt": {
+        "url": "https://www.provincelualaba.cd/villes.php",
+        "retrieved_at": "2026-12-18T08:07:10.539771+00:00",
+        "status": 200,
+        "size": 52075,
+        "sha256": "34a8983200aad546fde556bc3bea1be987d7e7ea3bade833f21076063d4d735b"
+      }
+    },
+    "cd_close/Q923687.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_close/evidence/Q923687.json",
+      "licence": "CC0",
+      "use": "Own Uvira identity agreement",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q923687.json",
+        "retrieved_at": "2026-12-18T08:06:36.421594+00:00",
+        "status": 200,
+        "size": 29366,
+        "sha256": "b9fa756cd2705ea017540465547afa7426f0f37f612e88e8758bc39a6cb8912a"
+      }
+    },
+    "cd_close/Q22536905.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_close/evidence/Q22536905.json",
+      "licence": "CC0",
+      "use": "Own Kasaji identity agreement",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q22536905.json",
+        "retrieved_at": "2026-12-18T08:07:12.582326+00:00",
+        "status": 200,
+        "size": 3396,
+        "sha256": "3ec809e0d52f8c8ff88d4c9c11afd6c4eec1e6bf094985b17302b2b2f1a63d13"
+      }
+    },
+    "cd_routes/nordkivu_current.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/nordkivu_current.json",
+      "receipt": {
+        "url": "https://data.humdata.org/api/3/action/package_show?id=grid3-cod-nord-kivu-geospatial-data-layers",
+        "retrieved_at": "2026-12-18T10:59:05.507559+00:00",
+        "status": 200,
+        "size": 12486,
+        "sha256": "74e43a2ce3219711b1e50b600783623125fbc1ee4729a5ea4b2405506220fd86"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q3346723.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3346723.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3346723.json",
+        "retrieved_at": "2026-12-18T08:10:50.371619+00:00",
+        "status": 200,
+        "size": 10687,
+        "sha256": "9428da506316e5b1da7fee4bcf2a52b91a26ce1d741277f241cf21312cb9c3b1"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_19.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_19.html",
+      "receipt": {
+        "url": "https://mongala.gouv.cd/",
+        "retrieved_at": "2026-12-18T12:44:25.245576+00:00",
+        "status": 200,
+        "size": 37528,
+        "sha256": "982e248c6dba28a5112ac3271437db53b2f77416d008a79917a78f156c2cec0d"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_27.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_27.pdf",
+      "receipt": {
+        "url": "https://edu-nc.gouv.cd/wp-content/uploads/2022/09/Cadre-de-politique-de-reinstallation-CPR-PEQPESU.pdf",
+        "retrieved_at": "2026-12-18T12:44:37.169828+00:00",
+        "status": 404,
+        "size": 37567,
+        "sha256": "49f2d2ef907ad534e730162e5d10c5e0e0fdf900ef4b1e250dad96bdaf528cce"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/ituri_readme.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/ituri_readme.pdf",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/0f7a292b-4f98-4492-a874-0a2edcc4ceda/resource/ec259dba-d472-4c49-bda1-eb4339d42574/download/grid3-cod-ituri-geospatial-data-layers-readme.pdf",
+        "retrieved_at": "2026-12-18T12:42:15.985472+00:00",
+        "status": 200,
+        "size": 400879,
+        "sha256": "f08ed1362ba13261dd61ce8cb9e55f58420eb2abc79a0a2aad0b843a267bfdf8"
+      },
+      "licence": "CC BY 4.0",
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_3.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_3.pdf",
+      "receipt": {
+        "url": "https://www.budget.gouv.cd/wp-content/uploads/budget2026/lfr_2026/lfr_2026_depenses_volume_1.pdf",
+        "retrieved_at": "2026-12-18T12:51:48.497319+00:00",
+        "status": 200,
+        "size": 72071248,
+        "sha256": "43742435285d59c9a3a84d5ec9d6340737ebbf099c834e306a87928b6acab9bd"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_31.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_31.html",
+      "receipt": {
+        "url": "https://affairesfoncieres.gouv.cd/secretariat/circonscriptions",
+        "retrieved_at": "2026-12-18T12:44:41.091063+00:00",
+        "status": 200,
+        "size": 128871,
+        "sha256": "11fbaddea9ffb42166f4816f97462da934116c75bdf1e4b65039731738d93715"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/senate2026.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/senate2026.pdf",
+      "receipt": {
+        "url": "https://www.senat.cd/wp-content/uploads/2026/02/Question-orale-avec-debat-des-Senateurs-BAMANISA-ET-BATUMOKO.pdf",
+        "retrieved_at": "2026-12-18T08:06:07.650397+00:00",
+        "status": 200,
+        "size": 13525670,
+        "sha256": "a2aadf962cb235eeed5f11b4302eee8ff26b9bfa231107becb881bae6a92afbb"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_9.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_9.html",
+      "receipt": {
+        "url": "https://sudkivu.gouv.cd/province.html",
+        "retrieved_at": "2026-12-18T12:44:16.865865+00:00",
+        "status": 0,
+        "size": 70,
+        "sha256": "35281279d8e2164cee8666d6f8aad891326911e887ab1b2ab778c8ac6d09dc6c"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q2911484.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2911484.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2911484.json",
+        "retrieved_at": "2026-12-18T08:10:18.335975+00:00",
+        "status": 200,
+        "size": 7027,
+        "sha256": "8ca4fae502c789bc973d94b708ab1f2e9559e17935ebb037c1e2d38750e16e94"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/kipushi_lead.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/kipushi_lead.html",
+      "receipt": {
+        "url": "https://lacommunication5.wordpress.com/2026/05/28/haut-katanga-kipushi-a-enfin-ses-autorites-interimaires-justin-tambwe-nomme-maire/",
+        "retrieved_at": "2026-12-18T12:52:35.077333+00:00",
+        "status": 200,
+        "size": 128295,
+        "sha256": "d440d677078907bd11bce4ead1d69fd4c2cd9b352666ec6746a4f9d31cc8b64d"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q383736.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q383736.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q383736.json",
+        "retrieved_at": "2026-12-18T08:10:53.747680+00:00",
+        "status": 200,
+        "size": 10687,
+        "sha256": "371f1da196fa17da8ad0cecbdd46026d8b3a96d5afdd2f205fd0f484ba9450b2"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q1024669.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1024669.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1024669.json",
+        "retrieved_at": "2026-12-18T08:09:30.789392+00:00",
+        "status": 200,
+        "size": 20420,
+        "sha256": "39d8252799120ca39e389127bbda3cfff684cb675be6b84612a07c554b2f6e85"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_28.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_28.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=14",
+        "retrieved_at": "2026-12-18T12:44:38.359489+00:00",
+        "status": 200,
+        "size": 137655,
+        "sha256": "e13428abbcf733d99fdc850095c1535146a9c1a33764fb0c073a9dcd21ad8a0f"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/CD_law_08016_official.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/CD_law_08016_official.pdf",
+      "receipt": {
+        "url": "https://www.relation-parlement.gouv.cd/uploads/textes/68f8f48941e2d_Loi%20organique%20n%C2%B0%2008-016%20du%2007%20octobre%202008%20portant%20composition%2C%20organisation%20et%20fonctionnement%20des%20Entit%C3%A9s%20Territoriales%20D%C3%A9centralis%C3%A9es%20et%20leurs%20rapports%20avec%20l%27Etat%20et%20les%20Provinces%20VF.pdf",
+        "retrieved_at": "2026-12-18T08:06:10.841999+00:00",
+        "status": 200,
+        "size": 1057693,
+        "sha256": "54d2e098cef3b01aec852ac222a6c84d30e76c1f1c4d8a952e402e4ffed95c04"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/CD_law_10011.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/CD_law_10011.pdf",
+      "receipt": {
+        "url": "https://www.leganet.be/Legislation/Droit%20Public/Administration.ter/Loi.10.011.18.05.2010.pdf",
+        "retrieved_at": "2026-12-18T08:06:12.063259+00:00",
+        "status": 200,
+        "size": 71260,
+        "sha256": "c2359fdabdcd93d52c57c5e0092d0adbb13b43bec94d3b54523edda0119ceda7"
+      },
+      "licence": null,
+      "use": "Individual legal class facts only"
+    },
+    "cd_routes/primary_18.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_18.html",
+      "receipt": {
+        "url": "https://economie.gouv.cd/api/bibliotheque/telechargement/arrete-ministeriel-n-017-cab-vpm-min-econat-dms-tnm-2025-du-7-octobre-2025-portant-fixation-des-prix-des-carburants-terrestres-dans-la-zone-ouest-et-nord",
+        "retrieved_at": "2026-12-18T12:44:24.522110+00:00",
+        "status": 200,
+        "size": 2400632,
+        "sha256": "8b23604a564688f97231d99ba1b1141d2d02095d2656b1358ea6f5966d493c88"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/kipushi_posts.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/kipushi_posts.json",
+      "receipt": {
+        "url": "https://haut-katanga.gouv.cd/wp-json/wp/v2/posts?search=Kipushi&per_page=100",
+        "retrieved_at": "2026-12-18T12:45:07.770570+00:00",
+        "status": 200,
+        "size": 31642,
+        "sha256": "b1b640dc9476f98a4fe929517694980e7e7e68b4585b146d785ec6d64df7684a"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_30.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_30.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=22",
+        "retrieved_at": "2026-12-18T12:44:39.538626+00:00",
+        "status": 200,
+        "size": 137658,
+        "sha256": "4de8d9e48eddd690374af808760c2611036110bbf147134aa59f16dbc2b99cfe"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/kipushi_order_1.jpg": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/kipushi_order_1.jpg",
+      "receipt": {
+        "url": "https://lacommunication5.wordpress.com/wp-content/uploads/2026/05/17799191581864688344708363279270.jpg",
+        "retrieved_at": "2026-12-18T12:52:37.012084+00:00",
+        "status": 200,
+        "size": 169601,
+        "sha256": "403453b042e47951f5d14ac87b5ef7c8d33384c22cba6eb63a71fe2b54592c06"
+      },
+      "licence": null,
+      "use": "Individual legal class facts only"
+    },
+    "cd_routes/Q2594467.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2594467.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2594467.json",
+        "retrieved_at": "2026-12-18T08:10:13.348076+00:00",
+        "status": 200,
+        "size": 12469,
+        "sha256": "e9ec955e4a2859d27d832521c123cacacc02f2cb1a8dccbeeaa93e2db849b232"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_8.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_8.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=2",
+        "retrieved_at": "2026-12-18T12:44:17.895395+00:00",
+        "status": 200,
+        "size": 147498,
+        "sha256": "43151772c28793a4a5b6e34a2e8409b2592e0f2ae7f69f26999b333223a98961"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q1101913.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1101913.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1101913.json",
+        "retrieved_at": "2026-12-18T08:09:34.069304+00:00",
+        "status": 200,
+        "size": 13128,
+        "sha256": "c727f4aeec78e015a5533e63841c5ed8b301f48034848c3c325068fa339302e4"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q651248.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q651248.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q651248.json",
+        "retrieved_at": "2026-12-18T08:11:13.885104+00:00",
+        "status": 200,
+        "size": 19742,
+        "sha256": "eb6cd4a0b08cf94ec20bf1e2fae41570ccc31d204f0e42ab140cdb8fa606f18f"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q3286489.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3286489.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3286489.json",
+        "retrieved_at": "2026-12-18T08:10:48.737771+00:00",
+        "status": 200,
+        "size": 14103,
+        "sha256": "3c689f65d4b3b4d306611723e9f09c0ab7a0c2fa8f47ca65ba570588fb7911c0"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q5272225.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q5272225.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5272225.json",
+        "retrieved_at": "2026-12-18T08:11:03.707830+00:00",
+        "status": 200,
+        "size": 5705,
+        "sha256": "df2d5217a2b30c197cddf11c6787d703e38ef3fc7d5e116c5193c9ad0eb3ae26"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q3088094.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3088094.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3088094.json",
+        "retrieved_at": "2026-12-18T08:10:28.566670+00:00",
+        "status": 200,
+        "size": 14195,
+        "sha256": "085229f9a3b7cf8ea37a7036da2a61604a168b09ab8218d9d8c57961939866cc"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q417523.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q417523.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q417523.json",
+        "retrieved_at": "2026-12-18T08:10:57.051916+00:00",
+        "status": 200,
+        "size": 19475,
+        "sha256": "3e731ffb2e0aa015ebe97d652c585dc764ef655ea2d3530b9beb911853b220a2"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_29.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_29.html",
+      "receipt": {
+        "url": "https://edu-nc.gouv.cd/educational-provinces",
+        "retrieved_at": "2026-12-18T12:44:39.257266+00:00",
+        "status": 200,
+        "size": 142332,
+        "sha256": "21731fb07cf2468247354ae970a2c68e4168139bd46d9afdcfceea2b41e1a259"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q3090897.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3090897.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3090897.json",
+        "retrieved_at": "2026-12-18T08:10:33.974438+00:00",
+        "status": 200,
+        "size": 9014,
+        "sha256": "84b9c7cba999ee8e37403efc9817762857b9248838d624903e4fc375bc0cf4f4"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q12736006.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q12736006.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12736006.json",
+        "retrieved_at": "2026-12-18T08:09:49.174732+00:00",
+        "status": 200,
+        "size": 7409,
+        "sha256": "108fc43bbfed4f9ca62eef573784bd07b3f6b67099a6093034e30d8d5b7fb79c"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q3193663.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3193663.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3193663.json",
+        "retrieved_at": "2026-12-18T08:10:38.862302+00:00",
+        "status": 200,
+        "size": 11850,
+        "sha256": "db4a2b45bcd81ebeff68695b4dfb39a0c230cfaf3914f236bf52558b40982b16"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/ituri_current.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/ituri_current.json",
+      "receipt": {
+        "url": "https://data.humdata.org/api/3/action/package_show?id=grid3-cod-ituri-geospatial-data-layers",
+        "retrieved_at": "2026-12-18T10:59:04.722190+00:00",
+        "status": 200,
+        "size": 11870,
+        "sha256": "720fb268b3554e32150f1894b072467bb48590f91f813c1b9be5d4970dbcc2a5"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/ceni_communes.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/ceni_communes.pdf",
+      "receipt": {
+        "url": "https://www.ceni.cd/sites/default/files/2023-08/Listes%20des%20Villes%20et%20Communes_D%C3%A9put%C3%A9_Provincial_Conseiller_Communal.pdf",
+        "retrieved_at": "2026-12-18T12:44:39.105954+00:00",
+        "status": 200,
+        "size": 238236,
+        "sha256": "b1bb90e690bdbf8dc13e0a2a4d63e521ddc868978bfc2bdfeac01d75363afda7"
+      },
+      "licence": null,
+      "use": "Individual legal class facts only"
+    },
+    "cd_routes/Q2177941.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2177941.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2177941.json",
+        "retrieved_at": "2026-12-18T08:10:05.057323+00:00",
+        "status": 200,
+        "size": 14177,
+        "sha256": "b22f42e4d4329d5afbb289a8437913201796c842b60fc09b9c19ee689949581b"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q1006137.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1006137.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1006137.json",
+        "retrieved_at": "2026-12-18T08:09:26.741193+00:00",
+        "status": 200,
+        "size": 18890,
+        "sha256": "16261925d1f62f81f8422802bd337c8211fda7ea7d3cbf75e6d4037bdae7382a"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q2601120.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2601120.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2601120.json",
+        "retrieved_at": "2026-12-18T08:10:14.999945+00:00",
+        "status": 200,
+        "size": 10091,
+        "sha256": "933c6cd4ba91398bfa9ece55e0bd160ff810736a56f81f6764c490356f487fca"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q1004822.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1004822.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1004822.json",
+        "retrieved_at": "2026-12-18T08:09:24.124800+00:00",
+        "status": 200,
+        "size": 26810,
+        "sha256": "3d99691e99aa97ba2d6e2ae195657ed25ecf55683079b6e4a1ec6ab629c5c680"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q19706774.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q19706774.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19706774.json",
+        "retrieved_at": "2026-12-18T08:09:59.576739+00:00",
+        "status": 200,
+        "size": 6597,
+        "sha256": "ecdb23ac015f02080b7f067f0f23d2b3569a4436f2a2432ba4d2af9716176d14"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q1015063.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1015063.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1015063.json",
+        "retrieved_at": "2026-12-18T08:09:29.137042+00:00",
+        "status": 200,
+        "size": 15082,
+        "sha256": "421123e1a05a53d10fd908d17c74c7518068f7a423d6814290d5177827a0c998"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/CD.zip": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/CD.zip",
+      "receipt": {
+        "url": "https://download.geonames.org/export/dump/CD.zip",
+        "retrieved_at": "2026-12-18T12:42:20.646601+00:00",
+        "status": 200,
+        "size": 1583437,
+        "sha256": "cbbabf14a0abe53343268d75aba61c7993b08ec3627d83093b0595c8a4dd694e"
+      },
+      "licence": "CC BY 4.0",
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q2909998.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2909998.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2909998.json",
+        "retrieved_at": "2026-12-18T08:10:16.679298+00:00",
+        "status": 200,
+        "size": 18911,
+        "sha256": "ce10bebf89afbbf41a506297a3ee3d0c1fe144ce3a4a4bac093e8e029a096d7a"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/nordkivu.gpkg": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/nordkivu.gpkg",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/19f38002-9dd4-4439-9381-0117c24326c7/resource/37e9232b-9299-4117-af69-51158bdea1ca/download/grid3_cod_nk_geospatial_data_layers.gpkg",
+        "retrieved_at": "2026-12-18T12:43:19.038015+00:00",
+        "status": 200,
+        "size": 332668928,
+        "sha256": "f0f475ec60271572dfc5ddb6abb53cae8d8a7c6fa65df48933a473ac7f62f34c"
+      },
+      "licence": "CC BY 4.0",
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q848403.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q848403.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q848403.json",
+        "retrieved_at": "2026-12-18T08:11:33.258933+00:00",
+        "status": 200,
+        "size": 22876,
+        "sha256": "56461cebd09cd5041869d7d9201bd49d9512e47319a79f56fcc18df17dcbe05d"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q7966913.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q7966913.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7966913.json",
+        "retrieved_at": "2026-12-18T08:11:29.679126+00:00",
+        "status": 200,
+        "size": 6595,
+        "sha256": "1987d46c1a15811cd565a72600637dedcf7a796a8b4acdd1957e6d5141b47f85"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q587152.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q587152.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q587152.json",
+        "retrieved_at": "2026-12-18T08:11:07.064597+00:00",
+        "status": 200,
+        "size": 20101,
+        "sha256": "ed0bbc9ebae163942009538222042442d1c16139b19a9f0d73e669f73418048b"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_32.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_32.html",
+      "receipt": {
+        "url": "https://are.gouv.cd/2025/08/25/avis-a-manifestation-dinteret-n-06-are-rdc-dg-2025/",
+        "retrieved_at": "2026-12-18T12:44:46.576264+00:00",
+        "status": 200,
+        "size": 116867,
+        "sha256": "b60f017822b78c01ca1a569bbaf1a2c78b6bc130265c5aa93a01378526626737"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q2594437.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2594437.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2594437.json",
+        "retrieved_at": "2026-12-18T08:10:11.658608+00:00",
+        "status": 200,
+        "size": 15654,
+        "sha256": "eff7f37a10e7c53bc65cf8c8fdb60752a1d5ac3e1b1c2b877702febaeaab5bad"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/kipushi_order_0.jpg": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/kipushi_order_0.jpg",
+      "receipt": {
+        "url": "https://lacommunication5.wordpress.com/wp-content/uploads/2026/05/17799191494826612975564762898891.jpg",
+        "retrieved_at": "2026-12-18T12:52:36.552929+00:00",
+        "status": 200,
+        "size": 167443,
+        "sha256": "68e92f1646878285f774f475ce4f93fc57c3b9fd5daee9df1a1aab9fe3da137c"
+      },
+      "licence": null,
+      "use": "Individual legal class facts only"
+    },
+    "cd_routes/Q3566727.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3566727.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3566727.json",
+        "retrieved_at": "2026-12-18T08:10:52.009318+00:00",
+        "status": 200,
+        "size": 11879,
+        "sha256": "0732143985548aadc9bb1fb87193954512eec828080e382a9baf986d84080928"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_22.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_22.pdf",
+      "receipt": {
+        "url": "https://plan.gouv.cd/wp-content/uploads/2025/09/Rapport-ID-juin.pdf",
+        "retrieved_at": "2026-12-18T12:44:32.439871+00:00",
+        "status": 200,
+        "size": 10901958,
+        "sha256": "8a49357d2964db25cba3c60b30198a2c0e8b010e19e67b92641e02b884e646fe"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q857577.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q857577.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q857577.json",
+        "retrieved_at": "2026-12-18T08:11:35.192244+00:00",
+        "status": 200,
+        "size": 27199,
+        "sha256": "b1312fdee34e2a0d430f93afaf69303259c98a861c77dc8ec236b60bdbe0e34c"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q1102132.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1102132.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1102132.json",
+        "retrieved_at": "2026-12-18T08:09:37.632197+00:00",
+        "status": 200,
+        "size": 18782,
+        "sha256": "ba62041019d05c9d20957be8dbbbfd4487f8f0862a61be736e2a614db11e8bc1"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q2589060.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2589060.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2589060.json",
+        "retrieved_at": "2026-12-18T08:10:09.996840+00:00",
+        "status": 200,
+        "size": 13039,
+        "sha256": "ef2d43aec7972bf9ae1b2fc430087cdcd8e64a59a604ba89f508b29adef05b84"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_6.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_6.html",
+      "receipt": {
+        "url": "https://sudkivu.cd/territoire-kabare",
+        "retrieved_at": "2026-12-18T12:44:16.859516+00:00",
+        "status": 200,
+        "size": 122269,
+        "sha256": "953bb78f14baf372f54f7acf0565c49c472e40172f72ff797b4771448cbb4d30"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_16.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_16.html",
+      "receipt": {
+        "url": "https://re.minesursi.gouv.cd/etablissement.php?id=1836",
+        "retrieved_at": "2026-12-18T12:44:22.909087+00:00",
+        "status": 200,
+        "size": 26676,
+        "sha256": "222563a0adbc20c212348f31d5e92be48790e3ff4fcee1fb4b56b77d8a2fdba1"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q4086832.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q4086832.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4086832.json",
+        "retrieved_at": "2026-12-18T08:10:55.416754+00:00",
+        "status": 200,
+        "size": 13516,
+        "sha256": "b22dac4a424cc37633f85297dab4075ef75f7368b1dc3dc52a3b6a95178a8e9a"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_13.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_13.html",
+      "receipt": {
+        "url": "https://edu-nc.gouv.cd/provinces-educationnelles",
+        "retrieved_at": "2026-12-18T12:44:20.405417+00:00",
+        "status": 200,
+        "size": 153778,
+        "sha256": "4c28e64df77a82828d768faca032d188836c55683ced2f982ebb02ce3bbc7a73"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q84082.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q84082.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q84082.json",
+        "retrieved_at": "2026-12-18T08:11:31.324478+00:00",
+        "status": 200,
+        "size": 11957,
+        "sha256": "60a1a1dc05fe6509674d2a922d2966870dc934ad24f6eb367cba7be3a02e8899"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q3193717.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3193717.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3193717.json",
+        "retrieved_at": "2026-12-18T08:10:40.493101+00:00",
+        "status": 200,
+        "size": 9471,
+        "sha256": "101e8ed6baf4f5454a3d6734b380f7f278586d7fb69f14c418f3804fed1c4da6"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q2471469.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2471469.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2471469.json",
+        "retrieved_at": "2026-12-18T08:10:08.348520+00:00",
+        "status": 200,
+        "size": 17106,
+        "sha256": "699798ac464705e23f9d606931fb29346724b04ede644959581fa3dccdda9d83"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_7.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_7.html",
+      "receipt": {
+        "url": "https://sudkivu.gouv.cd/territoire-kabare.html",
+        "retrieved_at": "2026-12-18T12:44:16.591963+00:00",
+        "status": 0,
+        "size": 70,
+        "sha256": "35281279d8e2164cee8666d6f8aad891326911e887ab1b2ab778c8ac6d09dc6c"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_17.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_17.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=23",
+        "retrieved_at": "2026-12-18T12:44:23.669695+00:00",
+        "status": 200,
+        "size": 137655,
+        "sha256": "880eed727a3a4b49392154b6e7291a16208904167f6f6c7bca75a971a8c39dde"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_23.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_23.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=8",
+        "retrieved_at": "2026-12-18T12:44:27.335992+00:00",
+        "status": 200,
+        "size": 127839,
+        "sha256": "ea6f533e1a094ca70301fc6d3aee9678d5d15362d9574bb2054b94aaff32bdfc"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q3267167.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3267167.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3267167.json",
+        "retrieved_at": "2026-12-18T08:10:45.435913+00:00",
+        "status": 200,
+        "size": 9045,
+        "sha256": "a1ded320fa3ff758aa8608ac50d64c5c3c40cd323d055475534f1ccb30e0b545"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_2.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_2.html",
+      "receipt": {
+        "url": "https://annuairetravail.gouv.cd/detail?slug=code-des-imp-ts",
+        "retrieved_at": "2026-12-18T12:44:15.276220+00:00",
+        "status": 200,
+        "size": 818456,
+        "sha256": "f264da6f686de2aa5f1a13fb79b1641316376f3308d1405386b41ff93ff652a8"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_12.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_12.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=7",
+        "retrieved_at": "2026-12-18T12:44:19.113640+00:00",
+        "status": 200,
+        "size": 137658,
+        "sha256": "c1cb82fe3bea75a28dab2318296c6a09c4dc8443335704d0ccbc9d1e1e3afcef"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/nordkivu_readme.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/nordkivu_readme.pdf",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/19f38002-9dd4-4439-9381-0117c24326c7/resource/3f6c1ab7-c970-4154-91c2-4656f291fec6/download/grid3-cod-nord-kivu-geospatial-data-layers-readme.pdf",
+        "retrieved_at": "2026-12-18T12:42:18.599094+00:00",
+        "status": 200,
+        "size": 373316,
+        "sha256": "3101282dc0ab42c7a6201c6448f7cef43c1a80a337ea6c4e5197805f20ae3640"
+      },
+      "licence": "CC BY 4.0",
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q1102117.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1102117.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1102117.json",
+        "retrieved_at": "2026-12-18T08:09:35.906453+00:00",
+        "status": 200,
+        "size": 23991,
+        "sha256": "027e6782451d634b57fbd64f21baa1703f7e06fc99750974460366ec9a9a8c4b"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/decrees2013.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/decrees2013.pdf",
+      "receipt": {
+        "url": "https://droitcongolais.info/files/Decrets-13-juin-2013.pdf",
+        "retrieved_at": "2026-12-18T08:06:01.297726+00:00",
+        "status": 200,
+        "size": 1807351,
+        "sha256": "ee52e10a0cec112cab1ce4e7d5fea958b8bc083e2dace25c241833e4a9ff5c75"
+      },
+      "licence": null,
+      "use": "Individual legal class facts only"
+    },
+    "cd_routes/Q2915071.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2915071.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2915071.json",
+        "retrieved_at": "2026-12-18T08:10:20.252401+00:00",
+        "status": 200,
+        "size": 18551,
+        "sha256": "d8ec359ec7fd22743d26095eb4623410c911bed0a3f70e6564afa80049771f46"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/fungurume_posts.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/fungurume_posts.json",
+      "receipt": {
+        "url": "https://www.provincelualaba.cd/wp-json/wp/v2/posts?search=Fungurume&per_page=100",
+        "retrieved_at": "2026-12-18T12:46:07.466215+00:00",
+        "status": 404,
+        "size": 355,
+        "sha256": "cc0b4e42510d49c6decd464123ecf3b14ae9b47f9b4ed2ee64893e2d6520a264"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_26.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_26.html",
+      "receipt": {
+        "url": "https://plan.gouv.cd/pdl-145t-guylain-nyembo-infatigable-400-km-de-routes-rurales-dans-la-mongala-pour-linspection-et-la-remise-de-nouvelles-infrastructures/",
+        "retrieved_at": "2026-12-18T12:44:37.393756+00:00",
+        "status": 200,
+        "size": 289535,
+        "sha256": "3f61dcbd28f60a2a00c5bb12b536aa67e294e8f63a203282938a37d7368eb406"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_14.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_14.html",
+      "receipt": {
+        "url": "https://haut-katanga.gouv.cd/voirie-lancement-des-travaux-de-15-km-de-routes-asphaltees-a-pweto/",
+        "retrieved_at": "2026-12-18T12:44:22.619560+00:00",
+        "status": 200,
+        "size": 147633,
+        "sha256": "e2a52d645e89d8a00e66e90037b7ae9d276c1ce7a002a74f32307544a8901a92"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q7039359.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q7039359.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7039359.json",
+        "retrieved_at": "2026-12-18T08:11:24.061374+00:00",
+        "status": 200,
+        "size": 9986,
+        "sha256": "da12b84810a06e37530552696157ecf117c47c875b69f09478e769a328bab790"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q581003.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q581003.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q581003.json",
+        "retrieved_at": "2026-12-18T08:11:05.414335+00:00",
+        "status": 200,
+        "size": 10345,
+        "sha256": "d4ad9223c89e9e81fd937de74b58d4794da1b24e81511f70e10d22905ec0d865"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_20.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_20.html",
+      "receipt": {
+        "url": "https://economie.gouv.cd/api/bibliotheque/telechargement/rapport-semestriel-sur-l-economie-et-les-territoires-janvier-juin-2026",
+        "retrieved_at": "2026-12-18T12:44:26.043046+00:00",
+        "status": 200,
+        "size": 18456897,
+        "sha256": "8982248e33e25403dded8be1dda7962afc1f990d0ce8d30c8f7fe3c475fd4160"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q2977263.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q2977263.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2977263.json",
+        "retrieved_at": "2026-12-18T08:10:23.659519+00:00",
+        "status": 200,
+        "size": 17557,
+        "sha256": "7aeeeea81694912ad7158ba4078b024e3640fb19ca40aa685c57dbaff48cb360"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_1.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_1.html",
+      "receipt": {
+        "url": "https://web2.caid.cd/section-i-identification-du-territoire-3/",
+        "retrieved_at": "2026-12-18T12:44:18.563853+00:00",
+        "status": 200,
+        "size": 100980,
+        "sha256": "37d070f819d7a9da8e6855253b9e2575b59729cb162eb507117785ae38d641f1"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/senate2025.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/senate2025.pdf",
+      "receipt": {
+        "url": "https://www.senat.cd/wp-content/uploads/2025/08/SYNTHESE-NATIONALE-DES-RAPPORTS-DE-VACANCES-PARLEMENTAIRESSESSION-MARS-2025-2EME-EDITION.pdf",
+        "retrieved_at": "2026-12-18T12:52:14.216714+00:00",
+        "status": 200,
+        "size": 3149402,
+        "sha256": "5e6941662e81bdf1d96aa0bc3c615366fabde230a53923afa1550e0ff139d286"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_11.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_11.html",
+      "receipt": {
+        "url": "https://haut-katanga.gouv.cd/martin-kazembe-shula-lance-la-modernisation-des-routes-dans-la-cite-miniere-de-kipushi/",
+        "retrieved_at": "2026-12-18T12:44:21.563164+00:00",
+        "status": 200,
+        "size": 144515,
+        "sha256": "d2a825d2161471b2da625cec9802e024f229281918c07a096effe385fdcc1ba8"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q6748616.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q6748616.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6748616.json",
+        "retrieved_at": "2026-12-18T08:11:19.132846+00:00",
+        "status": 200,
+        "size": 10370,
+        "sha256": "4553f6c80a656024f94d4c254629ce4cef70b9ef4720b54d3f68374d84571a9e"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/ituri.gpkg": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/ituri.gpkg",
+      "receipt": {
+        "url": "https://data.humdata.org/dataset/0f7a292b-4f98-4492-a874-0a2edcc4ceda/resource/2d0301e6-980e-4fb0-aeba-ed01c1b0d613/download/grid3_cod_it_geospatial_data_layers.gpkg",
+        "retrieved_at": "2026-12-18T12:42:31.506426+00:00",
+        "status": 200,
+        "size": 23506944,
+        "sha256": "6767793001d30f8ebc1b66bc892d874a5a8aa389c54eac5007f7200c883103d2"
+      },
+      "licence": "CC BY 4.0",
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q3090648.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3090648.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3090648.json",
+        "retrieved_at": "2026-12-18T08:10:31.825373+00:00",
+        "status": 200,
+        "size": 14717,
+        "sha256": "857f23636f7e7554d25964972a2110338818d60e7970ff172e03e7e0c29505b8"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_25.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_25.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=3",
+        "retrieved_at": "2026-12-18T12:44:33.625466+00:00",
+        "status": 200,
+        "size": 147462,
+        "sha256": "c6545f905fb91d22595f98c4f8b5cd4539072b39abd75982021db09a83fe721b"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_5.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_5.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=15",
+        "retrieved_at": "2026-12-18T12:44:16.472553+00:00",
+        "status": 200,
+        "size": 137646,
+        "sha256": "fb5207e09dd6a4b6dae7264d70582eb818a91d747115e4b213626000031a647c"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q22494089.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q22494089.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q22494089.json",
+        "retrieved_at": "2026-12-18T08:10:06.711414+00:00",
+        "status": 200,
+        "size": 11304,
+        "sha256": "6e1a7ab981d121f3d695108ea7bce527c9babc4834ca9b500257f0ff9c2f3be9"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_15.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_15.html",
+      "receipt": {
+        "url": "https://www.re.minesursi.gouv.cd/etablissement.php?id=1651",
+        "retrieved_at": "2026-12-18T12:44:22.443923+00:00",
+        "status": 200,
+        "size": 26641,
+        "sha256": "04bc809c4aee357ed70d054aea4c3c8e8bba080fd378acaf5bcf168a676bdf46"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q674175.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q674175.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q674175.json",
+        "retrieved_at": "2026-12-18T08:11:17.463938+00:00",
+        "status": 200,
+        "size": 19748,
+        "sha256": "4f8ce126b25e55b6a21ef8704911e8132e823c1efe303a2e758184b2299ad756"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_4.pdf": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_4.pdf",
+      "receipt": {
+        "url": "https://are.gouv.cd/wp-content/uploads/2024/07/ARE-RAP-2023-RAPPORT-ANNUEL-2023-VF.pdf",
+        "retrieved_at": "2026-12-18T12:51:13.010318+00:00",
+        "status": 200,
+        "size": 6977678,
+        "sha256": "d85592058c7560de5979efa8d6171d8ea5f0ed78b21203f9a5fb29c37b111a33"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/primary_21.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_21.html",
+      "receipt": {
+        "url": "https://www.primature.gouv.cd/2026/11/03/desenclavement-du-kasai-judith-suminwa-simplique-dans-le-projet-de-construction-de-la-route-ilebo-kananga-un-axe-de-370-km/",
+        "retrieved_at": "2026-12-18T12:44:34.527655+00:00",
+        "status": 200,
+        "size": 307345,
+        "sha256": "6b7ed19977cb9685144547a615dc0aa4643625c3d1a37d66fa356ac525c5708f"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q3237716.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q3237716.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3237716.json",
+        "retrieved_at": "2026-12-18T08:10:42.141617+00:00",
+        "status": 200,
+        "size": 16044,
+        "sha256": "22ba396c2af04fe346b1f68da6d3776da092dda8e642cf84b1c2cd92d70e1310"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_0.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_0.html",
+      "receipt": {
+        "url": "https://servicepublic.gouv.cd/?pouvoir=3&province=6",
+        "retrieved_at": "2026-12-18T12:44:15.637967+00:00",
+        "status": 200,
+        "size": 137625,
+        "sha256": "afc296dfc94e6e81a4aaf34e04873508173326ccb149cc672faf2cc1b6defa56"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q1081284.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q1081284.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1081284.json",
+        "retrieved_at": "2026-12-18T08:09:32.442378+00:00",
+        "status": 200,
+        "size": 16444,
+        "sha256": "0aa628301d4a2b12b9f150fcbde3eef3c3f4cb45c73285118ed3c310b0e11be8"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_10.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_10.html",
+      "receipt": {
+        "url": "https://sudkivu.gouv.cd/assemblee.html",
+        "retrieved_at": "2026-12-18T12:44:16.873691+00:00",
+        "status": 0,
+        "size": 70,
+        "sha256": "35281279d8e2164cee8666d6f8aad891326911e887ab1b2ab778c8ac6d09dc6c"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    },
+    "cd_routes/Q6365782.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q6365782.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6365782.json",
+        "retrieved_at": "2026-12-18T08:11:10.614113+00:00",
+        "status": 200,
+        "size": 12828,
+        "sha256": "44d0c5ebf2a9f70c89b1bd16cbc0a6a2fde0e9524df82104adebc05b67aec820"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/Q693554.json": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/Q693554.json",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q693554.json",
+        "retrieved_at": "2026-12-18T08:11:22.413201+00:00",
+        "status": 200,
+        "size": 20472,
+        "sha256": "d8be25291fd0a6f762a4d286bb5027b0ec098875a2f1864ff3e5fc950e2522d8"
+      },
+      "licence": "CC0",
+      "use": "Own item identity"
+    },
+    "cd_routes/primary_24.html": {
+      "path": "runs/specs/top15/cd_combine/archive/cd_routes/evidence/primary_24.html",
+      "receipt": {
+        "url": "https://caid.cd/?page_id=12038",
+        "retrieved_at": "2026-12-18T12:44:51.158430+00:00",
+        "status": 200,
+        "size": 103802,
+        "sha256": "93ae3251fa55b82a1c847b2df84d79029d00ef88da1652de7a1b128964f9eba5"
+      },
+      "licence": null,
+      "use": "Research only; no stored values"
+    }
+  },
+  "counts": {
+    "changed_existing": 4,
+    "added": 0,
+    "held_existing_class": 48,
+    "recall_held": 34
+  },
+  "population_policy": "No population changed. Masina has retained 1984 and 2004 statements; latest is pre-2010. CD-P83 remains exactly 83 original IDs."
+}

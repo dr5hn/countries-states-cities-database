@@ -158281,3 +158281,947 @@ I reconcile all 223 frozen misses against existing rows, own items, aliases and 
 I copy the accepted UK/Scotland model in TYPE_FIELD.md. The 8 principal settlements follow their independently proved parish or town-council style and current parish/district hierarchy. The 6 smaller places link only to represented parishes/communities whose own scope is independently admitted. For Liverpool 50337 and Derby 49269, the 11 specifically named city-published parts use the documented rule-6 urban-containment model, one level below their city. No ward count or boundary is copied as a suburb. No new population is admitted. Missing own-part observations remain missing.
 
 Original OS Open Names points (OGL v3.0) or literal own Wikidata P625 (CC0 1.0) are checked inside their current unit and state and against the timezone polygon. Points have eight decimals. No polygon-derived representative point is used. No existing ledger changes. Evidence: `.github/fixes-docs/ledgers/gb_recall2_v6x.jsonl` and its `.sources.json`.
+
+## Japan: English names and official natives (jp_names_fix_v6x)
+
+I rename 346 existing rows and correct 354 natives. I change 3192 translation values and retain all 1305 rows. I hold 240 rows, including one outside its own city and 6 suffixed English names. District rows remain unchanged.
+
+Frozen recall rises from 975/1,947 to 1102/1,947. All existing pairings remain. No passing sweep10 gate falls below its pass mark. Ledger SHA-256: `e8c94082261d84d6f22b99e0d7a424201e36f2402cf373535b47a27c536d29f9`. Source registry SHA-256: `e466507de8042f9ac7e1500c656938202a48a3125048e9cb893481fffd8258e6`.
+
+Rollback: revert this field patch and its additive ledger and events together.
+
+## Germany parent routes: Bremen-Nord
+
+I add the statutory Bremen-Nord Stadtbezirk at level 3 under Bremen city at level 2. Burglesum and Vegesack retain their own Stadtteil class and level 4 and link to Nord. The official division regulation and municipal centre plan establish this intervening tier. The ledger de_h_finish_v6x retains all 55 route adjudications, including 53 holds.
+
+## German municipal own-part populations (de_p_counts_v6x)
+
+Four existing Gera Gemeindeteile receive their own literal main-residence count and reference year 2021 from the municipal CC BY table. Zons receives its own 2025 register total from Stadt Dormagen under dl-de/zero-2-0. The 444-row ledger records five changes and 439 holds. Counts are never summed across parts.
+
+## DR Congo: four individual legal classes
+
+Uvira (17290), Kasaji (153949) and Kipushi (164530) are `city / ville / 2`. Kambove (164531) is `municipality / commune / 3`, retaining territory county 14210. Decrees 13/029 and 13/020, current individual provincial confirmations, the signed Kipushi ministerial order of 22 May 2026 and the CENI commune list supply individual class facts. Organic Law 10/011 article 2 supplies the complete branches. The new `cd_close_v6x` ledger and registry cover all four edits, 48 existing class holds and 34 frozen recall holds. L and D rise from 33/85 to 37/85. No rows are added; points, populations and CD-P83 remain unchanged. Masina has retained population statements for 1984 and 2004; the latest is pre-2010, so its population hold remains.
+
+## German remaining population routes (de_p_rest_v6x)
+
+Three existing Dortmund compound districts receive their own keyed literal 2023 main-residence totals under dl-de/by-2-0. Original points are unchanged and fall inside their own named municipal polygons. The ledger records three changes and 338 holds across seven route families. No component totals are summed and no exception is adopted.
+
+## Japan named town areas: jp_recall3_v6x
+
+I add 82 distinct named places on their own ABR composite town IDs, complete official names and prefectures, with GeoNames CC BY 4.0 points inside their same-named 2020 census small areas. I add 7 sections and 75 localities. No existing row or ledger changes.
+
+For the 7 sections only, I apply Local Autonomy Act [article 260](https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067). Each literal ABR record has machiaza_type 1 and status_flg 1. The Digital Agency [official category list](https://www.digital.go.jp/policies/base_registry_address/csv-format-change/summary) names category 1 `大字・町`; the retained snapshot's status 1 means a town or aza under the Act. I copy that exact category, without guessing 大字 versus 町 from a suffix. Each has a proved immediate level-2 municipality row, so I use `section / 大字・町 / 3` and its parent_id. The ledger records each full ABR record and parent. This applies only to these seven rows, not all Japan town areas. Where the immediate parent is unproved or unrepresented, I use locality with empty type_local, level and parent_id. I do not skip a ward.
+
+I fill 59 exact unique named 2020 census table-2 populations. I leave other population fields empty, including ambiguous splits and combined/suppressed scopes. I bind 5 own Wikidata items by exact native name, own-area point and official municipal ancestry in the same prefecture. Missing optional fields do not hold an identity.
+
+Frozen recall rises from 1102/1,947 to 1184/1,947. All 1102 prior pairs remain. The source registry retains exactly the cited evidence; row_gate_impacts.json records each new row's W/P/L/D/H numerator, denominator and percentage-point effect. No passing sweep11 gate falls below its mark. Rollback removes these additions, this new ledger/registry and these documentation sections.
+
+I pin `jp_recall3_v6x.sources.json` to SHA-256 `43e4c1bcde6abb99e0607cc762dd82c3e210dd0791da4f20b5bc90d66b93d98c`. Source bodies and terms remain in `runs/specs/top15/jp_recall3_fix/`.
+
+## Egypt: proposed civil units and urban parts (16 December plan)
+
+
+The county, village, hayy and shiyakha branches below are proposals from the 16 December plan and are not yet applied. This package applies only the city category on 65 rows (51 existing rows and 14 additions); complete legal depths remain held.
+
+Legal source: Local Administration Law43/1979,art.1, including the official [Law50/1981 replacement text](https://media.mof.gov.eg/mof-prd/217_3d873503c3.pdf) published in the Official Gazette25 June1981. It names governorates,marakiz,cities,ahya and villages and permits a governorate to be one city. The [original Gazette scan catalogued here](https://manshurat.org/node/13261) is a primary legal text hosted by a legal archive, not an open licence for that archive's prose. Check later amendments and unit-creation decisions. [IP Law82/2002,art.141](https://www.wipo.int/wipolex/en/legislation/details/22066) excludes official documents, including laws/regulations/decisions, from copyright: statutory legal-text basis, not a general CAPMAS licence. Qism/shiyakha statistical/police classifications require the applicable official CAPMAS/MOI codebook or creation decision; **Law43 does not, by itself, declare every qism a municipal hayy**.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| Governorate / محافظة | states | ISO governorate1 |
+| Rural markaz / مركز | counties | `administrative district / مركز /2` |
+| Nonmunicipal qism / قسم | counties | `administrative district / قسم`, usually2; only where the own official codebook establishes that intermediate scope; not inferred from transliteration “district” |
+| Basic city / مدينة directly under governorate; under markaz | cities | `city / مدينة /2` direct;3 under a verified markaz. Do not replace a markaz key with its seat |
+| Exact one-city governorate counterpart | cities, only if own equal scope proved | `city / مدينة /1`; never infer this for the physical/metro Cairo or Alexandria item from a same-name governorate total |
+| Basic village local unit / قرية; separate dependent village | cities | `municipality / قرية /3` below markaz for the governing unit; physical `village / قرية` at its own proven depth. A subordinate village/hamlet gets its own branch, not the whole local-unit identity |
+| Municipal urban hayy / حي | cities | `section / حي`, one below its own verified municipal city, or official direct-governorate branch2 with cross-table parent. Where Law43's one-city-governorate scope is proved, its city's equivalent branch is1→2 |
+| Statistical shiyakha / شياخة under qism | cities | `section / شياخة /3` on the governorate→qism→shiyakha branch, county parent; add a different depth only with an actually proved intervening unit |
+| Named nonstatutory urban neighbourhood | cities | `section /` officially attested own neighbourhood term; parent and depth remain held unless legal ancestry or a separately documented city urban-containment model proves them |
+
+The model keeps basic municipalities out of counties while allowing nonmunicipal markaz/qism units. It does **not** equate qism,hayy,shiyakha,urban locality or metro area. New-town authorities under [Law59/1979](https://manshurat.org/node/251) require their own current creation/boundary/attachment decisions, not a generic markaz parent. Like France and the Philippines, a section may be a statutory governed unit; it need not be an informal suburb.
+
+
+Applied scope: this package admits only the own-category facts and genuine own-place additions listed in `eg_model_v6x.jsonl`. A branch in this table is a constraint, not evidence that a particular row follows it. No one-city-governorate equivalence or urban-containment exception is adopted. No qism is treated as a municipal hayy. Unproved depths, intervening counties and eight section parents remain held. Population remains open.
+
+## Ethiopia: regional model research (et_model_v6x)
+
+This package records the plan's regional model and row-specific holds. **Only the two chartered whole-city classifications are adopted.** All 180 identities, including the 34 stored zone rows, are preserved. Addis Ababa (38587) and Dire Dawa (38622) become `city / ከተማ / 1`; 178 existing classifications remain held. No county placement, county row or structural H correction is adopted. No zone is reinterpreted as its seat. The following table is a proposed branch crosswalk, not a certification of those rows.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| Regional state; Addis/Dire Dawa administration | states | Preserve current national/ISO exception categories, local official term such as ክልል, 1; “Contested” is never a fifteenth state |
+| Zone / ዞን under a region | counties | `administrative district / ዞን / 2`; local official language may require another term |
+| Nonmunicipal woreda / ወረዳ under zone | counties | `administrative district / ወረዳ / 3`; special/direct-region woreda 2 when its own legal instrument proves the skipped zone |
+| Incorporated urban town/city administration | cities | `municipality /` exact regional official urban-administration category; 3 below zone or 2 directly below region. A physical town is separately `city`, `town` or `locality` only when its own class/chain is proved |
+| Rural kebele basic local unit | cities | `municipality / ቀበሌ / 4` on region→zone→nonmunicipal-woreda→kebele branch; 3 after a direct-region woreda. This is a proposed basic-unit placement requiring the region's operative constitution/code binding |
+| Urban kebele / ward; sub-city | cities | `section /` exact official term; one below its verified immediate municipality/sub-city, not all at 4 |
+| Addis whole city / sub-city / lowest urban unit | cities | Whole city `city / ከተማ / 1` only for the chartered scope; sub-city `section / ክፍለ ከተማ / 2`; lowest unit 3 only from operative law. The 2003 charter says kebele; current woreda terminology/changes need later instruments, not an automatic substitution |
+| Dire Dawa whole city / qebele | cities | Charter whole city 1; charter qebele `section /` own official term, 2; later changes/urban versus rural scope must be checked |
+| Physical settlement inside a rural basic unit | cities | Own proved `city`, `town`, `village` or `locality`, one below that actual unit; no countrywide depth inferred from a PPL record |
+
+
+Oromia requires the revised regional Constitution art. 45 and zone/district/kebele chapters (arts. 70 onward), with its express power to establish other structures. Urban Proclamations 65/2003 and 116/2006 are repealed by 195/2015; no old urban category is applied here. Addis Ababa requires Charter 361/2003 and amendments 408/2004 and 1094/2018; 311/2003 is not used. Dire Dawa requires Charter 416/2004 and current urban/rural scope. Harari uses its own regional constitution; neither the Oromia chain nor a uniform town depth is imposed. Sidama, South West, South and Central Ethiopia require their own operative constitutions and the 2023 state-reform concordance; pre-SNNPR scope is not current proof. Contested ET99 creates no state.
+
+The federal 1995 Gazette articles 49–52 are historical numbering. The retained December 2026 amendment transcription maps old 49 to consolidated 48 and old 50–52 to 49–51, and inserts a new local-administration provision after old 50(4). The original amendment scan pages 6, 7 and 22 were visually checked against the 1995 text and the separate transcription: old 49 becomes consolidated 48; old 50–52 become 49–51. Old 49 gains the federal-city title and Dire Dawa provisions; old 50 gains a new paragraph 5 supporting region-specific local administrations. This does not impose a universal zone/woreda/town chain. The whole-city classifications use their own charter scope, reaffirmed by the 2023 executive laws; lower urban tiers remain held. The separate transcription is not used as an authenticated consolidated Gazette.
+
+Legal-text sources: [Federal Constitution](https://fjli.gov.et/Tedocs/E83/C/PROCLAMATION%20OF%20THE%20CONSTITUTION%20OF%20THE%20FEDERAL%20DEMOCRATIC%20REPUBLIC%20OF%20ETHIOPIA.pdf), [official regional/charter index](https://fjli.gov.et/Tedocs/E83C.php), [Oromia 195/2015](https://bssco.gov.et/seera/labsii/Labsii%20lak%20195%20bara%202008.pdf), [December amendment scan](https://newbusinessethiopia.com/wp-content/uploads/2026/12/Ethiopia-Constitutional_Amendment_Dec3-2026.pdf). The source registry `et_model_v6x.sources.json` records each cited source's URL, size, SHA-256 and licence; the source bodies are kept outside this repository. Copyright Proclamation 410/2004 art. 5(b) covers official legal texts, not ESS tables or geometry.
+
+Ethiopia's parent-link gate stays at 0 of 7. This package sets none of those seven links, and the ledger does not list them separately. A future positive structural decision requires the actual immediate unit and county chain with an own open point, not the absence of a municipal row. No current city link or scope is inferred from a zone item.
+
+## Britain: local classes and immediate parish links
+
+I update 44 existing rows and add 15 parish or community parents. I fill 27 local terms and four levels, set 17 parent links and one county link, and correct two standard types. I preserve existing names, translations and points.
+
+ONS geographic codes, boundaries and council categories establish each admitted unit and link. Wikidata supplies the new parents' own names and CC0 points. Evidence is recorded in `ledgers/gb_scope_links_v6x.jsonl` and its source registry. I hold 721 rows with unresolved fields, including eight built-up-area classifications whose stored points lie in live parishes or Welsh communities. All 17 planned multi-district cases retain their whole-area scope.
+
+Rollback: revert this field patch, parent additions, additive ledger, source registry and migration events together.
+
+## Russia: own administrative identity and municipal classification
+
+91 existing rows change. 33 administrative districts receive their own district classification and literal official local term from an exact own OKATO code, Russian name, subject, official district category and own point within 2 km. Their municipal depths remain unproved. Related municipal codes do not establish equivalence.
+
+55 populated places receive local categories and municipal levels after own-code or independently proved own administrative place identity, exact official name, subject, own point and complete current classifier chain checks. Every followed annulment branch is retained, including unresolved branches. Official documents supply individual class facts under Civil Code article 1259(6)(1). 38 county links use proved existing county codes or linked same-code siblings. 0 immediate city-table parent links are added.
+
+Names, translations, points, populations, item identifiers and all frozen recall pairings remain unchanged. The combined ru_build1_v6x ledger covers all 5269 existing rows. 1681 rows still lack a local class or municipal depth. Regional equivalence, current reform and missing-parent dependencies remain open; no new exception is adopted.
+
+## DE and PL translations
+
+I fill translations on 5 DE and 501 PL rows following the repository's #1643 translation rule: the verified own-item label, disambiguators and extra leading type words removed, checked against the record name; otherwise the name for Latin-script languages, otherwise omit the key. German names that differ match the own item's German Wikipedia title.
+
+I use 3879 labels as is, clean 284, replace 66 with the record name and leave out 35. Missing source labels remain absent. I hold Dominów (202767), Godziszów Trzeci (202384), Piszczac (213146) and Rychtal (213147). No other field or row changes.
+
+Every sweep11 numerator, denominator, residual ID, invalid-stored set, frozen recall pairing and hierarchy cohort stays unchanged.
+
+| Country | W | P | T | L | D | C | H | R | Z |
+|---|---|---|---|---|---|---|---|---|---|
+| DE | 7336/7601 | 6403/7601 | 7601/7601 | 7279/7601 | 7279/7601 | 7079/7097 | 951/1004 | 7178/7236 | 7178/7178 |
+| PL | 4983/5066 | 4429/5066 | 5066/5066 | 4986/5066 | 4986/5066 | 4888/4888 | 2701/2720 | 2484/2509 | 2484/2484 |
+
+The tr_fill_v6x ledger records 506 changes and four holds. Its source registry tr_fill_v6x.sources.json records each cited Wikidata read (URL, retrieval time, status, size, SHA-256 and licence); the evidence files themselves are kept outside this repository. Revert the patch to roll back; no IDs change.
+
+The fixed sweep11 semantic sample S remains 60/60 in both DE and PL; changed sample translations follow the same verified own-item rule. No sample is redrawn.
+
+## Russia frozen recall reconciliation
+
+Corrected 22 existing populated-place rows from their own Wikidata identities, literal official OKTMO codes, Russian names and subjects. English names follow own English article titles or own item labels. Seven Volgograd populated places receive their own settlement categories and proper names. Wrong stored points are replaced by literal active own CC0 coordinates. Translations follow the written #1643 translation rule: the own label with qualifiers and leading type words removed, checked against the name; otherwise the name for Latin-script languages, or the language is omitted. No settlement is added and no frozen population is imported.
+
+Frozen recall changes from 4402/4619 to 4423/4619, a net gain of 21. There are 0 lost pairs. 196 frozen features remain unresolved. No exception is adopted. Every frozen feature has an individual reconciliation and next route. Official current-reform, missing-identity, own containment and complete addition routes remain open. The existing population disposition and six settled timezone comparator decisions remain in force.
+
+Sources: Wikidata contributors, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ . GeoNames frozen benchmark, CC BY 4.0, https://www.geonames.org/export/ . Official OKTMO category facts, official-document exclusion under Civil Code article 1259(6)(1). No geometry or official population is imported. Evidence and migration pins are recorded in ru_recall_v6x.jsonl and its source registry.
+
+## City translations: qualifiers and type words removed
+
+I remove trailing bracket qualifiers from 1,191 city translations, replace 57 copied comma-qualified names with the bare name, remove 53 trailing comma qualifiers and remove 3,496 leading type words or disambiguation numbers that the name does not have, on 2,976 rows in 30 country files, including Nepal. I keep type words and numbers that belong to the name, descriptive labels and uncertain renderings, holding 11,940 values unchanged. No fit score or replacement label is used. The tr_clean_v6x ledger records these translation-only changes; no migration events are added.
+
+## Germany: 1990 territory proof and own-part populations
+
+The de_st_pop2_v6x ledger fills 181 Sachsen-Anhalt populations from each own ARIS unit on 30 September 2026 after checking current whole-former-municipality scope and the official since-1990 territorial-change and code-bridge tables. It holds 32 targets: 7 with unproved own scope, 17 with territorial change, and 8 without a qualified own unit. These checking sources supply no stored value. Dobien receives no Reinsdorf total. Five Wetterau counts remain the separately published 1 January 2026 cells, credited to Wetteraukreis-Der Kreisausschuss under its declared CC BY licence without a version.
+
+ARIS qualifies as an official estimate based on each unit’s own register count; only blocked residents are distributed proportionally. The publisher confirmed in writing on 16 Dec 2026. The blocked share remains unknown; exact reconciliation of all 218 municipality totals to 1,367 published units does not measure it. Only population and population_year change. No migration events are added. The source registry records URL, retrieval time, status, size, SHA-256 and licence for each cited read; evidence files stay outside the repository.
+
+## DR Congo: Businga commune
+
+Businga (17240) is `municipality / commune / 3`. Decree 13/023 article 10(11) explicitly converts its cité into a commune, with its limits in Annex 3(11). The CENI 2023 government category list identifies Businga commune in Nord-Ubangi. Organic Law 10/011 article 2 and the own settlement-to-territoire binding establish province → territoire → commune. The distinct Businga territoire remains county 14204. The `cd_finish_v6x` ledger retains the individual proof and per-row outcomes for completed named source routes. The remaining 34 recall, 47 class, 47 depth and two population obligations are held. No new exclusion or denominator change is applied. One existing row changes; no row is added. Local class and depth each rise from 37/85 to 38/85. Recall remains 84/118 and population remains 0/2 under the existing CD-P83 scope.
+
+## Bangladesh: individual municipal categories and official-name holds
+
+I classify 16 independently identified towns as paurashavas from their current LGD category entries. I assign level 4 to nine existing and two added municipalities with official upazila concordances. I correct two own GeoNames points, add four municipalities and apply seven exact 2022 municipal census cells, five existing and two added. I hold Nageswari, Morrelgonj, Gafargaon and Badarganj because their admitting LGD roster entries supply no official English name. The remaining additions retain their order. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository. Remaining scope and branch holds stay individual.
+
+## City translations: qualifiers and type words removed, follow-up
+
+I clean 2,762 city translation values on 2,448 rows in 5 country files that the first pass left: 138 bracketed gmina endings on Polish rows, 2,548 type words already removed from the same row's other languages, 56 type words on rows skipped before, and 20 qualifiers or type words on Nepal's rows added in #2506. I keep 196 uncertain or own-name values unchanged. The tr_clean2_v6x ledger records every before and after value and row hash. No migration events are added.
+
+## Pakistan: completed source actions and proved field fills
+
+I add 162 own Wikidata items using their literal GeoNames codes, own points and settlement classes. I record 22 exact 2023 municipal population observations from [UNdata](https://data.un.org/Host.aspx?Content=UNdataUse), preserving differing figures and attributing UNdata. I classify Muzaffarabad and Mirpur as city / Municipal Corporation under AJK Local Government Act section 5(1)(f).
+
+I change 182 existing rows and add two classification events. I preserve unresolved county links, levels and parents. I adopt no exception.
+W rises from 293/491 to 455/491; P rises from 0/491 to 22/491; L rises from 276/491 to 278/491. C stays 0/276, D 272/491, H 0/4 and R 419/532. UNdata supplies exact own city-proper final 2023 census observations; the both-sexes total includes transgender persons. Official urban category entries are scope checks only. No differing population is replaced. The source registry records URL, retrieval time, status, size, SHA-256 and licence; source files remain outside the repository. The remaining source and scope limitations are documented; no country exception is adopted.
+
+I hold rows 85504, 85639, 85641 and 85682 because each own item has no P31. Their wikiDataId values remain as on master.
+
+## Nigeria: remaining source routes and own values
+
+652 existing records receive independently bound own Wikidata items. GeoNames original own keys and the national external-identifier index are checked independently of English articles; literal item classes, independently checked own ancestry and separate current INEC keys distinguish LGAs from settlements. Fourteen settlement items have no class statement (for example Anchau 76772, Q49277174, and Kumo 76993, Q49277778); each is bound instead by its exact GeoNames feature code, its own name and its original point, as the ledger's own_scope_class_note records. No existing item is replaced.
+
+Seven empty LGA populations receive their own July 2020 US Census Bureau BTOTL estimates from the previously admitted CC BY 4.0 edition. A dated IOM report supplies the Tarmua/Tarmuwa identity check only. Bori and Umundugba retain their settlement categories and receive proved level-3 immediate LGA branches. Only those two classification decisions add identity events. No rows are added or removed. School location wording for Obudu and Ikom is retained as a lead; it does not prove the current legal category.
+
+GeoNames and original GRID3 2020 are CC BY 4.0; original OCHA is CC BY 3.0 IGO; OAD is CC BY 4.0; Wikidata is CC0. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. The files stay outside the repository. Unsettled rows remain held; no new denominator exception is adopted.
+
+## Nigeria: 135 own-LGA populations and two own items corrected
+
+135 proved LGA records replace inherited town counts or older figures with exact U.S. Census Bureau July 2020 Age-Sex BTOTL estimates and population_year 2020. Old values, introducing commits, complete row hashes and exact cells are in ng_tail2_v6x. Maiduguri, Port Harcourt and Shomolu remain unchanged. Dawakin Kudu and Dawakin Tofa receive their exclusive own LGA items: INEC own-office pages explicitly pair Dawaki and Dawakin spellings. No identity events are added. Existing USCB edition attribution applies. The registry records each read: URL, retrieval time, status, size, SHA-256 and licence; files stay outside the repository.
+
+## Pakistan: 36 municipal categories from AJK and Balochistan
+
+I correct type and type_local for 36 existing own settlements using the AJK Local Government notification of 14 October 2022 and the Balochistan Local Councils Election Cell district-wise category list. Original GeoNames settlement keys bind 34 places; Hub and Kohlu use their own stored settlement Wikidata keys. Utal is an explicit own alias of Uthal. The accepted Pakistan mapping makes corporations city and committees town. I add 36 classification events and no counties. I hold levels and county/parent links without a complete current branch.
+
+The [ledger](ledgers/pk_finish5_v6x.jsonl) records exact before/after values and row hashes; its source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. The source files stay outside the repository. I credit both official category sources in SOURCES.txt. Direct official-index discovery replaces blocked search-engine discovery; remaining rows and actions are reviewed separately and no exception is adopted.
+
+I fill four own Wikidata items without P31 using their exact original GeoNames P1566 codes, own names and P625 points within 5 km, with no other contribution row holding the items. The proposal changes 39 rows and 72 fields, with 36 classification events. Item fills alone add no identity events.
+
+## Pakistan: district counties and settlement links
+
+I add 62 administrative districts with their own GeoNames ADM2 or Wikidata P625 points and link 232 unchanged settlements. District-only scope is proved by current own administration rosters preserving frozen COD-AB district members, with named member aliases and internal Tanawal creation traced; split and transfer conflicts stay held. Districts are level 3 under province and division in Balochistan, Khyber Pakhtunkhwa, Punjab, Sindh and Azad Kashmir. No division or tehsil is added, and parent_id stays null because those county parents are not represented. I make no city depth decision.
+
+I hold 103 source records, including unproved own points, scope differences, splits and non-district placeholders. I leave every administrative city record unchanged; Gwadar, Nowshera, Sahiwal, Sukkur and Tando Allahyar retain administrative-role duplicates by their original GeoNames district code, although their own original features are settlement points. These require a decision in the next major version. I also hold 16 current-list districts absent from the frozen layer; total district holds are 117, plus two non-district placeholders excluded. Corporations without whole-area single-district proof stay unlinked.
+
+C rises from 0/276 to 166/276 and remains below 274. W, P, L, D, H and R remain open. T, Z and the frozen 60-row sample retain their passing scores. Added counties and county_id fills add no migration events. The pk_districts_v6x ledger records complete before/after rows and hashes, district codes, original containment and per-link proof. Its registry records each read's URL, retrieval time, status, size, SHA-256 and licence; source files stay outside the repository.
+
+This is a partial second-round checkpoint: 20 additional roster equivalence decisions, Mansehra with internally created Tanawal, and Tando Muhammad Khan with its own Wikidata P625 point. Bajaur stays held because its Utman Khel member also appears in Malakand's current roster with a conflicting own-article link. Other held scope/point routes remain open; no exception is adopted. IDs 17000–17039 and all 158 earlier settlement links are retained; the additional counties continue at 17040–17061.
+
+## Egypt: additional own city local terms and 13 missing places
+
+I fill the Arabic local term مدينة on 29 existing city records. Their existing city identities are unchanged; each fill is recorded as a reviewed classification identity event, as #2501 did for the same kind of fill. Each term is bound to its own official Arabic city category and code, own GeoNames identity and agreeing own item points; a missing P31 is not a hold. I add El Ibrahimiya, Sahel Selim, Kassassin, El Qanayat, Badrashin, Tunis, Sidi Ghazy, Al Zayniyyah, El Ghanayem, Abu Kebir, New Damietta, Shalateen, Sheikh Zayed City as distinct own places with licensed GeoNames points, own Arabic category labels and own English article titles. The ledger is eg_finish_v6x.jsonl. Its registry records each cited read: URL, retrieval time, status, size, SHA-256 and licence. The evidence files stay outside the repository. Complete depths, required counties and eight section parents remain unresolved. This work does not adopt a residual exception.
+
+## Indonesia: population years and own-item discovery (id_class_v6x)
+
+Bandung and Surabaya receive population year 2020 from their own city-proper complete census observations in UNdata; the amounts already match. 102 original records have their Wikidata links corrected from their own named populated-place evidence and compatible points; administrative namesakes remain distinct. Current category, depth and complete-branch holds remain explicit. Source-native code and label searches replace invalid blocked search-engine attempts. 5 proved missing legal places and 1 needed district counties complete their own recorded branches. Own English article titles and independent official local names supply same-place naming corrections. Translation repairs preserve attested master exonyms and language scripts. Only explicitly identified wrong-meaning values and renamed-place labels change; no phonetic-fit test is applied. No exception is adopted. The registry records each cited read by URL, retrieval time, status, size, SHA-256 and licence.
+
+## Ethiopia: independent statistical town categories and Sheka and Gedeo zones (et_finish3_v6x)
+
+I distinguish a statistical settlement category from municipal incorporation. The Ethiopia regional model above and the plan section “ET — proposed regional variants and county-table resolution” apply. The exact per-field bars are retained in the accompanying ledger decisions: an own legal/category record or documented official statistical/settlement class with an independent same-scope binding can prove type and local type; only an entire current official branch can prove depth.
+
+106 existing physical settlements use the ESS July2023 Town column after exact original GeoNames name/alias and independent own-place and category corroboration. Korem (38669) and Alamata (164686) lie in archived COD ADM1 ET99 (Contested), rather than their stored Tigray state; both retain their contested-state hold. They use town / ከተማ; the bilingual urban legal text supplies terminology only, not incorporation. Their levels remain unresolved. Abomsa is rejected: its stored native is generic petition text and the roster town is in a different state. The three previously reviewed territorial classifications and two own-item fills are retained without converting a territory into its seat.
+
+Sheka Zone is added in counties at administrative district / ዞን /2. Southwest Constitution articles47(1)(c),86(1) and the own current five-member roster bind the original COD-AB ET1101 extent; Tepi/town is only a descriptor variant. Its point is its own GeoNames11750820 ADM2 point strictly inside the valid original polygon. Tippi links to this county with a conservative clearance of at least2km. Gedeo county18501 uses its own GN7670732 ADM2 point and complete13-member own roster; Bule town is explicitly internal to Bule woreda. South Ethiopia Constitution English45(1)(C),46(1) and Amharic83(1) prove the full region-to-zone branch. Irgachefe links with2168.95m clearance; Dila is rejected at784.61m. The historical cities key remains unchanged in identity; no redirect or table move is performed. Wolayita, Jimma and Metekel are withheld for current scope conflicts; containment does not cure them.
+
+The city rows 38696 Sheka and 38634 Gedeo describe the same two zones as county rows 18500 Sheka Zone and 18501 Gedeo Zone. The county rows are the canonical records for these zones and take every county link. The two city rows stay, classified the same way, because no row is removed between major versions; they are disclosed duplicates to remove or redirect in the next major version.
+
+20 missing towns use their own item and linked own article names/native spellings, exact GN code, own licensed point and current state boundary, with duplicate checks. No addition needs P1705 or a complete depth chain; no population is copied. Raw H stays0/7; no absence waiver is adopted. Population and unresolved dossiers remain open.
+
+[Official regional legal index](https://fjli.gov.et/Tedocs/E83C.php); [Sheka current roster](https://en.wikipedia.org/wiki/Sheka_Zone). The source registry records URL, retrieval time, status, size, SHA-256 and licence; retained source files remain outside the repository.
+
+## Indonesia: four own-feature village categories (id_recheck_v6x)
+
+Four existing populated-place keys receive their own current village category and level 4: Besuki, Laikit, Ngoro and Terbanggi Besar. Their exact GeoNames features, own Wikidata claims and current decree rows bind the category. Laikit retains its legacy name. Ngoro's separate ADM4 feature is disclosed and does not replace its original populated-place point. The deepest proved represented parents are their regency counties; city parent_id remains null. Names, translations, population and points are unchanged.
+
+Five secondary code joins and Curug Wetan are rejected where the named evidence does not establish equal scope. Curug gets no new row or recall pairing. Four classification events record the existing-key decisions. The new ledger records before/after rows and proofs; its source registry records each read, URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository. Revert this contribution to restore the four rows and their events together.
+
+## Ledger record and registry corrections (#2453)
+
+I correct the Hubei and Liaoning hold reasons and duplicate fields, add the historical Pishin and Zhob holds with their later #2516 settlement, update the Philippines merged-event note, correct Besch’s quoted table line, pin Buseck’s own-item revision, describe Japan’s eleven duplicate holds with unchanged names, complete the two German source registries, align the DR Congo credits and category-source wording, and refresh dependent file hashes including the stale Japan population event pin. No contribution row, event decision or row hash changes.
+
+## China cn_reg official register family
+
+I fill row-bound MCA 2023 local categories independently of held linked depth components. I change 311 existing rows: 147 county_id, 306 type_local, 1 level. Row 19644 (native 淮安市) is held: its code binds 淮安区, whose suffix differs from the row's own native name. Contributor rows in the four municipality pull requests remain unchanged. The cn_reg_v6x ledger records each change and its official code/name/parent binding. All 213 pinned township-mirror rows and current county/parent obligations have an exact accepted or rejected dataset-edition outcome. Independent township category evidence and population work remain open.
+
+## Philippines: own census, items and immediate parents (ph_finish_v6x)
+
+I add 23 own 2024 POPCEN population years and change 19 population values. I set 14 own Wikidata items. I classify original municipalities and barangays through own items, PSGC codes, attested names and raw own polygons, and link barangays to their immediate adjacent parents. Sagnay and General Mariano Alvarez use their own CC0 Wikidata points inside their own raw polygons. Ambuclao and Dulian use explicit historical correspondence and literal own census cells. I admit each field independently and preserve dated observations. 27 classification events cover every changed class, depth or parent. I use own English article titles or official own names and update translations only on renamed rows. No exception is adopted. The ph_finish_v6x registry records URL, retrieval time, status, size, SHA-256 and licence; evidence files remain outside the repository.
+
+## gb_finish_v6x: original place categories, complete branches and census years
+
+I fill 40 Welsh community local categories from each own current W04 code, original valid polygon, unchanged point and the official register category. I assess the category independently of the unresolved council style and level. I retain two exact 2011 own BUASD reference-year fills and fill the empty Letchworth population and its 2021 reference year from its exact own 2022-geography BUA census cell.
+
+I fill 4 Scottish locality categories by each exact original name and unchanged point inside its original NRS S19 polygon, independently of unresolved current council branches.
+
+I finish every row query in the complete OS Open Names and July 2024 Index of Place Names products. Their named-point records do not prove a missing local category, complete territorial branch, immediate parent, county scope or independent missing identity on the accepted field bars. I retain the unresolved fields and the other route families as open work. I adopt no exception. The gb_finish_v6x ledger and source registry record the guarded rows and each cited read: URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository.
+
+Rollback: revert these field changes, ledger, source registry, credits and classification events together.
+
+I finish all 1,390 U1 register and whole-area relation actions, joining all relevant RGC sheets including W06. I admit each proved field independently. The exact ledger records 73 changed rows, 68 classification events, and the original code/name, polygon, live parish overlap and complete published branch for each additional field. I also finish every P1, P2 and P3 action against the complete PP002, 2021 BUA and KS101EW products. I admit the safe own Letchworth cell after its statistical scope is proved, and retain each unsafe or unproved-area observation. I admit every independently proved local term, complete current depth and county link in the ledger, without waiting for another field. The remaining U5, U6, U7 and own-item U8 bulk products remain open.
+
+The final package changes 73 existing rows. Field totals are county_id 3, level 51, population 1, population_year 3, type_local 68. Current May 2026 parish coverage is checked independently of original polygon scope. Live RGC records take precedence over terminated historical rows of the same official code; the histories remain in the dossiers.
+
+## India: own-code register classifications (in_reg_v6x)
+
+I update county links for 93 existing records and classify 73 of them using their own Census codes and original designations, joined to the LGD national category and hierarchy registers of 12 October 2026. Each field is admitted independently under the accepted India model. The local category does not require the original 2011 designation to equal the later LGD designation. No population or point is copied. No row is added. I retain master classification values for 20 rows with same-name ULB entries in their own districts, preserving their independently proved county links. I keep eight reviewed locality classes after complete state/district ULB name exclusion. I leave name-based ULB code binding open.
+
+The in_reg_v6x ledger records complete before and after rows and their hashes. Its source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. Source files stay outside the repository. The live national LGD export requires a CAPTCHA, so this is an explicitly dated retained-edition build. Further register and section research remains open; no national exception is adopted.
+
+## Russia: continued exact county links and bulk own identities
+
+I change 134 existing rows and add 39 settlements, with 114 county-link fields (87 existing fills and 27 links in additions). I use each settlement’s own English Wikipedia title, otherwise its own English Wikidata label, otherwise BGN/PCGN romanisation, retaining a Latin qualifier only for a same-subject bare-name collision. I preserve official Russian native names and empty translations in additions. I record 123 classification events and hold 17 rows for own-identity reconciliation at their unchanged origin/master values. I retain Manaskent. I record the before and after rows, field-level values and canonical hashes in ru_finish_v6x, with an exact cited-source registry and every event pin.
+
+## Japan: independent own-place fields (jp_finish_v6x)
+
+I preserve exact own municipal and census proofs, licensed GeoNames points and independently proved additions. I emit 19 existing-row classification events and no events for additions or pure value changes.
+
+### Japan own scopes and immediate-parent fallback
+
+I change 119 existing rows and add 158 places. I accept 250 and reject 720 of 970 own-item targets. I leave Nokan unbound because the proposed item is an elementary school; Hondomachi-hondo and Kamogatacho Kamogata remain unbound because the proposed items are whole former municipalities. I classify all 101 reviewed town areas as locality with empty type_local, level and parent_id because their immediate municipality or ward is unproved or unrepresented. I do not skip a ward. I use the own ABR romanised name for 34 additions without a proved own English article, preserving each complete Japanese native.
+
+I retranslate all eight nonempty maps among the nine renamed existing rows using fitting own-item labels without trailing qualifiers, with the current name for Latin-script keys without a fitting label and no unproved other keys. Kamogata has no own item. I romanise eight further additions from their own official ABR kana readings in title case without macrons, preserving every complete Japanese native. I drop no addition. My totals remain 119 changed existing rows, 158 additions and 277 ledger entries.
+
+## Pakistan: additional districts and completed district route review
+
+I add 11 districts with proved current district-only scope and own licensed points: six own Wikidata P625 points and five own GeoNames ADM2 points. Districts are level 3 below province/territory and division; no city depth changes. Complete own rosters preserve the frozen members under individually recorded aliases. The Daulatpur taluka rename to Qazi Ahmed is explicitly traced to 2009.
+
+I link 37 additional unchanged settlements and retain all 232 previous links. C rises from 166/276 to 196/276. The 83 own-roster, 83 split/transfer, 83 member-origin and 15 own-point actions have final accepted/rejected outcomes. Unproved individual origins, outward transfers, own points and whole-corporation scope remain held. There are 92 frozen features held, including two non-civil placeholders, and 16 additional districts absent from the frozen edition. The remaining country exceptions require an explicit yes or no; population and the invalid Jutial parent edge remain open.
+
+The new county row is canonical for each district. Administrative-role duplicate city rows 85757 Umarkot, 85640 Nawabshah are retained until the next major version. I add no identity events for county additions or county_id fills. The pk_districts3_v6x ledger records complete before/after rows, hashes and individual proofs; its registry records each read's URL, retrieval time, status, size, SHA-256 and licence. Source files remain outside the repository.
+
+## India: eight eponymous principal-place ULB classifications (in_ulb_v6x)
+
+I classify Banswada, Kuppam, Manthani, Peddapalli, Podili, Narsampet, Nakrekal and Kothakota as municipality at level 3. Podili retains the independently corroborated local category nagar panchayat; the other seven take municipality. Each row has its own 2011 Census code, an explicit LGD village-to-land-region and land-region-to-ULB coverage chain in its own state/district/subdistrict, and current municipal corroboration without an unresolved merger or category conflict. This applies the accepted India model to the eponymous principal place; it does not equate historical and municipal extents or a covered ward with the whole municipality.
+
+I retain the independently proved district county links and leave population scope, names, points, translations and Wikidata identity unchanged. No rows are added. Twelve of the twenty current ULB binding candidates remain held for missing or conflicting coverage, merger notices or unresolved categories. Each changed row receives one classification event. The in_ulb_v6x ledger stores before/after rows, field changes and hashes. Its registry records each read: URL, retrieval time, status, size, SHA-256 and licence; evidence files stay outside the repository. LGD evidence is the retained 12 October 2026 edition; live export requires CAPTCHA.
+
+## China own-item and population families
+
+I finish the official-code and exact Chinese-name/parent item joins and the proved-own-item population edition. I update 589 existing rows with independently admitted scalar values. The [cn_items2_v6x ledger](ledgers/cn_items2_v6x.jsonl) records each value and its own-unit proof. The source registry records each read: URL, retrieval time, status, size, SHA-256 and licence. No rows are added and no classes or hierarchy links change.
+
+## Russia: final per-row feature histories and village population
+
+I reconcile 145 existing populated-place identities, clear the unproved 64,323 population on Repyovsky village Rossosh (101004), and add nine distinct settlements. I use each place’s own English Wikipedia title, otherwise BGN/PCGN romanisation of its official Russian name. I retain Latin qualifiers only for same-subject bare-name collisions, official Russian native names and empty translations in additions. I record 137 classification events and all 155 before/after rows with canonical hashes in ru_fin2_v6x. The exact source registry records URLs, retrieval times, statuses, sizes, SHA-256 and licences; evidence files remain outside the repository.
+
+## gb_fin2_v6x: Britain bulk source joins
+
+I update 76 existing places. I admit each field independently from its own original identity, exact official code or name, original polygon, current branch or literal census cell. Field totals are county_id 6, level 31, population 22, population_year 30, state_code 14, state_id 14, type 14, type_local 29, wikiDataId 5. I keep the accepted source-specific local terms and preserve original place scope.
+
+I record the terminal outcomes for the own-item, original subdivision, NRS, NISRA and literal census-reference bulk joins. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 50 identity events.
+
+Rollback: revert these fields, ledger, registry, credits and classification events together.
+
+## Philippines: original identities and recall features (ph_fin2_v6x)
+
+I settle 230 existing records and add 297 barangays through their own PSGC entries and original GeoNames features. I add 511 own 2024 total census observations and three own GeoNames point corrections. I preserve the master depth of ten children whose complete independent-city branch is unsettled. I clear 22 unproved or municipal identifiers on settled barangays. I rename 24 existing records, updating translations only to own-language labels and retaining other existing values with qualifier cleanup. Added names use own English Wikipedia titles or official PSGC names. I include 37 classification events. The ph_fin2_v6x registry records URL, retrieval time, status, size, SHA-256 and licence; evidence files remain outside the repository.
+
+## China cn_fin1 class and hierarchy family
+
+I update 632 existing China records with independently proved categories, hierarchy depth and deepest represented county links. The [cn_fin1_v6x ledger](ledgers/cn_fin1_v6x.jsonl) records each row decision. Immediate parents require represented identities at adjacent depth. Held linked groups keep their old depths. I add 50 canonical prefecture county rows; their same-unit city rows are disclosed duplicates retained until the next major version. Township path facts retain their third-party mirror provenance. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
+
+## Nepal: municipal item bindings and official Latin names
+
+I add 77 urban municipalities and rename 12 existing places. I bind Waling, Malangwa and Bhadrapur to their own municipal Wikidata items after matching their GeoNames identifiers, points and districts; three classification events record the decisions. I use the official Latin-script names Golbazar and Changunarayan and retain their Nepali native names. I preserve all 77 district rows and add no population or county. The roster has 292 of 293 units represented; Nagarain remains held.
+
+The [np_fin2_v6x ledger](ledgers/np_fin2_v6x.jsonl) records each decision. Its [source registry](ledgers/np_fin2_v6x.sources.json) records the URL, retrieval time, status, size, SHA-256 and licence for each cited read.
+
+## China cn_fin2 recall discovery
+
+I add 486 distinct current towns after completing the frozen recall-discovery joins. The [cn_fin2_v6x ledger](ledgers/cn_fin2_v6x.jsonl) records their own identity, independently admitted fields and licensed points. Township paths retain the named third-party uiwjs mirror provenance. 5 represented places also receive independently proved own-article names. All other existing values, contributor packages and prior frozen pairings are preserved. The source registry records URL, retrieval time, status, size, SHA-256 and licence.
+
+## gb_fin3_v6x: Britain own places and original scopes
+
+I update 8 existing places and add 169 independently missing own places. I admit each field independently from its own original identity, exact official code or name, original polygon, current branch or literal census cell. Field totals are latitude 2, longitude 2, name 1, parent_id 2, population 1, population_year 1, translations 1, type 1, type_local 4. I keep the accepted source-specific local terms and preserve original place scope.
+
+I use openly licensed official council-style mentions, own GeoNames features, current local categories and literal own census cells. I preserve the identity of every place. I adopt no exception. The additive ledger and source registry record each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. Classification changes have 6 identity events.
+
+Rollback: revert these fields, ledger, registry, credits and classification events together.
+
+## Japan: complete own named-area joins (jp_fin2_v6x)
+
+I change 196 existing rows and add 410 independently proved named places and municipalities (156 named areas, 254 municipalities). I retain 185 classification events and 433 own resident population/year observations. Review held 17 observations (15 named findings and 2 additional same-class cases); existing population/year cells return exactly to base and added held cells are empty. No cells are summed. One existing population-only row leaves the package. Forty existing rows reclassified as sections lose the former municipality's population they had carried, because it is not their own figure. Complete ABR keys, original own GeoNames or Wikidata points, accepted municipal kinds and represented immediate-parent mappings remain independently supported. Census hierarchy codes do not determine administrative depth. The compact ledger and source registry record each remaining change; source credits are grouped once per edition.
+
+## gb_pop4_v6x: Britain own population editions
+
+I fill 3 empty populations, date 1 matching figure and replace 114 undated figures with their own official published observations. I prefer each admitted newer own edition and retain exact source cells, scope proofs and before/after hashes. Only population and population_year change. No identity event is added.
+
+I use own Census 2021 built-up areas, own Census 2011 subdivisions for rows declared as that subdivision, own Census 2011 Scottish localities, NRS Census 2022 localities, NISRA Census 2021 settlements and local government districts, and own Census 2021 TS001 territorial cells. I keep parish places and distinct urban parts separate from containing statistical areas. Published own cells are used verbatim, including the accepted BUA publication rounding; no containing-unit count, component sum, projection or allocation is imported. The source registry records each cited read with URL, retrieval time, status, size, SHA-256 and licence. Evidence files remain outside the repository. No exception is adopted.
+
+This package changes 118 rows: 3 filled, 1 dated and 114 replaced. P moves from 3,040 to 3,158 of 4,078; 920 remain held. A 2011 built-up area subdivision count is used only where the row is declared as that subdivision; 80 city, town, parish, community and undeclared rows whose only match was a same-name subdivision keep their exact before values until a count for their own unit is proved. Stakeford and Choppington retain their exact before values: the proposed subdivision cells violate the child/parent population rule and do not establish Choppington parish population.
+
+## gb_pop5_v6x: Britain populations by own declared unit
+
+I replace 35 figures, date 12 matching figures and fill 1 empty population from own Census 2021 cells. I bind declared parishes and Welsh communities through their own item, accepted class and P836 to PP002 on its December 2022 boundaries. I use whole 2021 BUA cells for independently scoped physical settlements, including Carlisle and the separate Wrexham city. I retain the published nearest-five BUA counts. No subdivision count supplies a different declared unit.
+
+I retain 32 of the 80 reverted rows with unresolved scope or own-cell evidence, including Leicester, whose own item is the city while the TS001 cell is the separate unitary authority. I hold both rows of all 11 child-parent clashes: no own child-section census cell resolves those comparisons. I retain their exact figures and years and record each missing binding. No changed row or child of a changed parent equals or exceeds its parent. Only population and population_year change; no identity event is added. P rises from 3158 to 3206 of 4078.
+
+The compact gb_pop5_v6x ledger records each changed row and its source paths. Its registry records URL, retrieval time, status, size, SHA-256 and licence for each cited read. Evidence files remain outside the repository. Rollback reverts these population fields, the new ledger and registry, credits and this section.
+
+## Japan: own named-area populations (jp_pop3_v6x)
+
+I fill population and population_year on 40 existing named areas using exact official usual-resident census cells, 36 from the 2020 census and 4 from the 2025 census. Each is the area's own published top cell; no component sum, containing municipality or former-territory total is used. For Kakunodate (63675) the 2020 table prints the neighbouring areas with the same short name, so its cell is identified by its code, which the 2015 table names. Ubagai (222345) takes the 2025 count, because its 2010 count also covered the area that is now 祖母井南. Each filled section count is below its municipality. I preserve all identity fields and add no migration events. The compact ledger and source registry retain before/after hashes and edition receipts. Source credits are grouped once per supplying census edition.
+
+## China retained 2020 resident population observations
+
+I fill 106 empty populations, replace 222 figures and date 398 matching figures from own CC0 Wikidata statements. Each matches its recorded own-unit 2020 resident census cell. I hold 155 admissions after rechecking retained evidence and parent populations. I also clear five undated child figures (20368, 157157, 157202, 159722 and 159873), because each equals or exceeds the 2020 census total of the unit it belongs to. The [cn_pop_v6x ledger](ledgers/cn_pop_v6x.jsonl) records the decisions; its registry records URL, retrieval time, status, size, SHA-256 and licence. No identity fields or migration events change.
+
+## China 2020 resident populations held back by wrong prefecture totals
+
+I fill 13 empty populations, replace 27 figures and date 49 matching figures from own CC0 Wikidata statements. The cn_pop_v6x round held these 89 rows only because the unit above each one stored a lower total. Those 22 upper totals are zero or undated figures that do not cover the whole unit: Qiannan (157632) stored 198,516, less than Duyun, one of its own cities. I clear the 22 totals and leave them empty until each has its own dated count. Each of the 89 amounts matches the place's own resident cell in the official 2020 census. Three more stay held: Boye (157771) and Zhuozhou (157773) keep their newer 2021 figures, and 158857 has no retrieval record for its checking document. The [cn_pop2_v6x ledger](ledgers/cn_pop2_v6x.jsonl) records the decisions. No identity fields or migration events change.
+
+## China 2020 resident populations for prefectures and counties with newly proved identities
+
+I fill 8 empty populations, replace 36 figures and date 74 matching figures from own CC0 Wikidata statements: 104 prefectures and 14 counties, districts and county-level cities. Earlier rounds had left these rows out because nobody had proved which unit each row is. Here each row's item is used by that row only, carries the unit's official 2023 code, and matches its name and province, and both the item's point and the stored point lie inside the unit. Each amount equals the unit's own resident count in an official 2020 census bulletin or yearbook. I also clear four undated figures above the total of the city or prefecture they belong to: 158336 (靖州) stored the count of 荆州 in Hubei, 157434 (浈江) stored the count of 镇江 in Jiangsu, and 157549 (云城) and 159516 (普陀) exceed their own cities. I hold 33 rows because no official document I could reach shows the same figure; in Baishan, Shenzhen, Wuhan and Shenyang, for example, the official count differs. The [cn_pop3_v6x ledger](ledgers/cn_pop3_v6x.jsonl) records the decisions. No identity fields or migration events change.
+
+## Japan 2025 census counts for 34 places dated 2020
+
+I move 34 populations from the 2020 census to the 2025 census. The jp_pop3_v6x package used 2020 first, although the 2025 small-area tables also list these places. Each 2025 figure is a single unflagged total for the same municipality, area code and full name as the 2020 one, and nothing is summed. 64190 (小郡下郷) and 64724 (大原) keep their 2020 counts, because parts of both areas became separate districts before 2025 and the newer figure covers less ground. The [jp_pop4_v6x ledger](ledgers/jp_pop4_v6x.jsonl) records the decisions. Only population and population_year change.
+
+## China 2020 populations where two rows share an item, and figures copied from another place
+
+I fill 4 empty populations, replace 15 figures and date 45 matching figures from own CC0 Wikidata statements: 15 prefectures and 49 county-level cities. In each case two rows carry the same item, but only one is declared as the unit that the item's official code names. The other is an old untyped import with no level, and it stays unchanged. Each amount equals the unit's own resident count in an official 2020 census document. I hold 22 rows because no official document I could reach shows the same figure.
+
+I also clear 45 undated figures that belong to a different place. An old import joined populations by English spelling alone, so 158586 (集安, Jilin) stored the 4,469,176 people of 吉安 in Jiangxi, and 158307 (桂阳, Hunan) stored the 5,987,018 people of 贵阳 in Guizhou. Each cleared figure is exactly the 2020 census count already stored and dated for a place in another province with the same English spelling. The [cn_pop4_v6x ledger](ledgers/cn_pop4_v6x.jsonl) names the owner of every cleared figure. No identity fields or migration events change.
+
+## China populations copied from a same-spelled place, second round
+
+I clear 29 undated figures that belong to a different place. An old import joined populations by English spelling, so 157706 (迁西, Hebei) stored the 732,008 people of 黔西 in Guizhou. For each figure, an official 2020 census document gives exactly that count for another place that stored the same number. Where both places share the same Chinese name, as with 五华 in Guangdong and Yunnan, the province that the document covers settles it. The owner rows stay unchanged, because these documents carry no named open licence and only check identity. I hold 19317 (宝山, Shanghai) and 157144 (蓟州, Tianjin), which also store another place's count, because open contributor pull requests #2484 and #2483 cover those areas. I also keep 158019 (林州, Henan, 950,939) and 159774 (白朗, Tibet, 44,564): each is the place's own count and equals another place's only by chance. In 71 other groups no owner is proved yet, and the places still share a figure across provinces; I leave those until an official document shows the owner. The [cn_owner_v6x ledger](ledgers/cn_owner_v6x.jsonl) names the owner and document for every cleared figure. No identity fields or migration events change.
+
+## Populations copied from a same-spelled place outside China
+
+The import that joined China's populations by English spelling did the same in other countries. 143202 (San Juan, Puerto Rico) stored the 35,294 people of San Juan, Texas. I correct 31 undated figures in Australia (7), the Philippines (6), Russia (5) and the United States (13). Each one equals the dated count of a place with the same English spelling in another state, and the row's own Wikidata item never reports it.
+
+I give 16 of them their own census count: seven Australian councils (2021) and nine US places (2020). Each count is a CC0 Wikidata statement that the Australian Bureau of Statistics or the US Census Bureau confirms for the same code. I clear the other 15 until their own count is confirmed for the unit the row describes. San Juan is one of them, because the municipality has 342,259 people, the urban area has 322,854, and the row doesn't say which it is.
+
+I keep 144231 (Malinao, Bohol), whose own item reports the same 49,570, and 81266 (Angat), which sits on the same point as its namesake. The [world_owner_v6x ledger](ledgers/world_owner_v6x.jsonl) names the owner of every figure. No identity fields or migration events change.
+
+## Puerto Rico 2020 census populations
+
+No Puerto Rico place had a dated population. I give 135 their own 2020 census count: 126 census-designated places and 9 municipios. For 121 the stored figure was right and only lacked its year. I replace 14 wrong figures, such as 143198 (San Antonio, 2,232 people), which stored the 1,434,625 people of San Antonio, Texas.
+
+Each count is the place's own CC0 Wikidata statement and equals the Census Bureau's 2020 count for the same unit. The item's own GNIS code is the Census unit's code, and each row is already described as that kind of unit. For 76 rows Wikidata has merged the stored item into the main item for the same community; the ledger records the merged item and I leave the stored id as it is. I hold 143155 (Palomas) because its item carries another place's Census code. Most of the other rows, including San Juan, need their type settled first. The [pr_pop_v6x ledger](ledgers/pr_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## Puerto Rico municipios
+
+I mark 28 Puerto Rico places as municipios (`type_local` `municipio`, level 2) under the rule in TYPE_FIELD.md, and give each its own 2020 census count. San Juan had no population and now has 342,259. Carolina stored 286 people instead of 154,815, and Salinas stored 163,542 instead of 25,789.
+
+Each place's own Wikidata item is classed as a municipio, carries the municipio's GNIS code and holds the same 2020 count as the Census Bureau. Each stored point lies inside that municipio.
+
+They keep their published type `city` until v7. Most have no separate town row, so typing them `municipality` now would drop San Juan and other main cities from the settlement filter, and DATA_VERSIONING.md keeps filter changes for a major release.
+
+I hold 143220 (Toa Baja) because its stored point falls in Dorado, and 24 more places because each has a second row for the same municipio. The [pr_muni_v6x ledger](ledgers/pr_muni_v6x.jsonl) lists every row. No migration events change.
+
+## Puerto Rico municipios with two rows
+
+I mark 25 more Puerto Rico places as municipios (`type_local` `municipio`, level 2) and give each its own 2020 census count. Seven had a wrong or missing figure: Río Grande stored 724 people instead of 47,060, Naranjito, Orocovis, Sabana Grande and Maricao stored 0, and Rincón and San Germán had no population.
+
+24 of them have two rows, such as 143031 (Ciales) and 143032 (Ciales Municipio). The row marked here is the older one, and its own Wikidata item is the municipio, with the municipio's GNIS code and the Census Bureau's 2020 count. The other row stays unchanged as a disclosed duplicate for v7. The 25th, 143199 (San Germán Municipio), is the only row for its municipio.
+
+Each stored point lies inside its municipio. The published type stays `city` until v7, as for the 28 above. The [pr_muni2_v6x ledger](ledgers/pr_muni2_v6x.jsonl) lists every row and its duplicate. No migration events change.
+
+## Own counts for six cleared places
+
+#2552 cleared populations that belonged to other places with the same name. I give six of those places their own official count. Five Russian towns get Rosstat's 2015 count for the settlement alone, matched by the OKTMO code on their own item: 97655 (Ardatov, 8,782), 99064 (Kirovsk, 27,250), 99334 (Krasnoslobodsk, 9,713), 101070 (Safonovo, 43,477) and 102721 (Zheleznogorsk, 84,860). 143007 (Buena Vista, Puerto Rico) gets the Census Bureau's 2020 count of 1,253, matched by GNIS code. Its Wikidata item states 1,067, which is the count of another Buena Vista.
+
+Seven places from #2552 stay empty. The six Philippine rows (144279, 144286, 144492, 145299, 145459, 154534) carry items or points that disagree about which place they are. 149547 (Morningside, Pittsburgh) has only an unsourced 2010 figure. The [world_owner2_v6x ledger](ledgers/world_owner2_v6x.jsonl) lists the six filled rows. No migration events change.
+
+## 42 more populations copied from same-spelled places
+
+#2552 corrected places that stored the population of a same-spelled place elsewhere in the country. I found 42 more in six countries. For example, 98337 (Dubna, near Moscow) stored 5,972 people, which is the count of a Dubna in Tula region. Its own count is 75,176.
+
+For each one, the stored figure is on the Wikidata item of the other place, and every count on the row's own item is more than 1.5 times larger or smaller.
+
+- **22 get their own official count.** Ten Russian places get Rosstat's 2015 count for the settlement, matched by the OKTMO code on their own item. Twelve Honduran municipalities get the 2024 estimate of the national statistics office (INE), matched by department and name. INE spells 53878 (Cabañas, Copán) as Cabana.
+- **20 are cleared** (AR 3, BO 2, GR 2, HN 4, RU 7, US 2), because I don't yet hold an official count for the unit the row is declared as.
+
+The [world_owner3_v6x ledger](ledgers/world_owner3_v6x.jsonl) lists every row, the place its figure belonged to and its own counts. No migration events change.
+
+## Honduras 2024 municipal populations
+
+I update 107 Honduran municipalities to the national statistics office's (INE) 2024 population estimate. Distrito Central, the capital's municipality, goes from 1,157,509 to 1,342,325. Each stored figure was the municipality's own 2013 census count, without its year.
+
+That match is also the proof that each row is the municipality. Every row is already typed as a municipio, and I match it to INE's table by department and name. The Wikidata item of 53933 (Distrito Central) calls it the capital district; INE lists it as municipality HN0801.
+
+I leave 46 other municipality rows as they are. Their stored figure isn't the 2013 census count, they have no item, their item has no 2013 census count, or INE's table has no match by name.
+
+The [hn_pop_v6x ledger](ledgers/hn_pop_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## Honduras 2024 populations for the remaining municipalities
+
+I give the last 46 Honduran municipalities without a dated population the national statistics office's (INE) 2024 estimate. All 165 rows typed as a municipio now have one. Siguatepeque, for example, goes from 43,141 to 119,954.
+
+Each row's point lies inside its municipality on INE's boundaries, which is how #1884 and #1957 typed them. The 2024 figure is between 1.01 and 1.42 times the municipality's own 2013 census count in every case.
+
+What the stored figure was:
+
+- **13** held the municipality's own 2013 census count, without its year.
+- **15** held the count of one settlement, often the main town. Bonito Oriental had 3,732, against 28,427 in the 2013 census.
+- **7** held the count of the same-named municipality in another department.
+- **6** had no figure, or zero.
+- **5** held a figure I can't trace: 53848 (Alubarén), 53915 (Concepción del Norte), 54297 (Santa Cruz), 54317 (Siguatepeque), 54368 (Yamaranguila). Each municipality's 2013 count is more than twice as large.
+
+The [hn_pop2_v6x ledger](ledgers/hn_pop2_v6x.jsonl) lists every row and what its stored figure was. INE's table on HDX numbers a few municipalities differently from INE's own codes, so I match by department and name and record both codes. No identity fields or migration events change.
+
+## China: 12 more 2020 census populations; five Russian towns corrected
+
+I give 12 Chinese cities their 2020 census population. #2550 held them because I couldn't reach an official document showing the same figure. I have now found one for each: for example, the [Anshan bulletin](http://tjj.anshan.gov.cn/html/TJJ/202106/0162398367816467.html) gives Haicheng 1,067,905 people, where we stored 191,651. Three were zero, two were wrong and seven only lacked the year.
+
+The stored value is each city's own dated [Wikidata CC0 statement](https://creativecommons.org/publicdomain/zero/1.0/). The bulletins only confirm it. Seven come from government sites. The other five are copies: Luoding, Holingol and Fengzhen from local public accounts on The Paper (Fengzhen's is the Ulanqab table reposted by the Xinghe County court), and Karamay and Turpan from China News Service's copy of the Xinjiang figures.
+
+I also correct five Russian towns that stored the count of a same-spelled place elsewhere in Russia: 99067 (Kirovskiy), 99290 (Krasnoarmeysk), 100572 (Pavlovsk), 101435 (Sokol), 105969 (Zheleznodorozhnyy). Each gets its own 2015 count from Rosstat.
+
+Ten Chinese rows stay held. For Lufeng (157512) the city's own bulletin says 1,221,634, not Wikidata's 1,235,827. For Tonghua (20190) Wikidata's figure adds Meihekou, which the Jilin bulletin counts separately. For the other eight I still have no official document I can open.
+
+The [cn_pop5_v6x ledger](ledgers/cn_pop5_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 84 points moved into their own unit, 81 more 2020 census populations
+
+I move 84 Chinese places back inside their own county, district or city, and give 81 places their 2020 census population.
+
+**Points.** 71 of the 84 are in Anhui, where the stored points had drifted, mostly to the west. The other 13 are scattered. Two sat on a different place with the same English spelling: Anyuan in Pingxiang (158461) was in Anyuan County, Ganzhou, and Xiangcheng in Xuchang (158056) was in Xiangcheng, Zhoukou. Seda in Sichuan (159291) was 456 km from its true point. Each stored point lay at least 1 km outside the unit's outline. Each new point is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) point and lies inside it. Counted against the GeoNames list used in #1643, China loses no match and gains five.
+
+**Populations.** 18 were empty, 58 already had the right figure without a year, and 5 were wrong: 157187 Yi'an (402,062 to 227,493), 157213 Tianchang (61,292 to 603,780), 159110 Yonghe (1,286 to 49,946), 159658 Wuchuan (907,354 to 95,869), 159668 Haibowan (218,427 to 339,155). The stored value is each place's own Wikidata statement dated 2020. A 2020 census table shows the same number for the same unit, and every table I used adds up to its city total.
+
+Some tables come from the city itself: Chuzhou government's own bulletin, Internet Archive copy; Fuyang government's own table, Internet Archive copy; Hohhot statistics bureau's own bulletin; Shuozhou statistics bureau's own bulletin; Tongling statistics bureau's own bulletin; Wuhai government's own bulletin; Xinzhou government's own bulletin, Internet Archive copy. The others are copies or reports: Taiyuan Evening News (太原晚报) report of the bulletin on The Paper; copy of the Anqing bulletin posted on Sohu by 福气满满的圈子; copy of the Bozhou statistics bureau's bulletin posted on NetEase by 指间网络传媒; copy of the Hefei table posted on Sohu by the account 第一楼市; copy of the Huangshan table posted on Sohu by 中部城市生活指南; copy of the Jinzhong bulletin posted on Sohu by 新鲜事r update; copy of the Linfen bulletin, credited to 临汾日报, posted on NetEase; copy of the Lu'an bulletin posted on Sohu by 中部城市生活指南; copy of the Lu'an bulletin posted on Sohu by 天南地北金寨人; figures for Changfeng posted on The Paper by the county's account 幸福长丰. They only confirm the number.
+
+**Left alone.** Eleven more points lie within 1 km of their boundary, too close to call against these outlines. Thirteen populations wait because the census counted a development zone or scenic area apart from the district around it, so the figure may not match the whole place: ten urban districts in Hohhot, Hefei, Anqing and Chuzhou, plus Tumed Left Banner, Chaohu and Wutai. I also left out every place in the open China pull requests from other contributors.
+
+The [cn_pop6_v6x ledger](ledgers/cn_pop6_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 103 more 2020 census populations
+
+I give 103 Chinese places their 2020 census population. China goes from 1,109 to 1,212 places with a dated population, out of 4,590.
+
+**What changes.** 31 were empty, 51 already had the right figure without a year, and 21 were wrong: 19379 Changzhou (3,290,918 to 5,278,121), 19597 Handan (1,358,318 to 9,413,990), 19669 Huazhou (91,701 to 1,291,668), 19949 Nantong (2,273,326 to 7,726,635), 20029 Qinhuangdao (759,718 to 3,136,879), 20150 Suzhou (6,715,559 to 12,748,262), 20163 Taizhou (1,607,108 to 4,512,762), 20188 Tongchuanshi (223,603 to 698,322), 20239 Wuxi (4,396,835 to 7,462,135), 20340 Yancheng (1,615,717 to 6,709,629), 20349 Yangzhou (1,584,237 to 4,559,797), 20399 Yulinshi (90,870 to 3,624,750), 157174 Fengtai (7,230 to 633,385), 157214 Mingguang (32,722 to 485,627), 158817 Fuping (190,540 to 642,452), 158831 Huanglong (1,920 to 41,198), 158873 Shanyang (33,006 to 359,967), 159043 Licheng (72,276 to 134,186), 159466 Xiangshan (286,872 to 567,665), 159491 Deqing (331,438 to 548,568), 159533 Yunhe (511,086 to 129,216).
+
+Eleven of the 103 are prefecture-level cities typed `city`, such as Nanjing and Suzhou. Each is at level 2 with local type 市 and carries the whole city's own official code, so it gets the whole city's count, as Ji'an (19762) and Ürümqi (20484) already do.
+
+**Sources.** The stored value is each place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document shows the same number for the same unit. Where I used a table that lists every part of a city or province, I checked that the parts add up to its total.
+
+Official documents: Changzhi statistics bureau's own bulletin, Internet Archive copy; Chongqing statistics bureau's own bulletin; Daxing'anling statistics bureau's own bulletin; Hebei statistics bureau's own bulletin; Huainan bulletin on the Shouxian government's own site, Internet Archive copy; Huzhou bulletin posted on The Paper by the city's own account 湖州发布; Jiangsu statistics bureau's own bulletin, printed in its 2020 census yearbook; Langfang bulletin in 廊坊日报 on the Langfang government's own site, Internet Archive copy; Shenyang government's own bulletin; Xingtai government's own bulletin; Ya'an government's own bulletin, Internet Archive copy; Zhanjiang government's own bulletin; Zhejiang city bulletins reprinted in the Jinhua statistics bureau's own 2020 census report, Internet Archive copy. Copies: copy of the Jinzhou table posted on The Paper by 澎湃锦州; copy of the Shaanxi table posted on Sohu by 大西北消息速览; copy of the Yulin table posted on Sohu by 大西北消息速览; and 37 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm the number.
+
+**Left alone.** I hold back places whose published count may not match the whole unit. Xi'an's total includes part of the Xixian New Area shared with Xianyang. Hefei, Anqing, Chuzhou, Hohhot, Neijiang and Dazhou count development zones or new areas apart from the districts around them, and Bengbu seems to. Huanghua waits because Bohai New Area is counted apart. Gaoyang's count leaves out one township, and three units in Yangquan have lent or borrowed villages. Xingping (158807) stays undated because its stored 494,887 is the 2010 count: its own bulletin gives 463,254 for 2020. I also left out every place in the open China pull requests from other contributors.
+
+The [cn_pop7_v6x ledger](ledgers/cn_pop7_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 57 more 2020 census populations, 10 borrowed figures cleared
+
+I give 57 Chinese places their 2020 census population and clear 10 figures that belonged to other places. China goes from 1,212 to 1,269 places with a dated population, out of 4,590.
+
+**New and corrected figures.** 9 were empty, 41 already had the right figure without a year, and 7 were wrong: 19675 Huizhou (2,900,113 to 6,042,852), 20422 Zhangjiakou (692,602 to 4,118,908), 149269 Lianyungang (2,001,009 to 4,599,360), 157669 Baisha (8,077 to 164,699), 158748 Yushu (141,308 to 425,199), 159297 Xichang (966,000 to 955,041), 159713 Genhe (120,942 to 71,437).
+
+**Cleared figures.** An old import matched populations by English spelling, so these rows carried another place's count: 19999 Puyang 浦阳 (3,772,088), 20164 Taizhou 台州 (4,512,762), 157254 Jin'an 晋安 (829,236), 157307 Jianyang 建阳 (1,117,265), 157788 Huai'an 怀安 (4,556,230), 158637 Qianshan 千山 (441,224), 158641 Xinfu 新抚 (577,089), 158650 Mingshan 明山 (254,632), 158962 Donggang 东港 (568,566), 159537 Xingning 兴宁 (779,411). For nine of them I checked the place's own 2020 count, and it's different. The tenth, 19999 Puyang, showed more people than the county it belongs to. They stay empty because no openly licensed figure is proved for them here.
+
+**Rows that share a Wikidata item.** In 48 cases another row carries the same item. The figure goes only to the row declared as the official unit, and the other row stays as it is. In 26 cases it is an older entry for the same place. In the other 22 it is a different place that carries the wrong item: 157202 徽州 (has 惠州's item), 157157 鸠江 (has 九江's item), 19973 盘山 (has 盘锦市's item), 19932 那大 (has 儋州's item), 20147 索河 (has 荥阳's item), 19390 城郊 (has 卫辉市's item), 19708 建设 (has 长葛's item), 20323 秀林 (has 石首's item), 19565 关口 (has 浏阳's item), 20408 玉潭 (has 宁乡's item), 20010 乾州 (has 吉首's item), 20310 新兴 (has 东港's item), 19393 程堂村 (has 滕州市's item), 20087 胜利 (has 东营's item), 19463 东村 (has 海阳's item), 20307 新田 (has 侯马's item), 19849 临邛 (has 邛崃's item), 19695 简城 (has 简阳's item), 19882 雒城 (has 广汉's item), 19500 方亭 (has 什邡's item), 19707 剑南 (has 绵竹's item), 19576 古丽 (has 永康's item). Most are the city's seat town. Their items still need their own fixes, starting with 徽州 and 鸠江, and nothing in those rows changes here. This is how merged rows such as 19436 Datong were handled. Where both rows are declared as the same city, I left both alone.
+
+**Short names.** 7 autonomous counties and prefectures are stored under a short native name, such as 陵水 for 陵水黎族自治县. Each one's own official code, outline and map point prove which unit it is.
+
+**Sources.** The stored value is each place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document shows the same number for the same unit. I also tested 19 tables, and in each one the parts add up to the total.
+
+Official documents: Changsha statistics bureau's own bulletin, Internet Archive copy; Chengdu statistics bureau's own bulletin; Hainan statistics bureau's own bulletin, Internet Archive copy; Hebei statistics bureau's own bulletin; Henan's own 2020 census yearbook on the provincial government's file server; Hulunbuir statistics bureau's own bulletin; Jiangsu statistics bureau's own bulletin, printed in its 2020 census yearbook; Jiangxi statistics bureau's own bulletin, Internet Archive copy; Jilin statistics bureau's own 2020 census yearbook; Qingdao government's own bulletin; Shandong statistics bureau's own bulletin; Tongren government's own bulletin; Yantai statistics bureau's own bulletin; Zhangjiakou's own bulletin; Zhejiang city bulletins reprinted in the Jinhua statistics bureau's own 2020 census report, Internet Archive copy; Zhejiang statistics bureau's own bulletin. Copies: copy of the Linfen bulletin posted on NetEase; copy of the Xiangxi table posted on Sohu; and 21 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm or rule out a number.
+
+The [cn_pop8_v6x ledger](ledgers/cn_pop8_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: own Wikidata items for 12 places
+
+12 Chinese places carried another place's Wikidata item. I give each one its own.
+
+**Ten seat towns.** These rows carried the item of the city around them: 19463 东村, 19500 方亭, 19565 关口, 19695 简城, 19707 剑南, 19849 临邛, 19882 雒城, 19932 那大, 20147 索河, 20408 玉潭. Each town's own item has the same name, a code inside that city, names the city as its parent, and sits within 4 km of the stored point.
+
+**Two Anhui districts.** 157202 徽州 (Huizhou District) carried the item of 惠州, a city in Guangdong. 157157 鸠江 (Jiujiang District) carried the item of 九江, a city in Jiangxi. Only the English spelling is the same. Their Japanese names were the other cities' too, so I corrected those from the items' own labels.
+
+**Huizhou District's point and population.** Its stored point was about 5 km outside the district, so the item's own point replaces it. It also gets its 2020 count, 96,162, from the item's dated statement. The Huangshan city census table shows the same number, and the table's parts add up to its total. China goes from 1,269 to 1,270 places with a dated population, out of 4,590.
+
+**Not changed.** Jiujiang District's point still needs a better source: its stored point is outside the district, and so is the item's, by about 600 m. Other rows still carry another place's item, such as 19973 盘山, 19708 建设 and 20287 溪美. They stay as they are until each one is tied to its own item, and I haven't counted them all. Undated populations on the seat towns are untouched, including 19565 关口, whose 1,380,000 looks like the whole city's figure.
+
+**Sources.** Every stored value comes from [Wikidata, CC0](https://creativecommons.org/publicdomain/zero/1.0/). Unit outlines and the census table only confirm it.
+
+The [cn_items3_v6x ledger](ledgers/cn_items3_v6x.jsonl) lists every row. No classes, parent links or migration events change.
+
+## China: 325 more 2020 census populations, through the counties file
+
+I give 325 Chinese places their 2020 census population. China goes from 1,270 to 1,595 places with a dated population, out of 4,590.
+
+**Where the figures come from.** These rows had no Wikidata item, so earlier rounds passed over them. The item is on the row for the same place in our counties file. I match the two by official name, class, official code and map outline, and use the item's own dated 2020 statement. The city rows don't get the item themselves, because the counties file already carries it.
+
+**What changes.** 191 rows already had the right figure and get its year. 108 were empty. 26 had a different figure, which the 2020 count replaces: 158932 临朐 (299,646 to 806,314), 159352 昌宁 (790,676 to 319,858), 159425 祥云 (1,800 to 406,642), 157684 正定 (193,524 to 549,321), 159406 元阳 (26,352 to 359,155), 159841 平罗 (9,658 to 274,206), 157401 宕昌 (6,857 to 254,944), 19990 浦城 (59,832 to 297,719), 158147 郧西 (153,657 to 371,012), 158859 汉阴 (66,926 to 240,188), 158209 通城 (593,629 to 426,288), 157400 文县 (31,339 to 196,906), 157405 徽县 (39,643 to 189,888), 157402 康县 (27,027 to 162,418), 158998 惠民 (436,042 to 569,975), 158852 米脂县 (12,167 to 141,324), 159438 盈江 (253,694 to 292,508), 157768 曲阳 (553,772 to 573,975), 159797 墨脱 (3,157 to 14,889), 158363 高淳 (420,429 to 429,173), 157760 定兴 (505,845 to 512,765), 157758 涞水 (311,445 to 315,753), 157770 顺平 (266,078 to 269,678), 157759 阜平 (190,540 to 194,004), 157764 涞源 (245,464 to 248,890), 157765 望都 (231,062 to 233,790).
+
+**Sources.** The stored value is always the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document prints the same number for the same unit. I used 154 documents: 36 official bulletins, 3 copies posted on The Paper, and 115 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 190 of the rows. They only confirm a number.
+
+**Held back.** I left out 21 confirmed rows. Ten are districts in cities whose table counts a development zone apart, so the figure may not cover the whole district. Ten more are left out because a zone listed apart may have been cut from them, or the table's zones need a closer look, such as 永登 beside Lanzhou New Area. The last, 158428 宝应, has a second row for the same county.
+
+The [cn_pop9_v6x ledger](ledgers/cn_pop9_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 139 more 2020 census populations, mostly urban districts
+
+I give 139 more Chinese places their 2020 census population. China goes from 1,595 to 1,734 places with a dated population, out of 4,590. 93 of them are urban districts.
+
+**Where the figures come from.** This works like #2565. The place's own Wikidata item is on its row in the counties file. I match the two by official name, class, official code and map outline, and use the item's dated 2020 statement. Chinese urban districts are stored as `section / 区` here, so they count as declared units.
+
+**What changes.** 68 rows already had the right figure and get its year. 55 were empty. 16 had a different figure, which the 2020 count replaces: 157098 九龙坡 (78,582 to 1,526,821), 19521 涪陵 (156,753 to 1,115,016), 20385 永川 (192,954 to 1,148,896), 19604 合川 (377,213 to 1,245,294), 158421 阜宁县 (33,754 to 794,036), 20041 日喀则 (80,000 to 798,153), 19327 北碚 (247,702 to 834,887), 157103 黔江 (8,773 to 487,281), 159509 柯城 (902,767 to 528,847), 157295 芗城 (973,197 to 638,060), 158572 铁东 (511,574 to 313,650), 157506 平远 (94,291 to 190,482), 157649 海棠 (24,252 to 113,481), 157650 吉阳 (515,679 to 447,322), 158656 振安 (253,786 to 189,995), 159795 巴宜 (21,400 to 84,254).
+
+**Sources.** The stored value is always the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document prints the same number for the same unit. I used 43 documents: 18 official bulletins and yearbook pages, 4 copies posted on The Paper and Sohu, and 21 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 41 of the rows. For 69 rows the table is an image, so I read it by eye, and the parts of each table add up to its printed total. The documents only confirm a number.
+
+**Held back.** Some cities count a development zone apart from their districts, so a district's figure may not cover the whole district. I hold the districts of every such city, and of cities whose own table I couldn't find. That leaves out 106 districts whose number was confirmed, in cities such as Suzhou, Lanzhou and Nanjing.
+
+The [cn_pop10_v6x ledger](ledgers/cn_pop10_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 359 more 2020 census populations and 33 map points
+
+I give 359 more Chinese places their 2020 census population and move 33 map points that were outside their own place. China goes from 1,734 to 2,093 places with a dated population, out of 4,590. 149 of the 359 are urban districts.
+
+**Where the figures come from.** This works like #2565 and #2566. The place's own Wikidata item is on its row in the counties file. I match the two by official name, class, official code and map outline, and use the item's dated 2020 statement.
+
+**What changes in the populations.** 215 rows already had the right figure and get its year. The other 144 get their count: 110 were empty and 34 had a different figure. The largest corrections are 159461 江北 (3,731,203 to 488,885), 19370 昌平 (93,174 to 2,269,487), 157079 丰台 (7,230 to 2,019,764), 19439 大兴 (104,904 to 1,993,591), 19409 楚雄彝族自治州 (631,530 to 2,416,747), 158231 岳麓 (28,014 to 1,526,641), 19499 房山 (97,026 to 1,312,778), 20126 顺义 (117,623 to 1,324,044). The ledger lists them all.
+
+**What changes in the points.** 33 stored points were at least 1 km outside the place's outline. Each is replaced by the item's own Wikidata point, which lies inside. The furthest were 159405 泸西 (498.8 km), 157682 栾城 (388.8 km), 157334 城关 (230.5 km). 3 of these rows get only the new point, because their population isn't confirmed yet.
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement. For each population, a 2020 census document prints the same number for the same unit. I used 63 documents: 7 official bulletins and yearbooks, and 56 bulletins and tables reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 241 of the rows. 38 rows are confirmed by Yunnan's own 2020 census yearbook. The documents only confirm a number.
+
+**Tables saved as images.** Many city bulletins print their table as an image. For 138 rows I read the table by eye. For 159 rows, text recognition read the 34 tables, and I accept a table only when its parts add up exactly to its total.
+
+**Held back.** A district goes in only when its city's full table adds up from official districts and counties alone. Where a city counts a development zone apart, or I have no full table, I hold its districts. That leaves out 137 districts whose number was confirmed. I also hold 15 counties, nearly all because a listed zone may have been cut from them.
+
+The [cn_pop11_v6x ledger](ledgers/cn_pop11_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 245 more 2020 census populations, proved by whole-city sums
+
+I give 245 more Chinese places their 2020 census population. China goes from 2,093 to 2,338 places with a dated population, out of 4,590. 144 of them are urban districts and 63 are in Xinjiang.
+
+**What is new in the proof.** Earlier packages needed a census document that prints the place's own number. Many city bulletins count a development zone apart, so their district figure is smaller than the whole district. Here I check the whole city instead. The dated 2020 Wikidata counts of every official district and county in the city add up exactly to the city's printed census total. So nothing is left over for a zone, and each count covers its whole unit. The individual counts are not printed in a document I hold for every row. 16 of them are, with the same number. For 17 rows the city's bulletin prints a smaller number, because it lists a zone apart from the district. For example, it gives 赤坎区 390,300 without the zone, and the whole district has 414,539.
+
+**The sums.** 66 cities add up on their own. 6 Xinjiang prefectures add up once the city that the region governs directly is counted, for example 双河市 (54,731) in 博尔塔拉. Two pairs add up together because a zone lies across them: 白山 and 延边 with the 长白山 zone (61,146), and 深圳 and 汕尾. The ledger lists every unit, item and count behind each sum.
+
+**What changes.** 117 rows already had the right figure and get its year. 101 were empty. 27 had a different figure, which the 2020 count replaces: 157446 宝安 (2,301 to 4,476,554), 158625 中山 (4,418,060 to 388,564), 157496 惠城 (74,349 to 2,090,578), 158453 红谷滩 (2,357,839 to 555,755), 157445 南山 (9,732 to 1,795,826), 159464 鄞州 (375,292 to 1,588,187), 157541 湘桥 (1,750,945 to 575,795), 159598 平南 (62,483 to 1,104,273), 157544 榕城 (1,899,394 to 931,868), 159492 长兴 (63,753 to 673,776), 158673 海州 (744,773 to 234,029), 157452 香洲 (923,235 to 1,384,317), 158145 张湾 (6,590 to 431,859), 159928 于田 (664,906 to 257,038), 157511 陆河 (636,400 to 249,242), 158680 白塔 (687,890 to 359,401), 158361 六合 (636,400 to 946,563), 158175 华容 (553,800 to 256,834), 157483 茂南区 (1,307,802 to 1,035,411), 158178 掇刀 (632,954 to 430,532), 158675 太平 (3,000 to 142,171), 157387 合水 (650 to 135,908), 159948 额敏 (57,782 to 188,642), 158780 印台 (217,509 to 133,940), 158952 泰山 (907,744 to 837,374), 158176 鄂城 (668,727 to 695,697), 158141 铁山 (15,669 to 41,907).
+
+**Rows and items.** As in #2567, the place's own item is on its row in the counties file. I match the two by official name, class, official code and map outline.
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 53 census bulletins and table images. 53 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+**Held back.** Cities whose units don't add up to the printed total stay undated for now, such as Wuhan, Xi'an and Suzhou.
+
+The [cn_pop12_v6x ledger](ledgers/cn_pop12_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 109 more 2020 census populations, counties, cities and prefectures
+
+I give 109 more Chinese places their 2020 census population. China goes from 2,338 to 2,447 places with a dated population, out of 4,590. 16 of them are urban districts, 9 are prefectures and the rest are counties, banners and county-level cities.
+
+**How each figure is proved.** This works like #2568. The dated 2020 Wikidata counts of every official district and county in a city add up exactly to the city's printed census total. So nothing is left over for a development zone, and each count covers its whole unit. A prefecture row gets that printed total itself. The ledger lists every unit, item and count behind each sum. Most of these places don't have their own number printed in a document I hold. 8 of them do, with the same number.
+
+**How each row is matched.** Earlier packages covered places whose item is on their row in the counties file. 56 of these have that too, and 20 rows carry the item themselves. The others have no item recorded in either file. For every row, I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. I don't add the items to the rows here.
+
+**What changes.** 37 rows already had the right figure and get its year. 60 were empty. 12 had a different figure, which the 2020 count replaces: 159376 江城 (814,688 to 111,033), 157856 五常 (94,786 to 724,705), 158716 大通 (6,902 to 403,368), 157645 秀英 (290,000 to 567,108), 158657 宽甸 (70,867 to 334,636), 159374 景谷 (13,692 to 277,417), 158606 敦化 (148,844 to 392,486), 157949 兰西 (73,706 to 308,684), 157358 张家川 (62,497 to 244,406), 158607 珲春 (77,028 to 239,359), 157868 富裕 (75,147 to 224,040), 157877 城子河 (98,188 to 69,951).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 42 census bulletins and table images, all of them copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+**Held back.** I leave out rows whose item has two different 2020 counts, rows whose figure is already dated on another row, and cities stored twice.
+
+The [cn_pop13_v6x ledger](ledgers/cn_pop13_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 60 more 2020 census populations, cities completed by reading missing items
+
+I give 60 more Chinese places their 2020 census population. China goes from 2,447 to 2,507 places with a dated population, out of 4,590. 25 of them are urban districts, 4 are prefectures and the rest are counties and county-level cities.
+
+**How each figure is proved.** This works like #2568 and #2569. The dated 2020 Wikidata counts of every official district and county in a city add up exactly to the city's printed census total. Many cities fell short before only because one unit's Wikidata item had never been read. I looked those items up by official code. Most rows here come from 19 cities and prefectures that add up. A prefecture row gets the printed total itself.
+
+**Counties beside a counted zone.** 8 rows are in 6 cities whose bulletin counts a development zone apart. There, the units and the named zones together add up exactly to the printed total. I date only counties and county-level cities away from the zone: 157799 丰宁, 157801 围场, 158077 内乡, 158079 社旗, 158375 丰县, 158428 宝应, 158595 长岭, 158934 青州市. For all 8, the bulletin prints the same number for the county itself. I leave out the city's districts, and counties a zone may have been cut from.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. 44 items are on the matching row in the counties file, and 7 rows carry the item themselves. I don't add items to rows here. Most of these places don't have their own number printed in a document I hold. 20 of them do, with the same number. For 2 the city's bulletin prints a smaller number, because it lists a zone apart.
+
+**What changes.** 22 rows already had the right figure and get its year. 29 were empty. 9 had a different figure, which the 2020 count replaces: 158165 襄城 (973,197 to 475,611), 159408 金平 (777,024 to 331,377), 158639 岫岩 (71,614 to 413,007), 159325 石林 (9,404 to 240,827), 158375 丰县 (1,140,872 to 935,200), 19805 老河口市 (253,112 to 420,495), 159410 河口 (241,317 to 101,971), 20243 武夷山 (137,133 to 259,668), 159279 康定 (100,000 to 126,785).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 23 census bulletins and table images, all of them copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+The [cn_pop14_v6x ledger](ledgers/cn_pop14_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 43 more 2020 census populations, counties and the cities Xinjiang governs directly
+
+I give 43 more Chinese places their 2020 census population. China goes from 2,507 to 2,550 places with a dated population, out of 4,590. 2 of them are urban districts and the rest are counties and county-level cities.
+
+**24 counties whose own number is printed.** A 2020 census bulletin prints the same number beside the place's name. For 16 of them the table is an image, so I read it by eye. Five are run directly by Hainan province. Most of the others are in cities that count a development zone apart. I judge these counties to be away from the zone by where it lies, and for 巢湖 the bulletin says its zone is included. I leave out counties such as 黄骅, where a zone may have been cut from the county.
+
+**13 places proved by a whole-city sum.** As in #2568, the dated 2020 counts of every official unit in the prefecture add up exactly to its printed census total. 2 of these are in 通化, where the bulletin prints 通化 (1,302,778) and 梅河口 (509,336) separately, and the units add up to both together.
+
+**6 cities that Xinjiang governs directly.** 北屯, 铁门关, 双河, 可克达拉, 昆玉, 胡杨河. Each is counted inside the prefecture around it. The prefecture's printed total, less its own counties, leaves exactly the city's own count.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. 33 items are on the matching row in the counties file, and 8 rows carry the item themselves. I don't add items to rows here.
+
+**What changes.** 11 rows already had the right figure and get its year. 26 were empty. 6 had a different figure, which the 2020 count replaces: 157294 南安 (9,994 to 1,517,514), 158975 蒙阴 (65,889 to 485,252), 158288 安乡 (57,769 to 427,412), 158335 芷江 (408,487 to 307,661), 159964 北屯 (104,811 to 20,414), 159966 双河 (7,498 to 54,731).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The 16 census bulletins and table images are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop15_v6x ledger](ledgers/cn_pop15_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 17 more 2020 census populations, places whose point check failed or could not run
+
+I give 17 more Chinese places their 2020 census population. China goes from 2,550 to 2,567 places with a dated population, out of 4,590. My earlier packages skipped these rows because the point check failed or could not run.
+
+**How each figure is proved.** This works like #2568. The dated 2020 Wikidata counts of every official unit in the prefecture add up exactly to its printed census total. For 沙湾, the prefecture's sum also counts 胡杨河, a city Xinjiang governs directly.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The point check differs from earlier packages in three ways.
+- 6 rows have a point less than 1 km outside the unit's simplified outline, and the item's own point is inside it: 157169 大通, 157200 屯溪, 157206 祁门, 157236 涡阳, 157309 光泽, 159596 港南.
+- 9 units changed name, class or code recently, so I hold no outline for them. Their stored point is less than 1 km from the item's own point: 157566 水城, 158786 凤翔, 158867 旬阳, 159298 会理市, 159389 禄丰, 159548 横州, 159801 米林, 159813 错那, 159947 沙湾.
+- 2 rows had a point more than 1 km outside the outline. I replace it with the item's own point, which is inside: 157312 建瓯 (19 km out), 159225 叙州 (11 km out).
+
+**What changes.** 11 rows already had the right figure and get its year. 4 were empty. 2 had a different figure, which the 2020 count replaces: 157169 大通 (6,902 to 165,671), 159548 横州 (909,400 to 896,099).
+
+**Left out.** 龙海 and 长泰 each have two rows, so I leave all four alone. 157595 黔西 has no outline and its point is about 10 km from the item's, so it waits too.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 12 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+The [cn_pop16_v6x ledger](ledgers/cn_pop16_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 2020 census populations for 19 towns
+
+I give 19 Chinese towns their 2020 census population. China goes from 2,567 to 2,586 places with a dated population, out of 4,590.
+
+**Why each figure needs a second check.** Many town counts on Wikidata name no source, and some are wrong. For example, 练塘 in Shanghai has 58,429 there, but the district's census bulletin prints 53,929. So I use a town's count only when something else confirms it.
+
+**14 towns whose own number is printed.** A 2020 census bulletin prints the same number beside the town's name. Ten are in 腾冲, two in 东莞 and two in 中山. The 中山 figures are on the city statistics bureau's own page, kept by the Internet Archive. The other two tables are images, so I read them by eye. The 腾冲 bulletin still calls 北海 and 清水 townships (乡), and they are towns (镇) now.
+
+**5 towns proved by their county.** 223607 涛源镇, 223648 东回镇, 223649 惠民镇, 223656 程海镇, 223657 石龙坝镇. The 2020 counts of every town and township in 永胜, 华坪 and 澜沧 add up exactly to that county's own census count, which is already in this database.
+
+**How each row is matched.** The item is a town by its nine-digit official code, and its Chinese name is the row's name. The row's point is at most 2.0 km from the item's point. 18 rows already carry that item. 20101 石龙 has none, and I don't add one here.
+
+**What changes.** 15 rows were empty. 1 already had the right figure and gets its year. 3 had an older figure, which the 2020 count replaces: 20101 石龙镇 (109,733 to 144,762), 164577 石碣镇 (246,960 to 282,255), 164580 南头镇 (130,370 to 158,234).
+
+**Left out.** 20469 朱家角 is confirmed too, but a contributor's open pull request changes that row, so I don't touch it. 勐阿 and 弄璋 have a count on Wikidata, but the towns in their counties fall short of the county total, and I hold no document that prints either number.
+
+**Sources.** Every stored value is the town's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The two table images are copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop17_v6x ledger](ledgers/cn_pop17_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 23 more 2020 census populations, counties whose own number is printed
+
+I give 23 more Chinese counties and county-level cities their 2020 census population. China goes from 2,586 to 2,609 places with a dated population, out of 4,590.
+
+**How each figure is proved.** A 2020 census bulletin prints the same number beside the place's name. For 20 of them the table is an image, so I read the whole table by eye and checked that its lines add up exactly to the printed city total. The other 3 are in 海西, where the bulletin prints them as text. My earlier packages missed most of the image tables because I had not saved those images.
+
+**Development zones.** Several of these cities count a development zone apart from their counties. For 蚌埠, the bulletin's urban total equals its four districts plus its two zones, so no county loses people to a zone. For the other cities I judge the counties to be away from the zones by where they lie. I leave out counties where a zone may have been cut from the county, such as 昌黎, 五台, 沙河, 沧县, 成安 and 临漳. I also leave out 磁县, because its bulletin prints 440,728 and its item says 426,345.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. 3 rows carry the item themselves. I don't add items to rows here.
+
+**What changes.** 10 rows already had the right figure and get its year. 13 were empty. None had a different figure.
+
+**Left out.** 肇州, 肇源, 镇赉, 义马, 德令哈 and 锡林浩特 each have two undated rows, so I leave them alone. 固镇 carries another place's item.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 10 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop18_v6x ledger](ledgers/cn_pop18_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 35 more 2020 census populations, proved by sums across neighbouring cities or by a printed number
+
+I give 35 more Chinese places their 2020 census population. China goes from 2,609 to 2,644 places with a dated population, out of 4,590. 23 of them are urban districts.
+
+**12 places in 西安 and 咸阳.** Each city's own bulletin moves people between the two because of a new area that spans them, so neither city adds up alone. Together they do. The dated 2020 Wikidata counts of every official unit in both cities add up to 17,166,620. That is exactly the printed totals of 西安 (12,952,907), 咸阳 (3,959,842) and 杨陵 (253,871). The places are 新城, 碑林, 莲湖, 灞桥, 未央, 雁塔, 高陵, 鄠邑, 周至, 秦都, 渭城, 泾阳. 咸阳's bulletin prints lower numbers for 秦都 (491,631), 渭城 (303,516) and 泾阳 (241,675), because 西安's total includes the new area's 咸阳 part. The stored counts cover the whole official unit.
+
+**6 places in 沈阳.** 辽宁's bulletin counts a zone between 沈阳 and 抚顺 apart. The units of both cities add up to 10,931,465, which is exactly the printed 沈阳 (9,027,781), 抚顺 (1,731,864) and zone (171,820). The places are 和平, 沈河, 皇姑, 沈北新区, 于洪, 康平.
+
+**湘西 and 凤凰.** The eight units of 湘西 add up exactly to the 2,488,105 that 湖南's bulletin prints. The prefecture row gets that total.
+
+**11 places with their own printed line.** A census bulletin prints the same number beside the name.
+- 兰州's bulletin says its new area runs towns from 永登 and 皋兰, so its five districts lose no one to it.
+- The bulletins of 临沂 and 常德 say outright that 河东, 莒南, 武陵, 汉寿 and 桃源 include their zones.
+- 怀化 counts only 洪江管理区 apart. I judge 鹤城 to be away from it by where it lies. I read that table by eye, and its lines add up exactly to the printed total.
+
+**4 places with a census bulletin of their own.** 晋江, 辉县, 夏津, 龙港. Each bulletin prints the same number for the whole county or city. 晋江 and 龙港 each have two 2020 counts on Wikidata (2,061,551 and 2,061,600, and 464,695 and 464,732), and I use the one the bulletin prints.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. I don't add items to rows here.
+
+**What changes.** 13 rows already had the right figure and get its year. 16 were empty. 6 had a different figure, which the 2020 count replaces: 158767 莲湖 (9,600,000 to 1,019,102), 19744 晋江 (1,416,151 to 2,061,551), 158612 和平 (353,903 to 730,785), 158765 新城 (297,825 to 617,986), 158797 渭城 (521,368 to 480,334), 158327 鹤城 (714,400 to 712,584).
+
+**Left out.** 长安, 大东 and 浑南 fail the item or point check. For 兴平 the sum supports Wikidata's 494,887, but its own bulletin prints 463,254 for 2020 and gives 494,887 as the 2010 count, so I leave it undated.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 13 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop19_v6x ledger](ledgers/cn_pop19_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 53 more 2020 census populations, for cities listed twice and urban districts
+
+I give 53 more Chinese places their 2020 census population. China goes from 2,644 to 2,697 places with a dated population, out of 4,590.
+
+**40 cities that appear twice.** Each of these cities has two rows with the same Wikidata item, and neither had a dated population. The dated figure goes on the newer row, which describes the whole city and sits under its parent city. The older row is unchanged and stays as a known duplicate until v7. The older rows often hold a small, town-sized figure with no year. The dated 2020 Wikidata counts of every official unit in the parent city add up exactly to the printed census total. For 陆丰, 新民 and 库尔勒 the exact total covers two neighbouring cities, or a prefecture and the separately governed city inside it. 泰安's bulletin prints a lower number for 新泰 (1,272,698) because it lists three special zones apart. Its six official units add up exactly to the printed 5,472,217 only with 新泰's whole count, 1,338,254.
+
+| Newer row, now dated | City | 2020 census | Older row, unchanged | Its figure |
+|---|---|---|---|---|
+| 157480 | 廉江 | 1,363,470 | 19821 廉江 | 100,341 |
+| 157482 | 吴川 | 907,354 | 20230 吴川 | 104,168 |
+| 157512 | 陆丰 | 1,235,827 | 19468 东海 | 264,709 |
+| 157522 | 阳春 | 875,896 | 20341 阳春 | 153,547 |
+| 157548 | 普宁 | 1,998,619 | 19996 普宁 | 874,954 |
+| 157633 | 都匀 | 529,688 | 19487 都匀 | 198,516 |
+| 157855 | 尚志 | 463,358 | 20070 尚志 | 463,358 |
+| 157936 | 绥芬河 | 114,564 | 20140 绥芬河 | 114,564 |
+| 157944 | 北安 | 308,237 | 19336 北安 | 436,444 |
+| 157955 | 肇东 | 666,532 | 20431 肇东 | 666,532 |
+| 158143 | 大冶市 | 871,214 | 19440 大冶 | 347,406 |
+| 158172 | 枣阳 | 888,794 | 20414 枣阳 | 184,509 |
+| 158180 | 钟祥市 | 868,897 | 20455 钟祥市 | 108,883 |
+| 158187 | 安陆 | 498,356 | 19282 安陆 | 71,198 |
+| 158342 | 冷水江 | 329,912 | 19809 冷水江 | 115,399 |
+| 158343 | 涟源 | 862,099 | 19824 涟源 | 66,501 |
+| 158624 | 新民 | 565,634 | 20302 新民 | 74,139 |
+| 158633 | 瓦房店 | 905,082 | 20206 瓦房店 | 250,591 |
+| 158634 | 庄河 | 742,496 | 20464 庄河 | 80,384 |
+| 158659 | 凤城 | 469,376 | 19504 凤城 | 120,514 |
+| 158703 | 北票 | 439,998 | 19333 北票 | 154,999 |
+| 158704 | 凌源 | 540,832 | 19843 凌源 | 91,418 |
+| 158710 | 兴城 | 490,300 | 20293 兴城 | 98,968 |
+| 158818 | 韩城 | 383,097 | 19595 韩城 | 58,049 |
+| 158819 | 华阴市 | 205,119 | 19667 华阴 | 205,119 |
+| 158956 | 新泰 | 1,338,254 | 20306 新泰 | 222,459 |
+| 158957 | 肥城 | 894,115 | 19501 肥城 | 77,606 |
+| 159070 | 介休 | 432,095 | 19722 介休 | 77,178 |
+| 159398 | 个旧 | 419,314 | 19552 个旧 | 136,135 |
+| 159468 | 余姚市 | 1,254,032 | 20411 余姚 | 114,177 |
+| 159486 | 海宁 | 1,076,199 | 19591 海宁 | 70,171 |
+| 159498 | 诸暨 | 1,218,072 | 20467 诸暨 | 110,721 |
+| 159505 | 兰溪 | 574,801 | 19801 兰溪 | 73,706 |
+| 159506 | 义乌 | 1,859,390 | 20383 义乌 | 1,481,384 |
+| 159507 | 东阳 | 1,087,950 | 19481 东阳 | 130,387 |
+| 159525 | 温岭 | 1,416,199 | 20219 温岭 | 67,433 |
+| 159526 | 临海 | 1,114,146 | 19844 临海 | none |
+| 159709 | 满洲里 | 150,508 | 19903 满洲里 | 54,808 |
+| 159734 | 乌兰浩特 | 356,035 | 20203 乌兰浩特 | 165,846 |
+| 159886 | 库尔勒 | 779,352 | 19779 库尔勒 | 549,324 |
+
+19468 is the town of 东海, which carries 陆丰's item by mistake. I leave it as it is here.
+
+**13 urban districts with their own printed line.** A census bulletin prints the same number beside the district's name. They are 下花园, 崇礼, 鹰手营子矿区, 江岸, 江汉, 硚口, 东西湖, 汉南, 吴江, 洪泽, 大丰, 岚山, 石拐. Some of these bulletins count development zones apart. I judge from where the districts lie that no zone takes people from them. In 武汉, Wikidata's figures move the zones' people into other districts and leave these five unchanged. I read the tables for 洪泽, 大丰, 石拐 and 岚山 by eye, and every line of each adds up exactly to its printed total.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline.
+
+**What changes.** 36 rows already had the right figure and get its year. 10 were empty. 7 had a different figure, which the 2020 count replaces: 159468 余姚市 (114,177 to 1,254,032), 159498 诸暨 (110,721 to 1,218,072), 158957 肥城 (77,606 to 894,115), 158180 钟祥市 (108,883 to 868,897), 159505 兰溪 (73,706 to 574,801), 158624 新民 (74,139 to 565,634), 158342 冷水江 (115,399 to 329,912).
+
+**Left out.** 海门 and 龙海, because I couldn't confirm that the item's point lies inside the unit. 景洪, because I haven't matched its prefecture's printed total to a saved document yet.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 34 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop20_v6x ledger](ledgers/cn_pop20_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 21 more 2020 census populations, for cities listed twice
+
+I give 21 more Chinese cities that appear twice their 2020 census population. China goes from 2,697 to 2,718 places with a dated population, out of 4,590.
+
+Each of these cities has two or three rows with the same Wikidata item, and none had a dated population. One row gets the dated figure. The others are unchanged and stay as known duplicates until v7.
+
+**Which row gets the figure.** It is the row that describes the whole city. For the 15 county-level cities, and for 濮阳 and 中山, that is the newer row. For 承德, 佛山, 六安 and 新乡 it is the older row, because the districts and counties sit under it and no unit sits under the newer one. 中山 has four rows under its older row too, but that row holds a town-sized 342,306, while the newer one already held a whole-city figure. So the newer row gets the count, and those four links stay as they are.
+
+| Row, now dated | City | 2020 census | Other rows, unchanged | Their figures |
+|---|---|---|---|---|
+| 19385 | 承德 | 3,354,444 | 19386 承德地区 | none |
+| 19514 | 佛山 | 9,498,863 | 19515 佛山市 | none |
+| 19895 | 六安 | 4,393,699 | 157330 六安 | 1,644,344 |
+| 20308 | 新乡 | 6,251,929 | 20309 新乡市 | none |
+| 20452 | 中山市 | 4,418,060 | 20451 中山 | 342,306 |
+| 158046 | 濮阳 | 3,772,088 | 20000 濮阳城关镇, 20001 濮阳市 | none, none |
+| 158069 | 义马市 | 135,819 | 20373 义马 | 82,509 |
+| 158206 | 武穴 | 676,264 | 20240 武穴 | 220,661 |
+| 158226 | 潜江 | 886,547 | 20008 潜江 | 179,079 |
+| 158250 | 湘乡 | 730,103 | 20257 湘乡 | 87,592 |
+| 158262 | 耒阳 | 1,140,675 | 19808 耒阳 | 129,116 |
+| 158379 | 邳州 | 1,462,563 | 19987 邳州 | 343,421 |
+| 158392 | 张家港 | 1,432,044 | 20420 张家港 | 1,447,600 |
+| 158440 | 靖江 | 663,408 | 19734 靖江 | 663,408 |
+| 158561 | 公主岭 | 862,313 | 19557 公主岭 | 140,909 |
+| 158757 | 德令哈市 | 88,227 | 19448 德令哈 | none |
+| 158923 | 莱阳 | 794,986 | 19792 莱阳 | 169,594 |
+| 158949 | 曲阜 | 621,971 | 20037 曲阜 | 85,144 |
+| 159097 | 原平 | 413,922 | 20391 原平 | 82,883 |
+| 159420 | 景洪 | 642,737 | 19733 景洪 | 642,737 |
+| 159742 | 锡林浩特市 | 349,953 | 20285 锡林浩特 | 120,965 |
+
+**How each number is proved.** A 2020 census bulletin prints the same number as the item.
+- For 承德, 佛山, 六安, 新乡, 中山市, 濮阳, 潜江, it is the total in the place's own bulletin.
+- For the other 14, it is the line beside the city's name in the bulletin of the prefecture above it. Some of these bulletins count development zones apart. I judge from where the cities lie that no zone takes people from them.
+- I read the tables for 武穴, 湘乡, 耒阳, 曲阜 and 义马 by eye, and every line of each adds up exactly to its printed total.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline.
+
+**What changes.** 15 rows already had the right figure and get its year. 6 had a different figure, which the 2020 count replaces: 19385 承德 (449,325 to 3,354,444), 19895 六安 (1,644,344 to 4,393,699), 158226 潜江 (179,079 to 886,547), 20452 中山市 (3,841,873 to 4,418,060), 158069 义马市 (82,509 to 135,819), 158392 张家港 (1,447,600 to 1,432,044).
+
+**Left out.**
+- 仙桃: its own bulletin prints 1,134,715, but Wikidata says 1,268,715.
+- 洪江: its bulletin counts a zone inside the city apart.
+- 寿光: a neighbouring zone may take people from it.
+- 邹城 and 淮安: the item's point lies outside the unit.
+- 通化: its item has two 2020 counts.
+- 龙海: I hold no outline to check the item's point against.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 21 census documents, 19 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com) and 2 are Internet Archive copies of the official bulletins of 忻州 and 中山. They only confirm a number.
+
+The [cn_pop21_v6x ledger](ledgers/cn_pop21_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 21 more 2020 census populations, from places' own bulletins and printed lines
+
+I give 21 more Chinese places their 2020 census population. China goes from 2,718 to 2,739 places with a dated population, out of 4,590.
+
+**How each number is proved.** A 2020 census document prints the same number as the place's Wikidata item.
+- For 8 places it is the total in a census bulletin of their own: 南阳, 昌都, 黔西南布依族苗族自治州, 徐水, 市北, 洞头, 玉林, 山南.
+- For the other 13 it is the line beside the name in the bulletin or census table of the city above: 琼山, 黄陂, 新洲, 利川, 津市, 兴化, 开原, 博山, 富阳, 椒江, 黄岩, 路桥, 大武口. Some of these documents count development zones apart. I judge from where the places lie that none of those zones takes people from them.
+
+**Places that appear twice.** 17 of these places have a second row for the same unit, and neither row had a dated population. The dated figure goes on the row that describes the whole unit. That is the newer row, except for 昌都, where the older row is the prefecture and the newer one is stored as a city. The other rows are unchanged and stay as known duplicates until v7.
+
+| Row, now dated | Place | 2020 census | Other row, unchanged | Its figure |
+|---|---|---|---|---|
+| 20003 | 昌都 | 760,966 | 20004 昌都市 | none |
+| 157606 | 黔西南布依族苗族自治州 | 3,015,112 | 20009 黔西南布依族苗族自治州 | none |
+| 157647 | 琼山 | 655,553 | 20034 琼山 | 87,657 |
+| 158136 | 黄陂 | 1,151,644 | 19654 黄陂 | 57,554 |
+| 158137 | 新洲 | 860,377 | 20317 新洲 | 78,767 |
+| 158217 | 利川 | 750,670 | 19834 利川 | 120,587 |
+| 158294 | 津市 | 212,739 | 19748 津市 | 82,906 |
+| 158442 | 兴化 | 1,128,204 | 20294 兴化 | 105,918 |
+| 158697 | 开原 | 460,927 | 19771 开原 | 112,462 |
+| 158900 | 博山 | 410,643 | 19348 博山 | 153,596 |
+| 159455 | 富阳 | 832,017 | 19526 富阳 | 70,183 |
+| 159519 | 椒江 | 826,074 | 19710 椒江 | 470,804 |
+| 159520 | 黄岩 | 707,453 | 19662 黄岩 | none |
+| 159521 | 路桥 | 628,934 | 19891 路桥 | none |
+| 159649 | 玉林 | 5,796,766 | 20398 玉林 | none |
+| 159832 | 山南 | 354,035 | 20074 山南市 | none |
+| 159839 | 大武口 | 298,292 | 19438 大武口 | 131,880 |
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline. I don't add items to rows here.
+
+**What changes.** 10 rows already had the right figure and get its year. 11 were empty. No row had a different figure.
+
+**Left out.**
+- 玉泉: its bulletin says it leaves out part of the district.
+- 永年: three of its townships are left out of the 2010 figure it compares with, so I can't be sure of its area.
+- 蜀山 and 琅琊: their cities count development zones apart, and those zones may hold part of the district's people.
+- 莲池, 广阳, 抚宁, 路北, 开平, 曹妃甸, 任泽, 南和, 沙市, 双阳, 姜堰, 寿光, 兖州 and 长清: I couldn't rule out the same problem.
+
+**洞头.** Its own bulletin gives 148,807. The city's table prints 107,027 because it lists 灵昆, a subdistrict of 洞头 run by a zone, on a separate line of 41,780. The two add up to 148,807.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. Of the 18 census documents, 13 are copies posted by 红黑统计公报库 (tjgb.hongheiku.com), 4 come from the sites of 恩施, 台州, 淄博 and 海口, and 1 is an Internet Archive copy of 黔西南's official bulletin. They only confirm a number.
+
+The [cn_pop22_v6x ledger](ledgers/cn_pop22_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 25 populations cleared because a development zone is left out
+
+I clear the 2020 population of 25 Chinese districts, counties and county-level cities, because each figure leaves out people who live there. China goes from 2,739 to 2,714 places with a dated population, out of 4,590.
+
+**What was wrong.** Some census tables count a development zone separately. The zone's streets still belong to a district or county, so the figure printed for that place is too low. Earlier packages dated these rows before I checked for this.
+
+| Row | Place | Figure cleared | Zone counted apart | Its people | Its streets and towns in this place |
+|---|---|---|---|---|---|
+| 157156 | 弋江 | 422,620 | 安徽芜湖三山经济开发区 | 184,553 | 5 of 5 |
+| 157248 | 宁国 | 384,644 | 宣城市经济开发区 | 106,576 | 1 of 3 |
+| 157705 | 乐亭 | 389,198 | 河北唐山海港经济开发区 | 98,218 | 1 of 2 |
+| 157782 | 张北 | 308,880 | 张家口市察北管理区 | 16,915 | 2 of 7 |
+| 157899 | 龙凤 | 290,827 | 大庆高新技术产业开发区 | 233,779 | 1 of 2 |
+| 157965 | 中原 | 962,642 | 郑州高新技术产业开发区 | 546,226 | 2 of 5 |
+| 157975 | 新郑 | 1,172,237 | 郑州航空港经济综合实验区 | 621,382 | 4 of 15 |
+| 157989 | 涧西 | 509,962 | 洛阳高新技术产业开发区 | 208,845 | 2 of 3 |
+| 158001 | 新华 | 336,957 | 平顶山市城乡一体化示范区 | 128,195 | 2 of 4 |
+| 158002 | 卫东 | 315,705 | 平顶山高新技术产业开发区 | 53,555 | 1 of 2 |
+| 158006 | 叶县 | 702,345 | 平顶山高新技术产业开发区 | 53,555 | 1 of 2 |
+| 158011 | 文峰 | 386,084 | 安阳高新技术产业开发区 | 193,017 | 3 of 3 |
+| 158030 | 原阳 | 542,849 | 新乡市平原城乡一体化示范区 | 206,350 | 6 of 6 |
+| 158047 | 华龙 | 607,028 | 濮阳经济技术开发区 | 260,477 | 6 of 7 |
+| 158061 | 召陵 | 400,875 | 漯河经济技术开发区 | 98,176 | 2 of 2 |
+| 158072 | 卧龙 | 866,748 | 南阳高新技术产业开发区 | 226,911 | 2 of 3 |
+| 158084 | 梁园 | 631,325 | 豫东综合物流产业聚集区 | 139,093 | 2 of 3 |
+| 158084 | 梁园 | 631,325 | 河南商丘经济开发区 | 176,334 | 3 of 3 |
+| 158090 | 虞城 | 972,091 | 豫东综合物流产业聚集区 | 139,093 | 1 of 3 |
+| 158113 | 驿城 | 756,859 | 河南驻马店经济开发区 | 268,684 | 1 of 5 |
+| 158192 | 江陵 | 278,192 | 荆州经济技术开发区 | 190,084 | 1 of 4 |
+| 158429 | 仪征 | 532,571 | 扬州经济技术开发区 | 238,785 | 1 of 5 |
+| 159664 | 九原 | 245,190 | 包头稀土高新技术产业开发区 | 184,127 | 2 of 3 |
+| 159683 | 科尔沁 | 718,665 | 通辽经济技术开发区 | 203,143 | 5 of 5 |
+| 159746 | 东乌珠穆沁 | 70,610 | 乌拉盖管理区管委会 | 23,466 | 1 of 4 |
+| 159754 | 阿拉善左旗 | 176,744 | 内蒙古阿拉善高新技术产业开发区 | not printed | 1 of 1 |
+
+**How I know.** Each stored figure is exactly the number printed for the place, with the zone counted separately. For the 14 places in Henan, that is the province's 2020 census yearbook. For the other 11, it is the city's census bulletin; I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com), and five of those tables are images read by machine. I then looked up each zone's streets in the civil affairs town list to see which place holds them. 阿拉善左旗's bulletin names the zone and its growth but not its count.
+
+**How I looked.** I compared the streets of all 124 zones in the statistics codes with every dated Chinese row. 沅江 also holds a street of a zone, but its city's bulletin counts that zone inside 南县, so I can't say its figure is too low and I leave it. I didn't check rows whose population has no year. 宣州 (157243) is one of them: its city's bulletin takes two of its streets out and counts them in the zone, so its 671,209 must not be given the year 2020.
+
+**Limits.** The two street lists are third-party copies and may be newer than 2020. Some streets of a zone aren't in the civil affairs list, and some zones reach into more than one place, so I don't add a zone's people to any figure. The rows stay empty until a count for the whole place is found.
+
+The [cn_zone_v6x ledger](ledgers/cn_zone_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
+
+## China: 6 more populations cleared because a zone is left out
+
+I clear 6 more Chinese populations that leave out people living in the place, for the same reason as the 25 I cleared before. Five of them have no year. The sixth, 湖滨, is dated 2020, so China goes from 2,714 to 2,713 places with a dated population, out of 4,590.
+
+**What was wrong.** Some census tables count a development zone or special area separately, although some of its streets or towns belong to a district, county or city next to it. The figure printed for that place is then too low.
+
+| Row | Place | Figure cleared | Year | Counted apart | Its people | Its streets and towns in this place |
+|---|---|---|---|---|---|---|
+| 157207 | 琅琊 | 268,430 | none | 滁州经济技术开发区 | 141,870 | 2 of 3 |
+| 157243 | 宣州 | 671,209 | none | 宣城市经济开发区 | 106,576 | 2 of 3 |
+| 157816 | 黄骅市 | 484,313 | none | 沧州渤海新区 | 153,135 | 1 of 5 |
+| 158065 | 湖滨 | 284,641 | 2020 | 河南三门峡经济开发区 | 42,041 | 1 of 1 |
+| 158338 | 洪江 | 341,706 | none | 怀化市洪江管理区 | 57,004 | 6 of 6 |
+| 159086 | 五台 | 216,178 | none | 五台山风景名胜区 | 17,050 | 3 of 3 |
+
+**How I know.** Each stored figure is exactly the number printed for the place, with the zone on a line of its own. 湖滨's comes from Henan's 2020 census yearbook. 琅琊's and 五台's come from their city's bulletin on the city government's site, read from Internet Archive copies. For 宣州, 黄骅市 and 洪江 I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com); the last two are table images. The civil affairs town list shows which place holds each zone's streets, except for 湖滨: 向阳街道, the zone's only listed street, isn't in that list, so I placed it with OpenStreetMap, where its point is inside 湖滨.
+
+**How I looked.** I compared the zones in the statistics codes with every undated Chinese row that has a figure and one official code of its own. 宣州 has no Wikidata item to give it a code; the review of the earlier package pointed it out. 12 more rows (19626, 157162, 157164, 157190, 157223, 157776, 157971, 158039, 158054, 158094, 158103 and 158284) also hold a street of a zone, but no document I have prints their stored figure beside a zone counted apart, so I leave them.
+
+**Limits.** The two street lists are third-party copies and may be newer than 2020, and the map is today's. Some zones reach into more than one place, so I don't add a zone's people to any figure. The statistics codes don't list every zone, so there may be more places like these. The rows stay empty until a count for the whole place is found.
+
+The [cn_zone2_v6x ledger](ledgers/cn_zone2_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.

@@ -227,6 +227,14 @@ only when its own item is classed as a municipio and its own GNIS code equals th
 county code. This review (#1643, `us_ld_v6x`) covers Cidra, Gurabo, Hatillo, Lajas, Las Piedras,
 Maunabo, San Lorenzo, Santa Isabel and Villalba, plus Rio Lajas, the one `locality / comunidad / 3`.
 The nine municipios leave the settlement filter below.
+A second review (#1643, `pr_muni_v6x`) proves 28 more by the same rule, San Juan, Caguas, Carolina and
+Arecibo among them. They carry `type_local` `municipio` and level 2 but keep their published type
+`city` until v7. Most have no separate row for their town, so retyping them now would drop Puerto
+Rico's main cities from the settlement filter, and a filter change waits for a major release.
+A third review (#1643, `pr_muni2_v6x`) adds 25 on the same terms. For 24 of them a second, later row such as
+`Ciales Municipio` names the same municipio. The row with the proved own item is the municipio; the
+other keeps its values and waits for v7 as a disclosed duplicate, listed in the ledger.
+Select Puerto Rico's municipios by `type_local = 'municipio'`, not by `type`.
 Other Puerto Rico rows remain held until their municipio or town identity is proved.
 Under contract 6, reviewed US territorial units use `municipality`, with their legal
 category in `type_local`: `town`, `township`, `charter township` or `plantation`.
@@ -715,8 +723,12 @@ own named populated-place point inside its regency, with no conflicting own item
 Seven retained cities-table keys (97523, 97863, 98593, 99099, 99658,
 101211, 105883) represent their own district territories, not their seats.
 Their own Wikidata P31 district class (CC0) maps to `county`; the keys,
-points, items and relationships stay unchanged. Existing null levels and
-missing local classes remain unproved, with no depth exemption. Unlike
+points, items and relationships stay unchanged. Their null levels remain
+unproved, with no depth exemption. Of the seven, only 101211 now has its
+local class, `район`, from its own OKATO code in
+[ru_build1_v6x.jsonl](.github/fixes-docs/ledgers/ru_build1_v6x.jsonl); the
+other six local classes remain unproved. The same package gives 32 more
+administrative district rows `county / район` in the same way. Unlike
 Japan's geographic Rishiri Gun, Russian administrative districts do have
 an administrative tier; null here records missing evidence, not no tier.
 The existing settlement filter excludes `county`. The exact own-item
@@ -744,7 +756,7 @@ The other 52 existing rows keep their classification fields. A territoire row is
 
 Sources: [Organic Law 08/016](https://www.relation-parlement.gouv.cd/uploads/textes/68f8f48941e2d_Loi%20organique%20n%C2%B0%2008-016%20du%2007%20octobre%202008%20portant%20composition%2C%20organisation%20et%20fonctionnement%20des%20Entit%C3%A9s%20Territoriales%20D%C3%A9centralis%C3%A9es%20et%20leurs%20rapports%20avec%20l%27Etat%20et%20les%20Provinces%20VF.pdf), [Organic Law 10/011](https://www.leganet.be/Legislation/Droit%20Public/Administration.ter/Loi.10.011.18.05.2010.pdf), [2023 Gazette, Law 23/025, Annex I.2 and II.2](https://www.ceni.cd/sites/default/files/2023-10/J.O.%20n%C2%B0%20sp%C3%A9cial%20du%2024%20juin%202023_REPARTITION%20DES%20SIEGES.pdf), [COD-AB, 26 November 2026](https://data.humdata.org/dataset/cod-ab-cod). The unchanged 26-state ISO crosswalk and per-field evidence are retained in `.github/fixes-docs/ledgers/cd_model_v6x.jsonl` and its source registry.
 
-Named-licence value admission: own Wikidata structured claims and labels (CC0) supply each admitted civil class and the new native/parent values. Own official-city P31 Q117214267, through its explicit second-level class Q12357832, supplies ordinary ville depth. Kinshasa's own P31 Q10864048 supplies depth 1; its own largest-city class supplies city/ville. Masina's own commune class Q117209621 and P131 Kinshasa supply its class and immediate parent, hence depth 2. Each county's own territoire P31 Q7703797 supplies administrative district/territoire; its own coded COD-AB level attribute supplies depth 2. The laws and Gazette have no named open licence and serve only as agreement checks. Statutory copyright exclusions do not waive this admission rule. The 134 affected fields on 46 rows are rebound without changing any value; no affected field is held.
+Named-licence value admission: own Wikidata structured claims and labels (CC0) supply each admitted civil class and the new native/parent values. Own official-city P31 Q117214267, through its explicit second-level class Q12357832, supplies ordinary ville depth. Kinshasa's own P31 Q10864048 supplies depth 1; its own largest-city class supplies city/ville. Masina's own commune class Q117209621 and P131 Kinshasa supply its class and immediate parent, hence depth 2. Each county's own territoire P31 Q7703797 supplies administrative district/territoire; its own coded COD-AB level attribute supplies depth 2. Under the 16 Dec category-source rule, official laws, Gazette provisions and category lists may supply class facts row by row. They supply no name, point or population. The 134 affected fields on 46 rows are rebound without changing any value; no affected field is held.
 
 ## Poland: recall closure and published gmina parents
 
@@ -833,3 +845,88 @@ These are the accepted source-specific conventions. A parish's principal named s
 For Liverpool (city row 50337, level 3) and Derby (city row 49269, level 3), the exact new named urban parts in gb_recall2_v6x use ADMINISTRATIVE_STRUCTURE rule 6. Their city publishes them as parts of itself. They are sections at level 4 with that city's row as parent. This is the per-city urban-containment exception to statutory depth, not a new nationwide neighbourhood tier. The city's service neighbourhoods and electoral wards are independent geographies; none of their boundaries or counts is substituted for the own named place. Current official parish records confirm that neither authority has a live parish. No official local term is imported for these parts.
 
 A built-up-area class is usable only outside live civil parishes and Welsh communities and only with the own statistical scope. A point district cannot replace the complete multi-district relation of a BUA. Scottish localities keep the accepted S19 level-3 convention; historic parishes add no tier.
+
+## Japan name corrections (jp_names_fix_v6x)
+
+I retain the existing class, local type, level and hierarchy for every row. English name normalization and official MIC native names do not reclassify an entity. I hold unproved identities and leave geographic districts unchanged. The ledger records every changed field and every native audit hold.
+
+## Germany parent routes: Bremen-Nord
+
+I add the statutory Bremen-Nord Stadtbezirk at level 3 under Bremen city at level 2. Burglesum and Vegesack retain their own Stadtteil class and level 4 and link to Nord. The official division regulation and municipal centre plan establish this intervening tier. The ledger de_h_finish_v6x retains all 55 route adjudications, including 53 holds.
+
+## DR Congo: four individual legal classes
+
+Uvira (17290), Kasaji (153949) and Kipushi (164530) are `city / ville / 2`. Kambove (164531) is `municipality / commune / 3`, retaining territory county 14210. Decrees 13/029 and 13/020, current individual provincial confirmations, the signed Kipushi ministerial order of 22 May 2026 and the CENI commune list supply individual class facts. Organic Law 10/011 article 2 supplies the complete branches. The new `cd_close_v6x` ledger and registry cover all four edits, 48 existing class holds and 34 frozen recall holds. L and D rise from 33/85 to 37/85. No rows are added; points, populations and CD-P83 remain unchanged. Masina has retained population statements for 1984 and 2004; the latest is pre-2010, so its population hold remains.
+
+## Japan named town areas: jp_recall3_v6x
+
+I add 82 distinct named places on their own ABR composite town IDs, complete official names and prefectures, with GeoNames CC BY 4.0 points inside their same-named 2020 census small areas. I add 7 sections and 75 localities. No existing row or ledger changes.
+
+For the 7 sections only, I apply Local Autonomy Act [article 260](https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000067). Each literal ABR record has machiaza_type 1 and status_flg 1. The Digital Agency [official category list](https://www.digital.go.jp/policies/base_registry_address/csv-format-change/summary) names category 1 `大字・町`; the retained snapshot's status 1 means a town or aza under the Act. I copy that exact category, without guessing 大字 versus 町 from a suffix. Each has a proved immediate level-2 municipality row, so I use `section / 大字・町 / 3` and its parent_id. The ledger records each full ABR record and parent. This applies only to these seven rows, not all Japan town areas. Where the immediate parent is unproved or unrepresented, I use locality with empty type_local, level and parent_id. I do not skip a ward.
+
+I fill 59 exact unique named 2020 census table-2 populations. I leave other population fields empty, including ambiguous splits and combined/suppressed scopes. I bind 5 own Wikidata items by exact native name, own-area point and official municipal ancestry in the same prefecture. Missing optional fields do not hold an identity.
+
+Frozen recall rises from 1102/1,947 to 1184/1,947. All 1102 prior pairs remain. The source registry retains exactly the cited evidence; row_gate_impacts.json records each new row's W/P/L/D/H numerator, denominator and percentage-point effect. No passing sweep11 gate falls below its mark. Rollback removes these additions, this new ledger/registry and these documentation sections.
+
+I pin `jp_recall3_v6x.sources.json` to SHA-256 `43e4c1bcde6abb99e0607cc762dd82c3e210dd0791da4f20b5bc90d66b93d98c`. Source bodies and terms remain in `runs/specs/top15/jp_recall3_fix/`.
+
+## Egypt: proposed civil units and urban parts (16 December plan)
+
+
+The county, village, hayy and shiyakha branches below are proposals from the 16 December plan and are not yet applied. This package applies only the city category on 65 rows (51 existing rows and 14 additions); complete legal depths remain held.
+
+Legal source: Local Administration Law43/1979,art.1, including the official [Law50/1981 replacement text](https://media.mof.gov.eg/mof-prd/217_3d873503c3.pdf) published in the Official Gazette25 June1981. It names governorates,marakiz,cities,ahya and villages and permits a governorate to be one city. The [original Gazette scan catalogued here](https://manshurat.org/node/13261) is a primary legal text hosted by a legal archive, not an open licence for that archive's prose. Check later amendments and unit-creation decisions. [IP Law82/2002,art.141](https://www.wipo.int/wipolex/en/legislation/details/22066) excludes official documents, including laws/regulations/decisions, from copyright: statutory legal-text basis, not a general CAPMAS licence. Qism/shiyakha statistical/police classifications require the applicable official CAPMAS/MOI codebook or creation decision; **Law43 does not, by itself, declare every qism a municipal hayy**.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| Governorate / محافظة | states | ISO governorate1 |
+| Rural markaz / مركز | counties | `administrative district / مركز /2` |
+| Nonmunicipal qism / قسم | counties | `administrative district / قسم`, usually2; only where the own official codebook establishes that intermediate scope; not inferred from transliteration “district” |
+| Basic city / مدينة directly under governorate; under markaz | cities | `city / مدينة /2` direct;3 under a verified markaz. Do not replace a markaz key with its seat |
+| Exact one-city governorate counterpart | cities, only if own equal scope proved | `city / مدينة /1`; never infer this for the physical/metro Cairo or Alexandria item from a same-name governorate total |
+| Basic village local unit / قرية; separate dependent village | cities | `municipality / قرية /3` below markaz for the governing unit; physical `village / قرية` at its own proven depth. A subordinate village/hamlet gets its own branch, not the whole local-unit identity |
+| Municipal urban hayy / حي | cities | `section / حي`, one below its own verified municipal city, or official direct-governorate branch2 with cross-table parent. Where Law43's one-city-governorate scope is proved, its city's equivalent branch is1→2 |
+| Statistical shiyakha / شياخة under qism | cities | `section / شياخة /3` on the governorate→qism→shiyakha branch, county parent; add a different depth only with an actually proved intervening unit |
+| Named nonstatutory urban neighbourhood | cities | `section /` officially attested own neighbourhood term; parent and depth remain held unless legal ancestry or a separately documented city urban-containment model proves them |
+
+The model keeps basic municipalities out of counties while allowing nonmunicipal markaz/qism units. It does **not** equate qism,hayy,shiyakha,urban locality or metro area. New-town authorities under [Law59/1979](https://manshurat.org/node/251) require their own current creation/boundary/attachment decisions, not a generic markaz parent. Like France and the Philippines, a section may be a statutory governed unit; it need not be an informal suburb.
+
+
+Applied scope: this package admits only the own-category facts and genuine own-place additions listed in `eg_model_v6x.jsonl`. A branch in this table is a constraint, not evidence that a particular row follows it. No one-city-governorate equivalence or urban-containment exception is adopted. No qism is treated as a municipal hayy. Unproved depths, intervening counties and eight section parents remain held. Population remains open.
+
+## Ethiopia: regional model research (et_model_v6x)
+
+This package records the plan's regional model and row-specific holds. **Only the two chartered whole-city classifications are adopted.** All 180 identities, including the 34 stored zone rows, are preserved. Addis Ababa (38587) and Dire Dawa (38622) become `city / ከተማ / 1`; 178 existing classifications remain held. No county placement, county row or structural H correction is adopted. No zone is reinterpreted as its seat. The following table is a proposed branch crosswalk, not a certification of those rows.
+
+| Official category / branch | Dataset | Proposed `type / type_local / level` |
+|---|---|---|
+| Regional state; Addis/Dire Dawa administration | states | Preserve current national/ISO exception categories, local official term such as ክልል, 1; “Contested” is never a fifteenth state |
+| Zone / ዞን under a region | counties | `administrative district / ዞን / 2`; local official language may require another term |
+| Nonmunicipal woreda / ወረዳ under zone | counties | `administrative district / ወረዳ / 3`; special/direct-region woreda 2 when its own legal instrument proves the skipped zone |
+| Incorporated urban town/city administration | cities | `municipality /` exact regional official urban-administration category; 3 below zone or 2 directly below region. A physical town is separately `city`, `town` or `locality` only when its own class/chain is proved |
+| Rural kebele basic local unit | cities | `municipality / ቀበሌ / 4` on region→zone→nonmunicipal-woreda→kebele branch; 3 after a direct-region woreda. This is a proposed basic-unit placement requiring the region's operative constitution/code binding |
+| Urban kebele / ward; sub-city | cities | `section /` exact official term; one below its verified immediate municipality/sub-city, not all at 4 |
+| Addis whole city / sub-city / lowest urban unit | cities | Whole city `city / ከተማ / 1` only for the chartered scope; sub-city `section / ክፍለ ከተማ / 2`; lowest unit 3 only from operative law. The 2003 charter says kebele; current woreda terminology/changes need later instruments, not an automatic substitution |
+| Dire Dawa whole city / qebele | cities | Charter whole city 1; charter qebele `section /` own official term, 2; later changes/urban versus rural scope must be checked |
+| Physical settlement inside a rural basic unit | cities | Own proved `city`, `town`, `village` or `locality`, one below that actual unit; no countrywide depth inferred from a PPL record |
+
+
+Oromia requires the revised regional Constitution art. 45 and zone/district/kebele chapters (arts. 70 onward), with its express power to establish other structures. Urban Proclamations 65/2003 and 116/2006 are repealed by 195/2015; no old urban category is applied here. Addis Ababa requires Charter 361/2003 and amendments 408/2004 and 1094/2018; 311/2003 is not used. Dire Dawa requires Charter 416/2004 and current urban/rural scope. Harari uses its own regional constitution; neither the Oromia chain nor a uniform town depth is imposed. Sidama, South West, South and Central Ethiopia require their own operative constitutions and the 2023 state-reform concordance; pre-SNNPR scope is not current proof. Contested ET99 creates no state.
+
+The federal 1995 Gazette articles 49–52 are historical numbering. The retained December 2026 amendment transcription maps old 49 to consolidated 48 and old 50–52 to 49–51, and inserts a new local-administration provision after old 50(4). The original amendment scan pages 6, 7 and 22 were visually checked against the 1995 text and the separate transcription: old 49 becomes consolidated 48; old 50–52 become 49–51. Old 49 gains the federal-city title and Dire Dawa provisions; old 50 gains a new paragraph 5 supporting region-specific local administrations. This does not impose a universal zone/woreda/town chain. The whole-city classifications use their own charter scope, reaffirmed by the 2023 executive laws; lower urban tiers remain held. The separate transcription is not used as an authenticated consolidated Gazette.
+
+Legal-text sources: [Federal Constitution](https://fjli.gov.et/Tedocs/E83/C/PROCLAMATION%20OF%20THE%20CONSTITUTION%20OF%20THE%20FEDERAL%20DEMOCRATIC%20REPUBLIC%20OF%20ETHIOPIA.pdf), [official regional/charter index](https://fjli.gov.et/Tedocs/E83C.php), [Oromia 195/2015](https://bssco.gov.et/seera/labsii/Labsii%20lak%20195%20bara%202008.pdf), [December amendment scan](https://newbusinessethiopia.com/wp-content/uploads/2026/12/Ethiopia-Constitutional_Amendment_Dec3-2026.pdf). The source registry `et_model_v6x.sources.json` records each cited source's URL, size, SHA-256 and licence; the source bodies are kept outside this repository. Copyright Proclamation 410/2004 art. 5(b) covers official legal texts, not ESS tables or geometry.
+
+Ethiopia's parent-link gate stays at 0 of 7. This package sets none of those seven links, and the ledger does not list them separately. A future positive structural decision requires the actual immediate unit and county chain with an own open point, not the absence of a municipal row. No current city link or scope is inferred from a zone item.
+
+## Ethiopia: independent statistical town categories and Sheka and Gedeo zones (et_finish3_v6x)
+
+I distinguish a statistical settlement category from municipal incorporation. The Ethiopia regional model above and the plan section “ET — proposed regional variants and county-table resolution” apply. The exact per-field bars are retained in the accompanying ledger decisions: an own legal/category record or documented official statistical/settlement class with an independent same-scope binding can prove type and local type; only an entire current official branch can prove depth.
+
+106 existing physical settlements use the ESS July2023 Town column after exact original GeoNames name/alias and independent own-place and category corroboration. Korem (38669) and Alamata (164686) lie in archived COD ADM1 ET99 (Contested), rather than their stored Tigray state; both retain their contested-state hold. They use town / ከተማ; the bilingual urban legal text supplies terminology only, not incorporation. Their levels remain unresolved. Abomsa is rejected: its stored native is generic petition text and the roster town is in a different state. The three previously reviewed territorial classifications and two own-item fills are retained without converting a territory into its seat.
+
+Sheka Zone is added in counties at administrative district / ዞን /2. Southwest Constitution articles47(1)(c),86(1) and the own current five-member roster bind the original COD-AB ET1101 extent; Tepi/town is only a descriptor variant. Its point is its own GeoNames11750820 ADM2 point strictly inside the valid original polygon. Tippi links to this county with a conservative clearance of at least2km. Gedeo county18501 uses its own GN7670732 ADM2 point and complete13-member own roster; Bule town is explicitly internal to Bule woreda. South Ethiopia Constitution English45(1)(C),46(1) and Amharic83(1) prove the full region-to-zone branch. Irgachefe links with2168.95m clearance; Dila is rejected at784.61m. The historical cities key remains unchanged in identity; no redirect or table move is performed. Wolayita, Jimma and Metekel are withheld for current scope conflicts; containment does not cure them.
+
+20 missing towns use their own item and linked own article names/native spellings, exact GN code, own licensed point and current state boundary, with duplicate checks. No addition needs P1705 or a complete depth chain; no population is copied. Raw H stays0/7; no absence waiver is adopted. Population and unresolved dossiers remain open.
+
+[Official regional legal index](https://fjli.gov.et/Tedocs/E83C.php); [Sheka current roster](https://en.wikipedia.org/wiki/Sheka_Zone). The source registry records URL, retrieval time, status, size, SHA-256 and licence; retained source files remain outside the repository.
