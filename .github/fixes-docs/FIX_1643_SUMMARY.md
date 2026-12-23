@@ -158997,3 +158997,66 @@ I give 35 more Chinese places their 2020 census population. China goes from 2,60
 **Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 13 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
 
 The [cn_pop19_v6x ledger](ledgers/cn_pop19_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 53 more 2020 census populations, for cities listed twice and urban districts
+
+I give 53 more Chinese places their 2020 census population. China goes from 2,644 to 2,697 places with a dated population, out of 4,590.
+
+**40 cities that appear twice.** Each of these cities has two rows with the same Wikidata item, and neither had a dated population. The dated figure goes on the newer row, which describes the whole city and sits under its parent city. The older row is unchanged and stays as a known duplicate until v7. The older rows often hold a small, town-sized figure with no year. The dated 2020 Wikidata counts of every official unit in the parent city add up exactly to the printed census total. For 陆丰, 新民 and 库尔勒 the exact total covers two neighbouring cities, or a prefecture and the separately governed city inside it. 泰安's bulletin prints a lower number for 新泰 (1,272,698) because it lists three special zones apart. Its six official units add up exactly to the printed 5,472,217 only with 新泰's whole count, 1,338,254.
+
+| Newer row, now dated | City | 2020 census | Older row, unchanged | Its figure |
+|---|---|---|---|---|
+| 157480 | 廉江 | 1,363,470 | 19821 廉江 | 100,341 |
+| 157482 | 吴川 | 907,354 | 20230 吴川 | 104,168 |
+| 157512 | 陆丰 | 1,235,827 | 19468 东海 | 264,709 |
+| 157522 | 阳春 | 875,896 | 20341 阳春 | 153,547 |
+| 157548 | 普宁 | 1,998,619 | 19996 普宁 | 874,954 |
+| 157633 | 都匀 | 529,688 | 19487 都匀 | 198,516 |
+| 157855 | 尚志 | 463,358 | 20070 尚志 | 463,358 |
+| 157936 | 绥芬河 | 114,564 | 20140 绥芬河 | 114,564 |
+| 157944 | 北安 | 308,237 | 19336 北安 | 436,444 |
+| 157955 | 肇东 | 666,532 | 20431 肇东 | 666,532 |
+| 158143 | 大冶市 | 871,214 | 19440 大冶 | 347,406 |
+| 158172 | 枣阳 | 888,794 | 20414 枣阳 | 184,509 |
+| 158180 | 钟祥市 | 868,897 | 20455 钟祥市 | 108,883 |
+| 158187 | 安陆 | 498,356 | 19282 安陆 | 71,198 |
+| 158342 | 冷水江 | 329,912 | 19809 冷水江 | 115,399 |
+| 158343 | 涟源 | 862,099 | 19824 涟源 | 66,501 |
+| 158624 | 新民 | 565,634 | 20302 新民 | 74,139 |
+| 158633 | 瓦房店 | 905,082 | 20206 瓦房店 | 250,591 |
+| 158634 | 庄河 | 742,496 | 20464 庄河 | 80,384 |
+| 158659 | 凤城 | 469,376 | 19504 凤城 | 120,514 |
+| 158703 | 北票 | 439,998 | 19333 北票 | 154,999 |
+| 158704 | 凌源 | 540,832 | 19843 凌源 | 91,418 |
+| 158710 | 兴城 | 490,300 | 20293 兴城 | 98,968 |
+| 158818 | 韩城 | 383,097 | 19595 韩城 | 58,049 |
+| 158819 | 华阴市 | 205,119 | 19667 华阴 | 205,119 |
+| 158956 | 新泰 | 1,338,254 | 20306 新泰 | 222,459 |
+| 158957 | 肥城 | 894,115 | 19501 肥城 | 77,606 |
+| 159070 | 介休 | 432,095 | 19722 介休 | 77,178 |
+| 159398 | 个旧 | 419,314 | 19552 个旧 | 136,135 |
+| 159468 | 余姚市 | 1,254,032 | 20411 余姚 | 114,177 |
+| 159486 | 海宁 | 1,076,199 | 19591 海宁 | 70,171 |
+| 159498 | 诸暨 | 1,218,072 | 20467 诸暨 | 110,721 |
+| 159505 | 兰溪 | 574,801 | 19801 兰溪 | 73,706 |
+| 159506 | 义乌 | 1,859,390 | 20383 义乌 | 1,481,384 |
+| 159507 | 东阳 | 1,087,950 | 19481 东阳 | 130,387 |
+| 159525 | 温岭 | 1,416,199 | 20219 温岭 | 67,433 |
+| 159526 | 临海 | 1,114,146 | 19844 临海 | none |
+| 159709 | 满洲里 | 150,508 | 19903 满洲里 | 54,808 |
+| 159734 | 乌兰浩特 | 356,035 | 20203 乌兰浩特 | 165,846 |
+| 159886 | 库尔勒 | 779,352 | 19779 库尔勒 | 549,324 |
+
+19468 is the town of 东海, which carries 陆丰's item by mistake. I leave it as it is here.
+
+**13 urban districts with their own printed line.** A census bulletin prints the same number beside the district's name. They are 下花园, 崇礼, 鹰手营子矿区, 江岸, 江汉, 硚口, 东西湖, 汉南, 吴江, 洪泽, 大丰, 岚山, 石拐. Some of these bulletins count development zones apart. I judge from where the districts lie that no zone takes people from them. In 武汉, Wikidata's figures move the zones' people into other districts and leave these five unchanged. I read the tables for 洪泽, 大丰, 石拐 and 岚山 by eye, and every line of each adds up exactly to its printed total.
+
+**How each row is matched.** I match the official name, class and province, and the item's full official code. The stored point and the item's own point both lie inside the unit's outline.
+
+**What changes.** 36 rows already had the right figure and get its year. 10 were empty. 7 had a different figure, which the 2020 count replaces: 159468 余姚市 (114,177 to 1,254,032), 159498 诸暨 (110,721 to 1,218,072), 158957 肥城 (77,606 to 894,115), 158180 钟祥市 (108,883 to 868,897), 159505 兰溪 (73,706 to 574,801), 158624 新民 (74,139 to 565,634), 158342 冷水江 (115,399 to 329,912).
+
+**Left out.** 海门 and 龙海, because I couldn't confirm that the item's point lies inside the unit. 景洪, because I haven't matched its prefecture's printed total to a saved document yet.
+
+**Sources.** Every stored value is from the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) item. The 34 census documents are all copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a number.
+
+The [cn_pop20_v6x ledger](ledgers/cn_pop20_v6x.jsonl) lists every row. No identity fields or migration events change.
