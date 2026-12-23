@@ -158813,3 +158813,17 @@ I give 325 Chinese places their 2020 census population. China goes from 1,270 to
 **Held back.** I left out 21 confirmed rows. Ten are districts in cities whose table counts a development zone apart, so the figure may not cover the whole district. Ten more are left out because a zone listed apart may have been cut from them, or the table's zones need a closer look, such as 永登 beside Lanzhou New Area. The last, 158428 宝应, has a second row for the same county.
 
 The [cn_pop9_v6x ledger](ledgers/cn_pop9_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 139 more 2020 census populations, mostly urban districts
+
+I give 139 more Chinese places their 2020 census population. China goes from 1,595 to 1,734 places with a dated population, out of 4,590. 93 of them are urban districts.
+
+**Where the figures come from.** This works like #2565. The place's own Wikidata item is on its row in the counties file. I match the two by official name, class, official code and map outline, and use the item's dated 2020 statement. Chinese urban districts are stored as `section / 区` here, so they count as declared units.
+
+**What changes.** 68 rows already had the right figure and get its year. 55 were empty. 16 had a different figure, which the 2020 count replaces: 157098 九龙坡 (78,582 to 1,526,821), 19521 涪陵 (156,753 to 1,115,016), 20385 永川 (192,954 to 1,148,896), 19604 合川 (377,213 to 1,245,294), 158421 阜宁县 (33,754 to 794,036), 20041 日喀则 (80,000 to 798,153), 19327 北碚 (247,702 to 834,887), 157103 黔江 (8,773 to 487,281), 159509 柯城 (902,767 to 528,847), 157295 芗城 (973,197 to 638,060), 158572 铁东 (511,574 to 313,650), 157506 平远 (94,291 to 190,482), 157649 海棠 (24,252 to 113,481), 157650 吉阳 (515,679 to 447,322), 158656 振安 (253,786 to 189,995), 159795 巴宜 (21,400 to 84,254).
+
+**Sources.** The stored value is always the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. A 2020 census document prints the same number for the same unit. I used 43 documents: 18 official bulletins and yearbook pages, 4 copies posted on The Paper and Sohu, and 21 local bulletins reposted by 红黑统计公报库 (tjgb.hongheiku.com), which confirm 41 of the rows. For 69 rows the table is an image, so I read it by eye, and the parts of each table add up to its printed total. The documents only confirm a number.
+
+**Held back.** Some cities count a development zone apart from their districts, so a district's figure may not cover the whole district. I hold the districts of every such city, and of cities whose own table I couldn't find. That leaves out 106 districts whose number was confirmed, in cities such as Suzhou, Lanzhou and Nanjing.
+
+The [cn_pop10_v6x ledger](ledgers/cn_pop10_v6x.jsonl) lists every row. No identity fields or migration events change.
