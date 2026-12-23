@@ -159197,7 +159197,7 @@ I clear the 2020 population of 25 Chinese districts, counties and county-level c
 
 **How I know.** Each stored figure is exactly the number printed for the place, with the zone counted separately. For the 14 places in Henan, that is the province's 2020 census yearbook. For the other 11, it is the city's census bulletin; I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com), and five of those tables are images read by machine. I then looked up each zone's streets in the civil affairs town list to see which place holds them. 阿拉善左旗's bulletin names the zone and its growth but not its count.
 
-**How I looked.** I compared the streets of all 124 zones in the statistics codes with every dated Chinese row. 沅江 also holds a street of a zone, but its city's bulletin counts that zone inside 南县, so I can't say its figure is too low and I leave it.
+**How I looked.** I compared the streets of all 124 zones in the statistics codes with every dated Chinese row. 沅江 also holds a street of a zone, but its city's bulletin counts that zone inside 南县, so I can't say its figure is too low and I leave it. I didn't check rows whose population has no year. 宣州 (157243) is one of them: its city's bulletin takes two of its streets out and counts them in the zone, so its 671,209 must not be given the year 2020.
 
 **Limits.** The two street lists are third-party copies and may be newer than 2020. Some streets of a zone aren't in the civil affairs list, and some zones reach into more than one place, so I don't add a zone's people to any figure. The rows stay empty until a count for the whole place is found.
 
