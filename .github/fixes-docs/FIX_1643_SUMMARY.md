@@ -159160,32 +159160,45 @@ I give 21 more Chinese places their 2020 census population. China goes from 2,71
 
 The [cn_pop22_v6x ledger](ledgers/cn_pop22_v6x.jsonl) lists every row. No identity fields or migration events change.
 
-## China: 14 district populations cleared because a development zone is left out
+## China: 25 populations cleared because a development zone is left out
 
-I clear the 2020 population of 14 Chinese districts, because each figure leaves out people who live in the district. China goes from 2,739 to 2,725 places with a dated population, out of 4,590.
+I clear the 2020 population of 25 Chinese districts, counties and county-level cities, because each figure leaves out people who live there. China goes from 2,739 to 2,714 places with a dated population, out of 4,590.
 
-**What was wrong.** Some cities count a development zone on a line of its own in the census table. The zone's streets still belong to a district, so that district's printed figure is too low. Earlier packages dated these 14 rows before I checked for this.
+**What was wrong.** Some census tables count a development zone separately. The zone's streets still belong to a district or county, so the figure printed for that place is too low. Earlier packages dated these rows before I checked for this.
 
-| Row | District | Figure cleared | Zone counted apart | Its people | Its streets and towns in this district |
+| Row | Place | Figure cleared | Zone counted apart | Its people | Its streets and towns in this place |
 |---|---|---|---|---|---|
 | 157156 | 弋江 | 422,620 | 安徽芜湖三山经济开发区 | 184,553 | 5 of 5 |
+| 157248 | 宁国 | 384,644 | 宣城市经济开发区 | 106,576 | 1 of 3 |
+| 157705 | 乐亭 | 389,198 | 河北唐山海港经济开发区 | 98,218 | 1 of 2 |
+| 157782 | 张北 | 308,880 | 张家口市察北管理区 | 16,915 | 2 of 7 |
 | 157899 | 龙凤 | 290,827 | 大庆高新技术产业开发区 | 233,779 | 1 of 2 |
 | 157965 | 中原 | 962,642 | 郑州高新技术产业开发区 | 546,226 | 2 of 5 |
+| 157975 | 新郑 | 1,172,237 | 郑州航空港经济综合实验区 | 621,382 | 4 of 15 |
 | 157989 | 涧西 | 509,962 | 洛阳高新技术产业开发区 | 208,845 | 2 of 3 |
 | 158001 | 新华 | 336,957 | 平顶山市城乡一体化示范区 | 128,195 | 2 of 4 |
 | 158002 | 卫东 | 315,705 | 平顶山高新技术产业开发区 | 53,555 | 1 of 2 |
+| 158006 | 叶县 | 702,345 | 平顶山高新技术产业开发区 | 53,555 | 1 of 2 |
 | 158011 | 文峰 | 386,084 | 安阳高新技术产业开发区 | 193,017 | 3 of 3 |
+| 158030 | 原阳 | 542,849 | 新乡市平原城乡一体化示范区 | 206,350 | 6 of 6 |
 | 158047 | 华龙 | 607,028 | 濮阳经济技术开发区 | 260,477 | 6 of 7 |
 | 158061 | 召陵 | 400,875 | 漯河经济技术开发区 | 98,176 | 2 of 2 |
 | 158072 | 卧龙 | 866,748 | 南阳高新技术产业开发区 | 226,911 | 2 of 3 |
 | 158084 | 梁园 | 631,325 | 豫东综合物流产业聚集区 | 139,093 | 2 of 3 |
 | 158084 | 梁园 | 631,325 | 河南商丘经济开发区 | 176,334 | 3 of 3 |
+| 158090 | 虞城 | 972,091 | 豫东综合物流产业聚集区 | 139,093 | 1 of 3 |
 | 158113 | 驿城 | 756,859 | 河南驻马店经济开发区 | 268,684 | 1 of 5 |
+| 158192 | 江陵 | 278,192 | 荆州经济技术开发区 | 190,084 | 1 of 4 |
+| 158429 | 仪征 | 532,571 | 扬州经济技术开发区 | 238,785 | 1 of 5 |
 | 159664 | 九原 | 245,190 | 包头稀土高新技术产业开发区 | 184,127 | 2 of 3 |
 | 159683 | 科尔沁 | 718,665 | 通辽经济技术开发区 | 203,143 | 5 of 5 |
+| 159746 | 东乌珠穆沁 | 70,610 | 乌拉盖管理区管委会 | 23,466 | 1 of 4 |
+| 159754 | 阿拉善左旗 | 176,744 | 内蒙古阿拉善高新技术产业开发区 | not printed | 1 of 1 |
 
-**How I know.** For the ten Henan districts, the province's 2020 census yearbook prints the district and the zone on separate lines. For 弋江, 龙凤, 九原 and 科尔沁, the city's census bulletin does; I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com), and three of those tables are images read by machine. I then looked up each zone's streets in the civil affairs town list to see which district holds them.
+**How I know.** Each stored figure is exactly the number printed for the place, with the zone counted separately. For the 14 places in Henan, that is the province's 2020 census yearbook. For the other 11, it is the city's census bulletin; I read copies posted by 红黑统计公报库 (tjgb.hongheiku.com), and five of those tables are images read by machine. I then looked up each zone's streets in the civil affairs town list to see which place holds them. 阿拉善左旗's bulletin names the zone and its growth but not its count.
 
-**Limits.** The two street lists are third-party copies and may be newer than 2020. Some streets of a zone aren't in the civil affairs list, and some zones reach into more than one district, so I don't add a zone's people to a district's figure. The rows stay empty until a count for the whole district is found.
+**How I looked.** I compared the streets of all 124 zones in the statistics codes with every dated Chinese row. 沅江 also holds a street of a zone, but its city's bulletin counts that zone inside 南县, so I can't say its figure is too low and I leave it.
+
+**Limits.** The two street lists are third-party copies and may be newer than 2020. Some streets of a zone aren't in the civil affairs list, and some zones reach into more than one place, so I don't add a zone's people to any figure. The rows stay empty until a count for the whole place is found.
 
 The [cn_zone_v6x ledger](ledgers/cn_zone_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
