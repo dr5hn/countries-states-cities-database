@@ -158863,3 +158863,19 @@ I give 245 more Chinese places their 2020 census population. China goes from 2,0
 **Held back.** Cities whose units don't add up to the printed total stay undated for now, such as Wuhan, Xi'an and Suzhou.
 
 The [cn_pop12_v6x ledger](ledgers/cn_pop12_v6x.jsonl) lists every row. No identity fields or migration events change.
+
+## China: 109 more 2020 census populations, counties, cities and prefectures
+
+I give 109 more Chinese places their 2020 census population. China goes from 2,338 to 2,447 places with a dated population, out of 4,590. 16 of them are urban districts, 9 are prefectures and the rest are counties, banners and county-level cities.
+
+**How each figure is proved.** This works like #2568. The dated 2020 Wikidata counts of every official district and county in a city add up exactly to the city's printed census total. So nothing is left over for a development zone, and each count covers its whole unit. A prefecture row gets that printed total itself. The ledger lists every unit, item and count behind each sum. Most of these places don't have their own number printed in a document I hold. 8 of them do, with the same number.
+
+**How each row is matched.** Earlier packages covered places whose item is on their row in the counties file. 56 of these have that too, and 20 rows carry the item themselves. The others have no item recorded in either file. For every row, I match the official name, class and province, and the item's full official code. The stored point and the item's own point must both lie inside the unit's outline. I don't add the items to the rows here.
+
+**What changes.** 37 rows already had the right figure and get its year. 60 were empty. 12 had a different figure, which the 2020 count replaces: 159376 江城 (814,688 to 111,033), 157856 五常 (94,786 to 724,705), 158716 大通 (6,902 to 403,368), 157645 秀英 (290,000 to 567,108), 158657 宽甸 (70,867 to 334,636), 159374 景谷 (13,692 to 277,417), 158606 敦化 (148,844 to 392,486), 157949 兰西 (73,706 to 308,684), 157358 张家川 (62,497 to 244,406), 158607 珲春 (77,028 to 239,359), 157868 富裕 (75,147 to 224,040), 157877 城子河 (98,188 to 69,951).
+
+**Sources.** Every stored value is the place's own [Wikidata CC0](https://creativecommons.org/publicdomain/zero/1.0/) statement dated 2020. The totals come from 42 census bulletins and table images, all of them copies posted by 红黑统计公报库 (tjgb.hongheiku.com). They only confirm a total.
+
+**Held back.** I leave out rows whose item has two different 2020 counts, rows whose figure is already dated on another row, and cities stored twice.
+
+The [cn_pop13_v6x ledger](ledgers/cn_pop13_v6x.jsonl) lists every row. No identity fields or migration events change.
