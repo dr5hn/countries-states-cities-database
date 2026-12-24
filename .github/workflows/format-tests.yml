@@ -253,8 +253,8 @@ jobs:
           (
             cd bin
             php console export:json
-            # Every converter reads the same finished JSON, and PLIST also needs the
-            # CSV. Run them as three chains of similar length, one process each.
+            # YAML and the other converters read the same finished JSON. Bound
+            # concurrency to two export processes and keep CSV before PLIST.
             (
               php console export:yaml
               cd ..
@@ -262,21 +262,16 @@ jobs:
             ) &
             yaml_pid=$!
             (
-              for command in export:xml export:mongodb export:sql-server; do php console "$command"; done
-            ) &
-            xml_pid=$!
-            (
-              php console export:csv
+              for command in export:csv export:xml export:mongodb export:sql-server; do php console "$command"; done
               python3 scripts/export/json_to_toon.py
               cd ..
               python3 bin/scripts/export/export_plist.py
               python3 bin/scripts/export/json_to_parquet.py --tables cities counties
             ) &
-            csv_pid=$!
+            other_pid=$!
             status=0
             wait "$yaml_pid" || status=$?
-            wait "$xml_pid" || status=$?
-            wait "$csv_pid" || status=$?
+            wait "$other_pid" || status=$?
             exit "$status"
           ) &
           export_pid=$!
