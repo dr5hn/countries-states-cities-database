@@ -159334,3 +159334,13 @@ No name, point, item or translation changes, and no row is added or removed. The
 **Added.** I add 8 missing towns: Ramdurg, Baraily, Armur, Mahidpur, Gotegaon, Gobindgarh, Byasanagar, Tilda Newra. GeoNames gives each one the 2011 census figure for the town plus its outgrowth. I store the town's own census count, with 2011 as its year. The census code leads to the council and district in the Local Government Directory. New ids run from 227840 to 227847.
 
 Nothing else changes. The in_fix_v6x ledger holds the proof for each row.
+
+## China: 15 more census populations and 4 points (cn_last_v6x)
+
+I give 15 Chinese places their 2020 census population: 铜官、郊区、叶集、龙湖、南海、观山湖、赤水、黔西、东山、兴山、东湖、濂溪、万柏林、水富、兴宁. China goes from 2,711 to 2,726 places with a dated population, out of 4,590.
+
+**Proof.** Each number is the place's own 2020 count on Wikidata, on the item that carries its full official code. In every city, the 2020 counts of all its official districts and counties add up exactly to the city's printed census total, so no development zone is left out. For 万柏林 the check is the Taiyuan table on Chinese Wikipedia, which adds up to 5,304,061.
+
+**Points.** I move 4 points that lay outside their district: 铜官、郊区、东湖、濂溪. The point for 铜官 is its Wikidata item's own, and the other three are OpenStreetMap's centre of the district. The other 11 stored points lie inside their district's OpenStreetMap outline.
+
+The cn_last_v6x ledger holds the proof for each row.
