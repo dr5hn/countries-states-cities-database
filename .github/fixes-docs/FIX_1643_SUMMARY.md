@@ -159272,3 +159272,15 @@ I add the year 2011 to 487 Indian towns whose stored population is exactly the 2
 **What I left out.** 128 matches are held: towns that two of our rows match, rows stored as a village, district or section, councils formed after 2011 whose area may differ, points more than 75 km from their district's point, and a few names that only look alike, such as Krishnarajasagara and Krishnarajanagara. Where the census lists a town both alone and with its outgrowth, only the figure for the town alone counts here.
 
 No name, point, population, item or translation changes, and no row is added or removed. The in_date2_v6x ledger holds the proof and hashes for each row.
+
+## India: 46 town points moved onto the town (in_points_v6x)
+
+I move 46 Indian towns whose stored point was 5 km or more from the town. The largest are Jaipur (23 km), Meerut (7 km), Bareilly (7 km), Warangal (26 km), Bokaro (16 km), Nanded (33 km). Many of the old points sat near the middle of the district instead.
+
+**Proof.** Each row is tied to one GeoNames place in its state: the name matches and the stored population is exactly the same, or the row's own Wikidata item is that town and the populations are within 10%. A second source puts the town within 5 km of the GeoNames point: the row's own Wikidata item for 29 rows, an OpenStreetMap settlement for the other 17. OpenStreetMap is only a check and supplies no value.
+
+**Left alone.** 29 more rows wait: 57677 Amethi, 57835 Balangir, 58119 Balaghat, 58183 Champawat, 131514 Chemmumiahpet, 132168 Indapur, 132388 Kanuru, 132543 Kodoli, 132582 Koregaon, 132844 Mahabaleshwar, 133185 Navelim, 133192 Nawada, 133351 Panna, 133408 Pennathur, 133488 Pratapgarh, 133493 Puduvayal, 133809 Sarupathar, 133810 Sarwar, 133834 Secunderabad, 133858 Sheikhpura, 133910 Shajapur, 134109 Tamenglong, 134120 Tawang, 134283 Uniara, 142028 Monoharpur, 147509 Mahrajganj, 147524 Musafirkhana, 147913 Talode, 166854 Araria. For some no second source agreed. For others the stored point is on a different place with the same name, so the row may mix two places.
+
+**Duplicates.** 131551 Chikkaballapur and 133598 Ramanagara now sit beside older rows for the same towns, 131547 Chik Ballapur and 131616 Closepet. Both pairs stay until the next major version.
+
+Only `latitude` and `longitude` change. The in_points_v6x ledger holds the proof for each row.
