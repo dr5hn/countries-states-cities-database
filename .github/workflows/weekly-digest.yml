@@ -38,6 +38,9 @@ jobs:
 
             const now = new Date();
             const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+            // The changelog looks back two weeks, so a late run or a failed file lookup cannot lose an entry. Pull
+            // requests it already lists are skipped by number.
+            const changelogSince = new Date(now.getTime() - 14 * 24 * 60 * 60 * 1000);
 
             // Get open PRs (paginated)
             let openPRs = [];
@@ -60,18 +63,21 @@ jobs:
             const stalePRs = openPRs.filter((pr) => pr.labels.some((l) => l.name === 'stale')).length;
             const newPRs = openPRs.filter((pr) => new Date(pr.created_at) > weekAgo).length;
 
-            // Get merged PRs this week
-            const { data: closedPRs } = await github.rest.pulls.list({
+            // Get merged PRs. Read every page until one reaches back past the changelog window: a busy week has more
+            // than 100, and a pull request is never updated before it is merged.
+            const closedPRs = await github.paginate(github.rest.pulls.list, {
               owner, repo,
               state: 'closed',
               sort: 'updated',
               direction: 'desc',
               per_page: 100,
+            }, (res, done) => {
+              if (res.data.some((pr) => new Date(pr.updated_at) < changelogSince)) done();
+              return res.data;
             });
 
-            const mergedThisWeek = closedPRs.filter(
-              (pr) => pr.merged_at && new Date(pr.merged_at) > weekAgo
-            );
+            const mergedSince = (since) => closedPRs.filter((pr) => pr.merged_at && new Date(pr.merged_at) > since);
+            const mergedThisWeek = mergedSince(weekAgo);
 
             // Top contributors
             const contributorCounts = {};
@@ -100,45 +106,60 @@ jobs:
               existingContent = fs.readFileSync(changelogPath, 'utf8');
             }
 
+            // GitHub cannot list the files of a pull request whose diff is too large to generate (#2023, #2026). Compare
+            // the contributions/ folder before and after its merge commit instead, which needs no diff.
+            const dataFilesFromTrees = async (pr) => {
+              const { data: commit } = await github.rest.git.getCommit({ owner, repo, commit_sha: pr.merge_commit_sha });
+              const folder = async (sha) => {
+                const { data } = await github.rest.git.getTree({ owner, repo, tree_sha: `${sha}:contributions`, recursive: '1' });
+                if (data.truncated) throw new Error('the contributions/ listing was cut short');
+                return new Map(data.tree.filter((f) => f.type === 'blob').map((f) => [`contributions/${f.path}`, f.sha]));
+              };
+              const before = await folder(commit.parents[0].sha);
+              const after = await folder(pr.merge_commit_sha);
+              return [...after].filter(([name, sha]) => before.get(name) !== sha)
+                .map(([filename]) => ({ filename, status: before.has(filename) ? 'modified' : 'added' }));
+            };
+
             const entries = [];
-            for (const pr of mergedThisWeek) {
+            for (const pr of mergedSince(changelogSince)) {
               // Skip if already in changelog
               if (existingContent.includes(`#${pr.number}]`)) continue;
 
               // Get changed files for this PR
               let dataFiles;
               try {
-                const { data: files } = await github.rest.pulls.listFiles({
+                // Every page: evidence files under .github/ come before contributions/ and can fill the first 100
+                const files = await github.paginate(github.rest.pulls.listFiles, {
                   owner, repo,
                   pull_number: pr.number,
                   per_page: 100,
-                });
+                }).catch(() => dataFilesFromTrees(pr));
                 dataFiles = files.filter(
                   (f) => f.filename.startsWith('contributions/') && f.filename.endsWith('.json')
                 );
-              } catch {
+              } catch (err) {
+                core.warning(`Could not read the files of #${pr.number}, so it is not in the changelog yet: ${err.message}`);
                 continue;
               }
 
               if (dataFiles.length === 0) continue;
 
               // Analyse changes
-              const changes = { cities: { added: 0, modified: 0 }, states: { added: 0, modified: 0 }, countries: { added: 0, modified: 0 } };
+              const changes = Object.fromEntries(
+                ['cities', 'counties', 'states', 'countries', 'postcodes'].map((k) => [k, { added: 0, modified: 0 }])
+              );
               const locations = new Set();
 
               for (const file of dataFiles) {
-                let entityType = null;
-                const lower = file.filename.toLowerCase();
-                if (lower.includes('cities')) entityType = 'cities';
-                else if (lower.includes('states')) entityType = 'states';
-                else if (lower.includes('countries')) entityType = 'countries';
-                if (!entityType) continue;
+                const entityType = file.filename.split('/')[1];   // contributions/<type>/<file>.json
+                if (!Object.hasOwn(changes, entityType)) continue;
 
                 if (file.status === 'added') changes[entityType].added++;
                 else if (file.status === 'modified') changes[entityType].modified++;
 
-                // Extract country code from city file path (e.g. contributions/cities/US.json → US)
-                const ccMatch = file.filename.match(/cities\/([A-Z]{2})\.json/i);
+                // Extract country code from city file path (e.g. contributions/cities/US.json → US); counties and postcodes too
+                const ccMatch = file.filename.match(/(?:cities|counties|postcodes)\/([A-Z]{2})\.json/i);
                 if (ccMatch) locations.add(ccMatch[1].toUpperCase());
               }
 

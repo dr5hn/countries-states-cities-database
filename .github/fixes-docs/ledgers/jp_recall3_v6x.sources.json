@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "ledger": "jp_recall3_v6x",
+  "master": "49df5e51c7a9bc3fcba3b03fc0c6d587e1c9d454",
+  "ledger_sha256": "2272fa9c5c60b1eb3896d7ff5ff22f3214af8acd65bf3e5f47af9b91e759f72a",
+  "counts": {
+    "added": 82,
+    "sections": 7,
+    "localities": 75,
+    "held": 0,
+    "population": 59,
+    "wikidata": 5,
+    "recall_before": 1102,
+    "recall_after": 1184,
+    "preserved_pairings": 1102,
+    "id_low": 213571,
+    "id_high": 213652
+  },
+  "source_path_base": ".",
+  "licensing": "GeoNames CC BY 4.0 names/points; Digital Agency ABR PDL1.0 / CC BY 4.0 names/codes/categories; e-Stat Government Standard Terms 2.0 / CC BY 4.0 census and check-only geometry; Wikidata CC0 labels/items/sitelink titles; Japanese law Copyright Act art.13.",
+  "attribution": "Derived selections from GeoNames, Digital Agency ABR (mt_town_all.csv retained snapshot), Statistics Bureau of Japan 2020 Population Census table 2 (2020-10-01), Wikidata. Coordinates padded and rows selected; no implication of official endorsement.",
+  "limitations": "Optional discovery is not exhaustive. No absence of Wikipedia/Wikidata claim. Census counts with split, combined, suppressed or ambiguous named scopes remain empty. No municipality totals copied.",
+  "sources": {
+    "runs/specs/top15/jp_recall3_fix/sources/ABR/abr_all_s3.zip": {
+      "url": "https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip",
+      "retrieved_at": "2026-12-15T20:35:01.269310+00:00",
+      "status": 200,
+      "size": 11546170,
+      "sha256": "17ca4f946a70c2c0c8c337cc8d3a2e344aac99a35163ce21bf9b426bc540a58f"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11387772.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11387772.json",
+      "retrieved_at": "2026-12-18T16:19:51.372950+00:00",
+      "status": 200,
+      "size": 7343,
+      "sha256": "42d78198bef8ad2eefde559178796073443213368a07e91dbfb25f686f57f91d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11434696.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11434696.json",
+      "retrieved_at": "2026-12-18T16:19:57.673002+00:00",
+      "status": 200,
+      "size": 6890,
+      "sha256": "9a32c7570a0dee38a035ae8dee750f772e9b271dbfd0a6a967dc746146b040c0"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11511538.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11511538.json",
+      "retrieved_at": "2026-12-18T16:20:02.484990+00:00",
+      "status": 200,
+      "size": 6780,
+      "sha256": "bea16c1759d1d504c2a6101f68febaaeefffd4b49ba027a0edfb46e29446f02d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q1153788.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1153788.json",
+      "retrieved_at": "2026-12-18T16:20:04.117346+00:00",
+      "status": 200,
+      "size": 11132,
+      "sha256": "74277edf9c515c9e1af3a2fd1ebd173998f8d604a12b7a5f95af82f8661a48a8"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11539553.json": {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q11539553.json",
+      "retrieved_at": "2026-12-18T16:20:05.659366+00:00",
+      "status": 200,
+      "size": 3630,
+      "sha256": "36ebf7e6d49b725ff5b3ef7ad1e0416da2ea1b4fd078de4d01a55de1c45e0fe9"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_01.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163094&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:28.794597+00:00",
+      "status": 200,
+      "size": 2332558,
+      "sha256": "bb36bd3645a0772d388cd33810e1df1231f647428f8e660ed23875e4fa0a3d36"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_05.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163154&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:26.216653+00:00",
+      "status": 200,
+      "size": 429245,
+      "sha256": "299efb6927e6422c6d920e4cff38eeee033a68602f2e4f25e5916739434fe3b7"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_06.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163169&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:26.138232+00:00",
+      "status": 200,
+      "size": 438474,
+      "sha256": "c9295081fc55aa751d14493986a19f93d694ba8cf71ca82d55d7f7bf828d08cc"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_07.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163184&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:27.041070+00:00",
+      "status": 200,
+      "size": 657677,
+      "sha256": "989b5e377476ca9fd8e3370b9d936e0def62fb01e82ad96c0741f80920324a18"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_09.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163214&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:29.885422+00:00",
+      "status": 200,
+      "size": 249209,
+      "sha256": "9a6ad8697bb3b1ec3552b638f8be6ebc8639e1a1d01e2a9c43014e7d46b1cb8d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_10.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163229&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:30.206299+00:00",
+      "status": 200,
+      "size": 230257,
+      "sha256": "6eca086f72e470c567f4b5b6fb8a35efea5058e25887b9d1f80aaba54ef12e99"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_11.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163244&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:31.422424+00:00",
+      "status": 200,
+      "size": 629451,
+      "sha256": "f5c2f44260c9237689ad3a67f5219b625aa64a48846d583b40fedf056050be30"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_12.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163259&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:32.998302+00:00",
+      "status": 200,
+      "size": 585853,
+      "sha256": "354b9276a674a166f2d80fe698173ff264d734a1bb3c4d0a462c012a0cf2ff29"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_13.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163274&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:31.954118+00:00",
+      "status": 200,
+      "size": 629362,
+      "sha256": "2c6f521e9486001c33c2a0e8c7a5e979307abb697e02577a0f49ab70cc1ee7f4"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_14.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163289&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:34.390120+00:00",
+      "status": 200,
+      "size": 579707,
+      "sha256": "f479c8159e558ec6456a7a7772688e168070ce15eb6d738568d977aabff98628"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_15.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163304&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:36.179204+00:00",
+      "status": 200,
+      "size": 739356,
+      "sha256": "4bf93c8f1e8c1cdcd3b52200c0a4c575fa5a4ab874a1f77ec5874a3a10461e3f"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_17.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163334&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:35.905408+00:00",
+      "status": 200,
+      "size": 317619,
+      "sha256": "3bebeb3930e6941b668e3f3d894905a2ca25a0dcf1da8b44b68306ff5ea98d17"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_18.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163349&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:36.781532+00:00",
+      "status": 200,
+      "size": 266187,
+      "sha256": "979b915afd75a3507523cad09d729e6a27f5588b8693017ae640ee908e5e501e"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_19.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163364&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:37.832533+00:00",
+      "status": 200,
+      "size": 127830,
+      "sha256": "3e5285c093ac9eca93d949c8b35c975431a3d68da47b3443b4873c1039190da2"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_22.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163409&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:40.175095+00:00",
+      "status": 200,
+      "size": 468649,
+      "sha256": "a980078c2f47c5758afd6d7e3b1ed388bd2bdfdf4f49bcc6d5afb14b8a818716"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_24.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163439&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:40.969636+00:00",
+      "status": 200,
+      "size": 307276,
+      "sha256": "5142647bb0ff96c9a79f2649bf2c41c98e7890397c6f7d4941267f38427aec65"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_27.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163484&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:42.662529+00:00",
+      "status": 200,
+      "size": 964181,
+      "sha256": "200d1d617c846d884538a7e941b2f28a5e5728e15b95154a53d4b325b69f719a"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_28.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163499&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:44.129480+00:00",
+      "status": 200,
+      "size": 985150,
+      "sha256": "e435124378a1da720e1f1a824ada78a701a76f5f326263c97eb6728c8b1b6de2"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_32.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163559&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:45.354698+00:00",
+      "status": 200,
+      "size": 120847,
+      "sha256": "5be29dfb782280c312548115b164f08c2b577c275740e12c627f56fe93ea0531"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_34.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163589&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:48.156736+00:00",
+      "status": 200,
+      "size": 442574,
+      "sha256": "c7f858d41713e7fa0e54cc994083ed3e6c4991b85cadf1386000abfa68dd93ff"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_36.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163619&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:48.155224+00:00",
+      "status": 200,
+      "size": 151634,
+      "sha256": "ae410949fff78c5be4653aec2dc5774462c9fe4e9fd182854231565e6c6a65cd"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_37.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163634&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:49.206231+00:00",
+      "status": 200,
+      "size": 87948,
+      "sha256": "423bb2fbecf2c7719ea166e812efe6de5dde12d108f3cb650711be6556ade99d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_38.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163649&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:51.827282+00:00",
+      "status": 200,
+      "size": 283956,
+      "sha256": "0e50db4fbb02763c7e1ff8ca2e03a3af2dd25aa2cbaac258e2a51fccb9098c3a"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_40.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163679&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:52.256688+00:00",
+      "status": 200,
+      "size": 821550,
+      "sha256": "77f03fcc5c3f3c7e898de9ea3911fa4b69eeeb2533a933e9d37ee916614e6ba8"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_42.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163709&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:52.965015+00:00",
+      "status": 200,
+      "size": 347449,
+      "sha256": "1f94f257c8d6a7fdbd08eb2a248c85ef7547e61c117da91acf287b88e690bea6"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_43.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163724&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:53.242102+00:00",
+      "status": 200,
+      "size": 279168,
+      "sha256": "ea3c4cf09a1f4c91ae4bd39403408a93284a24f02fa7be6245ead81767268241"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_46.csv": {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032163769&fileKind=1",
+      "retrieved_at": "2026-12-18T16:17:55.248791+00:00",
+      "status": 200,
+      "size": 169789,
+      "sha256": "df27893d884d71b0dc24df54105c0e76013718b073f75d798fff3202a4cea2d6"
+    }
+  },
+  "kept_bodies": {
+    "runs/specs/top15/jp_recall3_fix/inputs/buildable_evidence.json": {
+      "size": 176995,
+      "sha256": "b13f237dd4a86fd5a66f52d02602a2d8b5d8b28a118bbbcd538d7bbd347c9be1"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/ABR/abr_all_s3.zip": {
+      "size": 11546170,
+      "sha256": "17ca4f946a70c2c0c8c337cc8d3a2e344aac99a35163ce21bf9b426bc540a58f"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_01.zip": {
+      "size": 16126329,
+      "sha256": "893656e260a455199befed1ac0e2202a9886feb65fc9574bd822c8405e85dc25"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_05.zip": {
+      "size": 6475694,
+      "sha256": "796fa01812c68b9c9ca421632a948eb39d015f7c84563c91759235748153e728"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_06.zip": {
+      "size": 7191893,
+      "sha256": "39747eedf4eedcbb65c432ff4da02b92284d6deedbb8421e27ce5280510b70a7"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_07.zip": {
+      "size": 10357455,
+      "sha256": "13d09db35537ad892c2c280c0f328066925ec1c281d75c1ed666dfbedf565500"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_09.zip": {
+      "size": 3747602,
+      "sha256": "3fa02b4d0f7aaba413823366726db18b29ca327f8073bacfad18244ae59b6c08"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_10.zip": {
+      "size": 4435272,
+      "sha256": "0972490cfcdd6f7f1d800dc0b4cc81684074adec973d2be6d2ad35bb53b5bf89"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_11.zip": {
+      "size": 5797974,
+      "sha256": "8f08dc5c345b9dba600d6092aa208c147235f6b1e811b5c781c87c5aa6ef7331"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_12.zip": {
+      "size": 10199187,
+      "sha256": "c00ef474930bbf53e814d0bef04b699c2d2e06bf0f09fd48a804c0cbe120fd4c"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_13.zip": {
+      "size": 5679981,
+      "sha256": "fefff9196e8d2dd0e089065a37bb30141ff07bac976cae138c42e26acb441886"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_14.zip": {
+      "size": 5041900,
+      "sha256": "82e901cf0e9736ff3a22803c8193419781988cb275579fb97cde1013907dc59c"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_15.zip": {
+      "size": 10286476,
+      "sha256": "86df517101c48078ffed9fab93e0dfa5b67f23a5bd8858a6156b34541a30e689"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_17.zip": {
+      "size": 4720053,
+      "sha256": "c9677f91384237d99ac87282de241ef383ae816d3d42021df723fe5eaa4df671"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_18.zip": {
+      "size": 4824033,
+      "sha256": "99936cafe6514d07e3ac1cdef6dcb605533bcbbb760359b3779050e804505bc6"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_19.zip": {
+      "size": 2812386,
+      "sha256": "90c4600a132565ee7333060428b5ab912608eddcdb015ed89248907ba9df8e6c"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_21.zip": {
+      "size": 10396514,
+      "sha256": "f4dbb688483bfa0bfe78ef4cac8c6443f60b4316f28ada756ba5bef05ac17b92"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_22.zip": {
+      "size": 7652265,
+      "sha256": "937c1f4df0ff4a039f22d3632d62db7cc34bb7c3c3a3a544bde51e0de1bf5a89"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_24.zip": {
+      "size": 7490405,
+      "sha256": "027d352c9dc40201add630f8d7d799394f4177a4211ec8111a1b25296c49dc4c"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_27.zip": {
+      "size": 7179528,
+      "sha256": "e8cede9aed9288c747f97f734bf27f11e51801edcaea1043bd4d5d6bd7a3a351"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_28.zip": {
+      "size": 11502134,
+      "sha256": "66ab3515d562647abbc2914184f295e1973d7171b174e90a05f6f63663f7fc09"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_30.zip": {
+      "size": 4723427,
+      "sha256": "c8faddfa80fb97e2dceeaa7a3a98904551677ab9f2d7ca421f4484effce618f3"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_32.zip": {
+      "size": 4812027,
+      "sha256": "d5f9a7031752246d77dac45839d92c5d90931297336a80dfb91c314c828ccb27"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_33.zip": {
+      "size": 7395149,
+      "sha256": "5de47f4cd30f1d5341ae86fe5f86eb04c160ff0090617d355a20bd5919a681bc"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_34.zip": {
+      "size": 9998183,
+      "sha256": "d47668e4e7fbbd16d0f5eb9407754e085a7243e1a8681b915bdb9ba64592d62f"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_36.zip": {
+      "size": 2962096,
+      "sha256": "3a9d9bcb35f8770093e1eb9ae5369e3263052c6ce86bf7596133f31e6a36328b"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_37.zip": {
+      "size": 3624758,
+      "sha256": "3ad494677ff31645b2d665a443c496433264dc5a99d1b035785e71fdc45d792f"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_38.zip": {
+      "size": 6608462,
+      "sha256": "b67fe97951be96faedc468d5817fbba0927669178718bd96bc9ad2e64ef59ca5"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_40.zip": {
+      "size": 9818355,
+      "sha256": "5d9031ac2e6fb08124ee1c5c9007e5fc016b7296c2a665d64b13c5f02ca12ed1"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_42.zip": {
+      "size": 13632238,
+      "sha256": "47a5eccbb8ee0067d186cd0a187678a2c217e2b5e2c5f29b64875b1052f558f1"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_43.zip": {
+      "size": 7511839,
+      "sha256": "7aeae2783ad1000a158b29af55e85b241662e44f741e8e4aed17e4e0a82af4b6"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/census/estat_boundary_46.zip": {
+      "size": 8224901,
+      "sha256": "ac4715411ab2cf1983b2d257cc0d68c49d2639d428313505bc00f55510ed79ab"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/cities1000.zip": {
+      "size": 11095530,
+      "sha256": "9746156abe951d13c25631e876e620afb11fee5a987a22434351af2c19f1b3ab"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11387772.json": {
+      "size": 7343,
+      "sha256": "42d78198bef8ad2eefde559178796073443213368a07e91dbfb25f686f57f91d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11434696.json": {
+      "size": 6890,
+      "sha256": "9a32c7570a0dee38a035ae8dee750f772e9b271dbfd0a6a967dc746146b040c0"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11511538.json": {
+      "size": 6780,
+      "sha256": "bea16c1759d1d504c2a6101f68febaaeefffd4b49ba027a0edfb46e29446f02d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q1153788.json": {
+      "size": 11132,
+      "sha256": "74277edf9c515c9e1af3a2fd1ebd173998f8d604a12b7a5f95af82f8661a48a8"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/items/Q11539553.json": {
+      "size": 3630,
+      "sha256": "36ebf7e6d49b725ff5b3ef7ad1e0416da2ea1b4fd078de4d01a55de1c45e0fe9"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_01.csv": {
+      "size": 2332558,
+      "sha256": "bb36bd3645a0772d388cd33810e1df1231f647428f8e660ed23875e4fa0a3d36"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_05.csv": {
+      "size": 429245,
+      "sha256": "299efb6927e6422c6d920e4cff38eeee033a68602f2e4f25e5916739434fe3b7"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_06.csv": {
+      "size": 438474,
+      "sha256": "c9295081fc55aa751d14493986a19f93d694ba8cf71ca82d55d7f7bf828d08cc"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_07.csv": {
+      "size": 657677,
+      "sha256": "989b5e377476ca9fd8e3370b9d936e0def62fb01e82ad96c0741f80920324a18"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_09.csv": {
+      "size": 249209,
+      "sha256": "9a6ad8697bb3b1ec3552b638f8be6ebc8639e1a1d01e2a9c43014e7d46b1cb8d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_10.csv": {
+      "size": 230257,
+      "sha256": "6eca086f72e470c567f4b5b6fb8a35efea5058e25887b9d1f80aaba54ef12e99"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_11.csv": {
+      "size": 629451,
+      "sha256": "f5c2f44260c9237689ad3a67f5219b625aa64a48846d583b40fedf056050be30"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_12.csv": {
+      "size": 585853,
+      "sha256": "354b9276a674a166f2d80fe698173ff264d734a1bb3c4d0a462c012a0cf2ff29"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_13.csv": {
+      "size": 629362,
+      "sha256": "2c6f521e9486001c33c2a0e8c7a5e979307abb697e02577a0f49ab70cc1ee7f4"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_14.csv": {
+      "size": 579707,
+      "sha256": "f479c8159e558ec6456a7a7772688e168070ce15eb6d738568d977aabff98628"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_15.csv": {
+      "size": 739356,
+      "sha256": "4bf93c8f1e8c1cdcd3b52200c0a4c575fa5a4ab874a1f77ec5874a3a10461e3f"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_17.csv": {
+      "size": 317619,
+      "sha256": "3bebeb3930e6941b668e3f3d894905a2ca25a0dcf1da8b44b68306ff5ea98d17"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_18.csv": {
+      "size": 266187,
+      "sha256": "979b915afd75a3507523cad09d729e6a27f5588b8693017ae640ee908e5e501e"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_19.csv": {
+      "size": 127830,
+      "sha256": "3e5285c093ac9eca93d949c8b35c975431a3d68da47b3443b4873c1039190da2"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_22.csv": {
+      "size": 468649,
+      "sha256": "a980078c2f47c5758afd6d7e3b1ed388bd2bdfdf4f49bcc6d5afb14b8a818716"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_24.csv": {
+      "size": 307276,
+      "sha256": "5142647bb0ff96c9a79f2649bf2c41c98e7890397c6f7d4941267f38427aec65"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_27.csv": {
+      "size": 964181,
+      "sha256": "200d1d617c846d884538a7e941b2f28a5e5728e15b95154a53d4b325b69f719a"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_28.csv": {
+      "size": 985150,
+      "sha256": "e435124378a1da720e1f1a824ada78a701a76f5f326263c97eb6728c8b1b6de2"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_32.csv": {
+      "size": 120847,
+      "sha256": "5be29dfb782280c312548115b164f08c2b577c275740e12c627f56fe93ea0531"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_34.csv": {
+      "size": 442574,
+      "sha256": "c7f858d41713e7fa0e54cc994083ed3e6c4991b85cadf1386000abfa68dd93ff"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_36.csv": {
+      "size": 151634,
+      "sha256": "ae410949fff78c5be4653aec2dc5774462c9fe4e9fd182854231565e6c6a65cd"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_37.csv": {
+      "size": 87948,
+      "sha256": "423bb2fbecf2c7719ea166e812efe6de5dde12d108f3cb650711be6556ade99d"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_38.csv": {
+      "size": 283956,
+      "sha256": "0e50db4fbb02763c7e1ff8ca2e03a3af2dd25aa2cbaac258e2a51fccb9098c3a"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_40.csv": {
+      "size": 821550,
+      "sha256": "77f03fcc5c3f3c7e898de9ea3911fa4b69eeeb2533a933e9d37ee916614e6ba8"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_42.csv": {
+      "size": 347449,
+      "sha256": "1f94f257c8d6a7fdbd08eb2a248c85ef7547e61c117da91acf287b88e690bea6"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_43.csv": {
+      "size": 279168,
+      "sha256": "ea3c4cf09a1f4c91ae4bd39403408a93284a24f02fa7be6245ead81767268241"
+    },
+    "runs/specs/top15/jp_recall3_fix/sources/population/table2_46.csv": {
+      "size": 169789,
+      "sha256": "df27893d884d71b0dc24df54105c0e76013718b073f75d798fff3202a4cea2d6"
+    }
+  },
+  "proof_artifacts": {}
+}
