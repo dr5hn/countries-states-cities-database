@@ -181,7 +181,14 @@ jobs:
         shell: bash
         run: |
           set -e
-          git sparse-checkout add /contributions/ /migrations/ &
+          # GitHub compresses everything in a request before it sends the first byte, over a minute for all of
+          # these files at once. Ask for the same files in parallel requests of 50, then check them out.
+          (
+            git ls-tree -r --format='%(objectname)' HEAD contributions/ migrations/ | sort -u |
+              xargs -r -n 50 -P 8 git -c fetch.negotiationAlgorithm=noop fetch --quiet --no-tags \
+                --no-write-fetch-head --no-auto-maintenance --filter=blob:none origin
+            git sparse-checkout add /contributions/ /migrations/
+          ) &
           data_pid=$!
           sudo systemctl start mysql.service &
           mysql_pid=$!
