@@ -218,7 +218,7 @@ association, `{"event_pr": 2050, "merge_commit_sha": "<full SHA>"}`, in `--pr-co
 `pr_commits.jsonl` beside the ledger). Missing, duplicate or malformed associations fail. The associated commit must
 have exactly one parent and belong to the pinned ledger's first-parent line. Titles never establish an association:
 merges, cherry-picks, reverts and edited suffixes cannot substitute for GitHub's `merge_commit_sha`.
-The PR check and export wrapper fetch each PR-only key from GitHub's pulls API, require it to be merged, and refuse
+The PR check and export wrapper look up the PR-only keys on GitHub, 100 to a query, require each to be merged, and refuse
 any disagreement with saved associations in `migrations/pr_commits.jsonl` (initially empty). They need read access
 only. The export saves the verified map as `pr_commits.jsonl` inside every migration archive, covered by the archive
 checksum, so the same inputs can be replayed offline with `--pr-commits <saved-map>`; use trusted committed or
@@ -249,8 +249,8 @@ The immutable unresolved baseline continues to use `baseline_commit`.
 5. The `Ledger migrations` PR job checks the merge preview with `--pending-pr <number>`. Only events naming that
    number bind directly to `--to`; other PR keys still require verified associations. Pending mode requires a
    two-parent preview and refuses a PR already present in the saved associations or the base's historical suffixes.
-   CI also checks that the PR is still open and that the preview's second parent is the PR's current head (GitHub's
-   live merge_commit_sha is not compared: it moves when the base advances). The preview's tree and first parent are
+   CI also checks that the PR is still open and that the preview's second parent is the PR's current head (an open
+   PR has no merge commit to compare). The preview's tree and first parent are
    the eventual squash inputs; all data gates run unchanged. After the merge, GitHub's merged SHA becomes the
    association; the title plays no part, so editing it is harmless. Without pending mode an unmerged PR key fails. Use pending mode only for a merge preview, never to generate published release files.
 

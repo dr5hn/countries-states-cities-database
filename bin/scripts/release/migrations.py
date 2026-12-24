@@ -22,9 +22,11 @@ Usage:
     --ledger migrations/events.jsonl --reserved migrations/reserved_ids.jsonl --meta release_meta.json --out build/migrations
 """
 import argparse
+import atexit
 import bisect
 import csv
 import functools
+import gc
 import hashlib
 import json
 import math
@@ -421,6 +423,39 @@ def git(repo, *args):
     return r.stdout
 
 
+_reader = {}   # repo -> its one running `git cat-file --batch`
+
+
+def close_reader():
+    """End the running file reader, if any."""
+    while _reader:
+        _reader.popitem()[1].communicate()   # closes its input, which ends it, and waits
+
+
+atexit.register(close_reader)
+
+
+def read_file(repo, sha, path):
+    """The bytes of a file at a commit. A walk reads thousands of files, and starting git for each one costs more than
+    the read, so one git process per repository serves them all. Anything but the complete file is refused."""
+    p, spec = _reader.get(str(repo)), f'{sha}:{path}'
+    if p is None:
+        close_reader()
+        p = _reader[str(repo)] = subprocess.Popen(['git', '-C', str(repo), 'cat-file', '--batch', '-z'],
+                                                  stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+    try:
+        p.stdin.write(spec.encode() + b'\0')
+        p.stdin.flush()
+        head = re.fullmatch(rb'[0-9a-f]+ blob (\d+)\n', p.stdout.readline())
+        data = p.stdout.read(int(head[1]) + 1) if head else b''   # git ends the content with a newline of its own
+    except OSError:
+        head, data = None, b''
+    if not head or len(data) != int(head[1]) + 1:
+        close_reader()
+        raise MigrationError(f'git cat-file {spec}: the file could not be read at that commit')
+    return data[:-1]
+
+
 def top_level(repo):
     """The repository's top folder. git resolves pathspecs such as contributions/ from the working folder, so every
     read runs from the top: a --repo inside the repository would otherwise list no files and write empty releases."""
@@ -453,7 +488,7 @@ def table_of(path):
 def parse_file(repo, sha, path, strict):
     """Keyed rows and the row numbers of id-less rows of one file at a commit; strict refuses id-less rows."""
     try:
-        text = git(repo, 'show', f'{sha}:{path}').decode('utf-8')
+        text = read_file(repo, sha, path).decode('utf-8')
     except UnicodeDecodeError as err:
         raise MigrationError(f'{path} at {sha[:12]}: not UTF-8 ({err.reason} at byte {err.start})') from err
     rows = strict_json(text, f'{path} at {sha[:12]}')
@@ -863,6 +898,8 @@ def prior_targets(gate, final, event, index):
 
 def delta(field, b, a):
     """A one-item list describing a typed, presence-aware change of one field, or [] when equal."""
+    if type(b) is type(a) and type(b) in (str, int) and b == a:
+        return []   # the same text or integer, without building its canonical form
     if (b is MISSING) == (a is MISSING) and (b is MISSING or canon(b) == canon(a)):
         return []
     return [{'field': field, 'before': None if b is MISSING else b, 'after': None if a is MISSING else a,
@@ -1155,4 +1192,5 @@ def main(argv=None):
 
 
 if __name__ == '__main__':
+    gc.disable()   # rows are JSON trees without reference cycles; searching millions of them for cycles only costs time
     sys.exit(main())
