@@ -166,6 +166,21 @@ class MySQLToJSONSync:
         print(f"  ✓ Synced {len(states)} states to {output_file}")
         return len(states)
 
+    def country_files(self, table):
+        """Resolve each output code once so country reads can use the country_id index."""
+        if table not in ('cities', 'counties', 'postcodes'):
+            raise ValueError(f'Unknown country table: {table}')
+        self.cursor.execute(f"SELECT DISTINCT country_code, country_id FROM {table} ORDER BY country_code")
+        files = {}
+        for row in self.cursor.fetchall():
+            code = row['country_code']
+            if not isinstance(code, str) or len(code) != 2 or not code.isascii() or not code.isalpha() or not code.isupper():
+                raise ValueError(f'Invalid {table} country code: {code!r}')
+            if code in files or row['country_id'] is None:
+                raise ValueError(f'{table}: expected one country_id for {code}')
+            files[code] = row['country_id']
+        return files
+
     def sync_cities(self):
         """Sync cities table to contributions/cities/<COUNTRY_CODE>.json files"""
         print("\n📦 Syncing cities...")
@@ -174,8 +189,7 @@ class MySQLToJSONSync:
         excluded = self.get_excluded_columns()
 
         # Get all unique country codes
-        self.cursor.execute("SELECT DISTINCT country_code FROM cities ORDER BY country_code")
-        country_codes = [row['country_code'] for row in self.cursor.fetchall()]
+        country_codes = self.country_files('cities')
 
         total_cities = 0
         cities_dir = os.path.join('contributions', 'cities')
@@ -185,10 +199,10 @@ class MySQLToJSONSync:
 
         # Build every country's file first, check all of it, and only then write: a bad pair leaves the files untouched
         outputs = []
-        for country_code in country_codes:
+        for country_code, country_id in country_codes.items():
             # Fetch all cities for this country
-            query = f"SELECT * FROM cities WHERE country_code = %s ORDER BY id"
-            self.cursor.execute(query, (country_code,))
+            query = f"SELECT * FROM cities WHERE country_id = %s AND country_code = %s ORDER BY id"
+            self.cursor.execute(query, (country_id, country_code))
             rows = self.cursor.fetchall()
 
             output_file = os.path.join(cities_dir, f'{country_code}.json')
@@ -299,8 +313,7 @@ class MySQLToJSONSync:
         excluded = self.get_excluded_columns()
 
         # One file per country (mirrors the cities/ pattern)
-        self.cursor.execute("SELECT DISTINCT country_code FROM counties ORDER BY country_code")
-        country_codes = [row['country_code'] for row in self.cursor.fetchall()]
+        country_codes = self.country_files('counties')
 
         if not country_codes:
             print("  ⚠ No counties in database — skipping file writes")
@@ -320,10 +333,10 @@ class MySQLToJSONSync:
 
         counties_dir = os.path.join('contributions', 'counties')
         outputs = []
-        for country_code in country_codes:
+        for country_code, country_id in country_codes.items():
             self.cursor.execute(
-                "SELECT * FROM counties WHERE country_code = %s ORDER BY id",
-                (country_code,)
+                "SELECT * FROM counties WHERE country_id = %s AND country_code = %s ORDER BY id",
+                (country_id, country_code)
             )
             rows = self.cursor.fetchall()
 
@@ -389,8 +402,7 @@ class MySQLToJSONSync:
         excluded = self.get_excluded_columns()
 
         # One file per country (mirrors the cities/ pattern)
-        self.cursor.execute("SELECT DISTINCT country_code FROM postcodes ORDER BY country_code")
-        country_codes = [row['country_code'] for row in self.cursor.fetchall()]
+        country_codes = self.country_files('postcodes')
 
         if not country_codes:
             print("  ⚠ No postcodes in database — skipping file writes")
@@ -400,10 +412,10 @@ class MySQLToJSONSync:
         os.makedirs(postcodes_dir, exist_ok=True)
 
         total = 0
-        for country_code in country_codes:
+        for country_code, country_id in country_codes.items():
             self.cursor.execute(
-                "SELECT * FROM postcodes WHERE country_code = %s ORDER BY id",
-                (country_code,)
+                "SELECT * FROM postcodes WHERE country_id = %s AND country_code = %s ORDER BY id",
+                (country_id, country_code)
             )
             rows = self.cursor.fetchall()
 
