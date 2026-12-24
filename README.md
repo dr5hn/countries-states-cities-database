@@ -128,6 +128,8 @@ gunzip json-counties.json.gz
 
 Smaller reference files (countries, states, counties, schema) live in the repo. Use `git clone --depth 1` for a fast clone.
 
+ZIP and source archive downloads leave out the per-record evidence. Read it on GitHub in [.github/fixes-docs](https://github.com/dr5hn/countries-states-cities-database/tree/master/.github/fixes-docs).
+
 </details>
 
 <details>
