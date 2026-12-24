@@ -159312,3 +159312,13 @@ I give 301 existing Indian rows their own Wikidata item. Rows with an item go fr
 **Proof.** For 64 rows, one Indian town on Wikidata has the same or nearly the same name and exactly the stored population. For the other 237, one place with the same or nearly the same name lies within about 8 km of the stored point. I skipped a row when more than one item fitted, when another row already uses the item, and when the item is a district or a village council.
 
 Only `wikiDataId` changes. The in_own_items_v6x ledger holds the proof for each row.
+
+## India: 651 more classes and 150 town-only counts (in_final_v6x)
+
+**Classes.** 651 Indian towns stored only as `city` get their local type, level and district from the Local Government Directory. For 29 of them, the town's own Wikidata item carries its 2011 census code. For the other 622, three things agree: the row's own Wikidata item is a town or city within 10 km, the directory has exactly one council of that name in the state, and that council's district holds the row's point. That is weaker than an official code, so I hold a row when anything disagrees.
+
+**Populations.** 150 rows stored the 2011 census figure for the town plus its outgrowth, the built-up area just outside the council. I store the town's own 2011 count instead and add the year. For example, Indore goes from 1,994,397 to 1,964,086. The census prints both figures.
+
+**What I left out.** 119 more matches are held. The reasons include a population far from the census town of that name (Kushinagar, Dantewada), a council of that name in another district, two towns with the same name in one state, and states where our data has no settled local term for that kind of council.
+
+No name, point, item or translation changes, and no row is added or removed. The in_final_v6x ledger holds the proof and hashes for each row.
