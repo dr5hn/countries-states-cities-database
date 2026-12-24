@@ -159239,6 +159239,6 @@ I clear 2 more Chinese populations that leave out people living in the place, fo
 
 **How I know.** Both stored figures are exactly the numbers in the city's census bulletin, and its eight lines, the zone included, add up to the city's 4,556,230. I read a copy of the bulletin posted by 红黑统计公报库 (tjgb.hongheiku.com), where the table is an image. The township table on citypopulation.de places the two offices, and each office's people are exactly the gap between the stored figure and the whole place.
 
-**Limits.** I found no second source that places the two offices. I don't store the whole totals, because neither source names an open licence. The rows stay empty until an openly licensed count for the whole place is found.
+**Limits.** I found no second source that places the two offices. I don't store the whole totals. City Population declares CC BY 4.0 on its page, but it is a third-party compilation and I found no second source for these two totals. The rows stay empty until a second source confirms a count for the whole place.
 
 The [cn_zone3_v6x ledger](ledgers/cn_zone3_v6x.jsonl) lists both rows and the documents. No identity fields or migration events change.
