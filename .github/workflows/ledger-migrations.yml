@@ -39,7 +39,7 @@ jobs:
           paths = subprocess.check_output(['git', 'diff', '--name-only', '--no-renames', '--ignore-submodules=none', '-z', 'HEAD^1', 'HEAD']).split(b'\0')
           relevant = any(p.startswith((b'contributions/', b'migrations/', b'bin/scripts/release/'))
                          or p == b'.github/workflows/ledger-migrations.yml' for p in paths)
-          with Path(os.environ['GITHUB_OUTPUT']).open('a') as out:
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               out.write(f'relevant={str(relevant).lower()}\n')
           print('Ledger walk required' if relevant else 'No relevant changes; ledger check passed')
           PY
