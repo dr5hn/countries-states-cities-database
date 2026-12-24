@@ -159262,3 +159262,13 @@ No name, point, population, item or translation changes, and no row is added or 
 The largest groups are IR 529, IN 368, SA 247, CN 158, CL 114, NL 65, UA 62, CO 51, RS 47, YE 36, TH 34, TR 34. The 15 zeros that carry a year stay as they are. I did not check each place on its own: a few could be truly empty, and any of them can take a dated 0 when a source shows it.
 
 Only `population` changes, from 0 to null. The zero_pop_v6x ledger lists every row with its hashes.
+
+## India: 487 more census years and 61 classes (in_date2_v6x)
+
+I add the year 2011 to 487 Indian towns whose stored population is exactly the 2011 census total of one town of that name in the state. 395 names match exactly and 92 are spelling variants with the same population.
+
+**Classes.** 61 of these towns had no class, and the current Local Government Directory settles it: 24 are still census towns (`locality / census town`, level 4) and 37 have a council of the same name (`municipality`, level 3, with the state's own term). Their name and population have not changed since v4.0. The directory also gives the district.
+
+**What I left out.** 128 matches are held: towns that two of our rows match, rows stored as a village, district or section, councils formed after 2011 whose area may differ, points more than 75 km from their district's point, and a few names that only look alike, such as Krishnarajasagara and Krishnarajanagara. Where the census lists a town both alone and with its outgrowth, only the figure for the town alone counts here.
+
+No name, point, population, item or translation changes, and no row is added or removed. The in_date2_v6x ledger holds the proof and hashes for each row.
