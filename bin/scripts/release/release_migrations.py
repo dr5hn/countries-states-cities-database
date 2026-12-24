@@ -34,6 +34,7 @@ from migrations import MigrationError, load_pr_commits, read_jsonl, resolve
 FEATURE = re.compile(r'^v?(\d+)\.(\d+)(?:\.(\d+))?$')
 EXPORT = re.compile(r'^v?(\d+)\.(\d+)(?:\.(\d+))?-export\.(\d+)$')
 GENERATOR_TIMEOUT = 45 * 60   # seconds per run; a full v4.0 run takes about 75 s on a laptop
+PRS_PER_QUERY = 100   # pull requests asked for in one GitHub query
 
 
 class ReleaseError(Exception):
@@ -105,6 +106,25 @@ def merge_parents(repo, sha):
     return out.stdout.split()[1:]
 
 
+def github_prs(repo, numbers):
+    """GitHub's current records of these pull requests, keyed "pr<number>". One query asks for many: a workflow token
+    gets 1,000 requests an hour for the whole repository, and the ledger names more pull requests with every release."""
+    found = {}
+    for i in range(0, len(numbers), PRS_PER_QUERY):
+        batch = numbers[i:i + PRS_PER_QUERY]
+        fields = ' '.join(f'pr{n}: pullRequest(number: {n}) {{ number merged headRefOid mergeCommit {{ oid }} }}' for n in batch)
+        query = f'query($owner: String!, $repo: String!) {{ repository(owner: $owner, name: $repo) {{ {fields} }} }}'
+        result = subprocess.run(['gh', 'api', 'graphql', '-F', 'owner={owner}', '-F', 'repo={repo}', '-f', f'query={query}'],
+                                cwd=repo, capture_output=True, text=True, timeout=60)
+        if result.returncode:
+            raise ReleaseError(f'could not verify PRs {batch[0]} to {batch[-1]}: {result.stderr.strip()}')
+        try:
+            found.update(json.loads(result.stdout)['data']['repository'])
+        except (KeyError, TypeError, ValueError) as err:
+            raise ReleaseError(f'PRs {batch[0]} to {batch[-1]}: invalid GitHub response') from err
+    return found
+
+
 def github_pr_commits(repo, ledger, saved, pending_pr=None, preview=None):
     """Fetch authoritative merge SHAs for PR-only keys, including removal_batch lines; a saved association must agree with GitHub.
     The returned JSONL is kept with export artifacts for offline generator replay. No subject is proof."""
@@ -114,22 +134,15 @@ def github_pr_commits(repo, ledger, saved, pending_pr=None, preview=None):
                and e['event_pr'] > 0}
     if pending_pr is not None:
         numbers.add(pending_pr)
-    proofs = []
+    proofs, prs = [], github_prs(repo, sorted(numbers))
     for number in sorted(numbers):
-        result = subprocess.run(['gh', 'api', f'repos/{{owner}}/{{repo}}/pulls/{number}'],
-                                cwd=repo, capture_output=True, text=True, timeout=60)
-        if result.returncode:
-            raise ReleaseError(f'could not verify PR {number}: {result.stderr.strip()}')
-        pr = json.loads(result.stdout)
-        if not isinstance(pr, dict):
-            raise ReleaseError(f'PR {number}: invalid GitHub response')
-        if pr.get('number') != number:
+        pr = prs.get(f'pr{number}')
+        if not isinstance(pr, dict) or pr.get('number') != number:
             raise ReleaseError(f'PR {number}: invalid GitHub response')
         if number == pending_pr:
-            # The checked commit is the run's merge preview (github.sha). GitHub's live merge_commit_sha moves whenever
-            # the base advances and is empty while the PR conflicts, so it is not compared; what must hold is that the
-            # PR is open and unsaved and that the preview merges the PR's current head.
-            head = (pr.get('head') or {}).get('sha') if isinstance(pr.get('head'), dict) else None
+            # The checked commit is the run's merge preview (github.sha). An open PR has no merge commit to compare it
+            # with; what must hold is that the PR is open and unsaved and that the preview merges the PR's current head.
+            head = pr.get('headRefOid')
             if pr.get('merged') is not False or number in known:
                 raise ReleaseError(f'pending PR {number}: already merged or already saved')
             parents = merge_parents(repo, preview)
@@ -137,9 +150,9 @@ def github_pr_commits(repo, ledger, saved, pending_pr=None, preview=None):
                 raise ReleaseError(f'pending PR {number}: the checked commit is not a merge preview of the current PR '
                                    'head; rerun the check on the latest push')
             continue
-        sha = pr.get('merge_commit_sha')
+        sha = pr['mergeCommit'].get('oid') if isinstance(pr.get('mergeCommit'), dict) else None
         if not isinstance(sha, str) or not re.fullmatch(r'[0-9a-f]{40}', sha):
-            raise ReleaseError(f'PR {number}: missing GitHub merge_commit_sha association')
+            raise ReleaseError(f'PR {number}: missing GitHub merge commit association')
         if pr.get('merged') is not True or (number in known and known[number] != sha):
             raise ReleaseError(f'PR {number}: unmerged or saved association disagrees with GitHub')
         proofs.append(json.dumps({'event_pr': number, 'merge_commit_sha': sha}, sort_keys=True) + '\n')

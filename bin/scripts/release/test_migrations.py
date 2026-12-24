@@ -529,6 +529,54 @@ class FieldChangesTest(unittest.TestCase):
         self.assertEqual(field_changes({'translations': {}}, {'translations': None})[0]['field'], 'translations')
         self.assertEqual(field_changes({'x': 1}, {'x': 1.0})[0]['after'], 1.0)
 
+    def test_equality_is_canonical_for_every_type(self):
+        """A field is unchanged exactly when both sides have the same canonical JSON, whatever their types."""
+        values = ['', '1', 'é', 'e\u0301', 0, 1, 10 ** 20, True, False, None, 0.0, -0.0, 1.0, [], [1], [True], {}, {'a': 1}, {'a': 1.0}]
+        for b in values:
+            for a in values:
+                with self.subTest(before=b, after=a):
+                    self.assertEqual(field_changes({'x': b}, {'x': a}) == [], m.canon(b) == m.canon(a))
+
+
+class ReadFileTest(Case):
+    """Files read through one running git process are complete and exact, and anything else is refused."""
+
+    def test_exact_bytes_and_failures(self):
+        """Odd contents and paths come back unchanged; a missing file, a folder or a dead process is refused, and the
+        next read still works."""
+        self.addCleanup(m.close_reader)
+        files = {'empty.json': b'', 'a b.json': b'[]\n\n', 'new\nline.json': b'x', 'é.json': b'\xff\x00 blob 3\n', 'big.json': b'y' * 300_000}
+        folder = self.repo.root / 'contributions/cities'
+        folder.mkdir(parents=True)
+        for name, data in files.items():
+            (folder / name).write_bytes(data)
+        sha = self.repo.commit({})
+        read = lambda name, repo=self.repo.root: m.read_file(repo, sha, f'contributions/cities/{name}')
+        for name, data in files.items():
+            self.assertEqual(read(name), data)
+        for bad in ('missing.json', 'gone\nmissing.json', '../cities'):
+            with self.subTest(bad=bad), self.assertRaisesRegex(MigrationError, 'could not be read'):
+                read(bad)
+            self.assertEqual(read('a b.json'), files['a b.json'])
+        with self.assertRaisesRegex(MigrationError, 'could not be read'):
+            m.read_file(self.repo.root, sha, 'contributions/cities')
+        read('a b.json')
+        process = m._reader[str(self.repo.root)]
+        process.kill()
+        process.wait()
+        with self.assertRaisesRegex(MigrationError, 'could not be read'):
+            read('big.json')
+        self.assertEqual(read('big.json'), files['big.json'])
+
+    def test_one_process_and_new_commits(self):
+        """Another repository replaces the running process, and a commit made after it started is still found."""
+        self.addCleanup(m.close_reader)
+        other = Repo(tempfile.mkdtemp(dir=self.dir))
+        for repo in (self.repo, other, self.repo):
+            sha = repo.commit({CITY: [city(1, f'{repo.root} {len(repo.files)}')]})
+            self.assertEqual(json.loads(m.read_file(repo.root, sha, CITY)), repo.files[CITY])
+            self.assertEqual(list(m._reader), [str(repo.root)])
+
 
 class HistoryTest(Case):
     """Removals joined to the commit where they happened, with targets checked there."""
@@ -1032,13 +1080,15 @@ class HistoryTest(Case):
         c0 = self.repo.commit({**self.base_files, CITY: [city(1, 'One')]})
         self.repo.commit({CITY: [city(1, 'One', type='town')]})
         self.repo.run('branch', 'moving')
-        calls, real = [], m.git
+        calls, real, reads, read = [], m.git, [], m.read_file
         m.git = lambda repo, *args: calls.append(args) or real(repo, *args)
+        m.read_file = lambda repo, sha, path: reads.append(sha) or read(repo, sha, path)
         try:
             self.gen(c0, 'moving', [])
         finally:
-            m.git = real
+            m.git, m.read_file = real, read
         self.assertEqual([a for a in calls if any('moving' in str(x) for x in a)], [('rev-parse', '--verify', '--quiet', 'moving^{commit}')])
+        self.assertEqual(set(reads), {c0, self.repo.run('rev-parse', 'moving')})
 
     def test_future_event_when_to_is_the_root(self):
         """A later release's event is ignored when --to is the root commit, with or without it."""

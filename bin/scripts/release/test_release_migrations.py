@@ -5,6 +5,7 @@ import tarfile
 import tempfile
 import unittest
 import json
+import re
 import subprocess
 from unittest import mock
 from pathlib import Path
@@ -49,43 +50,69 @@ class Inputs(unittest.TestCase):
         self.assertIn("meta = load_source_meta('migrations/release_meta.json')", workflow.read_text())
 
     def fetch(self, response, pending=None, preview=None, returncode=0):
-        """Call the production association helper with a deterministic GitHub response."""
-        result = subprocess.CompletedProcess([], returncode, json.dumps(response), 'API unavailable')
+        """Call the production association helper with a deterministic GitHub record of PR 42."""
+        result = subprocess.CompletedProcess([], returncode, json.dumps({'data': {'repository': {'pr42': response}}}), 'API unavailable')
         with mock.patch.object(_m.subprocess, 'run', return_value=result) as run:
             value = _m.github_pr_commits(self.root, self.ledger, self.saved, pending, preview)
-            run.assert_called_once_with(['gh', 'api', 'repos/{owner}/{repo}/pulls/42'], cwd=self.root,
-                                        capture_output=True, text=True, timeout=60)
+            query = ('query($owner: String!, $repo: String!) { repository(owner: $owner, name: $repo) '
+                     '{ pr42: pullRequest(number: 42) { number merged headRefOid mergeCommit { oid } } } }')
+            run.assert_called_once_with(['gh', 'api', 'graphql', '-F', 'owner={owner}', '-F', 'repo={repo}', '-f', f'query={query}'],
+                                        cwd=self.root, capture_output=True, text=True, timeout=60)
             return value
 
     def test_github_association_and_disagreement(self):
         """Only the merged PR's API SHA is saved; missing, unmerged, forged or disagreeing responses fail."""
-        response = {'number': 42, 'merged': True, 'merge_commit_sha': self.sha}
+        response = {'number': 42, 'merged': True, 'mergeCommit': {'oid': self.sha}}
         self.assertEqual(json.loads(self.fetch(response)), {'event_pr': 42, 'merge_commit_sha': self.sha})
         self.saved.write_text(json.dumps({'event_pr': 42, 'merge_commit_sha': 'b' * 40}) + '\n')
         with self.assertRaisesRegex(_m.ReleaseError, 'disagrees'):
             self.fetch(response)
         self.saved.unlink()
-        for bad in ({**response, 'merged': False}, {**response, 'merge_commit_sha': None},
-                    {**response, 'number': 99}, [], {}):
+        for bad in ({**response, 'merged': False}, {**response, 'mergeCommit': None}, {**response, 'mergeCommit': {'oid': 'main'}},
+                    {**response, 'mergeCommit': self.sha}, {**response, 'number': 99}, [], {}, None):
             with self.subTest(response=bad), self.assertRaises(_m.ReleaseError):
                 self.fetch(bad)
         with self.assertRaisesRegex(_m.ReleaseError, 'could not verify'):
             self.fetch(response, returncode=1)
+        for body in ('', 'null', '[]', '{}', '{"data": null}', '{"data": {"repository": null}}'):
+            result = subprocess.CompletedProcess([], 0, body, '')
+            with self.subTest(body=body), mock.patch.object(_m.subprocess, 'run', return_value=result), \
+                    self.assertRaisesRegex(_m.ReleaseError, 'invalid GitHub response'):
+                _m.github_pr_commits(self.root, self.ledger, self.saved)
+
+    def test_many_prs_share_few_requests(self):
+        """Every PR is asked for once, 100 to a request, and saved in PR order; one PR missing from an answer or one
+        failed request refuses the whole set."""
+        numbers, asked, lost, failing = list(range(1, 251)), [], set(), set()
+        self.ledger.write_text(''.join(f'{{"event_pr": {n}}}\n' for n in reversed(numbers)))
+
+        def answer(args, **_):
+            """GitHub's reply to one query."""
+            wanted = [int(n) for n in re.findall(r'pullRequest\(number: (\d+)\)', args[-1])]
+            asked.append(wanted)
+            prs = {f'pr{n}': {'number': n, 'merged': True, 'mergeCommit': {'oid': f'{n:040x}'}} for n in wanted if n not in lost}
+            return subprocess.CompletedProcess(args, int(bool(failing & set(wanted))), json.dumps({'data': {'repository': prs}}), 'throttled')
+        with mock.patch.object(_m.subprocess, 'run', side_effect=answer):
+            lines = _m.github_pr_commits(self.root, self.ledger, self.saved).splitlines()
+            self.assertEqual([json.loads(x) for x in lines], [{'event_pr': n, 'merge_commit_sha': f'{n:040x}'} for n in numbers])
+            self.assertEqual(asked, [numbers[:100], numbers[100:200], numbers[200:]])
+            lost.add(150)
+            with self.assertRaisesRegex(_m.ReleaseError, 'PR 150: invalid'):
+                _m.github_pr_commits(self.root, self.ledger, self.saved)
+            failing.add(250)
+            with self.assertRaisesRegex(_m.ReleaseError, 'could not verify PRs 201 to 250: throttled'):
+                _m.github_pr_commits(self.root, self.ledger, self.saved)
 
     def test_pending_api_preview_parity(self):
-        """A pending PR must be open and unsaved, and the checked commit must merge its current head. GitHub's live
-        merge_commit_sha is not compared: it moves when the base advances and is empty while the PR conflicts."""
+        """A pending PR must be open and unsaved, and the checked commit must merge its current head."""
         head = 'c' * 40
-        response = {'number': 42, 'merged': False, 'merge_commit_sha': self.sha, 'head': {'sha': head}}
+        response = {'number': 42, 'merged': False, 'mergeCommit': None, 'headRefOid': head}
         with mock.patch.object(_m, 'merge_parents', return_value=['a' * 40, head]):
             self.assertEqual(self.fetch(response, 42, self.sha), '')
-            for moved in ({**response, 'merge_commit_sha': 'b' * 40}, {**response, 'merge_commit_sha': None}):
-                with self.subTest(response=moved):   # base advanced, or the PR conflicts: still checked
-                    self.assertEqual(self.fetch(moved, 42, self.sha), '')
             with self.assertRaisesRegex(_m.ReleaseError, 'already merged'):
                 self.fetch({**response, 'merged': True}, 42, self.sha)
             with self.assertRaisesRegex(_m.ReleaseError, 'not a merge preview'):
-                self.fetch({**response, 'head': {'sha': 'd' * 40}}, 42, self.sha)
+                self.fetch({**response, 'headRefOid': 'd' * 40}, 42, self.sha)
         with mock.patch.object(_m, 'merge_parents', return_value=[head]), \
                 self.assertRaisesRegex(_m.ReleaseError, 'not a merge preview'):
             self.fetch(response, 42, self.sha)
@@ -94,10 +121,10 @@ class Inputs(unittest.TestCase):
         """A PR-keyed batch is discovered once, even alongside another line for the same PR."""
         self.ledger.write_text(json.dumps({'event_type': 'removal_batch', 'event_pr': 42,
                                          'rows': [{'old_id': 1}, {'old_id': 2}]}) + '\n{"event_pr": 42}\n')
-        self.assertEqual(json.loads(self.fetch({'number': 42, 'merged': True, 'merge_commit_sha': self.sha})),
+        self.assertEqual(json.loads(self.fetch({'number': 42, 'merged': True, 'mergeCommit': {'oid': self.sha}})),
                          {'event_pr': 42, 'merge_commit_sha': self.sha})
         with mock.patch.object(_m, 'merge_parents', return_value=['b' * 40, 'c' * 40]):
-            self.assertEqual(self.fetch({'number': 42, 'merged': False, 'head': {'sha': 'c' * 40}},
+            self.assertEqual(self.fetch({'number': 42, 'merged': False, 'headRefOid': 'c' * 40},
                                         42, self.sha), '')
 
     def test_legacy_pr_metadata_needs_no_api(self):
