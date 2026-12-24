@@ -159305,10 +159305,10 @@ No existing row changes. New ids run from 226000 to 227839. The in_add_v6x ledge
 
 Nothing else changes. The world_points_v6x ledger holds the proof for each row.
 
-## India: 309 own Wikidata items (in_own_items_v6x)
+## India: 301 own Wikidata items (in_own_items_v6x)
 
-I give 309 existing Indian rows their own Wikidata item. Rows with an item go from 4,683 to 4,992 of 6,175.
+I give 301 existing Indian rows their own Wikidata item. Rows with an item go from 4,683 to 4,984 of 6,175.
 
-**Proof.** For 64 rows, one Indian town on Wikidata has the same or nearly the same name and exactly the stored population. For the other 245, one town with that name lies within about 8 km of the stored point. I skipped a row when more than one item fitted, when another row already uses the item, and when the item is a district or a village council.
+**Proof.** For 64 rows, one Indian town on Wikidata has the same or nearly the same name and exactly the stored population. For the other 237, one place with the same or nearly the same name lies within about 8 km of the stored point. I skipped a row when more than one item fitted, when another row already uses the item, and when the item is a district or a village council.
 
 Only `wikiDataId` changes. The in_own_items_v6x ledger holds the proof for each row.
