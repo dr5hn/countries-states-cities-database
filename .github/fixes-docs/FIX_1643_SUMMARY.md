@@ -159296,3 +159296,11 @@ I add 1,840 Indian towns that were missing. 1,181 are census towns (`locality / 
 **What I left out.** Towns whose name is already used in the state, or that an existing row may already represent, are held, as are towns whose GeoNames name is not their census name, towns now inside a council with another name, points more than 90 km from their district's point, and towns the directory doesn't settle.
 
 No existing row changes. New ids run from 226000 to 227839. The in_add_v6x ledger holds the proof for each row.
+
+## 20 points and 16 borrowed populations outside India (world_points_v6x)
+
+**Points.** I move 20 settlements whose stored point was 10 km or more away: AR 154399 Necochea, CN 159763 Qüxü, IR 134880 Garmsar, IR 135014 Ramsar, IR 135030 Sarayan, IR 150464 Lotfabad, IR 150735 Kani Sur, JP 63378 Furano, JP 64041 Motosu, JP 64102 Nantan, JP 64278 Sanjō, JP 64311 Shibetsu, JP 64643 Yamanashi, JP 64764 Ōtsu, NG 77032 Modakeke, PG 81027 Alotau, PG 81054 Kainantu, PH 81268 Angeles City, PH 143945 General Santos, RS 97474 Žitište. GeoNames lists one place in the country with the same name and exactly the same population, and the town's Wikidata item is within 5 km of it. For 15 rows that is the row's own item. The other 5 carry the item of a district, county or municipality, so I used the town's item that Wikidata links to the same GeoNames id. I left municipalities, prefectures and other units alone, because the centre of a unit is a fair point for it.
+
+**Populations.** I clear 16 undated populations that belong to another place with the same name: AR 1460 Santa Lucía, CN 158003 Shilong, CN 158893 Chengyang, DE 28595 Reuth, GR 53160 Pyrgetós, IT 138814 Gallo, MX 68224 Altamirano, MX 68235 Amanalco de Becerra, MX 69260 Colinas del Sol, MX 69945 Eldorado, NL 78829 Valkenburg, PL 88580 Wola, PT 89068 Calheta, TR 107870 Kale, UA 109809 Kosmach, UA 110187 Oleksandrivka. Each stored number is exactly the namesake's in GeoNames, the row's own point and Wikidata item are somewhere else, and every count I found for the place itself differs by more than 15%. For example, Wola in Poland (88580) is a city district of about 151,000 people but stored 8,508, the figure for a place called Wola 278 km away.
+
+Nothing else changes. The world_points_v6x ledger holds the proof for each row.
