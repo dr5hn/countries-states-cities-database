@@ -27,12 +27,70 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  inputs:
+    name: Format inputs
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      reuse: ${{ steps.plan.outputs.reuse }}
+    steps:
+      - name: Check for an identical tested merge tree
+        id: plan
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const { pull_request: pr, before, action } = context.payload;
+            if (!pr) return;
+            const repo = context.repo;
+            const file = '.github/workflows/format-tests.yml';
+            const commit = async sha => (await github.rest.git.getCommit({ ...repo, commit_sha: sha })).data;
+            try {
+              const preview = await commit(context.sha);
+              if (!/^[0-9a-f]{40}$/.test(preview.tree.sha)) return;
+              core.setOutput('tree', preview.tree.sha);
+              if (action !== 'synchronize' || !before || pr.base.ref !== 'master') return;
+              const head = await commit(pr.head.sha);
+              if (head.parents.length !== 2 || head.parents[0].sha !== before ||
+                  head.parents[1].sha !== pr.base.sha || head.tree.sha !== preview.tree.sha) return;
+
+              // A PR changing this workflow cannot supply its own test receipt.
+              const workflow = async ref => (await github.rest.repos.getContent({ ...repo, ref, path: file })).data.sha;
+              const trusted = await workflow(pr.base.sha);
+              if (!trusted || await workflow(before) !== trusted || await workflow(pr.head.sha) !== trusted) return;
+              const { data } = await github.rest.actions.listWorkflowRuns({
+                ...repo, workflow_id: 'format-tests.yml', event: 'pull_request', head_sha: before, per_page: 1
+              });
+              const prior = data.workflow_runs[0];
+              if (!prior || prior.head_sha !== before || prior.path !== file || prior.conclusion !== 'success') return;
+              const { data: { jobs } } = await github.rest.actions.listJobsForWorkflowRun({ ...repo, run_id: prior.id });
+              const passed = name => jobs.find(j => j.name === name && j.conclusion === 'success');
+              const receipt = `Tested PR #${pr.number} tree ${preview.tree.sha}`;
+              if (!passed('Format inputs')?.steps.some(s => s.name === receipt && s.conclusion === 'success') ||
+                  !passed('Unit tests') || !passed('MySQL round trip and export formats')) return;
+              await core.summary.addRaw(`Both format jobs reuse [run ${prior.id}](${prior.html_url}) for identical tree ${preview.tree.sha}. Ledger validation runs independently.`).write();
+              core.setOutput('reuse', 'true');
+            } catch (err) {
+              core.warning('Could not establish identical inputs. Running full tests.');
+            }
+
+      # A successful workflow is required as well as this marker. Never chain reused runs.
+      - name: "Tested PR #${{ github.event.number }} tree ${{ steps.plan.outputs.tree }}"
+        if: steps.plan.outputs.tree != '' && steps.plan.outputs.reuse != 'true'
+        run: echo 'Full format tests selected'
+
   unit:
+    needs: inputs
     name: Unit tests
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Reuse identical tested tree
+        if: needs.inputs.outputs.reuse == 'true'
+        run: echo 'See Format inputs for the prior successful run and exact tree.'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           persist-credentials: false
           # The format suites read contributions and migration events, not historical source receipts.
@@ -42,47 +100,63 @@ jobs:
             !/.github/fixes-docs/
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           python-version: '3.12'
 
       - name: Python dependencies
+        if: needs.inputs.outputs.reuse != 'true'
         run: pip install mysql-connector-python pyyaml pandas pyarrow
 
       - name: Import and sync tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/scripts/sync -p 'test_*.py'
 
       - name: Release migration tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/scripts/release -p 'test_*.py'
 
       - name: Export converter tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/scripts/export -p 'test_*.py'
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           node-version: '26'   # as the PR Validator; its lock needs >=22 (content-type 3)
 
       - name: TOON reference reader (used by the export checker and the read-back test)
+        if: needs.inputs.outputs.reuse != 'true'
         run: npm install --no-save --no-audit --no-fund --prefix bin/scripts/export @toon-format/toon@4.4.0
 
       - name: Export checker tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: python -m unittest discover -s bin/db/tests -p 'test_*.py'
 
       - name: PR validator script tests
+        if: needs.inputs.outputs.reuse != 'true'
         working-directory: .github/scripts
         run: npm ci --omit=dev && npm test
 
       - name: Prisma state mapping tests
+        if: needs.inputs.outputs.reuse != 'true'
         run: node --test prisma/city-state.test.ts
 
       - name: TOON read back with the reference reader
+        if: needs.inputs.outputs.reuse != 'true'
         run: node --test bin/scripts/export/toon_readback.test.mjs
 
   round-trip:
+    needs: inputs
     name: MySQL round trip and export formats
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Reuse identical tested tree
+        if: needs.inputs.outputs.reuse == 'true'
+        run: echo 'See Format inputs for the prior successful run and exact tree.'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           persist-credentials: false
           # The format suites read contributions and migration events, not historical source receipts.
@@ -92,26 +166,32 @@ jobs:
             !/.github/fixes-docs/
 
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           php-version: '8.2'
 
       - name: PHP dependencies
+        if: needs.inputs.outputs.reuse != 'true'
         working-directory: bin
         run: composer install --no-interaction --prefer-dist --no-progress
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           python-version: '3.12'
 
       - name: Python dependencies
+        if: needs.inputs.outputs.reuse != 'true'
         run: pip install mysql-connector-python pyyaml pandas pyarrow
 
       - name: Start MySQL
+        if: needs.inputs.outputs.reuse != 'true'
         run: |
           sudo systemctl start mysql.service
           until mysqladmin ping -h127.0.0.1 -uroot -proot --silent; do sleep 1; done
 
       - name: Migration up, down and refused down
+        if: needs.inputs.outputs.reuse != 'true'
         env:
           MYSQL_PASSWORD: root
         run: |
@@ -119,6 +199,7 @@ jobs:
           php bin/db/tests/test_county_states_migration.php
 
       - name: Import the data with a test-only city that has no state
+        if: needs.inputs.outputs.reuse != 'true'
         run: |
           # TEST DATA ONLY: written in this runner, never committed
           printf '%s\n' '[{"id": 999001, "name": "TEST ONLY stateless city", "state_id": null, "state_code": null,' \
@@ -142,6 +223,7 @@ jobs:
           python3 bin/scripts/sync/import_json_to_mysql.py --host 127.0.0.1 --user root --password root --database world
 
       - name: Sync back and compare alongside format exports
+        if: needs.inputs.outputs.reuse != 'true'
         shell: bash
         run: |
           # Both readers use the completed import. Only sync writes contributions/.
@@ -166,13 +248,16 @@ jobs:
           exit "$status"
 
       - name: Check the city with no state in each format
+        if: needs.inputs.outputs.reuse != 'true'
         run: python3 bin/db/tests/check_null_state_exports.py 999001 EH
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: needs.inputs.outputs.reuse != 'true'
         with:
           node-version: '26'
 
       - name: Check a county of several regions in each format (Taupō District, four regions)
+        if: needs.inputs.outputs.reuse != 'true'
         run: |
           npm install --no-save --no-audit --no-fund --prefix bin/scripts/export @toon-format/toon@4.4.0   # the checker reads TOON with it
           python3 bin/db/tests/check_county_states_exports.py 14024
