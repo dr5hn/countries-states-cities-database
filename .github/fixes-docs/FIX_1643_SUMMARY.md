@@ -159304,3 +159304,11 @@ No existing row changes. New ids run from 226000 to 227839. The in_add_v6x ledge
 **Populations.** I clear 16 undated populations that belong to another place with the same name: AR 1460 Santa Lucía, CN 158003 Shilong, CN 158893 Chengyang, DE 28595 Reuth, GR 53160 Pyrgetós, IT 138814 Gallo, MX 68224 Altamirano, MX 68235 Amanalco de Becerra, MX 69260 Colinas del Sol, MX 69945 Eldorado, NL 78829 Valkenburg, PL 88580 Wola, PT 89068 Calheta, TR 107870 Kale, UA 109809 Kosmach, UA 110187 Oleksandrivka. Each stored number is exactly the namesake's in GeoNames, the row's own point and Wikidata item are somewhere else, and every count I found for the place itself differs by more than 15%. For example, Wola in Poland (88580) is a city district of about 151,000 people but stored 8,508, the figure for a place called Wola 278 km away.
 
 Nothing else changes. The world_points_v6x ledger holds the proof for each row.
+
+## India: 301 own Wikidata items (in_own_items_v6x)
+
+I give 301 existing Indian rows their own Wikidata item. Rows with an item go from 4,683 to 4,984 of 6,175.
+
+**Proof.** For 64 rows, one Indian town on Wikidata has the same or nearly the same name and exactly the stored population. For the other 237, one place with the same or nearly the same name lies within about 8 km of the stored point. I skipped a row when more than one item fitted, when another row already uses the item, and when the item is a district or a village council.
+
+Only `wikiDataId` changes. The in_own_items_v6x ledger holds the proof for each row.
