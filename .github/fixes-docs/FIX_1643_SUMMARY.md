@@ -159344,3 +159344,13 @@ I give 15 Chinese places their 2020 census population: 铜官、郊区、叶集�
 **Points.** I move 4 points that lay outside their district: 铜官、郊区、东湖、濂溪. The point for 铜官 is its Wikidata item's own, and the other three are OpenStreetMap's centre of the district. The other 11 stored points lie inside their district's OpenStreetMap outline.
 
 The cn_last_v6x ledger holds the proof for each row.
+
+## China: 1,335 own Wikidata items (cn_own_items_v6x)
+
+I store the Wikidata item on 1,335 Chinese places. Rows with an item go from 2,484 to 3,819 of 4,590.
+
+**Proof.** Every item carries the place's full official code, its Chinese name, and a 2020 count equal to the population the row already stores with that year. No other city row uses any of these items.
+
+**Shared with counties.** 1,288 of these places also have a row in the counties file that already holds the item. Both rows describe the same place, so both now carry it, as some rows in Germany, Indonesia and Peru already do. A join between cities and counties on `wikiDataId` will match both rows for these places.
+
+Only `wikiDataId` changes. The cn_own_items_v6x ledger holds the proof for each row.
