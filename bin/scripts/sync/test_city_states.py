@@ -238,19 +238,25 @@ class SyncTest(unittest.TestCase):
     def run_sync(self, rows, extra_columns=()):
         """Serve the cities rows (grouped by country), countries and states, then sync."""
         columns = ['id', 'name', 'state_id', 'state_code', 'country_id', 'country_code', *extra_columns]
-        answers = {'SHOW COLUMNS': [{'Field': c} for c in columns], 'DISTINCT': [{'country_code': c} for c in sorted({r['country_code'] for r in rows})],
+        answers = {'SHOW COLUMNS': [{'Field': c} for c in columns], 'DISTINCT': [{'country_code': c, 'country_id': i} for c, i in sorted({(r['country_code'], r['country_id']) for r in rows})],
                    'FROM countries': COUNTRIES, 'FROM states': STATES}
         state = {}
 
         def execute(query, params=None):
             """Remember which rows the next fetchall returns."""
             key = next((k for k in answers if k in query), None)
-            state['rows'] = answers[key] if key else [r for r in rows if r['country_code'] == params[0]]
+            state['rows'] = answers[key] if key else [r for r in rows if (r['country_id'], r['country_code']) == params]
 
         self.sync.cursor.execute.side_effect = execute
         self.sync.cursor.fetchall.side_effect = lambda: state['rows']
         with contextlib.redirect_stdout(io.StringIO()):
             return self.sync.sync_cities()
+
+    def test_ambiguous_file_is_rejected_before_writing(self):
+        """Two IDs for one code must never overwrite the same country file."""
+        with self.assertRaisesRegex(ValueError, 'one country_id'):
+            self.run_sync([US_CITY, dict(US_CITY, country_id=999)])
+        self.assertFalse(Path('contributions/cities/US.json').exists())
 
     def test_round_trip_and_refusal(self):
         """Null state keys are written; a US city with no state stops the sync before any file is written."""
