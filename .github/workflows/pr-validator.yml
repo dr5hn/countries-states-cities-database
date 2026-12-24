@@ -53,6 +53,8 @@ jobs:
             /README.md
             /.github/data/
             /contributions/
+            !/contributions/cities/
+            !/contributions/postcodes/
           persist-credentials: false
 
       - name: Setup Node.js
@@ -62,6 +64,20 @@ jobs:
 
       - name: Install dependencies
         run: cd .github/scripts && npm ci --omit=dev
+
+      - name: Fetch large tables for data checks
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const { listChangedFiles } = require('./.github/scripts/utils');
+            const files = await listChangedFiles(github, context, context.payload.pull_request);
+            const paths = files.flatMap(f => [f.filename, f.previous_filename]).filter(Boolean);
+            // Parent edits can invalidate unchanged cities. Postcode checks also need cities.
+            if (paths.some(p => p.startsWith('contributions/'))) {
+              const tables = ['/contributions/cities/'];
+              if (paths.some(p => p.startsWith('contributions/postcodes/'))) tables.push('/contributions/postcodes/');
+              await exec.exec('git', ['sparse-checkout', 'add', ...tables]);
+            }
 
       - name: Test validation scripts
         run: cd .github/scripts && npm test

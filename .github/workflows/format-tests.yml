@@ -93,11 +93,13 @@ jobs:
         if: needs.inputs.outputs.reuse != 'true'
         with:
           persist-credentials: false
-          # The format suites read contributions and migration events, not historical source receipts.
+          # The unit suites use small source fixtures. The round trip below reads every table.
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/.github/fixes-docs/
+            !/contributions/cities/
+            !/contributions/postcodes/
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: needs.inputs.outputs.reuse != 'true'
@@ -234,11 +236,23 @@ jobs:
           sync_pid=$!
           (
             cd bin
-            for command in export:json export:csv export:xml export:yaml export:mongodb export:sql-server; do php console "$command"; done
-            python3 scripts/export/json_to_toon.py
-            cd ..
-            python3 bin/scripts/export/export_plist.py
-            python3 bin/scripts/export/json_to_parquet.py --tables cities counties
+            php console export:json
+            # YAML and the other converters read the same finished JSON. Bound
+            # concurrency to two export processes and keep CSV before PLIST.
+            php console export:yaml &
+            yaml_pid=$!
+            (
+              for command in export:csv export:xml export:mongodb export:sql-server; do php console "$command"; done
+              python3 scripts/export/json_to_toon.py
+              cd ..
+              python3 bin/scripts/export/export_plist.py
+              python3 bin/scripts/export/json_to_parquet.py --tables cities counties
+            ) &
+            other_pid=$!
+            status=0
+            wait "$yaml_pid" || status=$?
+            wait "$other_pid" || status=$?
+            exit "$status"
           ) &
           export_pid=$!
           # Wait for both even on failure. A bare wait would hide nonzero exits.
