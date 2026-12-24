@@ -55,6 +55,9 @@ test('large data checkout covers parent changes and both sides of postcode renam
   const both = [...cities, '/contributions/postcodes/'];
   for (const [filename, previous_filename, expected] of [
     ['.github/scripts/utils.js', undefined, []],
+    ['contributions/README.md', undefined, []],
+    ['contributions/postcodes/README.md', undefined, []],
+    ['contributions/postcodes/README.md', 'contributions/postcodes/FR.json', both],
     ['contributions/states/states.json', undefined, cities],
     ['contributions/cities/FR.json', undefined, cities],
     ['contributions/postcodes/FR.json', undefined, both],

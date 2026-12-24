@@ -228,6 +228,8 @@ jobs:
         if: needs.inputs.outputs.reuse != 'true'
         shell: bash
         run: |
+          # Fail each background subshell at its first error, even outside Actions.
+          set -e
           # Both readers use the completed import. Only sync writes contributions/.
           (
             python3 bin/scripts/sync/sync_mysql_to_json.py --host 127.0.0.1 --user root --password root --database world
