@@ -47,3 +47,27 @@ test('unreachable sources and coordinate warnings remain advisory', async () => 
   assert.match(result.text, /2 warning/);
   assert.match((await verdict({})).text, /All checks passed/);
 });
+
+test('large data checkout covers parent changes and both sides of postcode renames', async () => {
+  const script = workflow.split('      - name: Fetch large tables for data checks')[1]
+    .split('          script: |\n')[1].split('      - name: Test validation scripts')[0];
+  const cities = ['/contributions/cities/'];
+  const both = [...cities, '/contributions/postcodes/'];
+  for (const [filename, previous_filename, expected] of [
+    ['.github/scripts/utils.js', undefined, []],
+    ['contributions/README.md', undefined, []],
+    ['contributions/postcodes/README.md', undefined, []],
+    ['contributions/postcodes/README.md', 'contributions/postcodes/FR.json', both],
+    ['contributions/states/states.json', undefined, cities],
+    ['contributions/cities/FR.json', undefined, cities],
+    ['contributions/postcodes/FR.json', undefined, both],
+    ['archive/FR.json', 'contributions/postcodes/FR.json', both],
+  ]) {
+    const calls = [];
+    await vm.runInNewContext(`(async () => {\n${script}\n})()`, {
+      require: () => ({ listChangedFiles: async () => [{ filename, previous_filename }] }),
+      context: { payload: {} }, github: {}, exec: { exec: (cmd, args) => calls.push([cmd, ...args]) },
+    });
+    assert.deepEqual(calls, expected.length ? [['git', 'sparse-checkout', 'add', ...expected]] : []);
+  }
+});
