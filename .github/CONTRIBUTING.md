@@ -56,8 +56,8 @@ We've made contributing easier! You can now edit simple JSON files organized by 
 **What happens next:**
 1. Maintainers review your JSON changes
 2. A maintainer gives each new row its id before merging. The Ledger migrations check needs an id on every row, so it fails on a new row until then. That's expected, and you don't need to fix it.
-3. All export formats are regenerated from the MySQL database
-4. Your PR is updated with all export files
+3. CI tests the MySQL round trip and generated formats in a disposable checkout.
+4. Maintainers publish releases separately. Leave generated exports out of your PR.
 
 **Important for Contributors:**
 - ✅ **DO**: Edit JSON files in `contributions/` directory
@@ -140,11 +140,10 @@ You don't need to worry about these formats - they're automatically generated fr
 | ----------------- | --------------- | -------------- | -------------- |
 | `id` | integer | Unique ID - omit for new states (a maintainer adds it before merging) | Maintainer |
 | `name` | string | The official name of the state. Use WikiData or Wikipedia or some other legitimate source. | required |
-| `state_code` | string | State/province code (e.g., "CA" for California) | required |
 | `country_id` | integer | Unique id of parent country from `countries.sql` | required |
 | `country_code` | string | ISO2 code of the parent country | required |
 | `fips_code` | string | ISO-3166-2 subdivision code for the state |
-| `iso2` | string | ISO2 code of the parent state |
+| `iso2` | string | Subdivision code, for example CA for California |
 | `iso3166_2` | string | ISO 3166-2 subdivision code |
 | `type` | string | Type of state (province, state, region, etc.) |
 | `level` | integer | Administrative level of the subdivision |
@@ -161,6 +160,9 @@ You don't need to worry about these formats - they're automatically generated fr
 | `wikiDataId` | string | The unique ID from wikiData.org |
 
 ### cities.sql
+
+Both state keys are required. For a country without states, set both values to `null`. Otherwise the state must belong to the country and its code must match.
+
 | Column | Data type | Explanation | Required |
 | ----------------- | --------------- | -------------- | -------------- |
 | `id` | integer | Unique ID - omit for new cities (a maintainer adds it before merging) | Maintainer
@@ -298,9 +300,9 @@ Or use the [CSC Update Tool](https://manager.countrystatecity.in/) which automat
 
 1. **Automated Checks**: GitHub Actions validates JSON format
 2. **Data Import**: Your changes are imported to MySQL
-3. **Export Generation**: All 11 formats regenerated
+3. **Format tests**: CI checks exports using test fixtures
 4. **Maintainer Review**: Human review of data quality and sources
-5. **Merge**: Changes go live in next release!
+5. **Release**: Published downloads change when maintainers release an export.
 
 ## Need Help?
 
