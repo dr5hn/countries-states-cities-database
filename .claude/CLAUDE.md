@@ -14,6 +14,7 @@ The source of truth is `contributions/`. Python imports it into MySQL. From `bin
 
 - Reuse the Pullfrog review on the current head. Do not start a second general review unless requested. Investigate new failures, unresolved findings and missing evidence. Check the exact head. Only the format workflow can reuse a full run for the same tested tree. See the [reuse conditions](../.github/AUTOMATION_README.md#pull-requests).
 - For narrow source edits use the [lightweight checkout](../.github/AUTOMATION_README.md). Keep full history for migrations, release work and source audits. Never run repository-wide data generation on a partial checkout.
+- Put notes and evidence edits in the same push as the data.
 - Prepare related fixes and test them together before pushing. A new push cancels pending runs. Check the existing watcher before starting another one.
 
 ## Data contribution workflow
