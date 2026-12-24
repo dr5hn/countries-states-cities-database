@@ -35,8 +35,9 @@ jobs:
       contents: read
     outputs:
       reuse: ${{ steps.plan.outputs.reuse }}
+      round_trip: ${{ steps.plan.outputs.round_trip }}
     steps:
-      - name: Check for an identical tested merge tree
+      - name: Check for an identical tested merge tree or unchanged round-trip inputs
         id: plan
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
@@ -51,9 +52,6 @@ jobs:
               if (!/^[0-9a-f]{40}$/.test(preview.tree.sha)) return;
               core.setOutput('tree', preview.tree.sha);
               if (action !== 'synchronize' || !before || pr.base.ref !== 'master') return;
-              const head = await commit(pr.head.sha);
-              if (head.parents.length !== 2 || head.parents[0].sha !== before ||
-                  head.parents[1].sha !== pr.base.sha || head.tree.sha !== preview.tree.sha) return;
 
               // A PR changing this workflow cannot supply its own test receipt.
               const workflow = async ref => (await github.rest.repos.getContent({ ...repo, ref, path: file })).data.sha;
@@ -66,18 +64,44 @@ jobs:
               if (!prior || prior.head_sha !== before || prior.path !== file || prior.conclusion !== 'success') return;
               const { data: { jobs } } = await github.rest.actions.listJobsForWorkflowRun({ ...repo, run_id: prior.id });
               const passed = name => jobs.find(j => j.name === name && j.conclusion === 'success');
-              const receipt = `Tested PR #${pr.number} tree ${preview.tree.sha}`;
-              if (!passed('Format inputs')?.steps.some(s => s.name === receipt && s.conclusion === 'success') ||
-                  !passed('Unit tests') || !passed('MySQL round trip and export formats')) return;
-              await core.summary.addRaw(`Both format jobs reuse [run ${prior.id}](${prior.html_url}) for identical tree ${preview.tree.sha}. Ledger validation runs independently.`).write();
-              core.setOutput('reuse', 'true');
+              const receipt = new RegExp(`^Tested PR #${pr.number} tree ([0-9a-f]{40})$`);
+              const tested = passed('Format inputs')?.steps.filter(s => s.conclusion === 'success')
+                .map(s => receipt.exec(s.name)?.[1]).find(Boolean);
+              if (!tested || !passed('Unit tests') || !passed('MySQL round trip and export formats')) return;
+
+              const head = await commit(pr.head.sha);
+              if (tested === preview.tree.sha && head.parents.length === 2 && head.parents[0].sha === before &&
+                  head.parents[1].sha === pr.base.sha && head.tree.sha === preview.tree.sha) {
+                await core.summary.addRaw(`Both format jobs reuse [run ${prior.id}](${prior.html_url}) for identical tree ${preview.tree.sha}. Ledger validation runs independently.`).write();
+                core.setOutput('round_trip', 'true');
+                core.setOutput('reuse', 'true');
+                return;
+              }
+
+              // The round trip checks out only these folders, so a push that leaves them and this workflow
+              // byte-identical cannot change its result. The unit tests read more and still run.
+              const inputs = async sha => {
+                const entries = async tree => (await github.rest.git.getTree({ ...repo, tree_sha: tree })).data.tree;
+                const pick = (list, path) => {
+                  const found = list.find(e => e.path === path)?.sha;
+                  if (!found) throw new Error(`${path} is missing from tree ${sha}`);
+                  return found;
+                };
+                const root = await entries(sha);
+                const workflows = await entries(pick(await entries(pick(root, '.github')), 'workflows'));
+                return [...['bin', 'contributions', 'migrations'].map(path => pick(root, path)),
+                  pick(workflows, 'format-tests.yml')].join(' ');
+              };
+              if (await inputs(tested) !== await inputs(preview.tree.sha)) return;
+              await core.summary.addRaw(`The round trip reuses [run ${prior.id}](${prior.html_url}): bin/, contributions/, migrations/ and this workflow are unchanged since tree ${tested}. Unit tests and ledger validation run.`).write();
+              core.setOutput('round_trip', 'true');
             } catch (err) {
               core.warning('Could not establish identical inputs. Running full tests.');
             }
 
       # A successful workflow is required as well as this marker. Never chain reused runs.
       - name: "Tested PR #${{ github.event.number }} tree ${{ steps.plan.outputs.tree }}"
-        if: steps.plan.outputs.tree != '' && steps.plan.outputs.reuse != 'true'
+        if: steps.plan.outputs.tree != '' && steps.plan.outputs.round_trip != 'true'
         run: echo 'Full format tests selected'
 
   unit:
@@ -154,11 +178,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Reuse identical tested tree
-        if: needs.inputs.outputs.reuse == 'true'
-        run: echo 'See Format inputs for the prior successful run and exact tree.'
+      - name: Reuse the tested round trip
+        if: needs.inputs.outputs.round_trip == 'true'
+        run: echo 'See Format inputs for the prior successful run and why it still applies.'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           persist-credentials: false
           # Start with tools only. Fetch all source and ledger files alongside setup below.
@@ -166,18 +190,18 @@ jobs:
           sparse-checkout: /bin/
 
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           php-version: '8.2'
           coverage: none  # Match release exports. No PHP coverage is collected here.
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           python-version: '3.12'
 
       - name: Fetch source and ledger while preparing MySQL and dependencies
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         shell: bash
         run: |
           set -e
@@ -206,7 +230,7 @@ jobs:
           test -s migrations/reserved_ids.jsonl
 
       - name: Migration up, down and refused down
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         env:
           MYSQL_PASSWORD: root
         run: |
@@ -214,7 +238,7 @@ jobs:
           php bin/db/tests/test_county_states_migration.php
 
       - name: Import the data with a test-only city that has no state
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         run: |
           # TEST DATA ONLY: written in this runner, never committed
           printf '%s\n' '[{"id": 999001, "name": "TEST ONLY stateless city", "state_id": null, "state_code": null,' \
@@ -238,7 +262,7 @@ jobs:
           python3 bin/scripts/sync/import_json_to_mysql.py --host 127.0.0.1 --user root --password root --database world
 
       - name: Sync back and compare alongside format exports
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         shell: bash
         run: |
           # Fail each background subshell at its first error, even outside Actions.
@@ -282,12 +306,12 @@ jobs:
           exit "$status"
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         with:
           node-version: '26'
 
       - name: Check remaining city formats and the multi-region county
-        if: needs.inputs.outputs.reuse != 'true'
+        if: needs.inputs.outputs.round_trip != 'true'
         run: |
           set -e
           npm install --no-save --no-audit --no-fund --prefix bin/scripts/export @toon-format/toon@4.4.0   # the checker reads TOON with it
