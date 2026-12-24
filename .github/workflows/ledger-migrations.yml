@@ -56,19 +56,20 @@ jobs:
             /migrations/
           persist-credentials: false
 
-      # Keep every commit and tag. Fetch missing source blobs up front instead of paying
-      # for a network round trip for each historical read during validation. Sorting by path
-      # keeps the versions of a file in one request, where GitHub can send them as differences.
+      # Keep every commit and tag. Batch missing source blobs instead of paying
+      # for a network round trip for each historical git show during validation.
       - name: Fetch historical contribution data
         if: steps.paths.outputs.relevant == 'true'
         working-directory: candidate
         shell: bash
         run: |
-          git rev-list --objects --first-parent --missing=print-info HEAD -- contributions/ |
-            sed -n 's/^?\([0-9a-f]*\)\(.*\)/\2 \1/p' | sort | awk '{print $NF}' > "$RUNNER_TEMP/missing-blobs"
-          wc -l "$RUNNER_TEMP/missing-blobs"
-          xargs -r -n 700 -P 8 git -c fetch.negotiationAlgorithm=noop fetch --quiet --no-tags --no-write-fetch-head \
-            --no-auto-maintenance --filter=blob:none origin < "$RUNNER_TEMP/missing-blobs"
+          git rev-list --objects --no-object-names --first-parent --missing=print HEAD -- contributions/ |
+            sed -n 's/^?//p' > "$RUNNER_TEMP/missing-blobs"
+          if test -s "$RUNNER_TEMP/missing-blobs"; then
+            wc -l "$RUNNER_TEMP/missing-blobs"
+            git -c fetch.negotiationAlgorithm=noop fetch --no-tags --no-write-fetch-head \
+              --no-auto-maintenance --filter=blob:none --stdin origin < "$RUNNER_TEMP/missing-blobs"
+          fi
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: steps.paths.outputs.relevant == 'true'
