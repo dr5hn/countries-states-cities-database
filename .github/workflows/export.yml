@@ -10,8 +10,8 @@ on:
   workflow_dispatch:
     inputs:
       pass:
-        description: "Passcode"
-        required: true
+        description: "Legacy input, ignored. Leave blank and never enter secrets."
+        required: false
       mode:
         description: "candidate: build and keep the files as a workflow artifact, publish nothing; production: tag, release and export PR (current master only)"
         required: true
