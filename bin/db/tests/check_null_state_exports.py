@@ -8,6 +8,7 @@ below must exist, and each must carry the city's state fields explicitly empty (
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 import csv
+import gc
 import json
 import plistlib
 import sys
@@ -48,6 +49,7 @@ def _yaml(path):
 
 def _check_yaml(city_id, root):
     """Parse the full YAML in a separate process and return only diagnostics."""
+    gc.disable()   # the parsed rows hold no reference cycles, and searching for some took over 40% of the read
     problems = []
     rows = _read(root, 'yml/cities.yml', _yaml, problems)
     if rows is not None:
