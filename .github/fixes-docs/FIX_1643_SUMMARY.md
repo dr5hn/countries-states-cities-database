@@ -159254,3 +159254,11 @@ I set type, local type, level, district and population year on 1,078 existing to
 No name, point, population, item or translation changes, and no row is added or removed. The in_census_v6x ledger holds the proof and hashes for each row.
 
 **Two records completed.** Tianjin's Huogezhuang (149180) and Panzhuang (149191) already have level 3, but no migration event said why. I add one for each, with no data change. In the Shanghai ledger (cn_sh_levels_v5x), rows 164581, 157117 and 157120 are label-only corrections: their parent and level did not change, and the link method recorded there only says how each row was matched.
+
+## 2,394 populations of 0 emptied (zero_pop_v6x)
+
+2,394 places in 100 country files stored a population of 0 with no year. Many are plainly inhabited, such as Hotan prefecture in China, Dharwad in India and Saravena in Colombia. A 0 reads as "nobody lives here", while an empty value says the figure isn't known, so I empty them.
+
+The largest groups are IR 529, IN 368, SA 247, CN 158, CL 114, NL 65, UA 62, CO 51, RS 47, YE 36, TH 34, TR 34. The 15 zeros that carry a year stay as they are. I did not check each place on its own: a few could be truly empty, and any of them can take a dated 0 when a source shows it.
+
+Only `population` changes, from 0 to null. The zero_pop_v6x ledger lists every row with its hashes.
