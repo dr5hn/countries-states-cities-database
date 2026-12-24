@@ -5,6 +5,7 @@ Run from the repository root after the exports:  python3 bin/db/tests/check_null
 It exits 1 with a list of problems, or 0 after printing what it checked. It reads the generated files only. Every file
 below must exist, and each must carry the city's state fields explicitly empty (a missing field is a problem).
 """
+from concurrent.futures import ProcessPoolExecutor
 import csv
 import json
 import plistlib
@@ -44,8 +45,26 @@ def _yaml(path):
     return doc if isinstance(doc, list) else next(v for v in doc.values() if isinstance(v, list))
 
 
+def _check_yaml(city_id, root):
+    """Parse the full YAML in a separate process and return only diagnostics."""
+    problems = []
+    rows = _read(root, 'yml/cities.yml', _yaml, problems)
+    if rows is not None:
+        hits = [c for c in rows if c.get('id') == city_id]
+        if len(hits) != 1 or not all(k in hits[0] and hits[0][k] is None for k in STATE):
+            problems.append('yml/cities.yml: state fields are not null')
+    return problems
+
+
 def main(city_id, country, root='.'):
-    """Check each format under root; return the problems found."""
+    """Check YAML alongside the other formats, propagating failures from either."""
+    with ProcessPoolExecutor(max_workers=1) as pool:
+        yaml_check = pool.submit(_check_yaml, city_id, root)
+        return _check_other_formats(city_id, country, root) + yaml_check.result()
+
+
+def _check_other_formats(city_id, country, root):
+    """Check the remaining formats against the same city and country."""
     problems = []
     need = lambda ok, msg: ok or problems.append(msg)
 
@@ -62,9 +81,13 @@ def main(city_id, country, root='.'):
         home = [n for n in nested if n['iso2'] == country]
         need(bool(home) and city_id in [c['id'] for c in home[0].get('cities', [])], f'countries+states+cities.json: city {city_id} is not in {country} cities')
 
-    rows = _read(root, 'csv/cities.csv', lambda p: list(csv.DictReader(open(p, encoding='utf-8'))), problems)
+    def matching_csv(path):
+        """Scan every row for duplicate IDs while retaining only matches."""
+        with path.open(encoding='utf-8', newline='') as stream:
+            return [r for r in csv.DictReader(stream) if r.get('id') == str(city_id)]
+
+    rows = _read(root, 'csv/cities.csv', matching_csv, problems)
     if rows is not None:
-        rows = [r for r in rows if r.get('id') == str(city_id)]
         need(len(rows) == 1 and all(rows[0].get(k) == '' for k in STATE), 'csv/cities.csv: state fields are not empty')
 
     plist = _read(root, 'plist/cities.plist', lambda p: plistlib.loads(p.read_bytes()), problems)
@@ -77,11 +100,6 @@ def main(city_id, country, root='.'):
         xml = [e for e in xml if e.findtext('id') == str(city_id)]
         # findtext gives None for a missing element and '' for an empty one: only an element that exists and is empty passes
         need(len(xml) == 1 and all(xml[0].findtext(k) == '' for k in STATE), 'xml/cities.xml: state elements are missing or not empty')
-
-    y = _read(root, 'yml/cities.yml', _yaml, problems)
-    if y is not None:
-        y = [c for c in y if c.get('id') == city_id]
-        need(len(y) == 1 and all(k in y[0] and y[0][k] is None for k in STATE), 'yml/cities.yml: state fields are not null')
 
     mongo = _read(root, 'mongodb/cities.json', _records, problems)
     if mongo is not None:

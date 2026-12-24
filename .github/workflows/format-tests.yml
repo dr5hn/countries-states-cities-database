@@ -161,16 +161,18 @@ jobs:
         if: needs.inputs.outputs.reuse != 'true'
         with:
           persist-credentials: false
-          # The format suites read contributions and migration events, not historical source receipts.
+          # Start without prebuilt exports. The importer also needs retired and reserved IDs.
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /*
-            !/.github/fixes-docs/
+            /bin/
+            /contributions/
+            /migrations/
 
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
         if: needs.inputs.outputs.reuse != 'true'
         with:
           php-version: '8.2'
+          coverage: none  # Match release exports. No PHP coverage is collected here.
 
       - name: PHP dependencies
         if: needs.inputs.outputs.reuse != 'true'
@@ -230,6 +232,7 @@ jobs:
         run: |
           # Fail each background subshell at its first error, even outside Actions.
           set -e
+          mkdir -p csv  # ExportCsv opens files directly.
           # Both readers use the completed import. Only sync writes contributions/.
           (
             python3 bin/scripts/sync/sync_mysql_to_json.py --host 127.0.0.1 --user root --password root --database world
@@ -263,18 +266,24 @@ jobs:
           wait "$export_pid" || status=$?
           exit "$status"
 
-      - name: Check the city with no state in each format
-        if: needs.inputs.outputs.reuse != 'true'
-        run: python3 bin/db/tests/check_null_state_exports.py 999001 EH
-
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: needs.inputs.outputs.reuse != 'true'
         with:
           node-version: '26'
 
-      - name: Check a county of several regions in each format (Taupō District, four regions)
+      - name: Check the stateless city and multi-region county in every format
         if: needs.inputs.outputs.reuse != 'true'
         run: |
+          set -e
           npm install --no-save --no-audit --no-fund --prefix bin/scripts/export @toon-format/toon@4.4.0   # the checker reads TOON with it
-          python3 bin/db/tests/check_county_states_exports.py 14024
-          python3 bin/scripts/export/check_county_states_csv.py
+          python3 bin/db/tests/check_null_state_exports.py 999001 EH &
+          city_pid=$!
+          (
+            python3 bin/db/tests/check_county_states_exports.py 14024  # Taupō District, four regions
+            python3 bin/scripts/export/check_county_states_csv.py
+          ) &
+          county_pid=$!
+          status=0
+          wait "$city_pid" || status=$?
+          wait "$county_pid" || status=$?
+          exit "$status"
