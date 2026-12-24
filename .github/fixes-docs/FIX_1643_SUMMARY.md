@@ -159366,3 +159366,13 @@ Three border counties in Tibet, Mêdog, Lhozhag and Zanda, were left out of the 
 **County links.** A link is added only where the counties file has one row in the same province with the same Wikidata item. Its official name matches in every case.
 
 No type, level, name, point or population changes. The cn_class3_v6x ledger holds the proof for each row.
+
+## China: 169 items from county rows, 33 local types and 33 links (cn_linked_v6x)
+
+I store the Wikidata item on 169 more Chinese places, taken from each place's own row in the counties file. 33 of them also get their official local type and the link to that county row.
+
+**Proof.** The counties file has one row of that name in the province, and its item carries the code that the Ministry of Civil Affairs 2023 list gives to exactly that name. For the local types, the item itself states the class, such as municipal district for 区. 27 of these rows were held in the earlier cn_classes_v6x ledger, because nothing tied the row to one place. Each now has its own item with the same official code, and the ledger records the reason. The item's point lies within 20 km of the row, or 10 km where the row was not linked before. The one exception is Bayingolin, a prefecture so large that the two points are 296 km apart. No other city row uses any of these items.
+
+**Shared items.** Both rows describe the same place, so both carry the item. A join between cities and counties on `wikiDataId` will match both.
+
+No type, level, name, point or population changes. The cn_linked_v6x ledger holds the proof for each row.
