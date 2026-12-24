@@ -3,6 +3,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const {
+  comparisonGroup,
   findPostcodeDuplicates,
   isSelfComparison,
   postcodeKey,
@@ -80,4 +81,21 @@ test('skips only the same id-less source record', () => {
 test('skips existing records with the same id', () => {
   assert.equal(isSelfComparison({ id: 10 }, { id: '10' }), true);
   assert.equal(isSelfComparison({ id: 10 }, { id: 11 }), false);
+});
+
+test('city groups keep stateless countries and state IDs separate', () => {
+  const group = (state_id, country_id) => comparisonGroup('cities', { state_id, country_id });
+  assert.equal(group(1, 2), group('1', 2));
+  assert.notEqual(group(1, 2), group(2, 2));
+  assert.notEqual(group(null, 1), group(null, 2));
+  assert.notEqual(group(null, 1), group(1, 2));
+});
+
+test('county matches require the same location, parent and set of states', () => {
+  const states = [{ state_id: 23 }, { state_id: 42 }];
+  const group = extra => comparisonGroup('counties', { name: 'Example', states, parent_id: 4, latitude: '20', ...extra });
+  assert.equal(group(), group({ states: [...states].reverse(), name: 'EXAMPLE' }));
+  for (const extra of [{ states: states.slice(1) }, { parent_id: 5 }, { latitude: '21' }, { wikiDataId: 'Q1' }]) {
+    assert.notEqual(group(), group(extra));
+  }
 });
