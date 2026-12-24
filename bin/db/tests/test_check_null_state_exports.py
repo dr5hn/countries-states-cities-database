@@ -138,7 +138,7 @@ class CheckerTest(unittest.TestCase):
             return change
         for col, value in (('state_id', 5), ('state_code', 'LA'), ('state_name', 'Louisiana')):
             self.assertProblem('parquet: a state column is missing',
-                               change=rewrite(lambda df, col=col: df.drop(columns=[col], inplace=True)))
+                               change=rewrite(lambda df, col=col: df.pop(col)))
             self.assertProblem('parquet: state fields are not null',
                                change=rewrite(lambda df, col=col, value=value: df.loc.__setitem__((0, col), value)))
 
