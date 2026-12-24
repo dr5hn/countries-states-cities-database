@@ -49,7 +49,7 @@ function loadCounties() {
   return byId;
 }
 
-/** Canonical countries or states: a missing, malformed, non-array or duplicate-id file fails, never falls back to exports. */
+/** Canonical reference data: a missing, malformed, non-array or duplicate-id file fails, never falls back to exports. */
 function loadCanonical(entity) {
   const file = path.join(process.cwd(), 'contributions', entity, `${entity}.json`);
   const { data, error } = fs.existsSync(file) ? parseJsonFile(file) : { error: 'missing' };
@@ -232,6 +232,20 @@ async function run() {
       f.status !== 'removed'
   );
 
+  // Recheck unchanged children when a region is removed or renumbered.
+  const regionEdit = files.some(f => [f.filename, f.previous_filename].some(name =>
+    /^contributions\/(sub)?regions\//.test(name || '')));
+  const regionIds = new Set();
+  if (regionEdit) {
+    for (const region of loadCanonical('regions')) {
+      if (!Number.isSafeInteger(region.id) || region.id <= 0) throw new Error('Region needs a positive integer id');
+      regionIds.add(region.id);
+    }
+    const filename = 'contributions/subregions/subregions.json';
+    if (!fs.existsSync(filename)) throw new Error('Missing ' + filename);
+    if (!contributionFiles.some(f => f.filename === filename)) contributionFiles.push({ filename });
+  }
+
   // County edits/removals can break unchanged cities and county children.
   // County, state or country edits/removals can break unchanged cities (county links, null-state eligibility).
   if (files.some(f => /^contributions\/(counties|states|countries)\//.test(f.filename) && f.filename.endsWith('.json'))) {
@@ -257,6 +271,9 @@ async function run() {
     if (!entityType || !fs.existsSync(fullPath)) continue;
 
     const { data, error } = parseJsonFile(fullPath);
+    if (entityType === 'subregions' && (error || !Array.isArray(data))) {
+      throw new Error(`Cannot load ${filePath}: ${error || 'expected an array'}`);
+    }
     if (error || !data) continue;
 
     const records = Array.isArray(data) ? data : [data];
@@ -265,6 +282,11 @@ async function run() {
       const record = records[i];
       const label = record.name || record.code;
       const prefix = `${filePath}: Record ${i + 1}${label ? ` ("${label}")` : ''}`;
+
+      if (entityType === 'subregions') {
+        if (!regionIds.has(record.region_id)) errors.push(`${prefix}: region_id ${record.region_id} does not exist`);
+        else validCount++;
+      }
 
       if (entityType === 'cities' && record.parent_id != null) {
         errors.push(...validateCityParent(record, loadAllCities(), ref).map(error => `${prefix}: ${error}`));

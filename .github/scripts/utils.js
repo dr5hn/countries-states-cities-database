@@ -15,7 +15,10 @@ const SCHEMA = {
   regions: {
     required: ['name'],
     optional: ['translations', 'wikiDataId'],
-    rules: { name: { type: 'string', maxLength: 100, nonEmpty: true } },
+    rules: {
+      name: { type: 'string', maxLength: 100, nonEmpty: true },
+      wikiDataId: { type: 'string', pattern: /^Q\d+$/ },
+    },
   },
   subregions: {
     required: ['name', 'region_id'],
@@ -23,6 +26,7 @@ const SCHEMA = {
     rules: {
       name: { type: 'string', maxLength: 100, nonEmpty: true },
       region_id: { type: 'integer', positive: true, jsonNumber: true },
+      wikiDataId: { type: 'string', pattern: /^Q\d+$/ },
     },
   },
   cities: {
@@ -224,11 +228,12 @@ function validateRecord(record, entityType, index) {
   const label = record.name || record.code;
   const prefix = `Record ${index + 1}${label ? ` ("${label}")` : ''}`;
 
-  // Maintainers assign city IDs before the ledger check. Child counties also need
+  // Maintainers assign IDs before the ledger check. Child counties also need
   // explicit IDs. Neither needs invented timestamps or flags.
   const autoPresent = AUTO_MANAGED_FIELDS.filter((f) => f in record);
   const idOnly = autoPresent.length === 1 && autoPresent[0] === 'id' &&
-    (entityType === 'counties' || (entityType === 'cities' && Number.isSafeInteger(record.id) && record.id > 0));
+    ['cities', 'counties', 'states', 'countries', 'regions', 'subregions'].includes(entityType) &&
+    Number.isSafeInteger(record.id) && record.id > 0;
   if (!idOnly && autoPresent.length > 0 && autoPresent.length < AUTO_MANAGED_FIELDS.length) {
     const missing = AUTO_MANAGED_FIELDS.filter((f) => !(f in record));
     warnings.push(

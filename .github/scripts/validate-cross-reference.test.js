@@ -69,25 +69,27 @@ test('loads county contributions across countries and skips unassigned IDs', () 
 });
 
 /** Run the real PR validator with local files and GitHub/core stubs. */
-async function validateCountyEdit(records, status = 'modified') {
+async function validateCountyEdit(records, status = 'modified', changed = 'counties/US.json') {
   const vm = require('node:vm');
   const previous = process.cwd();
   const root = fs.mkdtempSync(path.join(__dirname, '.county-test-'));
   const outputs = {};
   const code = fs.readFileSync(path.join(__dirname, 'validate-cross-reference.js'), 'utf8');
   try {
-    for (const dir of ['counties', 'cities', 'countries', 'states']) {
+    for (const dir of ['counties', 'cities', 'countries', 'states', 'regions', 'subregions']) {
       fs.mkdirSync(path.join(root, 'contributions', dir), { recursive: true });
     }
     const write = (file, data) => fs.writeFileSync(path.join(root, 'contributions', file), JSON.stringify(data));
     if (status !== 'removed') write('counties/US.json', records);
+    write('regions/regions.json', [{ id: 1, name: 'Africa' }]);
+    write('subregions/subregions.json', [{ id: 10, name: 'Northern Africa', region_id: 99 }]);
     write('cities/US.json', [{ ...city, county_id: 1 }]);
     write('countries/countries.json', [{ id: 233, iso2: 'US' }, { id: 75, iso2: 'FR' }]);
     write('states/states.json', [{ id: 1457, country_id: 233, country_code: 'US', iso2: 'LA', state_code: 'LA' }, { id: 1427, country_id: 233, country_code: 'US', iso2: 'AL', state_code: 'AL' }]);
     process.chdir(root);
     const fakeGithub = {
       getOctokit: () => ({ paginate: async (fn, params) => (await fn(params)).data, rest: { pulls: { listFiles: async () => ({ data: [
-        { filename: 'contributions/counties/US.json', status },
+        { filename: 'contributions/' + changed, status },
       ] }) } } }),
       context: { payload: { pull_request: { number: 1 } }, repo: { owner: 'fixture', repo: 'fixture' } },
     };
@@ -314,5 +316,11 @@ test('a parent with malformed country, state or file is refused, not trusted', a
     [{ ...parent, country_id: '233' }, /cannot be checked: its country_id "233"/],
   ]) {
     assert.match((await validateCityEdit('US', [bad, child], countriesEHUS, statesReal)).join('\n'), expected);
+  }
+});
+
+test('a missing region is reported on either a parent or a child edit', async () => {
+  for (const file of ['regions/regions.json', 'subregions/subregions.json']) {
+    assert.match((await validateCountyEdit([county], 'modified', file)).join(' '), /region_id 99 does not exist/);
   }
 });

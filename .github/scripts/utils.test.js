@@ -375,3 +375,13 @@ test('a maintainer-assigned city ID needs no timestamps, malformed or partial me
     assert.match(validateRecord({ ...row, ...extra }, 'cities', 0).warnings.join(' '), /partial auto-managed/);
   }
 });
+
+test('regional Wikidata IDs follow the QID rule and assigned IDs need no fabricated metadata', () => {
+  for (const entity of ['regions', 'subregions', 'states', 'countries']) {
+    const row = { id: 1, name: 'Example', wikiDataId: 'Q123' };
+    if (entity === 'subregions') row.region_id = 1;
+    if (entity === 'states') Object.assign(row, { country_id: 1, country_code: 'XX' });
+    assert.deepEqual(validateRecord(row, entity, 0), { errors: [], warnings: [] });
+    assert.match(validateRecord({ ...row, wikiDataId: '123' }, entity, 0).warnings.join(' '), /wikiDataId/);
+  }
+});
