@@ -159355,11 +159355,13 @@ I store the Wikidata item on 1,335 Chinese places. Rows with an item go from 2,4
 
 Only `wikiDataId` changes. The cn_own_items_v6x ledger holds the proof for each row.
 
-## China: 308 local types and 216 county links (cn_class3_v6x)
+## China: 305 local types and 213 county links (cn_class3_v6x)
 
-I add the official local type to 308 Chinese places, and link 216 of them to their own row in the counties file. The local types are 县 on 128, 区 on 94, 市 on 70, 自治县 on 16.
+I add the official local type to 305 Chinese places, and link 213 of them to their own row in the counties file. The local types are 县 on 125, 区 on 94, 市 on 70, 自治县 on 16.
 
-**Proof.** Each row's own Wikidata item carries one official code. The Ministry of Civil Affairs 2023 list gives that code the same name, and its last characters give the class. The class also fits the type the row already has.
+**Proof.** Each row's own Wikidata item carries one official code. The Ministry of Civil Affairs 2023 list gives that code the same name. The item itself states the class, such as county of China for 县, and no class is taken from the name alone. The class also fits the type the row already has. 77 of these rows were held in the earlier cn_classes_v6x ledger, because nothing tied the row to one place. Each now has its own item with the same official code, and the ledger records the reason.
+
+Three border counties in Tibet, Mêdog, Lhozhag and Zanda, were left out of the earlier China packages and stay out here.
 
 **County links.** A link is added only where the counties file has one row in the same province with the same Wikidata item. Its official name matches in every case.
 
