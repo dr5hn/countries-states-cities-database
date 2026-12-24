@@ -200,7 +200,7 @@ class SyncCountyTest(unittest.TestCase):
         """Serve these county rows and relation rows, then sync counties."""
         columns = ['id', 'name', 'state_id', 'state_code', 'country_id', 'country_code']
         answers = {'SHOW TABLES': [{'t': 'x'}], 'SHOW COLUMNS': [{'Field': c} for c in columns],
-                   'DISTINCT': [{'country_code': 'NZ'}], 'FROM county_states': relation, 'FROM countries': COUNTRIES,
+                   'DISTINCT': [{'country_code': 'NZ', 'country_id': 158}], 'FROM county_states': relation, 'FROM countries': COUNTRIES,
                    'FROM states': STATES, 'FROM cities': []}
         state = {}
 

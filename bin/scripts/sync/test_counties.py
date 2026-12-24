@@ -143,7 +143,7 @@ class CountySyncTests(unittest.TestCase):
             stored[0]['flag'] = 1
         syncer = MySQLToJSONSync.__new__(MySQLToJSONSync)
         syncer.cursor = Mock()
-        answers = {'DISTINCT': [{'country_code': 'US'}], 'FROM countries': self.countries, 'FROM states': self.states,
+        answers = {'DISTINCT': [{'country_code': 'US', 'country_id': 233}], 'FROM countries': self.countries, 'FROM states': self.states,
                    'FROM cities': [], 'FROM counties WHERE': stored}
         last = {}
         syncer.cursor.execute.side_effect = lambda sql, *a: last.update(sql=sql)
