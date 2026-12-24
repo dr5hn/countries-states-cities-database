@@ -50,7 +50,26 @@ jobs:
           ref: ${{ github.sha }} # merge preview, whose first parent is the base
           path: candidate
           fetch-depth: 0
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /bin/scripts/release/
+            /migrations/
           persist-credentials: false
+
+      # Keep every commit and tag. Batch missing source blobs instead of paying
+      # for a network round trip for each historical git show during validation.
+      - name: Fetch historical contribution data
+        if: steps.paths.outputs.relevant == 'true'
+        working-directory: candidate
+        shell: bash
+        run: |
+          git rev-list --objects --no-object-names --first-parent --missing=print HEAD -- contributions/ |
+            sed -n 's/^?//p' > "$RUNNER_TEMP/missing-blobs"
+          if test -s "$RUNNER_TEMP/missing-blobs"; then
+            wc -l "$RUNNER_TEMP/missing-blobs"
+            git -c fetch.negotiationAlgorithm=noop fetch --no-tags --no-write-fetch-head \
+              --no-auto-maintenance --filter=blob:none --stdin origin < "$RUNNER_TEMP/missing-blobs"
+          fi
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: steps.paths.outputs.relevant == 'true'

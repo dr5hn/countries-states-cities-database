@@ -46,6 +46,11 @@ jobs:
           # The PR's merge commit and its first parent: when GitHub cannot list a very large PR's files, the
           # validators read them from git (HEAD^1..HEAD).
           fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/scripts/
+            /.github/data/
+            /contributions/
           persist-credentials: false
 
       - name: Setup Node.js
