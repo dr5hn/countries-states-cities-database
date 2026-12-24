@@ -161,12 +161,9 @@ jobs:
         if: needs.inputs.outputs.reuse != 'true'
         with:
           persist-credentials: false
-          # Start without prebuilt exports. The importer also needs retired and reserved IDs.
+          # Start with tools only. Fetch all source and ledger files alongside setup below.
           sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /bin/
-            /contributions/
-            /migrations/
+          sparse-checkout: /bin/
 
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
         if: needs.inputs.outputs.reuse != 'true'
@@ -174,25 +171,32 @@ jobs:
           php-version: '8.2'
           coverage: none  # Match release exports. No PHP coverage is collected here.
 
-      - name: PHP dependencies
-        if: needs.inputs.outputs.reuse != 'true'
-        working-directory: bin
-        run: composer install --no-interaction --prefer-dist --no-progress
-
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: needs.inputs.outputs.reuse != 'true'
         with:
           python-version: '3.12'
 
-      - name: Python dependencies
+      - name: Fetch source and ledger while preparing MySQL and dependencies
         if: needs.inputs.outputs.reuse != 'true'
-        run: pip install mysql-connector-python pyyaml pandas pyarrow
-
-      - name: Start MySQL
-        if: needs.inputs.outputs.reuse != 'true'
+        shell: bash
         run: |
-          sudo systemctl start mysql.service
-          until mysqladmin ping -h127.0.0.1 -uroot -proot --silent; do sleep 1; done
+          set -e
+          git sparse-checkout add /contributions/ /migrations/ &
+          data_pid=$!
+          sudo systemctl start mysql.service &
+          mysql_pid=$!
+          composer --working-dir=bin install --no-interaction --prefer-dist --no-progress &
+          composer_pid=$!
+          pip install mysql-connector-python pyyaml pandas pyarrow &
+          pip_pid=$!
+          status=0
+          for pid in "$data_pid" "$mysql_pid" "$composer_pid" "$pip_pid"; do
+            wait "$pid" || status=$?
+          done
+          if ((status)); then exit "$status"; fi
+          mysqladmin ping -h127.0.0.1 -uroot -proot --silent --wait=30
+          test -s migrations/events.jsonl
+          test -s migrations/reserved_ids.jsonl
 
       - name: Migration up, down and refused down
         if: needs.inputs.outputs.reuse != 'true'
@@ -244,7 +248,11 @@ jobs:
             php console export:json
             # YAML and the other converters read the same finished JSON. Bound
             # concurrency to two export processes and keep CSV before PLIST.
-            php console export:yaml &
+            (
+              php console export:yaml
+              cd ..
+              python3 bin/db/tests/check_null_state_exports.py 999001 EH --formats yaml
+            ) &
             yaml_pid=$!
             (
               for command in export:csv export:xml export:mongodb export:sql-server; do php console "$command"; done
@@ -271,12 +279,12 @@ jobs:
         with:
           node-version: '26'
 
-      - name: Check the stateless city and multi-region county in every format
+      - name: Check remaining city formats and the multi-region county
         if: needs.inputs.outputs.reuse != 'true'
         run: |
           set -e
           npm install --no-save --no-audit --no-fund --prefix bin/scripts/export @toon-format/toon@4.4.0   # the checker reads TOON with it
-          python3 bin/db/tests/check_null_state_exports.py 999001 EH &
+          python3 bin/db/tests/check_null_state_exports.py 999001 EH --formats other &
           city_pid=$!
           (
             python3 bin/db/tests/check_county_states_exports.py 14024  # Taupō District, four regions

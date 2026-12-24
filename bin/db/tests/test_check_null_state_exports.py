@@ -68,6 +68,25 @@ class CheckerTest(unittest.TestCase):
         """The correct set has no problems."""
         self.assertEqual(self.problems(), [])
 
+    def test_ci_format_groups(self):
+        """Each CI command checks its own inputs and the default still requires both."""
+        with tempfile.TemporaryDirectory() as root:
+            write_exports(root)
+
+            def check(*options):
+                """Run the checker as CI does and return its status."""
+                return subprocess.run([sys.executable, CHECKER, '9', 'EH', *options],
+                                      cwd=root, capture_output=True, text=True).returncode
+
+            Path(root, 'yml/cities.yml').unlink()
+            self.assertEqual(check('--formats', 'yaml'), 1)
+            self.assertEqual(check('--formats', 'other'), 0)
+            self.assertEqual(check(), 1)
+            Path(root, 'yml/cities.yml').write_text(json.dumps([EH]))
+            Path(root, 'csv/cities.csv').unlink()
+            self.assertEqual(check('--formats', 'yaml'), 0)
+            self.assertEqual(check('--formats', 'other'), 1)
+
     def test_missing_files(self):
         """Each missing artifact is a problem, PLIST and Parquet included."""
         for rel in ('plist/cities.plist', 'parquet/cities.parquet', 'xml/cities.xml', 'mongodb/cities.json'):
