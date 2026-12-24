@@ -159242,3 +159242,15 @@ I clear 2 more Chinese populations that leave out people living in the place, fo
 **Limits.** I found no second source that places the two offices. I don't store the whole totals. City Population declares CC BY 4.0 on its page, but it is a third-party compilation and I found no second source for these two totals. The rows stay empty until a second source confirms a count for the whole place.
 
 The [cn_zone3_v6x ledger](ledgers/cn_zone3_v6x.jsonl) lists both rows and the documents. No identity fields or migration events change.
+
+## India: 1,078 towns classed through their 2011 census population (in_census_v6x)
+
+I set type, local type, level, district and population year on 1,078 existing towns. Many of them were classed in October and put back for v5, because nothing then proved which place each row had always meant.
+
+**Proof.** Each row's name and population have not changed since v4.0, and together they are exactly one town in its state in the 2011 census. That town's census code belongs to one current urban local body of the same name in the Local Government Directory of 24 December 2026, which gives the class and the district. The stored population is the census figure, so its year is 2011.
+
+**What I left out.** I hold 48 matched rows: 36 that are not stored as a plain city, 5 whose council type has no accepted local name in the state, 5 that share a Wikidata item with another row, and 2 whose council lies in several districts. Rows whose census code leads to no council, to a council with another name, or to two of our rows are also untouched. The directory gives Agartala's census code to Ranirbazar, for example, so a code alone is never enough.
+
+No name, point, population, item or translation changes, and no row is added or removed. The in_census_v6x ledger holds the proof and hashes for each row.
+
+**Two records completed.** Tianjin's Huogezhuang (149180) and Panzhuang (149191) already have level 3, but no migration event said why. I add one for each, with no data change. In the Shanghai ledger (cn_sh_levels_v5x), rows 164581, 157117 and 157120 are label-only corrections: their parent and level did not change, and the link method recorded there only says how each row was matched.
