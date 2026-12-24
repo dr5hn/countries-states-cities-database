@@ -73,6 +73,25 @@ class CheckerTest(unittest.TestCase):
         for rel in ('plist/cities.plist', 'parquet/cities.parquet', 'xml/cities.xml', 'mongodb/cities.json'):
             self.assertProblem(f'{rel}: not generated', change=lambda root, rel=rel: Path(root, rel).unlink())
 
+    def test_concurrent_failures(self):
+        """A broken YAML export and a missing CSV must both be reported."""
+        def break_exports(root):
+            """Invalidate two separate checks in the same run."""
+            Path(root, 'yml/cities.yml').write_text('city: [{id: 9, state_id: 5}]')
+            Path(root, 'csv/cities.csv').unlink()
+        problems = self.problems(break_exports)
+        self.assertIn('yml/cities.yml: state fields are not null', problems)
+        self.assertIn('csv/cities.csv: not generated', problems)
+
+    def test_duplicate_csv_city(self):
+        """A second matching city at the end of the CSV must fail the check."""
+        def duplicate(root):
+            """Append a second copy of the stateless city."""
+            path = Path(root, 'csv/cities.csv')
+            with path.open('a', encoding='utf-8') as stream:
+                stream.write(path.read_text().splitlines()[1] + '\n')
+        self.assertProblem('csv/cities.csv', change=duplicate)
+
     def test_missing_xml_elements(self):
         """An XML city without its state elements fails; empty elements are what passes."""
         self.assertProblem('xml/cities.xml: state elements are missing', xml_eh='<city><id>9</id></city>')
