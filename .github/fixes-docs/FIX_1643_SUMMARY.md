@@ -159322,3 +159322,15 @@ Only `wikiDataId` changes. The in_own_items_v6x ledger holds the proof for each 
 **What I left out.** 119 more matches are held. The reasons include a population far from the census town of that name (Kushinagar, Dantewada), a council of that name in another district, two towns with the same name in one state, and states where our data has no settled local term for that kind of council.
 
 No name, point, item or translation changes, and no row is added or removed. The in_final_v6x ledger holds the proof and hashes for each row.
+
+## India: wrong items, points and namesake populations (in_fix_v6x)
+
+**Wikidata items.** 48 rows sit on the right place but carried the item of somewhere else, at least 60 km away. For example, Thanna Mandi carried the item of Thanjavur district, 2,586 km away. GeoNames confirms each stored point. 37 rows get their own item, found through the GeoNames id at that point. The other 11 become empty, because I found no single item for them. Panna and Ramgarh carried the item of the district they are in, and now get the town's own. Where GeoNames' own link shows the stored item is right and only Wikidata's coordinates are off, I kept the item.
+
+**Points.** I move 11 towns whose stored point is 5 km or more off: Patan (38 km), Sangli (36 km), Thane (34 km), Junagadh (33 km), Hamirpur (27 km), Anand (27 km), Panna (25 km), Fatehpur (21 km), Washim (12 km), Mau (11 km), Jhansi (9 km). GeoNames and the row's own Wikidata item agree on the new point to within 5 km. The exception is Panna, whose old item was its district's. The new point is the GeoNames place its new item is linked to, and its stored population is exactly the town's 2011 census count.
+
+**Populations.** I clear 11 undated populations that are exactly the figure of another place with the same name: 131868 Fatehpur, 132062 Hamirpur, 132944 Mau, 133376 Patan, 133604 Ramgarh, 133841 Seoni, 133906 Shahabad, 134040 Sultanpur, 141876 Bangaon, 167575 Nizamabad, 167599 Udaipur. GeoNames' own count for each row's place differs by more than 15%.
+
+**Added.** I add 8 missing towns: Ramdurg, Baraily, Armur, Mahidpur, Gotegaon, Gobindgarh, Byasanagar, Tilda Newra. GeoNames gives each one the 2011 census figure for the town plus its outgrowth. I store the town's own census count, with 2011 as its year. The census code leads to the council and district in the Local Government Directory. New ids run from 227840 to 227847.
+
+Nothing else changes. The in_fix_v6x ledger holds the proof for each row.
