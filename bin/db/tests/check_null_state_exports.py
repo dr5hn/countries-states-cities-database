@@ -5,6 +5,7 @@ Run from the repository root after the exports:  python3 bin/db/tests/check_null
 It exits 1 with a list of problems, or 0 after printing what it checked. It reads the generated files only. Every file
 below must exist, and each must carry the city's state fields explicitly empty (a missing field is a problem).
 """
+import argparse
 from concurrent.futures import ProcessPoolExecutor
 import csv
 import json
@@ -124,11 +125,20 @@ def _check_other_formats(city_id, country, root):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 3:
-        sys.exit('usage: check_null_state_exports.py <city id> <country iso2>')
-    found = main(int(sys.argv[1]), sys.argv[2])
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('city_id', type=int)
+    parser.add_argument('country')
+    parser.add_argument('--formats', choices=('all', 'yaml', 'other'), default='all',
+                        help='CI runs YAML and the remaining formats separately as their exports finish.')
+    args = parser.parse_args()
+    if args.formats == 'yaml':
+        found = _check_yaml(args.city_id, '.')
+    elif args.formats == 'other':
+        found = _check_other_formats(args.city_id, args.country, '.')
+    else:
+        found = main(args.city_id, args.country)
     for p in found:
         print(f'[ERROR] {p}')
     if found:
         sys.exit(1)
-    print(f'[INFO] city {sys.argv[1]} has no state in json, nested json, csv, plist, xml, yaml, mongodb and parquet; every city is listed once')
+    print(f'[INFO] stateless city {args.city_id} passed format checks ({args.formats})')

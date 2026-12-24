@@ -104,12 +104,18 @@ def load_rows(path):
     return rows
 
 
+def city_rows():
+    """Read every city file in stable order, refusing partial loads."""
+    cities_dir = os.path.join('contributions', 'cities')
+    return [c for f in sorted(os.listdir(cities_dir)) if f.endswith('.json')
+            for c in load_rows(os.path.join(cities_dir, f))]
+
+
 def reference_rows():
     """Countries, states and every city from contributions/, for the reference checks."""
-    cities_dir = os.path.join('contributions', 'cities')
     return (load_rows(os.path.join('contributions', 'countries', 'countries.json')),
             load_rows(os.path.join('contributions', 'states', 'states.json')),
-            [c for f in sorted(os.listdir(cities_dir)) if f.endswith('.json') for c in load_rows(os.path.join(cities_dir, f))])
+            city_rows())
 
 
 class JSONToMySQLImporter:
@@ -275,13 +281,12 @@ class JSONToMySQLImporter:
 
         return value
 
-    def import_table(self, table_name: str, json_file: str):
+    def import_table(self, table_name: str, json_file: str, data=None):
         """Import JSON file to MySQL table with schema auto-detection"""
         print(f"\n📦 Importing {json_file} → {table_name}")
 
-        # Load JSON data
-        with open(json_file, 'r', encoding='utf-8') as f:
-            data = json.load(f)
+        if data is None:
+            data = load_rows(json_file)
 
         if not data:
             print(f"  ⚠ No data found in {json_file}")
@@ -388,102 +393,23 @@ class JSONToMySQLImporter:
         finally:
             self.cursor.execute("SET FOREIGN_KEY_CHECKS=1")
 
-    def import_countries(self):
+    def import_countries(self, rows=None):
         """Import countries from JSON"""
         json_file = os.path.join('contributions', 'countries', 'countries.json')
-        return self.import_table('countries', json_file)
+        return self.import_table('countries', json_file, rows)
 
-    def import_states(self):
+    def import_states(self, rows=None):
         """Import states from JSON"""
         json_file = os.path.join('contributions', 'states', 'states.json')
-        return self.import_table('states', json_file)
+        return self.import_table('states', json_file, rows)
 
-    def import_cities(self):
-        """Import cities from individual country JSON files"""
-        print(f"\n📦 Importing cities from contributions/cities/*.json")
+    def import_cities(self, rows=None):
+        """Import the cities checked before reset, or load the source for a standalone call."""
+        return self.import_table('cities', 'contributions/cities/*.json', city_rows() if rows is None else rows)
 
-        cities_dir = os.path.join('contributions', 'cities')
-        if not os.path.exists(cities_dir):
-            print(f"  ❌ Directory not found: {cities_dir}")
-            return 0
-
-        # Collect all city JSON files
-        city_files = sorted([f for f in os.listdir(cities_dir) if f.endswith('.json')])
-
-        if not city_files:
-            print(f"  ⚠ No city JSON files found in {cities_dir}")
-            return 0
-
-        print(f"  📂 Found {len(city_files)} country files to process")
-
-        # Load and merge all city data
-        all_cities = []
-        for city_file in city_files:
-            file_path = os.path.join(cities_dir, city_file)
-            try:
-                with open(file_path, 'r', encoding='utf-8') as f:
-                    cities = json.load(f)
-                    if isinstance(cities, list):
-                        all_cities.extend(cities)
-                        print(f"  ✓ Loaded {len(cities):,} cities from {city_file}")
-                    else:
-                        print(f"  ⚠ Skipping {city_file}: Not a valid array")
-            except Exception as e:
-                print(f"  ❌ Error loading {city_file}: {e}")
-
-        if not all_cities:
-            print(f"  ⚠ No cities loaded from any files")
-            return 0
-
-        print(f"\n  📊 Total cities to import: {len(all_cities):,}")
-
-        # Detect and add new columns
-        new_columns = self.detect_new_columns('cities', all_cities)
-        if new_columns:
-            self.add_columns_to_table('cities', new_columns)
-
-        # Get current column list
-        all_columns = list(self.get_table_columns('cities').keys())
-
-        # Define fields to skip during import
-        # These are auto-managed by MySQL or redundant relationship fields
-        skip_fields = {'flag', 'country_name', 'state_name'}  # flag is auto-managed by MySQL; preserve created_at and updated_at from JSON
-
-        # Build final insert column list:
-        # Include all columns from database except skip_fields
-        insert_columns = [c for c in all_columns if c not in skip_fields]
-
-        # Clear existing data (for full replacement)
-        print(f"  🗑️  Truncating existing data...")
-        self.cursor.execute(f"SET FOREIGN_KEY_CHECKS=0")
-        self.cursor.execute(f"TRUNCATE TABLE cities")
-        self.cursor.execute(f"SET FOREIGN_KEY_CHECKS=1")
-
-        # Split records: those with explicit IDs first, then those without
-        records_with_id = [r for r in all_cities if r.get('id') is not None]
-        records_without_id = [r for r in all_cities if r.get('id') is None]
-
-        inserted = 0
-
-        # Insert records with explicit IDs first
-        if records_with_id:
-            print(f"  📝 Inserting {len(records_with_id):,} records with explicit IDs...")
-            print(f"     Columns: {', '.join(insert_columns)}")
-            inserted += self._batch_insert_records('cities', records_with_id, insert_columns)
-
-        # Insert records without IDs (AUTO_INCREMENT assigns them)
-        if records_without_id:
-            insert_columns_no_id = [c for c in insert_columns if c != 'id']
-            print(f"  📝 Inserting {len(records_without_id):,} records without IDs (auto-increment)...")
-            print(f"     Columns: {', '.join(insert_columns_no_id)}")
-            inserted += self._batch_insert_records('cities', records_without_id, insert_columns_no_id)
-
-        print(f"  ✓ Imported {inserted:,} cities from {len(city_files)} country files")
-        return inserted
-
-    def preflight_city_states(self):
+    def preflight_city_states(self, references=None):
         """Check every city's state pair against canonical countries and states before any table is reset."""
-        countries, states, cities = reference_rows()
+        countries, states, cities = reference_rows() if references is None else references
         errors = check_references(countries, states, cities)
         if errors:
             raise ValueError(f"{len(errors)} reference problems (countries, states or city state pairs): " + '; '.join(errors[:20]))
@@ -495,7 +421,7 @@ class JSONToMySQLImporter:
                 raise ValueError(f"cities.{', '.join(strict)} cannot be null yet; run migration 20261014000000 before importing a city with no state")
         print(f"  ✓ Countries, states and city state pairs checked ({len(cities):,} cities)")
 
-    def preflight_counties(self):
+    def preflight_counties(self, references=None):
         """Load every county file before any database reset or county truncation."""
         print(f"\n📦 Importing counties from contributions/counties/*.json")
 
@@ -541,7 +467,7 @@ class JSONToMySQLImporter:
 
         if any(r.get('parent_id') is not None and r.get('id') is None for r in all_counties):
             raise ValueError('Counties with parent_id must have an explicit id')
-        countries, states, cities = reference_rows()
+        countries, states, cities = reference_rows() if references is None else references
         errors = check_counties(countries, states, all_counties, cities)
         if errors:
             raise ValueError(f"{len(errors)} county reference problems (county states or city county links): " + '; '.join(errors[:20]))
@@ -753,16 +679,18 @@ def main():
     )
 
     try:
-        county_data = importer.preflight_counties()
-        importer.preflight_city_states()   # before any reset: a bad state pair leaves the database untouched
+        references = reference_rows()
+        county_data = importer.preflight_counties(references)
+        importer.preflight_city_states(references)   # before any reset: a bad state pair leaves the database untouched
         importer.reset_tables()
         # Import in order (respecting foreign keys)
         regions_count = importer.import_regions()
         subregions_count = importer.import_subregions()
-        countries_count = importer.import_countries()
-        states_count = importer.import_states()
+        countries_count = importer.import_countries(references[0])
+        states_count = importer.import_states(references[1])
         counties_count = importer.import_counties(county_data)
-        cities_count = importer.import_cities()
+        cities_count = importer.import_cities(references[2])
+        del references  # Release the city rows before loading postcodes.
         postcodes_count = importer.import_postcodes()
 
         print("\n" + "=" * 60)

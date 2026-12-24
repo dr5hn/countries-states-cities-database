@@ -122,6 +122,24 @@ class ImporterTest(unittest.TestCase):
             self.preflight([city()], nullable='NO')
         self.preflight([US_CITY], nullable='NO')   # no stateless city: the migration is not needed
 
+    def test_same_rows_checked_and_imported(self):
+        """Both checks and writes must use one snapshot, even if files change after validation."""
+        import import_json_to_mysql as module
+        path = Path('contributions/cities/XX.json')
+        path.write_text(json.dumps([US_CITY]))
+        stub = Mock()
+        stub.reset_tables.side_effect = lambda: path.write_text('invalid')
+        stub.import_counties.return_value = stub.import_cities.return_value = stub.import_postcodes.return_value = 1
+        with patch.object(module, 'JSONToMySQLImporter', return_value=stub), patch.object(sys, 'argv', ['import']), \
+                patch.object(os, 'chdir'), contextlib.redirect_stdout(io.StringIO()):
+            module.main()
+        refs = stub.preflight_city_states.call_args.args[0]
+        self.assertIs(stub.preflight_counties.call_args.args[0], refs)
+        self.assertIs(stub.import_countries.call_args.args[0], refs[0])
+        self.assertIs(stub.import_states.call_args.args[0], refs[1])
+        self.assertIs(stub.import_cities.call_args.args[0], refs[2])
+        self.assertEqual(refs[2], [US_CITY])
+
     def test_main_never_resets_after_a_failed_preflight(self):
         """The command stops with exit 1 and calls neither reset nor any import."""
         import import_json_to_mysql as module
@@ -137,7 +155,7 @@ class ImporterTest(unittest.TestCase):
                 """Every other step records its name and returns a count."""
                 return lambda *a: calls.append(name) or 0
 
-            def preflight_city_states(self):
+            def preflight_city_states(self, references):
                 """Fails as a bad reference would."""
                 calls.append('preflight_city_states')
                 raise ValueError('1 reference problems')
