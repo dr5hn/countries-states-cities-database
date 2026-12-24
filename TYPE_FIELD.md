@@ -162,9 +162,10 @@ checking evidence only. No ONEI population is imported.
 In `GR.json`, `municipality` is a municipal territory (e.g. Lake Plastiras, Pangaio), not a town, and Mount
 Athos's monasteries are `religious`. The retained Lesbos regional-unit row (cities 154255) is
 `administrative district / περιφερειακή ενότητα`, level 2, under North Aegean. Counties 5093 is its
-county-table counterpart; both IDs remain and the city-table row has no city parent. To list only
-settlements in Greece, leave out `municipality` and `administrative district`; see the
-[correction ledger](.github/fixes-docs/ledgers/triage_small_v6x.jsonl).
+county-table counterpart; both IDs remain and the city-table row has no city parent; see the
+[correction ledger](.github/fixes-docs/ledgers/triage_small_v6x.jsonl). To list only settlements in Greece,
+leave out `municipality`. The settlement filter below still returns the Lesbos row, because excluding it is a
+filter change and waits for v7; leave out 154255 yourself if you need to.
 
 ### Netherlands
 
@@ -503,7 +504,6 @@ historical_capital
 ```
 
 In Cuba, Mexico, Greece and the United States, also exclude `municipality` (the municipal territory; see [Cuba](#cuba), [Mexico](#mexico), [Greece](#greece), [United States](#united-states)).
-In Greece, also exclude `administrative district` (a regional unit).
 Romanian comune and Polish gminy stay in until v7 reviews their seats, because many seats have no row of their own yet; see [Romania](#romania) and [Poland](#poland).
 US legacy territorial towns retained as `town`, and Bethel Park, PA (112287), are explicit limitations; see the US section.
 In Vietnam, also exclude `municipality`: since the July 2025 reform it is a commune, ward or special zone (`xã`, `phường`,
@@ -534,7 +534,6 @@ WHERE (
   )
 )
 AND (country_code NOT IN ('CU', 'MX', 'GR', 'VN', 'US') OR type IS NULL OR type <> 'municipality')  -- CU/MX/GR/VN/US municipality = territory
-AND (country_code <> 'GR' OR type IS NULL OR type <> 'administrative district')  -- GR regional unit
 AND NOT (country_code = 'NL' AND name LIKE 'Gemeente %')  -- NL municipal territory beside its town
 AND latitude IS NOT NULL
 AND longitude IS NOT NULL;
@@ -558,7 +557,6 @@ const EXCLUDED_TYPES = new Set([
 const settlements = cities.filter(
   (c) => !EXCLUDED_TYPES.has(c.type)
     && !(['CU', 'MX', 'GR', 'VN', 'US'].includes(c.country_code) && c.type === 'municipality') // CU/MX/GR/VN/US municipality = territory
-    && !(c.country_code === 'GR' && c.type === 'administrative district') // GR regional unit
     && !(c.country_code === 'NL' && c.name.startsWith('Gemeente ')) // NL municipal territory beside its town
     && c.latitude != null && c.longitude != null
 );
