@@ -49,7 +49,7 @@ function loadCounties() {
   return byId;
 }
 
-/** Canonical countries or states: a missing, malformed, non-array or duplicate-id file fails, never falls back to exports. */
+/** Canonical reference data: a missing, malformed, non-array or duplicate-id file fails, never falls back to exports. */
 function loadCanonical(entity) {
   const file = path.join(process.cwd(), 'contributions', entity, `${entity}.json`);
   const { data, error } = fs.existsSync(file) ? parseJsonFile(file) : { error: 'missing' };
@@ -232,6 +232,31 @@ async function run() {
       f.status !== 'removed'
   );
 
+  // Parent edits can orphan unchanged countries or subregions. These tables are small.
+  const errors = [];
+  let validCount = 0;
+  if (files.some(f => [f.filename, f.previous_filename].some(name =>
+    /^contributions\/(regions|subregions|countries)\//.test(name || '')))) {
+    const regions = new Set(loadCanonical('regions').map(r => r.id));
+    const subregions = new Map(loadCanonical('subregions').map(r => [r.id, r.region_id]));
+    for (const id of [...regions, ...subregions.keys()]) {
+      if (!Number.isSafeInteger(id) || id <= 0) throw new Error('Regions and subregions need positive integer IDs');
+    }
+    for (const [id, parent] of subregions) {
+      if (!regions.has(parent)) errors.push(`Subregion ${id}: region_id ${parent} does not exist`);
+      else validCount++;
+    }
+    for (const { iso2, region_id, subregion_id } of countries) {
+      if (region_id != null && !regions.has(region_id)) errors.push(`${iso2}: region_id ${region_id} does not exist`);
+      else if (region_id != null) validCount++;
+      if (subregion_id == null) continue;
+      if (!subregions.has(subregion_id)) errors.push(`${iso2}: subregion_id ${subregion_id} does not exist`);
+      else if (region_id != null && subregions.get(subregion_id) !== region_id) {
+        errors.push(`${iso2}: subregion_id ${subregion_id} does not belong to region_id ${region_id}`);
+      } else validCount++;
+    }
+  }
+
   // County edits/removals can break unchanged cities and county children.
   // County, state or country edits/removals can break unchanged cities (county links, null-state eligibility).
   if (files.some(f => /^contributions\/(counties|states|countries)\//.test(f.filename) && f.filename.endsWith('.json'))) {
@@ -245,9 +270,6 @@ async function run() {
       }
     }
   }
-
-  const errors = [];
-  let validCount = 0;
 
   for (const file of contributionFiles) {
     const filePath = file.filename;

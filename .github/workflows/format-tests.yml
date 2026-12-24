@@ -15,6 +15,7 @@ on:
       - '.github/scripts/**'
       - '.github/workflows/format-tests.yml'
       - '.github/workflows/pr-validator.yml'
+      - '.github/workflows/weekly-digest.yml'   # weekly-digest.test.js runs its script
   workflow_dispatch:
 
 permissions:
@@ -34,6 +35,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # The format suites read contributions and migration events, not historical source receipts.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/.github/fixes-docs/
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -79,6 +85,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # The format suites read contributions and migration events, not historical source receipts.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/.github/fixes-docs/
 
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
         with:
@@ -130,17 +141,29 @@ jobs:
           mysql -uroot -proot world < bin/db/schema.sql
           python3 bin/scripts/sync/import_json_to_mysql.py --host 127.0.0.1 --user root --password root --database world
 
-      - name: Sync back and compare
+      - name: Sync back and compare alongside format exports
+        shell: bash
         run: |
-          python3 bin/scripts/sync/sync_mysql_to_json.py --host 127.0.0.1 --user root --password root --database world
-          python3 bin/scripts/sync/check_round_trip.py --snapshot "$RUNNER_TEMP/contributions-imported"
-
-      - name: Export every format
-        working-directory: bin
-        run: |
-          for command in export:json export:csv export:xml export:yaml export:mongodb export:sql-server; do php console "$command"; done
-          python3 scripts/export/json_to_toon.py
-          cd .. && python3 bin/scripts/export/export_plist.py && python3 bin/scripts/export/json_to_parquet.py --tables cities counties
+          # Both readers use the completed import. Only sync writes contributions/.
+          (
+            python3 bin/scripts/sync/sync_mysql_to_json.py --host 127.0.0.1 --user root --password root --database world
+            python3 bin/scripts/sync/check_round_trip.py --snapshot "$RUNNER_TEMP/contributions-imported"
+          ) &
+          sync_pid=$!
+          (
+            cd bin
+            for command in export:json export:csv export:xml export:yaml export:mongodb export:sql-server; do php console "$command"; done
+            python3 scripts/export/json_to_toon.py
+            cd ..
+            python3 bin/scripts/export/export_plist.py
+            python3 bin/scripts/export/json_to_parquet.py --tables cities counties
+          ) &
+          export_pid=$!
+          # Wait for both even on failure. A bare wait would hide nonzero exits.
+          status=0
+          wait "$sync_pid" || status=$?
+          wait "$export_pid" || status=$?
+          exit "$status"
 
       - name: Check the city with no state in each format
         run: python3 bin/db/tests/check_null_state_exports.py 999001 EH

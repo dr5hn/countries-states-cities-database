@@ -86,10 +86,9 @@ async function run() {
       allWarnings.push(...warnings.map((w) => `${filePath}: ${w}`));
     }
 
-    // JSON formatting check (consistent 2-space indent)
+    // Check for BOM and trailing whitespace
     try {
       const raw = fs.readFileSync(fullPath, 'utf8');
-      const formatted = JSON.stringify(data, null, 2) + '\n';
 
       // Check for BOM
       if (raw.charCodeAt(0) === 0xfeff) {

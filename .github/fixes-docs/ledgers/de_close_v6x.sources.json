@@ -2,7 +2,7 @@
   "schema_version": 1,
   "base_commit": "5c1e7bbf0cdc8d44825df58b2e84a3eddd30ff69",
   "evidence_root": "runs/specs/top15/de_close",
-  "ledger_sha256": "bfcd62de8fdd4c13b653682eba9153e769c8362e03bad21ba09a411f44128504",
+  "ledger_sha256": "7dcac9db6047403f9a4c5f0dfdb733dc6efa9a520837d90aed5d690933673c4b",
   "sources": {
     "authority.md": {
       "body": "authority.md",
@@ -7227,6 +7227,20 @@
       "sha256": "5cc4a2839288a0c41e0abacd1ad7328d80e7a433ddc6266bd30d07bb06c844a6",
       "licence": "Retained audit/CSC evidence; existing dataset ODbL where applicable",
       "use": "immutable previous guards, authority, predicates or adjudications; no new field supplied directly"
+    },
+    "../ledger_tidy/evidence/Q180961.json": {
+      "body": "../ledger_tidy/evidence/Q180961.json",
+      "size": 49611,
+      "sha256": "f1c6bd1fd02a7dd198917d8b288855988264f1ee52ef7d32ff084a114402a18d",
+      "receipt": {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q180961.json?flavor=dump",
+        "retrieved_at": "2026-12-20T08:10:18.332401+00:00",
+        "status": 200,
+        "size": 49611,
+        "sha256": "f1c6bd1fd02a7dd198917d8b288855988264f1ee52ef7d32ff084a114402a18d"
+      },
+      "licence": "CC0 1.0",
+      "use": "Own-item P439 06531003 identity verification only"
     }
   },
   "population_policy": "Stored figures are from dl-de/by-2-0 publisher cells for the five new rows, or exact CC0 own-item P1082 values with retained verifiable official references for nine existing rows. Official verification documents do not acquire an invented open licence. No differing stored value is replaced. No new exception.",

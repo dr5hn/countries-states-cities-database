@@ -7,13 +7,28 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-// Fields auto-managed by MySQL. Canonical contributions files (round-tripped
-// from the DB) legitimately carry these on every record, so their presence is
-// informational, not a blocking error — the import reassigns/overwrites them.
+// Preserve existing IDs. MySQL can assign IDs to new records during import.
 const AUTO_MANAGED_FIELDS = ['id', 'created_at', 'updated_at', 'flag'];
 
 // Schema definitions derived from schema.sql
 const SCHEMA = {
+  regions: {
+    required: ['name'],
+    optional: ['translations', 'wikiDataId'],
+    rules: {
+      name: { type: 'string', maxLength: 100, nonEmpty: true },
+      wikiDataId: { type: 'string', pattern: /^Q\d+$/ },
+    },
+  },
+  subregions: {
+    required: ['name', 'region_id'],
+    optional: ['translations', 'wikiDataId'],
+    rules: {
+      name: { type: 'string', maxLength: 100, nonEmpty: true },
+      region_id: { type: 'integer', positive: true, jsonNumber: true },
+      wikiDataId: { type: 'string', pattern: /^Q\d+$/ },
+    },
+  },
   cities: {
     required: ['name', 'state_id', 'state_code', 'country_id', 'country_code', 'latitude', 'longitude'],
     // v5: a city of a country with no states (e.g. Western Sahara) has state_id and state_code both null.
@@ -115,10 +130,12 @@ const SCHEMA = {
 /**
  * Determine entity type from file path.
  * @param {string} filePath - Path to the changed file
- * @returns {string|null} - 'cities', 'states', 'countries', or null
+ * @returns {string|null} - Recognized entity type or null
  */
 function getEntityType(filePath) {
   const normalized = filePath.toLowerCase();
+  if (normalized.startsWith('contributions/subregions/')) return 'subregions';
+  if (normalized.startsWith('contributions/regions/')) return 'regions';
   if (normalized.includes('postcodes')) return 'postcodes';
   if (normalized.includes('counties')) return 'counties';
   if (normalized.includes('cities')) return 'cities';
@@ -211,15 +228,13 @@ function validateRecord(record, entityType, index) {
   const label = record.name || record.code;
   const prefix = `Record ${index + 1}${label ? ` ("${label}")` : ''}`;
 
-  // Auto-managed fields are set by MySQL. Canonical records carry all of them
-  // (round-tripped from the DB) and brand-new records carry none — both are
-  // expected, so neither warns. A new child county is the one exception: the
-  // importer requires an explicit id for a county with a parent_id, so it ships
-  // with its id and no dates. Other partial sets usually mean a record was
-  // hand-edited or copied incorrectly, so warn only in that case.
+  // Maintainers assign IDs before the ledger check. Child counties also need
+  // explicit IDs. Neither needs invented timestamps or flags.
   const autoPresent = AUTO_MANAGED_FIELDS.filter((f) => f in record);
-  const newChildCounty = entityType === 'counties' && autoPresent.length === 1 && autoPresent[0] === 'id';
-  if (!newChildCounty && autoPresent.length > 0 && autoPresent.length < AUTO_MANAGED_FIELDS.length) {
+  const idOnly = autoPresent.length === 1 && autoPresent[0] === 'id' &&
+    ['cities', 'counties', 'states', 'countries', 'regions', 'subregions'].includes(entityType) &&
+    Number.isSafeInteger(record.id) && record.id > 0;
+  if (!idOnly && autoPresent.length > 0 && autoPresent.length < AUTO_MANAGED_FIELDS.length) {
     const missing = AUTO_MANAGED_FIELDS.filter((f) => !(f in record));
     warnings.push(
       `${prefix}: partial auto-managed fields (has ${autoPresent.join(', ')}; missing ${missing.join(', ')}) — omit all of them on new records`
