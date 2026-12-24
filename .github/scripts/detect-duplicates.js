@@ -68,6 +68,19 @@ function isSelfComparison(record, existing) {
   );
 }
 
+/** Compare cities within their state, stateless cities within their country and states within their country. */
+function comparisonGroup(entity, row) {
+  if (entity === 'cities' && row.state_id !== null) return Number(row.state_id);
+  if (entity === 'cities' || entity === 'states') return 'country:' + Number(row.country_id);
+  if (entity === 'counties') {
+    // Names repeat even within a state. Only flag matching administrative scope and location.
+    return JSON.stringify([row.country_id, row.state_id, row.states?.map(s => s.state_id).sort(),
+      row.parent_id, row.level, row.type, row.type_local, row.name?.trim().toLowerCase(),
+      row.latitude, row.longitude, row.wikiDataId]);
+  }
+  return entity;
+}
+
 async function run() {
   const token = process.env.GITHUB_TOKEN;
   const octokit = github.getOctokit(token);
@@ -118,23 +131,10 @@ async function run() {
       continue;
     }
 
-    // County names commonly repeat across states. The previous loader did not
-    // provide county data, so keep that existing behavior until county-aware
-    // candidate filtering is implemented separately.
-    if (entityType === 'counties') {
-      core.info('County duplicate checking is not enabled.');
-      continue;
-    }
-
-    // Contribution files are the current validation unit. Reuse the parsed
-    // objects so an id-less new record can be distinguished from itself while
-    // still being compared with every other record in the file.
-    const existingData = records;
-    if (!existingData || existingData.length === 0) {
-      core.info(`No existing ${entityType} data found for duplicate check.`);
-      continue;
-    }
-
+    const group = record => comparisonGroup(entityType, record);
+    const groups = Map.groupBy(records, group);
+    const names = new Map(records.map(r => [r, r.name?.toLowerCase()]));
+    const latitudes = new Map(records.map(r => [r, parseFloat(r.latitude)]));
     for (let i = 0; i < records.length; i++) {
       const record = records[i];
 
@@ -143,23 +143,7 @@ async function run() {
       checked++;
       const prefix = `Record ${i + 1} ("${record.name}")`;
 
-      // Filter existing records to same state/country for efficiency
-      let candidates = existingData;
-      if (entityType === 'cities' && record.state_id) {
-        candidates = existingData.filter(
-          (e) => Number(e.state_id) === Number(record.state_id)
-        );
-      } else if (entityType === 'cities' && record.state_id === null) {   // v5: cities of a country with no states
-        candidates = existingData.filter(
-          (e) => e.state_id === null && Number(e.country_id) === Number(record.country_id)
-        );
-      } else if (entityType === 'states' && record.country_id) {
-        candidates = existingData.filter(
-          (e) => Number(e.country_id) === Number(record.country_id)
-        );
-      }
-
-      for (const existing of candidates) {
+      for (const existing of groups.get(group(record))) {
         if (!existing.name) continue;
 
         // Skip the same source object or persisted id. Separate new records
@@ -168,10 +152,9 @@ async function run() {
           continue;
         }
 
-        // Fuzzy name match
-        const nameDist = levenshteinDistance(record.name, existing.name);
-        const isNameMatch = nameDist <= NAME_DISTANCE_THRESHOLD;
-        const isExactMatch = nameDist === 0;
+        const isExactMatch = names.get(record) === names.get(existing);
+        // A fuzzy match also needs proximity. One degree of latitude exceeds 110 km.
+        if (!isExactMatch && Math.abs(latitudes.get(record) - latitudes.get(existing)) > COORDINATE_DISTANCE_KM / 110) continue;
 
         // Coordinate proximity check (for cities/states with coords)
         let isCloseProximity = false;
@@ -202,7 +185,9 @@ async function run() {
             `${filePath}: ${prefix} has the same name as existing "${existing.name}" ` +
             `(id: ${existing.id}${distStr}) - verify this is not a duplicate`
           );
-        } else if (isNameMatch && isCloseProximity) {
+        } else if (isCloseProximity) {
+          const nameDist = levenshteinDistance(record.name, existing.name);
+          if (nameDist > NAME_DISTANCE_THRESHOLD) continue;
           warnings.push(
             `${filePath}: ${prefix} is similar to existing "${existing.name}" ` +
             `(id: ${existing.id}, name distance: ${nameDist}, ${distanceKm.toFixed(1)}km apart)`
@@ -220,9 +205,9 @@ async function run() {
   core.setOutput('checked', checked.toString());
 
   core.info(`Duplicate check: ${checked} records checked, ${warnings.length} potential duplicates`);
-  for (const warn of warnings) core.warning(warn);
+  for (const warn of warnings.slice(0, 50)) core.warning(warn);
 }
 
 if (require.main === module) run().catch((err) => core.setFailed(err.message));
 
-module.exports = { findPostcodeDuplicates, isSelfComparison, postcodeKey };
+module.exports = { comparisonGroup, findPostcodeDuplicates, isSelfComparison, postcodeKey };

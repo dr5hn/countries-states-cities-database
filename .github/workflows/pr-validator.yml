@@ -2,7 +2,7 @@ name: PR Validator
 
 on:
   pull_request:
-    types: [opened, edited, synchronize]
+    types: [opened, reopened, ready_for_review, edited, synchronize]
     paths:
       - 'contributions/**'
       - '.github/scripts/**'
@@ -46,6 +46,7 @@ jobs:
           # The PR's merge commit and its first parent: when GitHub cannot list a very large PR's files, the
           # validators read them from git (HEAD^1..HEAD).
           fetch-depth: 2
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -114,6 +115,7 @@ jobs:
 
       # Post consolidated validation report
       - name: Post validation report
+        id: report
         if: always()
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
@@ -132,13 +134,14 @@ jobs:
           SCHEMA_ERROR_COUNT: ${{ steps.schema.outputs.error_count }}
           SCHEMA_WARNING_COUNT: ${{ steps.schema.outputs.warning_count }}
           SCHEMA_RECORD_COUNT: ${{ steps.schema.outputs.record_count }}
-          SCHEMA_HAS_ERRORS: ${{ steps.schema.outputs.has_errors }}
           CROSSREF_ERRORS: ${{ steps.crossref.outputs.errors }}
           CROSSREF_ERROR_COUNT: ${{ steps.crossref.outputs.error_count }}
           CROSSREF_VALID: ${{ steps.crossref.outputs.valid }}
-          CROSSREF_HAS_ERRORS: ${{ steps.crossref.outputs.has_errors }}
-          CROSSREF_OUTCOME: ${{ steps.crossref.outcome }}
           SCHEMA_OUTCOME: ${{ steps.schema.outcome }}
+          CROSSREF_OUTCOME: ${{ steps.crossref.outcome }}
+          COORD_OUTCOME: ${{ steps.coords.outcome }}
+          DUP_OUTCOME: ${{ steps.duplicates.outcome }}
+          URL_OUTCOME: ${{ steps.urls.outcome }}
           COORD_WARNINGS: ${{ steps.coords.outputs.warnings }}
           COORD_WARNING_COUNT: ${{ steps.coords.outputs.warning_count }}
           COORD_CHECKED: ${{ steps.coords.outputs.checked }}
@@ -158,8 +161,13 @@ jobs:
             const isLarge = process.env.DIFF_IS_LARGE === 'true';
             // The analysis must have finished and compared every states/countries file it changed
             const incompleteReasons = JSON.parse(process.env.DIFF_INCOMPLETE_REASONS || '[]');
-            if (process.env.DIFF_OUTCOME !== 'success') {
-              incompleteReasons.unshift(`The diff analysis did not finish (${process.env.DIFF_OUTCOME || 'not run'}); see its step log`);
+            const checks = [
+              ['Diff analysis', process.env.DIFF_OUTCOME], ['Schema', process.env.SCHEMA_OUTCOME],
+              ['Cross-reference', process.env.CROSSREF_OUTCOME], ['Coordinates', process.env.COORD_OUTCOME],
+              ['Duplicates', process.env.DUP_OUTCOME], ['Source URLs', process.env.URL_OUTCOME],
+            ];
+            for (const [name, outcome] of checks) {
+              if (outcome !== 'success') incompleteReasons.push(`${name} did not finish (${outcome || 'not run'}); see its step log`);
             }
             const analysisIncomplete = incompleteReasons.length > 0 || process.env.DIFF_ANALYSIS_INCOMPLETE === 'true';
             const schemaErrors = JSON.parse(process.env.SCHEMA_ERRORS || '[]');
@@ -167,11 +175,9 @@ jobs:
             const schemaErrorCount = parseInt(process.env.SCHEMA_ERROR_COUNT || String(schemaErrors.length));
             const schemaWarningCount = parseInt(process.env.SCHEMA_WARNING_COUNT || String(schemaWarnings.length));
             const schemaRecordCount = parseInt(process.env.SCHEMA_RECORD_COUNT || '0');
-            const schemaHasErrors = process.env.SCHEMA_HAS_ERRORS === 'true';
             const crossrefErrors = JSON.parse(process.env.CROSSREF_ERRORS || '[]');
             const crossrefErrorCount = parseInt(process.env.CROSSREF_ERROR_COUNT || String(crossrefErrors.length));
             const crossrefValid = parseInt(process.env.CROSSREF_VALID || '0');
-            const crossrefHasErrors = process.env.CROSSREF_HAS_ERRORS === 'true';
             const coordWarnings = JSON.parse(process.env.COORD_WARNINGS || '[]');
             const coordWarningCount = parseInt(process.env.COORD_WARNING_COUNT || String(coordWarnings.length));
             const coordChecked = parseInt(process.env.COORD_CHECKED || '0');
@@ -313,15 +319,7 @@ jobs:
               report += '\n';
             }
 
-            // A check that failed without reporting any error still counts as one: it never reads as passed
-            const stepFailures = [['Schema', process.env.SCHEMA_OUTCOME, schemaErrorCount], ['Cross-reference', process.env.CROSSREF_OUTCOME, crossrefErrorCount]]
-              .filter(([, outcome, count]) => outcome === 'failure' && count === 0).map(([name]) => name);
-            for (const name of stepFailures) {
-              report += `:x: The ${name} check did not complete; see the workflow log.\n\n`;
-            }
-
-            // Summary
-            const totalErrors = schemaErrorCount + crossrefErrorCount + stepFailures.length;
+            const totalErrors = schemaErrorCount + crossrefErrorCount;
             const totalWarnings = schemaWarningCount + coordWarningCount + dupWarningCount + urlErrors.length;
 
             report += '---\n';
@@ -387,7 +385,9 @@ jobs:
 
             // Apply status labels
             const statusLabels = [];
-            if (totalErrors > 0 || analysisIncomplete) {
+            const passed = totalErrors === 0 && !analysisIncomplete;
+            core.setOutput('passed', String(passed));
+            if (!passed) {
               statusLabels.push('needs-changes');
             } else {
               statusLabels.push('ready-for-review');
@@ -470,10 +470,9 @@ jobs:
               recordCount: process.env.DIFF_TOTAL_RECORDS,
             }));
 
-      # Fail the job, after every check, the report and the notifications have run, when the diff analysis did not
-      # finish or could not compare a states/countries file: labels and comments are advisory, a failed job is not.
-      - name: Fail on incomplete analysis
-        if: always() && (steps.diff.outcome != 'success' || steps.diff.outputs.analysis_incomplete == 'true')
+      # Report and notify first. A missing verdict must also block the check.
+      - name: Require complete validation without errors
+        if: always() && steps.report.outputs.passed != 'true'
         run: |
-          echo "::error::The diff analysis could not cover the whole change; see the validation report."
+          echo "::error::Validation found errors or incomplete coverage. See the job summary."
           exit 1

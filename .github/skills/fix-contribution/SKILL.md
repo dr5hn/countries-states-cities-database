@@ -5,7 +5,7 @@ description: >
   Use this skill whenever you need to fix, correct, repair, patch, or resolve
   issues in a data contribution or PR. Trigger on: "@copilot fix this",
   "auto-fix" label on issues, "can you fix", "please correct", "help me fix",
-  "what's wrong with my PR", removing auto-managed fields, correcting country
+  "what's wrong with my PR", preserving record identity, correcting country
   codes, fixing mismatched foreign keys, or formatting JSON. Also use when
   a PR has validation errors and you need to commit fixes directly.
   Read common-fixes.md in this directory for fix patterns and examples.
@@ -44,13 +44,9 @@ For cities missing fields, look up the correct values:
 - Latitude/longitude out of range: Check if values are swapped or have extra digits
 - Empty name: Cannot fix - ask the contributor
 
-#### Auto-Managed Fields Present
+#### IDs and metadata
 
-Remove these fields from the contribution:
-- `id`
-- `created_at`
-- `updated_at`
-- `flag`
+Compare the row with the base. Preserve existing IDs, timestamps and flags. Contributors omit IDs for new cities, states and countries. Keep maintainer assignments and any IDs required by parent links. When uncertain, stop and verify the identity.
 
 #### Mismatched References
 
@@ -94,13 +90,6 @@ Always comment on the PR explaining:
 2. Find the state in states.json by id
 3. Use its state_code or iso2 field as the correct state_code
 4. Verify the state's country_id matches the record's country_id
-```
-
-### Pattern: Remove Auto-Managed Fields
-```
-For each record in the contribution:
-  Remove: id, created_at, updated_at, flag
-  Keep everything else unchanged
 ```
 
 ## Important Rules
