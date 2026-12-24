@@ -42,9 +42,9 @@ When an issue is assigned to you with `auto-fix` or `copilot` label:
 
 ## Common Fixes
 
-### Fix: Remove Auto-Managed Fields
+### Preserve IDs and metadata
 
-Remove `id`, `created_at`, `updated_at`, and `flag` from contribution records. These are auto-generated.
+Preserve existing IDs, timestamps and flags. Contributors omit IDs on new cities, states and countries. A maintainer assigns them before merge.
 
 ### Fix: Correct Country Code
 

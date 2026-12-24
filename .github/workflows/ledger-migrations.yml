@@ -7,7 +7,7 @@ permissions:
   contents: read
   pull-requests: read
 
-# One cumulative walk per PR at a time (about 2 minutes and 3.2 GB from v4.0).
+# One cumulative walk per PR at a time.
 concurrency:
   group: ledger-migrations-${{ github.event.number }}
   cancel-in-progress: true
@@ -18,32 +18,47 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      # Read only the merge preview and its parent trees. A separate checkout
+      # keeps the history walk independent of shallow and partial clone settings.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.sha }} # merge preview, whose first parent is the base
-          fetch-depth: 0
+          ref: ${{ github.sha }}
+          path: scope
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /.github/workflows/ledger-migrations.yml
           persist-credentials: false
-
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.12'
 
       - name: Check changed paths
         id: paths
+        working-directory: scope
         run: |
           python3 - <<'PY'
           import os
           import subprocess
-          from pathlib import Path
-          paths = subprocess.check_output(['git', 'diff', '--name-only', '-z', 'HEAD^1', 'HEAD']).split(b'\0')
+          paths = subprocess.check_output(['git', 'diff', '--name-only', '--no-renames', '--ignore-submodules=none', '-z', 'HEAD^1', 'HEAD']).split(b'\0')
           relevant = any(p.startswith((b'contributions/', b'migrations/', b'bin/scripts/release/'))
                          or p == b'.github/workflows/ledger-migrations.yml' for p in paths)
-          with Path(os.environ['GITHUB_OUTPUT']).open('a') as out:
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               out.write(f'relevant={str(relevant).lower()}\n')
           print('Ledger walk required' if relevant else 'No relevant changes; ledger check passed')
           PY
 
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.paths.outputs.relevant == 'true'
+        with:
+          ref: ${{ github.sha }} # merge preview, whose first parent is the base
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.paths.outputs.relevant == 'true'
+        with:
+          python-version: '3.12'
+
       - name: Validate the candidate ledger
+        working-directory: candidate
         if: steps.paths.outputs.relevant == 'true'
         env:
           GH_TOKEN: ${{ github.token }}

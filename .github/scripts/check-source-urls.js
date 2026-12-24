@@ -8,43 +8,42 @@ const github = require('@actions/github');
 const https = require('https');
 const http = require('http');
 
+const dns = require('node:dns');
+const net = require('node:net');
+const ipaddr = require('ipaddr.js');
+
 const TIMEOUT_MS = 10000;
 
-/**
- * Check if a URL is accessible via HEAD request.
- * @param {string} url - URL to check
- * @returns {Promise<{url: string, status: number|null, ok: boolean, error: string|null}>}
- */
-function checkUrl(url) {
+/** Resolve once at connection time. Never let the socket repeat an unchecked lookup. */
+function publicLookup(host, options, callback) {
+  dns.lookup(host, { all: true }, (error, addresses) => {
+    if (error) return callback(error);
+    const allowed = addresses.filter(({ address }) => {
+      const ip = ipaddr.parse(address);
+      return ip.range() === 'unicast' && (ip.kind() === 'ipv4' || ip.match(ipaddr.parse('2000::'), 3));
+    });
+    if (!allowed.length) return callback(new Error('No public address'));
+    if (options.all) return callback(null, allowed);
+    callback(null, allowed[0].address, allowed[0].family);
+  });
+}
+
+/** Check one public web URL without following redirects or disclosing query parameters in logs. */
+async function checkUrl(raw) {
+  const url = URL.parse(raw);
+  if (!url || !['http:', 'https:'].includes(url.protocol) || url.username || url.password ||
+      url.port || net.isIP(url.hostname.replace(/^\[|\]$/g, ''))) {
+    return { url: 'Source link', ok: false, error: 'Expected an HTTP(S) hostname on its default port' };
+  }
+  const lib = url.protocol === 'https:' ? https : http;
+  const signal = AbortSignal.timeout(TIMEOUT_MS);
   return new Promise((resolve) => {
-    const timeout = setTimeout(() => {
-      resolve({ url, status: null, ok: false, error: 'Timeout' });
-    }, TIMEOUT_MS);
-
-    try {
-      const lib = url.startsWith('https') ? https : http;
-      const req = lib.request(url, { method: 'HEAD', timeout: TIMEOUT_MS }, (res) => {
-        clearTimeout(timeout);
-        const ok = res.statusCode >= 200 && res.statusCode < 400;
-        resolve({ url, status: res.statusCode, ok, error: null });
-      });
-
-      req.on('error', (err) => {
-        clearTimeout(timeout);
-        resolve({ url, status: null, ok: false, error: err.message });
-      });
-
-      req.on('timeout', () => {
-        req.destroy();
-        clearTimeout(timeout);
-        resolve({ url, status: null, ok: false, error: 'Request timeout' });
-      });
-
-      req.end();
-    } catch (err) {
-      clearTimeout(timeout);
-      resolve({ url, status: null, ok: false, error: err.message });
-    }
+    const req = lib.request(url, { method: 'HEAD', agent: false, signal, lookup: publicLookup }, (res) => {
+      res.resume();
+      resolve({ url: url.origin, status: res.statusCode, ok: res.statusCode >= 200 && res.statusCode < 300 });
+    });
+    req.on('error', err => resolve({ url: url.origin, ok: false, error: signal.aborted ? 'Timeout' : err.message }));
+    req.end();
   });
 }
 
@@ -89,14 +88,14 @@ async function run() {
   // Check each URL (limit to 5 to avoid rate limiting)
   const urlsToCheck = sourceUrls.slice(0, 5);
 
-  for (const url of urlsToCheck) {
-    const result = await checkUrl(url);
+  for (const result of await Promise.all(urlsToCheck.map(checkUrl))) {
+    const { url } = result;
     if (result.ok) {
       validCount++;
       core.info(`[OK] ${url} (${result.status})`);
     } else {
       const reason = result.error || `HTTP ${result.status}`;
-      errors.push(`Source URL unreachable: ${url} (${reason})`);
+      errors.push(`Source URL not verified: ${url} (${reason})`);
       core.warning(`[FAIL] ${url} (${reason})`);
     }
   }
@@ -109,4 +108,6 @@ async function run() {
   core.setOutput('valid', validCount.toString());
 }
 
-run().catch((err) => core.setFailed(err.message));
+if (require.main === module) run().catch((err) => core.setFailed(err.message));
+
+module.exports = { checkUrl, publicLookup };
