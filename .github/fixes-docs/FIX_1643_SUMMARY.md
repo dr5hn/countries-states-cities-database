@@ -159284,3 +159284,15 @@ I move 46 Indian towns whose stored point was 5 km or more from the town. The la
 **Duplicates.** 131551 Chikkaballapur and 133598 Ramanagara now sit beside older rows for the same towns, 131547 Chik Ballapur and 131616 Closepet. Both pairs stay until the next major version.
 
 Only `latitude` and `longitude` change. The in_points_v6x ledger holds the proof for each row.
+
+## India: 1,840 missing towns added (in_add_v6x)
+
+I add 1,840 Indian towns that were missing. 1,181 are census towns (`locality / census town`, level 4) and 659 have their own council (`municipality`, level 3, with the state's own term).
+
+**Proof.** Each town is one place in three sources. Its GeoNames population is exactly the 2011 census total of one town with the same or nearly the same name. 1,647 of them also carry the same 2011 district code in both; the other 193 have a near-identical name in the same state, mostly where a district was split after 2011. The town's census code then leads to its current class and district in the Local Government Directory of 24 December 2026.
+
+**Values.** The point is GeoNames' own, the population is the census total with its year, and the name is the 2011 census name, or the English Wikipedia title for 854 towns. 915 towns also get their own Wikidata item; I left it empty wherever more than one item fits. 765 of those also get their name in the state's own language and script.
+
+**What I left out.** Towns whose name is already used in the state, or that an existing row may already represent, are held, as are towns whose GeoNames name is not their census name, towns now inside a council with another name, points more than 90 km from their district's point, and towns the directory doesn't settle.
+
+No existing row changes. New ids run from 226000 to 227839. The in_add_v6x ledger holds the proof for each row.
