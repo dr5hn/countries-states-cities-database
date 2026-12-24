@@ -181,7 +181,7 @@ async function validateCityEdit(cc, cities, countries, states, opts = {}) {
   const outputs = {};
   const code = fs.readFileSync(path.join(__dirname, 'validate-cross-reference.js'), 'utf8');
   try {
-    for (const dir of ['counties', 'cities', 'countries', 'states']) {
+    for (const dir of ['counties', 'cities', 'countries', 'states', 'regions', 'subregions']) {
       fs.mkdirSync(path.join(root, 'contributions', dir), { recursive: true });
     }
     const write = (file, data) => fs.writeFileSync(path.join(root, 'contributions', file), JSON.stringify(data));
@@ -189,6 +189,8 @@ async function validateCityEdit(cc, cities, countries, states, opts = {}) {
     for (const [file, data] of Object.entries(opts.extraCities || {})) write(`cities/${file}.json`, data);
     for (const [file, data] of Object.entries(opts.counties || {})) write(`counties/${file}.json`, data);
     write('countries/countries.json', countries);
+    write('regions/regions.json', [{ id: 1 }, { id: 2 }]);
+    write('subregions/subregions.json', [{ id: 10, region_id: 1 }]);
     if (opts.statesRaw !== undefined) {
       if (opts.statesRaw !== null) fs.writeFileSync(path.join(root, 'contributions/states/states.json'), opts.statesRaw);
     } else {
@@ -322,5 +324,17 @@ test('a parent with malformed country, state or file is refused, not trusted', a
 test('a missing region is reported on either a parent or a child edit', async () => {
   for (const file of ['regions/regions.json', 'subregions/subregions.json']) {
     assert.match((await validateCountyEdit([county], 'modified', file)).join(' '), /region_id 99 does not exist/);
+  }
+});
+
+test('parent and country edits check country references including the regional pairing', async () => {
+  for (const entity of ['regions', 'subregions', 'countries']) {
+    const changed = [`contributions/${entity}/${entity}.json`];
+    const check = fields => validateCityEdit('EH', [], [{ id: 244, iso2: 'EH', ...fields }], [], { changed });
+    assert.deepEqual(await check({ region_id: 1, subregion_id: 10 }), []);
+    assert.deepEqual(await check({ region_id: null, subregion_id: null }), []);
+    assert.match((await check({ region_id: 3 })).join(' '), /region_id 3 does not exist/);
+    assert.match((await check({ subregion_id: 11 })).join(' '), /subregion_id 11 does not exist/);
+    assert.match((await check({ region_id: 2, subregion_id: 10 })).join(' '), /does not belong/);
   }
 });

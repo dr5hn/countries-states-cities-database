@@ -10,6 +10,12 @@ A comprehensive geographical database (153k+ cities, 5k+ states, 250 countries) 
 
 The source of truth is `contributions/`. Python imports it into MySQL. From `bin/`, `php console export:json` reads MySQL and writes JSON. The CSV, XML, YAML, MongoDB and SQL Server exporters consume that JSON. Keep the JSON export first.
 
+## Fast review and checkout
+
+- Reuse the Pullfrog review on the current head. Do not start a second general review unless requested. Investigate new failures, unresolved findings and missing evidence. Reuse CI results only for the commit they tested.
+- For narrow source edits use the [lightweight checkout](../.github/AUTOMATION_README.md). Keep full history for migrations, release work and source audits. Never run repository-wide data generation on a partial checkout.
+- Prepare related fixes and test them together before pushing. A new push cancels pending runs. Check the existing watcher before starting another one.
+
 ## Data contribution workflow
 
 - Follow [contributions/README.md](../contributions/README.md). Preserve existing IDs. Contributors omit new city IDs. Maintainers assign them before merge and check the [migration ledger](../migrations/README.md) and reserved IDs. An auto-increment result alone does not establish that an ID is available.
@@ -97,7 +103,7 @@ Runs on every PR touching `contributions/`. Node.js scripts using `@actions/core
 3. **`validate-schema.js`** — JSON lint + field validation against schema rules in `utils.js`
 4. **`validate-cross-reference.js`** — FK integrity: state_id, country_id exist and codes match
 5. **`validate-coordinates.js`** — Coordinates within parent country's bounding box (`.github/data/country-bounds.json`)
-6. **`detect-duplicates.js`** — Fuzzy name (Levenshtein ≤ 2) + coordinate proximity (< 5km)
+6. **`detect-duplicates.js`** — Grouped name and proximity checks, exact county and postcode comparisons
 7. **`check-source-urls.js`** — HTTP HEAD check on source URLs in PR description
 
 Shared utilities in `utils.js`: schema definitions, `loadRepoData()` (tries `contributions/` first), `haversineDistance()`, `levenshteinDistance()`.
@@ -110,12 +116,12 @@ Shared utilities in `utils.js`: schema definitions, `loadRepoData()` (tries `con
 - `timezone` (IANA), `wikiDataId` - Optional
 - `population`, `population_year` - Optional; official census or estimate for the record's own scope, and its reference year
 - `type`, `type_local`, `level`, `parent_id` - Optional; follow [ADMINISTRATIVE_STRUCTURE.md](../ADMINISTRATIVE_STRUCTURE.md) (state = smallest ISO 3166-2 unit; units between state and city go in `contributions/counties/`)
-- `created_at`, `updated_at`, `flag` - OMIT (auto-managed by MySQL)
+- Preserve existing `created_at`, `updated_at` and `flag`. Omit them on new records.
 
 ### Finding Foreign Keys
 ```bash
-grep -A 5 '"name": "California"' contributions/states/states.json  # state_id
-grep -A 5 '"name": "United States"' contributions/countries/countries.json  # country_id
+grep -B 1 -A 5 '"name": "California"' contributions/states/states.json  # state_id
+grep -B 1 -A 5 '"name": "United States"' contributions/countries/countries.json  # country_id
 ```
 
 ## Configuration

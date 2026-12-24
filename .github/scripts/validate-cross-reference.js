@@ -232,18 +232,29 @@ async function run() {
       f.status !== 'removed'
   );
 
-  // Recheck unchanged children when a region is removed or renumbered.
-  const regionEdit = files.some(f => [f.filename, f.previous_filename].some(name =>
-    /^contributions\/(sub)?regions\//.test(name || '')));
-  const regionIds = new Set();
-  if (regionEdit) {
-    for (const region of loadCanonical('regions')) {
-      if (!Number.isSafeInteger(region.id) || region.id <= 0) throw new Error('Region needs a positive integer id');
-      regionIds.add(region.id);
+  // Parent edits can orphan unchanged countries or subregions. These tables are small.
+  const errors = [];
+  let validCount = 0;
+  if (files.some(f => [f.filename, f.previous_filename].some(name =>
+    /^contributions\/(regions|subregions|countries)\//.test(name || '')))) {
+    const regions = new Set(loadCanonical('regions').map(r => r.id));
+    const subregions = new Map(loadCanonical('subregions').map(r => [r.id, r.region_id]));
+    for (const id of [...regions, ...subregions.keys()]) {
+      if (!Number.isSafeInteger(id) || id <= 0) throw new Error('Regions and subregions need positive integer IDs');
     }
-    const filename = 'contributions/subregions/subregions.json';
-    if (!fs.existsSync(filename)) throw new Error('Missing ' + filename);
-    if (!contributionFiles.some(f => f.filename === filename)) contributionFiles.push({ filename });
+    for (const [id, parent] of subregions) {
+      if (!regions.has(parent)) errors.push(`Subregion ${id}: region_id ${parent} does not exist`);
+      else validCount++;
+    }
+    for (const { iso2, region_id, subregion_id } of countries) {
+      if (region_id != null && !regions.has(region_id)) errors.push(`${iso2}: region_id ${region_id} does not exist`);
+      else if (region_id != null) validCount++;
+      if (subregion_id == null) continue;
+      if (!subregions.has(subregion_id)) errors.push(`${iso2}: subregion_id ${subregion_id} does not exist`);
+      else if (region_id != null && subregions.get(subregion_id) !== region_id) {
+        errors.push(`${iso2}: subregion_id ${subregion_id} does not belong to region_id ${region_id}`);
+      } else validCount++;
+    }
   }
 
   // County edits/removals can break unchanged cities and county children.
@@ -260,9 +271,6 @@ async function run() {
     }
   }
 
-  const errors = [];
-  let validCount = 0;
-
   for (const file of contributionFiles) {
     const filePath = file.filename;
     const entityType = getEntityType(filePath);
@@ -271,9 +279,6 @@ async function run() {
     if (!entityType || !fs.existsSync(fullPath)) continue;
 
     const { data, error } = parseJsonFile(fullPath);
-    if (entityType === 'subregions' && (error || !Array.isArray(data))) {
-      throw new Error(`Cannot load ${filePath}: ${error || 'expected an array'}`);
-    }
     if (error || !data) continue;
 
     const records = Array.isArray(data) ? data : [data];
@@ -282,11 +287,6 @@ async function run() {
       const record = records[i];
       const label = record.name || record.code;
       const prefix = `${filePath}: Record ${i + 1}${label ? ` ("${label}")` : ''}`;
-
-      if (entityType === 'subregions') {
-        if (!regionIds.has(record.region_id)) errors.push(`${prefix}: region_id ${record.region_id} does not exist`);
-        else validCount++;
-      }
 
       if (entityType === 'cities' && record.parent_id != null) {
         errors.push(...validateCityParent(record, loadAllCities(), ref).map(error => `${prefix}: ${error}`));

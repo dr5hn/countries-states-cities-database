@@ -14,9 +14,9 @@ Use a complete checkout with history for migrations, releases, repository-wide v
 
 ## Pull requests
 
-- [PR Validator](workflows/pr-validator.yml) checks eligible non-draft PRs touching contributions, validator scripts or its workflow. Read the job summary when a fork cannot receive a comment. A source URL warning is advisory. A successful request does not establish source quality or reuse rights.
+- [PR Validator](workflows/pr-validator.yml) checks eligible non-draft PRs touching contributions, validator scripts or its workflow. Read the job summary when a fork cannot receive a comment. The first five eligible links receive concurrent HEAD requests. Use public hostnames and default web ports. Redirects and failed requests are advisory. A successful request does not establish source quality or reuse rights.
 - [Format tests](workflows/format-tests.yml) run unit tests and a disposable MySQL round trip. Test fixtures and exports stay on the runner.
-- [Ledger migrations](workflows/ledger-migrations.yml) checks every PR for relevant changes. The full walk compares the merge preview with historical data.
+- [Ledger migrations](workflows/ledger-migrations.yml) checks every PR for relevant changes. A shallow tree comparison runs before downloading full history. The full walk compares the merge preview with historical data.
 - [Pullfrog](workflows/pullfrog.yml) provides the general review. Reuse its current findings. See the [review guide](agent-docs/AI_AGENT_BEST_PRACTICES.md) for evidence checks and unresolved notes.
 
 ## Releases and maintenance
