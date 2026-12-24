@@ -159225,3 +159225,20 @@ I clear 6 more Chinese populations that leave out people living in the place, fo
 **Limits.** The two street lists are third-party copies and may be newer than 2020, and the map is today's. Some zones reach into more than one place, so I don't add a zone's people to any figure. The statistics codes don't list every zone, so there may be more places like these. The rows stay empty until a count for the whole place is found.
 
 The [cn_zone2_v6x ledger](ledgers/cn_zone2_v6x.jsonl) lists every row, zone and document. No identity fields or migration events change.
+
+## China: 2 Huai'an populations cleared because a zone office is left out
+
+I clear 2 more Chinese populations that leave out people living in the place, for the same reason as the 31 I cleared before. Both are in Huai'an. China goes from 2,713 to 2,711 places with a dated population, out of 4,590.
+
+**What was wrong.** Huai'an's census table counts its development zone, 淮安经济技术开发区, on a line of its own (416,180 people). One office of that zone lies in each of these two places, so the figure printed for the place is too low.
+
+| Row | Place | Figure cleared | Year | Zone office in it | Its people | Whole place |
+|---|---|---|---|---|---|---|
+| 158412 | 洪泽 | 285,097 | 2020 | 淮洪路办事处 | 2,733 | 287,830 |
+| 158413 | 涟水 | 829,699 | 2020 | 金港路办事处 | 5,036 | 834,735 |
+
+**How I know.** Both stored figures are exactly the numbers in the city's census bulletin, and its eight lines, the zone included, add up to the city's 4,556,230. I read a copy of the bulletin posted by 红黑统计公报库 (tjgb.hongheiku.com), where the table is an image. The township table on citypopulation.de places the two offices, and each office's people are exactly the gap between the stored figure and the whole place.
+
+**Limits.** I found no second source that places the two offices. I don't store the whole totals. City Population declares CC BY 4.0 on its page, but it is a third-party compilation and I found no second source for these two totals. The rows stay empty until a second source confirms a count for the whole place.
+
+The [cn_zone3_v6x ledger](ledgers/cn_zone3_v6x.jsonl) lists both rows and the documents. No identity fields or migration events change.
