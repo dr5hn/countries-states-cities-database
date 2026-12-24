@@ -27,6 +27,7 @@ import re
 import subprocess
 import sys
 import tarfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from migrations import MigrationError, load_pr_commits, read_jsonl, resolve
@@ -34,6 +35,7 @@ from migrations import MigrationError, load_pr_commits, read_jsonl, resolve
 FEATURE = re.compile(r'^v?(\d+)\.(\d+)(?:\.(\d+))?$')
 EXPORT = re.compile(r'^v?(\d+)\.(\d+)(?:\.(\d+))?-export\.(\d+)$')
 GENERATOR_TIMEOUT = 45 * 60   # seconds per run; a full v4.0 run takes about 75 s on a laptop
+LOOKUPS_AT_ONCE = 8   # GitHub pull request lookups in flight; well under its limit of 100 concurrent requests
 
 
 class ReleaseError(Exception):
@@ -105,6 +107,18 @@ def merge_parents(repo, sha):
     return out.stdout.split()[1:]
 
 
+def github_pr(repo, number):
+    """GitHub's current record of one pull request."""
+    result = subprocess.run(['gh', 'api', f'repos/{{owner}}/{{repo}}/pulls/{number}'],
+                            cwd=repo, capture_output=True, text=True, timeout=60)
+    if result.returncode:
+        raise ReleaseError(f'could not verify PR {number}: {result.stderr.strip()}')
+    pr = json.loads(result.stdout)
+    if not isinstance(pr, dict) or pr.get('number') != number:
+        raise ReleaseError(f'PR {number}: invalid GitHub response')
+    return pr
+
+
 def github_pr_commits(repo, ledger, saved, pending_pr=None, preview=None):
     """Fetch authoritative merge SHAs for PR-only keys, including removal_batch lines; a saved association must agree with GitHub.
     The returned JSONL is kept with export artifacts for offline generator replay. No subject is proof."""
@@ -114,17 +128,10 @@ def github_pr_commits(repo, ledger, saved, pending_pr=None, preview=None):
                and e['event_pr'] > 0}
     if pending_pr is not None:
         numbers.add(pending_pr)
-    proofs = []
-    for number in sorted(numbers):
-        result = subprocess.run(['gh', 'api', f'repos/{{owner}}/{{repo}}/pulls/{number}'],
-                                cwd=repo, capture_output=True, text=True, timeout=60)
-        if result.returncode:
-            raise ReleaseError(f'could not verify PR {number}: {result.stderr.strip()}')
-        pr = json.loads(result.stdout)
-        if not isinstance(pr, dict):
-            raise ReleaseError(f'PR {number}: invalid GitHub response')
-        if pr.get('number') != number:
-            raise ReleaseError(f'PR {number}: invalid GitHub response')
+    proofs, numbers = [], sorted(numbers)
+    with ThreadPoolExecutor(LOOKUPS_AT_ONCE) as pool:   # answers keep the order asked; the first failure cancels the rest
+        answers = list(pool.map(lambda number: github_pr(repo, number), numbers))
+    for number, pr in zip(numbers, answers):
         if number == pending_pr:
             # The checked commit is the run's merge preview (github.sha). GitHub's live merge_commit_sha moves whenever
             # the base advances and is empty while the PR conflicts, so it is not compared; what must hold is that the

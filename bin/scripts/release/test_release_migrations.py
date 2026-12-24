@@ -3,6 +3,7 @@ import gzip
 import importlib.util
 import tarfile
 import tempfile
+import time
 import unittest
 import json
 import subprocess
@@ -71,6 +72,28 @@ class Inputs(unittest.TestCase):
                 self.fetch(bad)
         with self.assertRaisesRegex(_m.ReleaseError, 'could not verify'):
             self.fetch(response, returncode=1)
+
+    def test_lookups_keep_order_and_stop_on_failure(self):
+        """Concurrent answers are saved in PR order whichever arrives first, every PR is asked once, and one failed
+        lookup refuses the whole set and names the PR."""
+        numbers = list(range(1, 31))
+        self.ledger.write_text(''.join(f'{{"event_pr": {n}}}\n' for n in reversed(numbers)))
+        asked, failing = [], set()
+
+        def answer(args, **_):
+            """GitHub's reply for one PR, slower for the lower numbers."""
+            n = int(args[2].rsplit('/', 1)[1])
+            asked.append(n)
+            time.sleep((30 - n) / 2000)
+            return subprocess.CompletedProcess(args, int(n in failing), json.dumps(
+                {'number': n, 'merged': True, 'merge_commit_sha': f'{n:040x}'}), 'API unavailable')
+        with mock.patch.object(_m.subprocess, 'run', side_effect=answer):
+            lines = _m.github_pr_commits(self.root, self.ledger, self.saved).splitlines()
+            self.assertEqual([json.loads(x) for x in lines], [{'event_pr': n, 'merge_commit_sha': f'{n:040x}'} for n in numbers])
+            self.assertEqual(sorted(asked), numbers)
+            failing.update({7, 20})
+            with self.assertRaisesRegex(_m.ReleaseError, 'could not verify PR 7:'):
+                _m.github_pr_commits(self.root, self.ledger, self.saved)
 
     def test_pending_api_preview_parity(self):
         """A pending PR must be open and unsaved, and the checked commit must merge its current head. GitHub's live
