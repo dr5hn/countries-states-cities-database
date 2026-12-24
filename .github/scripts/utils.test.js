@@ -3,7 +3,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { execFileSync } = require('node:child_process');
-const { isWithinBounds, normalizePostcodeCode, validateRecord } = require('./utils');
+const { getEntityType, isWithinBounds, normalizePostcodeCode, validateRecord } = require('./utils');
 
 const postcode = {
   code: 'SW1A 1AA',
@@ -357,4 +357,21 @@ test('baseJson reads a file as it stood on the PR\'s merge base', async () => {
   const { dir, head } = mergeRepo();
   const rows = await inDir(dir, () => baseJson({ head: { sha: head } }, 'contributions/states/states.json'));
   assert.deepEqual(rows.map((r) => r.id), [1, 2]);
+});
+
+test('region and subregion files receive their own schema checks', () => {
+  assert.equal(getEntityType('contributions/regions/regions.json'), 'regions');
+  assert.equal(getEntityType('contributions/subregions/subregions.json'), 'subregions');
+  assert.ok(validateRecord({ name: '' }, 'regions', 0).errors.length);
+  assert.ok(validateRecord({ name: 'Northern Africa' }, 'subregions', 0).errors.length);
+  assert.ok(validateRecord({ name: 'Northern Africa', region_id: 0 }, 'subregions', 0).errors.length);
+  assert.deepEqual(validateRecord({ name: 'Northern Africa', region_id: 1 }, 'subregions', 0).errors, []);
+});
+
+test('a maintainer-assigned city ID needs no timestamps, malformed or partial metadata still warns', () => {
+  const row = city({ state_id: null, state_code: null, id: 123 });
+  assert.deepEqual(validateRecord(row, 'cities', 0), { errors: [], warnings: [] });
+  for (const extra of [{ id: 0 }, { id: '123' }, { flag: 1 }]) {
+    assert.match(validateRecord({ ...row, ...extra }, 'cities', 0).warnings.join(' '), /partial auto-managed/);
+  }
 });
