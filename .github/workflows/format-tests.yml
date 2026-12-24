@@ -15,6 +15,7 @@ on:
       - '.github/scripts/**'
       - '.github/workflows/format-tests.yml'
       - '.github/workflows/pr-validator.yml'
+      - '.github/workflows/weekly-digest.yml'   # weekly-digest.test.js runs its script
   workflow_dispatch:
 
 permissions:
