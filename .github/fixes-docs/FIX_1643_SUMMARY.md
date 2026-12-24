@@ -159354,3 +159354,15 @@ I store the Wikidata item on 1,335 Chinese places. Rows with an item go from 2,4
 **Shared with counties.** 1,288 of these places also have a row in the counties file that already holds the item. Both rows describe the same place, so both now carry it, as some rows in Germany, Indonesia and Peru already do. A join between cities and counties on `wikiDataId` will match both rows for these places.
 
 Only `wikiDataId` changes. The cn_own_items_v6x ledger holds the proof for each row.
+
+## China: 305 local types and 213 county links (cn_class3_v6x)
+
+I add the official local type to 305 Chinese places, and link 213 of them to their own row in the counties file. The local types are 县 on 125, 区 on 94, 市 on 70, 自治县 on 16.
+
+**Proof.** Each row's own Wikidata item carries one official code. The Ministry of Civil Affairs 2023 list gives that code the same name. The item itself states the class, such as county of China for 县, and no class is taken from the name alone. The class also fits the type the row already has. 77 of these rows were held in the earlier cn_classes_v6x ledger, because nothing tied the row to one place. Each now has its own item with the same official code, and the ledger records the reason.
+
+Three border counties in Tibet, Mêdog, Lhozhag and Zanda, were left out of the earlier China packages and stay out here.
+
+**County links.** A link is added only where the counties file has one row in the same province with the same Wikidata item. Its official name matches in every case.
+
+No type, level, name, point or population changes. The cn_class3_v6x ledger holds the proof for each row.
