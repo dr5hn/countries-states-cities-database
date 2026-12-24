@@ -49,6 +49,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/scripts/
+            /.github/workflows/
+            /README.md
             /.github/data/
             /contributions/
           persist-credentials: false
