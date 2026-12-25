@@ -159703,3 +159703,39 @@ By country: United States 106, Iran 78, Philippines 67, Tanzania 59, Netherlands
 **How I matched them.** GeoNames has a place of that name, and it links to the item or the item carries its GeoNames number. For 7 rows a review found a better item for the same spot, and I used that one. Every item is within 2 km of the row's point, 1,038 of them within 1 km. It lies in the row's own state, it isn't a former place, and no other row has it.
 
 I left a row out when its population was the exact count of another place with the same name, when a like-named place nearby was better known, or when the country has separate items for the town and its district, as Turkey does.
+
+## 502 more cities given a Wikidata item (fill_items2_v6x)
+
+502 more cities and towns had no Wikidata item. I gave each one its own. 9 of them also had their map point on a smaller place with the same name, so I moved those to the right town.
+
+| City | Item |
+|---|---|
+| Bamako, Mali | [Q3703](https://www.wikidata.org/wiki/Q3703) |
+| Pyongyang, North Korea | [Q18808](https://www.wikidata.org/wiki/Q18808) |
+| Daegu, South Korea | [Q20927](https://www.wikidata.org/wiki/Q20927) |
+| Ulsan, South Korea | [Q41278](https://www.wikidata.org/wiki/Q41278) |
+| Cochabamba, Bolivia | [Q183124](https://www.wikidata.org/wiki/Q183124) |
+| Wrocław, Poland | [Q1799](https://www.wikidata.org/wiki/Q1799) |
+
+By country: France 168, Peru 74, Switzerland 58, Germany 38, Luxembourg 19, and 145 in 58 others.
+
+**How I chose the item.** Each of these places had two or more possible items nearby.
+- 380 rows are filed as a unit such as a French commune or a Peruvian district, and only one live item is that unit.
+- For 70 rows, the other items were near-empty records, classed as a settlement at most.
+- For 43 rows, one item is the town, with our exact population, and the others are the area around it.
+
+Every item lies in the row's own state, isn't a former place, and is within 5 km of the row's point. No other city row has it. 8 are also on the state row and 6 on the county row, because both rows are the same place, such as Bamako or Daegu.
+
+**The 9 moved points.** The population showed which town each row means. The new point agrees with a second source, GeoNames, within 3 km.
+
+| City | Moved |
+|---|---|
+| Stoneville, Australia | 546 km |
+| Löcknitz, Germany | 163 km |
+| Sobolivka, Ukraine | 100 km |
+| Stallwang, Germany | 63 km |
+| Gägelow, Germany | 41 km |
+| Plößberg, Germany | 35 km |
+| Gützkow, Germany | 31 km |
+| Lützelbach, Germany | 23 km |
+| Hohberg, Germany | 11 km |
