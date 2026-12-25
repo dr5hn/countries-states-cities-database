@@ -159476,3 +159476,40 @@ No row is added or removed, and no other field changes. The cn_links2_v6x ledger
 **Two county rows.** Gulou District in Kaifeng (鼓楼区, 27559) and Anyang County (安阳县, 27594), added in #2620, had a Wikidata point that OpenStreetMap places in the next district. Gulou now takes the GeoNames point of its seat, and Anyang County the Wikidata point of Baibi (白璧镇), a town inside it. Its government moved to Anyang New District in 2017, but I found no source that names the town, so I don't call Baibi the seat.
 
 No row is added or removed, and no other field changes. The cn_seats_v6x ledger holds the proof for each row.
+
+## 20 populations that belonged to a namesake (copied_pop_v6x)
+
+20 cities stored the population of a different place with the same English spelling. I empty 18 of those figures and replace the other 2 with the place's own 2020 census count.
+
+Wuxi (巫溪), a county in Chongqing, stored 7,462,135. That is the 2020 count of the city of Wuxi (无锡) in Jiangsu, 1,017 km away.
+
+**Proof.** Each figure had no year. It equals the dated count on the other place's own row, and the two places are at least 187 km apart. I also checked who each figure belongs to and what the row's own place counts.
+
+| Row | id | Figure removed | Belongs to | Year |
+|---|---|---|---|---|
+| Pearce (Pearce), AU-WA | 6819 | 2,687 | Pearce, AU-ACT (6820) | 2021 |
+| Binzhou (宾州), CN-HL | 19344 | 300,226 | 彬州, CN-SN (158808) | 2020 |
+| Fengxiang (凤翔), CN-HL | 19511 | 386,156 | 凤翔, CN-SN (158786) | 2020 |
+| Songyang (嵩阳), CN-HA | 20137 | 204,880 | 松阳, CN-ZJ (159532) | 2020 |
+| Wuxi (巫溪), CN-CQ | 157111 | 7,462,135 | 无锡, CN-JS (20239) | 2020 |
+| Changning (长宁区), CN-SH | 157117 | 790,676 | 常宁, CN-HN (158263) | 2020 |
+| Kaiping (开平), CN-HE | 157700 | 748,777 | 开平, CN-GD (157471) | 2020 |
+| Xinhua (新华), CN-HE | 157677 | 1,196,538 | 新化, CN-HN (158341) | 2020 |
+| Bazhou (巴州), CN-SC | 159256 | 743,226 | 霸州, CN-HE (157826) | 2020 |
+| Tiexi (铁西), CN-LN | 158616 | 314,307 | 铁西, CN-JL (158571) | 2020 |
+| Xincheng (新城), CN-NM | 159650 | 297,825 | 忻城, CN-GX (159637) | 2020 |
+| Xinxing (新星), CN-XJ | 159970 | 430,831 | 新兴, CN-GD (157551) | 2020 |
+| Jalapa (Jalapa), MX-OAX | 70964 | 5,001 | Jalapa, MX-TAB (70965) | 2020 |
+| Jiménez (Jiménez), MX-CHH | 71049 | 1,162 | Jiménez, MX-COA (71051) | 2020 |
+| Malinao (Malinao), PH-BOH | 144231 | 49,570 | Malinao, PH-ALB (83437) | 2024 |
+| Bogdănești (Bogdănești), RO-CJ | 90192 | 2,399 | Bogdănești, RO-BC (91028) | 2021 |
+| Goddard (Goddard), US-MD | 117333 | 5,084 | Goddard, US-KS (117332) | 2020 |
+| Hanover (Hanover), US-NJ | 117973 | 11,870 | Hanover, US-NH (117972) | 2020 |
+| Sun Valley (Sun Valley), US-AZ | 127240 | 1,783 | Sun Valley, US-ID (127241) | 2020 |
+| Wilmington (Wilmington), US-CA | 157017 | 1,139 | Wilmington, US-NY (193670) | 2020 |
+
+**Filled.** Wuxi (巫溪, 157111) now has 388,685 and Tiexi (铁西, 158616) now has 1,335,935. Each is the dated 2020 figure on the place's own Wikidata item, and it matches the official bulletin of Chongqing's or Shenyang's statistics bureau. In both bulletins the parts add up to the city's total. The other 18 rows stay empty for now. For the Chinese ones, I couldn't confirm a count that covers the whole place.
+
+**Left alone.** Łubowo (88800) in Poland looks like the same mistake, but I couldn't confirm the other village's figure.
+
+No other field changes. The copied_pop_v6x ledger holds the proof for each row.
