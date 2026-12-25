@@ -159826,3 +159826,42 @@ By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 24 in 12 others.
 **One point moves.** Sivaganga in Tamil Nadu was on the middle of the district. It moves 11 km to the town, on Wikidata's point. GeoNames has the town 0.2 km from there.
 
 **How I checked.** Every district item is a current district of India in the row's own state, and no other row has it. I left out districts whose city row stands for the whole district, and Tirap and Ukhrul.
+
+## 29 more towns given their own Wikidata item (town_items2_v6x)
+
+29 city rows pointed at the Wikidata item of a district, canton or province. Each one has its own item now. Three more rows lose a wrong item, and 6 towns in Costa Rica move to the right place on the map.
+
+**Five rows had the item of a different place.** Qarah Bāgh (Afghanistan) had Qarabagh (district), Guápiles (Costa Rica) had Guácimo Canton, Orosí (Costa Rica) had Oreamuno Canton, Szelevény (Hungary) had Szekszárd District, Szentgálpuszta (Hungary) had Szentgotthárd District.
+
+**Costa Rica, 13 rows.** They pointed at the canton. 12 now have the district that holds the town, as many other Costa Rican rows here do. Guápiles has the item of the city itself.
+
+**The other 16 rows.**
+
+| Town | Was | Now |
+|---|---|---|
+| Bāzārak, Afghanistan | Bazarak (district) | [Q1982148](https://www.wikidata.org/wiki/Q1982148) |
+| Qarah Bāgh, Afghanistan | Qarabagh (district) | [Q21750174](https://www.wikidata.org/wiki/Q21750174) |
+| Sang-e Chārak, Afghanistan | Sangcharak (district) | [Q21748359](https://www.wikidata.org/wiki/Q21748359) |
+| Bathurst city centre, Australia | Bathurst Regional Council | [Q63175465](https://www.wikidata.org/wiki/Q63175465) |
+| Techiman, Ghana | Techiman Municipal Assembly | [Q964069](https://www.wikidata.org/wiki/Q964069) |
+| Sunyani, Ghana | Sunyani Municipal District | [Q406037](https://www.wikidata.org/wiki/Q406037) |
+| Szelevény, Hungary | Szekszárd District | [Q1185680](https://www.wikidata.org/wiki/Q1185680) |
+| Kilju, North Korea | Kilju County | [Q27247720](https://www.wikidata.org/wiki/Q27247720) |
+| Mirissa city, Sri Lanka | Matara District | [Q1345652](https://www.wikidata.org/wiki/Q1345652) |
+| Alotau, Papua New Guinea | Alotau District | [Q568137](https://www.wikidata.org/wiki/Q568137) |
+| Bulolo, Papua New Guinea | Bulolo District | [Q34784403](https://www.wikidata.org/wiki/Q34784403) |
+| Kainantu, Papua New Guinea | Kainantu District | [Q4208534](https://www.wikidata.org/wiki/Q4208534) |
+| Kerema, Papua New Guinea | Kerema District | [Q1280242](https://www.wikidata.org/wiki/Q1280242) |
+| Şāmitah, Saudi Arabia | Samtah Governorate | [Q97291193](https://www.wikidata.org/wiki/Q97291193) |
+| Koyima, Sierra Leone | Kono District | [Q35701143](https://www.wikidata.org/wiki/Q35701143) |
+| Szentgálpuszta, Hungary | Szentgotthárd District | [Q111236911](https://www.wikidata.org/wiki/Q111236911) |
+
+**Three rows get no item.**
+
+| Row | Item it had | Why it is empty now |
+|---|---|---|
+| Habiganj, Bangladesh (153906) | Habiganj District | It is a second row for Habiganj, row 164479 |
+| El-Jadida, Morocco (67113) | El Jadida Province | It is a second row for El Jadida, row 67110 |
+| Ad Dawādimī, Saudi Arabia (102808) | Dawadmi governorate | It is a second row for Dawadmi, row 149022 |
+
+**The 6 moved points.** They were 1.6 to 4.9 km from the town. The new ones are GeoNames' points for the towns: Orotina 4.9 km, San Rafael 4.7 km, Naranjo 3.1 km, Bagaces 2.9 km, Siquirres 2.3 km, San Mateo 1.6 km. Costa Rica's Decree 29267-G gives each town within 1 km of there. I read the decree in a copy published by Coalición Floresta.
