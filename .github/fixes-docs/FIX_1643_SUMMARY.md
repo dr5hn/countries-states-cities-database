@@ -159561,3 +159561,25 @@ I corrected the Wikidata item on 125 city rows. Each one was checked on its own 
 **Still open.** 184 rows keep a replaced number for now, because the evidence doesn't settle which place or which size of area they describe: AF 123; AL 202, 203, 206, 213, 233, 260, 277; AR 1288; AT 143810; AZ 8101; BA 8435; BR 10187, 10806, 12011; BW 15732; CH 17464, 17934, 17971, 18382, 18569, 18806; CI 18871; CM 19190; CO 20793; CR 21742; CZ 22973; DE 25414, 30162; EC 31496, 31538; EG 149225; ES 33632, 34808, 34893, 152459, 153065, 153087, 153121; FR 40515, 43893; GH 52167; GR 53276; ID 56261, 56268, 56701, 56709, 56832, 56873, 56905, 56932, 56953, 56962, 56971, 57029; IN 57968, 132355, 132847, 132999, 133099, 133364, 133401, 134104, 134212; IT 62288, 139442, 141032; JP 63321, 63993; KZ 65752; LA 65861, 65869; LT 66577, 66625; LU 66749; MK 67466; MX 68091, 70934, 72338, 75711; NI 77205; NL 77662, 78092, 78393, 78497, 78599; PH 81861, 81865, 82062, 82635, 82636, 82977, 83024, 83173, 83190, 84011, 84564, 84616, 84663, 84760, 84768, 84779, 84971, 84978, 85148, 85275, 144032, 144084, 144090, 144254, 144414, 144420, 144501, 144570, 144591, 144598, 144600, 144601, 144602, 144604, 144614, 144674, 144689, 144704, 144823, 144844, 144934, 145045, 145053, 145182, 145183, 145190, 145214, 145274, 145290, 145452, 145456, 145474, 145709, 145901, 145902, 146058; PT 89003, 89152, 143513; RU 97917, 97924, 98213, 98353, 98557, 98562, 98703, 99518, 100541, 100944, 101159, 101312, 101382, 102566, 102630, 105859, 105876, 105888, 105911, 105964, 105967; RU counties 9124; SA 102809, 102894; TM 106883; US 143137, 143144, 143177, 143199, 143208, 143222, 143231; US counties 727; UZ 129942, 129948, 130009, 130019; VN 130194; YE 130989.
 
 The own_items2_v6x ledger holds the proof for each row.
+
+## Seven Philippine populations that belonged to a namesake (ph_namesake_pop_v6x)
+
+Seven municipalities in the Philippines had the population of a much smaller place with the same name. I replace those figures with each municipality's own 2024 census count and add the year.
+
+San Miguel in Bulacan, for example, showed 2,997 people. That is the figure GeoNames gives for a San Miguel 143 km away. The municipality has 179,792.
+
+| Municipality | id | Old figure | Belongs to | 2024 census |
+|---|---|---|---|---|
+| San Miguel, Bulacan | 84564 | 2,997 | [San Miguel](https://www.geonames.org/1688975), 143 km away | 179,792 |
+| Bulacan, Bulacan | 81861 | 4,518 | [Bulacan](https://www.geonames.org/1723070), 1,037 km away | 83,101 |
+| Santa Cruz, Occidental Mindoro | 84663 | 2,919 | [Santa Cruz](https://www.geonames.org/1688299), 374 km away | 40,010 |
+| San Luis, Agusan del Sur | 145045 | 2,180 | [San Luis](https://www.geonames.org/1689146), 148 km away | 36,264 |
+| Valderrama, Antique | 85275 | 4,276 | [Valderrama](https://www.geonames.org/1680125), 45 km away | 20,762 |
+| La Paz, Abra | 145214 | 4,017 | [La Paz](https://www.geonames.org/1707322), 134 km away | 16,014 |
+| Looc, Occidental Mindoro | 83173 | 3,092 | [Looc](https://www.geonames.org/1705639), 64 km away | 9,426 |
+
+**Proof.** None of the old figures had a year. The new counts come from the Philippine Statistics Authority's 2024 census tables. I matched each one by province and name, and the barangays in the table add up to it.
+
+**Wikidata numbers.** These rows also held old item numbers that Wikidata has replaced. Each now has the current number. The official code on the item is the municipality's own.
+
+The ph_namesake_pop_v6x ledger holds the proof for each row.
