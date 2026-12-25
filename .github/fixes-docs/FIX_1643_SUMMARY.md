@@ -159515,3 +159515,17 @@ Wuxi (巫溪), a county in Chongqing, stored 7,462,135. That is the 2020 count o
 **Left alone.** Łubowo (88800) in Poland looks like the same mistake, but I couldn't confirm the other village's figure.
 
 The copied_pop_v6x ledger holds the proof for each row.
+
+## Wikidata numbers that were replaced or lead elsewhere (stale_items_v6x)
+
+2,172 rows stored a Wikidata number that has since been replaced, and 145 rows stored an item that now describes a different place. I update the first group and empty the second.
+
+Wikidata merges duplicate items, and the old number then points to the item that stays. Most of our old numbers still lead to the right place. But some small places were merged into a bigger one with the same name. Bacolod (81363), a barangay in Masbate, held Q31473655, which now leads to Bacolod City, 184 km away.
+
+**Updated: 2,172 rows.** The current item has the same name as the row, lies within 5 km of it, is described as the right kind of place and is on no other row of the same file.
+
+**Emptied: 145 rows, 141 of them in the Philippines.** The current item lies more than 20 km away. For 134 of them, that place has its own row in our data. One, Cebuano (82239), held the item of the Cebuano language. For the rest, the item's GeoNames number before the merge differs from the one it has now. These rows keep their name, point and population.
+
+**Left alone.** I didn't change 303 rows where the evidence was weaker. In some, two of our rows describe the same place. In others, the current item covers a larger or smaller area than the row.
+
+The stale_items_v6x ledger holds the proof for each row.
