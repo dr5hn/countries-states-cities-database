@@ -159436,3 +159436,15 @@ I store the Wikidata item on 673 Chinese county rows that had none: 255 prefectu
 **How each one is matched.** The row's native name, province and parent prefecture point to exactly one unit in the Ministry of Civil Affairs 2023 code list, and exactly one Wikidata item holds that unit's code today. 668 of the units already store the same item on their own city row. One row stays empty: 海东市, because no item holds its code.
 
 No row is added or removed, and no other field changes. The cn_ctyitems_v6x ledger holds the proof for each row.
+
+## China: 20 points moved into their own unit (cn_ptfix_v6x)
+
+I move the points of 20 Chinese districts and counties whose stored point lay outside the unit itself: 18 city rows and 2 county rows.
+
+**How I found them.** I compared the points of the Chinese city and county rows I could tie to a county-level unit with public district boundaries, used only as a check. These 20 sat 1 km or more outside their own unit. Wuxi (巫溪) moves furthest, 85 km.
+
+**The new points.** 13 take the point on the unit's own Wikidata item. 5 take the point of the town where the unit's government sits, from GeoNames or that town's Wikidata item. The two county rows, Donghu (东湖区) and Lianxi (濂溪区), take the GeoNames point for the district. Each new point falls inside the unit. Where GeoNames marks a seat town in the unit, the new city point is within 3 km of it.
+
+**Left alone.** Hutang (湖塘, 19688) and Linxia (临夏, 157327) also sit outside, but I can't yet prove which place each row describes.
+
+No row is added or removed, and no other field changes. The cn_ptfix_v6x ledger holds the proof for each row.
