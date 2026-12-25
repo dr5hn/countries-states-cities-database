@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "base_commit": "6290da08bf42232dac586e5588c938ad9694b3c4",
+ "ledger_sha256": "21964e604ed6ed055c04ac86fb6c6ac1a2523bfd4f5eb1df97144e381b7fd2ed",
+ "sources": [
+  {
+   "path": "evidence/items.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 61965,
+   "sha256": "0a3d7f438a77699ab653890b52832e1d6fe5e19b367c1a91612091c44cfad8cb",
+   "licence": "CC0-1.0; name, class, country and end date of each stored and new item; supplies wikiDataId"
+  },
+  {
+   "path": "evidence/items2.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 45579,
+   "sha256": "d6dc3e6d0acbfe2584e62e94840b734952d077e4b5eb81feafcef7f4cefad5d7",
+   "licence": "CC0-1.0; the same facts for the second list; supplies wikiDataId"
+  },
+  {
+   "path": "evidence/cities.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 657,
+   "sha256": "5b690a60c62e084a4f42b9d8861936181a0d0bc37d4465385df9cddda6cc756a",
+   "licence": "CC0-1.0; the own items of Casablanca and Húsavík; supplies wikiDataId on two city rows"
+  },
+  {
+   "path": "evidence/points.json",
+   "url": "https://www.wikidata.org/",
+   "retrieved_at": "2026-12-25",
+   "size": 20615,
+   "sha256": "9b3850d2b7a2f9561fd62ed0f276ebf31ae8afe3889a15b4dda017bc54b4f024",
+   "licence": "CC0-1.0 for the points from Wikidata; CC-BY-4.0 for the points from GeoNames, https://download.geonames.org/export/dump/allCountries.zip; supplies latitude and longitude"
+  }
+ ]
+}
