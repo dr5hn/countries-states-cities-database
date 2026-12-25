@@ -159827,15 +159827,15 @@ By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 24 in 12 others.
 
 **How I checked.** Every district item is a current district of India in the row's own state, and no other row has it. I left out districts whose city row stands for the whole district, and Tirap and Ukhrul.
 
-## 28 more towns given their own Wikidata item (town_items2_v6x)
+## 29 more towns given their own Wikidata item (town_items2_v6x)
 
-28 city rows pointed at the Wikidata item of a district, canton or province. Each one has its own item now. Four more rows lose a wrong item, and 6 towns in Costa Rica move to the right place on the map.
+29 city rows pointed at the Wikidata item of a district, canton or province. Each one has its own item now. Three more rows lose a wrong item, and 6 towns in Costa Rica move to the right place on the map.
 
-**Four rows had the item of a different place.** Qarah Bāgh (Afghanistan) had Qarabagh (district), Guápiles (Costa Rica) had Guácimo Canton, Orosí (Costa Rica) had Oreamuno Canton, Szelevény (Hungary) had Szekszárd District.
+**Five rows had the item of a different place.** Qarah Bāgh (Afghanistan) had Qarabagh (district), Guápiles (Costa Rica) had Guácimo Canton, Orosí (Costa Rica) had Oreamuno Canton, Szelevény (Hungary) had Szekszárd District, Szentgálpuszta (Hungary) had Szentgotthárd District.
 
 **Costa Rica, 13 rows.** They pointed at the canton. 12 now have the district that holds the town, as many other Costa Rican rows here do. Guápiles has the item of the city itself.
 
-**The other 15 rows.**
+**The other 16 rows.**
 
 | Town | Was | Now |
 |---|---|---|
@@ -159854,14 +159854,14 @@ By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 24 in 12 others.
 | Kerema, Papua New Guinea | Kerema District | [Q1280242](https://www.wikidata.org/wiki/Q1280242) |
 | Şāmitah, Saudi Arabia | Samtah Governorate | [Q97291193](https://www.wikidata.org/wiki/Q97291193) |
 | Koyima, Sierra Leone | Kono District | [Q35701143](https://www.wikidata.org/wiki/Q35701143) |
+| Szentgálpuszta, Hungary | Szentgotthárd District | [Q111236911](https://www.wikidata.org/wiki/Q111236911) |
 
-**Four rows get no item.**
+**Three rows get no item.**
 
 | Row | Item it had | Why it is empty now |
 |---|---|---|
 | Habiganj, Bangladesh (153906) | Habiganj District | It is a second row for Habiganj, row 164479 |
 | El-Jadida, Morocco (67113) | El Jadida Province | It is a second row for El Jadida, row 67110 |
 | Ad Dawādimī, Saudi Arabia (102808) | Dawadmi governorate | It is a second row for Dawadmi, row 149022 |
-| Szentgálpuszta, Hungary (55940) | Szentgotthárd District | It is part of Zomba, and Wikidata has no usable item for it |
 
 **The 6 moved points.** They were 1.6 to 4.9 km from the town. The new ones are GeoNames' points for the towns: Orotina 4.9 km, San Rafael 4.7 km, Naranjo 3.1 km, Bagaces 2.9 km, Siquirres 2.3 km, San Mateo 1.6 km. Costa Rica's Decree 29267-G gives each town within 1 km of there. I read the decree in a copy published by Coalición Floresta.
