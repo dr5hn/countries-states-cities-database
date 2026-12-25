@@ -159685,9 +159685,9 @@ By country: Bangladesh 55, Morocco 21, Guinea 4, Ireland 3, and 26 in 19 others.
 
 **How I checked the items.** Each new item describes the row's own place, lies in the row's own state, and isn't on any other row.
 
-## 1,212 cities given a Wikidata item (fill_items_v6x)
+## 1,211 cities given a Wikidata item (fill_items_v6x)
 
-1,212 cities and towns had no Wikidata item. I gave each one its own, so anyone using the data can now go from the row straight to its Wikidata page.
+1,211 cities and towns had no Wikidata item. I gave each one its own, so anyone using the data can now go from the row straight to its Wikidata page.
 
 | City | Item |
 |---|---|
@@ -159698,8 +159698,8 @@ By country: Bangladesh 55, Morocco 21, Guinea 4, Ireland 3, and 26 in 19 others.
 | Ségou, Mali | [Q333476](https://www.wikidata.org/wiki/Q333476) |
 | Gabès, Tunisia | [Q215661](https://www.wikidata.org/wiki/Q215661) |
 
-By country: United States 107, Iran 78, Philippines 67, Tanzania 59, Netherlands 54, and 847 in 117 others.
+By country: United States 106, Iran 78, Philippines 67, Tanzania 59, Netherlands 54, and 847 in 117 others.
 
-**How I matched them.** GeoNames has a place of that name, and it links to the item or the item carries its GeoNames number. For 7 rows a review found a better item for the same spot, and I used that one. Every item is within 2 km of the row's point, 1,039 of them within 1 km. It lies in the row's own state, it isn't a former place, and no other row has it.
+**How I matched them.** GeoNames has a place of that name, and it links to the item or the item carries its GeoNames number. For 7 rows a review found a better item for the same spot, and I used that one. Every item is within 2 km of the row's point, 1,038 of them within 1 km. It lies in the row's own state, it isn't a former place, and no other row has it.
 
 I left a row out when its population was the exact count of another place with the same name, when a like-named place nearby was better known, or when the country has separate items for the town and its district, as Turkey does.
