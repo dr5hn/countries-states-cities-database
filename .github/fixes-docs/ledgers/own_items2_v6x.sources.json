@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "base_commit": "189c9a5e9138d2b62d5d918556fd74fabc5f88be",
+ "ledger_sha256": "58e0d230dd62140974360a370caa16105fb5b389bbf75c368c259baa7f8baeb4",
+ "sources": [
+  {
+   "path": "evidence/items.json",
+   "url": "https://www.wikidata.org/w/api.php",
+   "retrieved_at": "2026-12-25",
+   "size": 45890,
+   "sha256": "d89b804282e133dcb9ef09ea26f27d2c6814754f4cc65063d69bf1b8c7b51379",
+   "licence": "CC0-1.0; what each item said before it was merged and says now; supplies wikiDataId, latitude and longitude"
+  },
+  {
+   "path": "evidence/mexico.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 12792,
+   "sha256": "db89425264d867cc6371985ce03ec8d6a1af2c57a17d71b0c4a5d88c4766a373",
+   "licence": "CC0-1.0; Mexican municipality items by INEGI municipality number; supplies wikiDataId"
+  },
+  {
+   "path": "evidence/current.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 2338,
+   "sha256": "08f415591bcaa1b5b437be346b4cf0174d4157bba12a98d0d084a2aefc328ef1",
+   "licence": "CC0-1.0; three former municipalities and the current ones; supplies wikiDataId"
+  },
+  {
+   "path": "evidence/geonames_99441.json",
+   "url": "https://download.geonames.org/export/dump/RU.zip",
+   "retrieved_at": "2026-12-25",
+   "size": 436,
+   "sha256": "f8d26d430a92dda6fb535fffa96fb0e9960b9665e12f449c955b9db441cf14d5",
+   "licence": "CC-BY-4.0; GeoNames; supplies latitude and longitude on row 99441"
+  }
+ ]
+}

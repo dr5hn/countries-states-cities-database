@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "base_commit": "189c9a5e9138d2b62d5d918556fd74fabc5f88be",
+ "ledger_sha256": "fdfbe85f3b78c730707fa2b51fd08ddf45b06702cf2d29ac66de269cb1883f07",
+ "sources": [
+  {
+   "path": "evidence/redirects_km.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 764983,
+   "sha256": "5ad31dd0873c609c6e3fa69d87339491e6b69a0143295bad287cb6fc062725bf",
+   "licence": "CC0-1.0; which items redirect, to which item, and how far the current item is from the row; supplies wikiDataId"
+  },
+  {
+   "path": "evidence/near_facts.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 759650,
+   "sha256": "95e93faa75125cabb2b54d9b5bced777318cb8a98abc6c9279f03d49b423595f",
+   "licence": "CC0-1.0; names and classes of the current items"
+  },
+  {
+   "path": "evidence/facts.json",
+   "url": "https://www.wikidata.org/w/api.php",
+   "retrieved_at": "2026-12-25",
+   "size": 238893,
+   "sha256": "47e37520c093788794a8df3bdddaea02bb5c689dd7b16453d2506021d1bc2737",
+   "licence": "CC0-1.0; what each doubtful item said before and says now"
+  }
+ ]
+}
