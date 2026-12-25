@@ -159865,3 +159865,130 @@ By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 24 in 12 others.
 | Ad Dawādimī, Saudi Arabia (102808) | Dawadmi governorate | It is a second row for Dawadmi, row 149022 |
 
 **The 6 moved points.** They were 1.6 to 4.9 km from the town. The new ones are GeoNames' points for the towns: Orotina 4.9 km, San Rafael 4.7 km, Naranjo 3.1 km, Bagaces 2.9 km, Siquirres 2.3 km, San Mateo 1.6 km. Costa Rica's Decree 29267-G gives each town within 1 km of there. I read the decree in a copy published by Coalición Floresta.
+
+## 91 city rows given their own Wikidata item instead of a shared one (shared_items_v6x)
+
+109 city rows had the wrong Wikidata item, and in 107 cases another city row has that item too. It was for a different place, or for a larger or smaller area than the row. 91 rows have their own item now, and 18 lose the wrong one.
+
+**40 rows pointed at a place more than 100 km away.** 34 of those places have the same name as the row. Puerto Colombia (Colombia, 21239) was linked to a place 1,214 km away. Viken (Sweden, 103943) was linked to a place 1,085 km away. Mahabad (Iran, 150205) was linked to a place 701 km away. Obukhovo (Russia, 100392) was linked to a place 625 km away.
+
+**Mornag in Tunisia also moves 13.1 km.** It sat next to La Mohammedia. The new point is GeoNames', and French Wikipedia puts the town 0.22 km from there.
+
+**18 rows get no item.**
+
+| Row | Item it had | Why it is empty now |
+|---|---|---|
+| North, India (133235) | North Delhi district | It is Mangan district in Sikkim, whose item is on county row 10840 |
+| South, India (134008) | South Delhi district | It is Namchi district in Sikkim, whose item is on county row 10841 |
+| West, India (134405) | West Delhi district | It is Gyalshing district in Sikkim, whose item is on county row 10842 |
+| Tabas, Iran (135124) | Tabas | It is a second row for Tabas Masina, row 150419 |
+| Komatsushimachō, Japan (63839) | Komatsushima | It is one part of the city of Komatsushima, and I found no item for it |
+| Sakaidechō, Japan (64261) | Sakaide | It is one part of the city of Sakaide, and I found no item for it |
+| Gemeente Delfzijl, Netherlands (77760) | Delfzijl | It is the former municipality, not the town |
+| Basud, Philippines (81609) | Basud | It is a second row for Basud, row 148187 |
+| Concepcion, Philippines (145459) | Concepcion | It is a barangay of Santa Josefa, and I found no item for it |
+| Gabi, Philippines (144172) | Gabi | It is a barangay of Ubay, and I found no item for it |
+| Maasin, Philippines (83261) | Maasin | It is a second row for Maasin, row 154809 |
+| San Isidro, Philippines (154534) | Sawata | It is a barangay of Tagum, and I found no item for it |
+| Tolosa, Philippines (85159) | Tolosa | It is a barangay of Zamboanga City, and I found no item for it |
+| Khabarovsk Vtoroy, Russia (98949) | Khabarovsk | It is one neighbourhood of Khabarovsk, and I found no item for it |
+| Opština Ljubljana-Moste-Polje, Slovenia (104213) | Center | It is a former municipality of Ljubljana |
+| Insjön, Sweden (103348) | Insjön | It is a village in Åsele, and Wikidata only has the lake there |
+| Kryva Hora, Ukraine (109874) | Kryva | It is an abandoned village in Kyiv Oblast, and I found no item for it |
+| Wellesbourne Mountford, United Kingdom (51787) | Wellesbourne | It is one of the old villages that make up Wellesbourne, and Wikidata only has its former parish |
+
+**The 91 rows with a new item.**
+
+| Row | Was | Now |
+|---|---|---|
+| Mat, Albania (157055) | Mat District | [Q16350058](https://www.wikidata.org/wiki/Q16350058) |
+| Tchaourou, Benin (9815) | Tanguiéta | [Q21786442](https://www.wikidata.org/wiki/Q21786442) |
+| Belém de São Francisco, Brazil (10618) | Belém de São Francisco | [Q22027417](https://www.wikidata.org/wiki/Q22027417) |
+| Lagoa do Itaenga, Brazil (12759) | Lagoa de Itaenga | [Q22021598](https://www.wikidata.org/wiki/Q22021598) |
+| Goz Béïda, Chad (105137) | Goz Beïda | [Q49351948](https://www.wikidata.org/wiki/Q49351948) |
+| Bolívar, Colombia (20599) | Bolívar | [Q1936249](https://www.wikidata.org/wiki/Q1936249) |
+| Buenavista, Colombia (20609) | Buenavista | [Q1879585](https://www.wikidata.org/wiki/Q1879585) |
+| El Peñón, Colombia (20819) | El Peñón | [Q1748606](https://www.wikidata.org/wiki/Q1748606) |
+| La Victoria, Colombia (21014) | La Victoria | [Q1821133](https://www.wikidata.org/wiki/Q1821133) |
+| La Victoria, Colombia (21015) | La Victoria | [Q2192512](https://www.wikidata.org/wiki/Q2192512) |
+| Puerto Colombia, Colombia (21239) | Puerto Colombia | [Q2219881](https://www.wikidata.org/wiki/Q2219881) |
+| Puerto Santander, Colombia (21256) | Puerto Santander | [Q2433464](https://www.wikidata.org/wiki/Q2433464) |
+| San Bernardo, Colombia (21342) | San Bernardo | [Q2433832](https://www.wikidata.org/wiki/Q2433832) |
+| San Pedro de Uraba, Colombia (21399) | San Pedro, Valle del Cauca | [Q1391914](https://www.wikidata.org/wiki/Q1391914) |
+| Santa Bárbara, Colombia (21413) | Santa Bárbara | [Q1991926](https://www.wikidata.org/wiki/Q1991926) |
+| Koni-Ngani, Comoros (65117) | Koni-Djodjo | [Q6429308](https://www.wikidata.org/wiki/Q6429308) |
+| Paranesti, Greece (154195) | Paranesti Municipality | [Q3403265](https://www.wikidata.org/wiki/Q3403265) |
+| Prosotsani, Greece (154196) | Prosotsani Municipality | [Q3403276](https://www.wikidata.org/wiki/Q3403276) |
+| Pilate, Haiti (55142) | Pilate | [Q26225814](https://www.wikidata.org/wiki/Q26225814) |
+| Plaisance, Haiti (55144) | Pilate | [Q26225837](https://www.wikidata.org/wiki/Q26225837) |
+| Port-Margot, Haiti (55145) | Pilate | [Q26225872](https://www.wikidata.org/wiki/Q26225872) |
+| Mátraterenye, Hungary (55726) | Mátranovák | [Q744451](https://www.wikidata.org/wiki/Q744451) |
+| Tiszaszőlős, Hungary (56044) | Tiszaszentimre | [Q547423](https://www.wikidata.org/wiki/Q547423) |
+| Alvand, Iran (134566) | Alvand | [Q5843371](https://www.wikidata.org/wiki/Q5843371) |
+| Khorramabad, Iran (150926) | Khorramabad | [Q2633245](https://www.wikidata.org/wiki/Q2633245) |
+| Mahabad, Iran (150205) | Mahabad | [Q4357699](https://www.wikidata.org/wiki/Q4357699) |
+| Mohajeran, Iran (150971) | Mohajeran | [Q4305009](https://www.wikidata.org/wiki/Q4305009) |
+| ‘Anat al Qadīmah, Iraq (134553) | Anah | [Q26840669](https://www.wikidata.org/wiki/Q26840669) |
+| Kukichūō, Japan (63857) | Kuki | [Q35704946](https://www.wikidata.org/wiki/Q35704946) |
+| Nishinomiya-hama, Japan (64149) | Nishinomiya | [Q11627660](https://www.wikidata.org/wiki/Q11627660) |
+| Akkol’, Kazakhstan (65597) | Akkol | [Q6354066](https://www.wikidata.org/wiki/Q6354066) |
+| Kampung Ayer Molek, Malaysia (76464) | Ayer Keroh | [Q33450386](https://www.wikidata.org/wiki/Q33450386) |
+| Kampung Bukit Baharu, Malaysia (76468) | Ayer Keroh | [Q8253543](https://www.wikidata.org/wiki/Q8253543) |
+| Ballaugh, Man (Isle of) (154089) | Ballaugh | [Q4851559](https://www.wikidata.org/wiki/Q4851559) |
+| Michael, Man (Isle of) (154091) | Ballaugh | [Q15069291](https://www.wikidata.org/wiki/Q15069291) |
+| San Francisco del Mar Viejo, Mexico (73618) | San Francisco del Mar | [Q61274227](https://www.wikidata.org/wiki/Q61274227) |
+| Dalipebinaw, Micronesia (39154) | Colonia | [Q3397624](https://www.wikidata.org/wiki/Q3397624) |
+| Fanif, Micronesia (39161) | Colonia | [Q3397637](https://www.wikidata.org/wiki/Q3397637) |
+| Gagil, Micronesia (39165) | Colonia | [Q3757207](https://www.wikidata.org/wiki/Q3757207) |
+| Gilman, Micronesia (39166) | Colonia | [Q3764388](https://www.wikidata.org/wiki/Q3764388) |
+| Kanifay, Micronesia (39168) | Colonia | [Q3812782](https://www.wikidata.org/wiki/Q3812782) |
+| Madolenihm, Micronesia (39179) | Kolonia | [Q687165](https://www.wikidata.org/wiki/Q687165) |
+| Nett, Micronesia (39189) | Kolonia | [Q2570130](https://www.wikidata.org/wiki/Q2570130) |
+| Udot-Fonuweisom, Micronesia (39224) | Tonowas | [Q938932](https://www.wikidata.org/wiki/Q938932) |
+| Uman-Fonuweisom, Micronesia (39226) | Tonowas | [Q7881078](https://www.wikidata.org/wiki/Q7881078) |
+| Nederhemert-Noord, Netherlands (78421) | Nederhemert | [Q27878317](https://www.wikidata.org/wiki/Q27878317) |
+| Buenos Aires, Nicaragua (77162) | Buenos Aires | [Q21052380](https://www.wikidata.org/wiki/Q21052380) |
+| Moyogalpa, Nicaragua (77220) | Moyogalpa | [Q131565290](https://www.wikidata.org/wiki/Q131565290) |
+| Municipio de Buenos Aires, Nicaragua (77224) | Altagracia | [Q1648230](https://www.wikidata.org/wiki/Q1648230) |
+| Municipio de Moyogalpa, Nicaragua (77227) | Altagracia | [Q2215641](https://www.wikidata.org/wiki/Q2215641) |
+| Alaghsas, Niger (76677) | Agadez | [Q33420748](https://www.wikidata.org/wiki/Q33420748) |
+| Hyesan-dong, North Korea (65202) | Hyesan | [Q27248085](https://www.wikidata.org/wiki/Q27248085) |
+| Ytrebygda, Norway (79671) | Ytre Arna | [Q3175869](https://www.wikidata.org/wiki/Q3175869) |
+| Nemby, Paraguay (89802) | Nanawa | [Q123643626](https://www.wikidata.org/wiki/Q123643626) |
+| Cambanugoy, Philippines (82086) | Asuncion | [Q31529710](https://www.wikidata.org/wiki/Q31529710) |
+| Lupi Viejo, Philippines (83244) | Lupi | [Q31812012](https://www.wikidata.org/wiki/Q31812012) |
+| Obukhovo, Russia (100392) | Obukhovo, Noginsky District, Moscow Oblast | [Q37900020](https://www.wikidata.org/wiki/Q37900020) |
+| Tëploye, Russia (102011) | Tyoplo-Ogaryovsky District | [Q4001293](https://www.wikidata.org/wiki/Q4001293) |
+| Yermolino, Russia (102569) | Yermolino | [Q16648705](https://www.wikidata.org/wiki/Q16648705) |
+| Kandy Four Gravets, Sri Lanka (146168) | Kandy District | [Q6361695](https://www.wikidata.org/wiki/Q6361695) |
+| Brunna, Sweden (103093) | Brunna | [Q32228373](https://www.wikidata.org/wiki/Q32228373) |
+| Järna, Sweden (103364) | Järna | [Q2298003](https://www.wikidata.org/wiki/Q2298003) |
+| Ryd, Sweden (103661) | Ryd | [Q49364623](https://www.wikidata.org/wiki/Q49364623) |
+| Smedby, Sweden (103728) | Smedby | [Q49367935](https://www.wikidata.org/wiki/Q49367935) |
+| Söderfors, Sweden (103818) | Söderfors | [Q49368646](https://www.wikidata.org/wiki/Q49368646) |
+| Södra Sandby, Sweden (103827) | Södra Sandby | [Q49368648](https://www.wikidata.org/wiki/Q49368648) |
+| Viken, Sweden (103943) | Viken | [Q2193830](https://www.wikidata.org/wiki/Q2193830) |
+| Uatolari, Timor-Leste (106876) | Uatucarbau administrative post | [Q19678047](https://www.wikidata.org/wiki/Q19678047) |
+| Mornag, Tunisia (106977) | Mohamedia | [Q1153888](https://www.wikidata.org/wiki/Q1153888) |
+| Chernivtsi, Ukraine (109486) | Chernivtsi | [Q157725](https://www.wikidata.org/wiki/Q157725) |
+| Desna, Ukraine (109540) | Desnianskyi District | [Q587522](https://www.wikidata.org/wiki/Q587522) |
+| Horodok, Ukraine (109649) | Horodok | [Q12097108](https://www.wikidata.org/wiki/Q12097108) |
+| Stavyshche, Ukraine (110544) | Stavyshche | [Q4438925](https://www.wikidata.org/wiki/Q4438925) |
+| Amersham on the Hill, United Kingdom (48243) | Amersham | [Q24662598](https://www.wikidata.org/wiki/Q24662598) |
+| Meltham Mills, United Kingdom (50543) | Meltham | [Q24661241](https://www.wikidata.org/wiki/Q24661241) |
+| Avon Center, United States (141125) | Avon | [Q49344993](https://www.wikidata.org/wiki/Q49344993) |
+| Cutler Ridge, United States (114949) | Cutler Bay | [Q17400769](https://www.wikidata.org/wiki/Q17400769) |
+| Framingham Center, United States (116812) | Framingham | [Q49350460](https://www.wikidata.org/wiki/Q49350460) |
+| Hopatcong Hills, United States (118641) | Hopatcong | [Q49353960](https://www.wikidata.org/wiki/Q49353960) |
+| Huntingtown Town Center, United States (118811) | Huntingtown | [Q49354228](https://www.wikidata.org/wiki/Q49354228) |
+| Metairie Terrace, United States (121730) | Metairie | [Q35728355](https://www.wikidata.org/wiki/Q35728355) |
+| Punta Gorda Isles, United States (124749) | Punta Gorda | [Q49362787](https://www.wikidata.org/wiki/Q49362787) |
+| Sandy Hills, United States (125882) | Sandy | [Q49006031](https://www.wikidata.org/wiki/Q49006031) |
+| South Jordan Heights, United States (126681) | South Jordan | [Q49006055](https://www.wikidata.org/wiki/Q49006055) |
+| South Portland Gardens, United States (126714) | South Portland | [Q33491564](https://www.wikidata.org/wiki/Q33491564) |
+| Tempe Junction, United States (127495) | Tempe | [Q49368928](https://www.wikidata.org/wiki/Q49368928) |
+| Vermilion-on-the-Lake, United States (141782) | Vermilion | [Q49369988](https://www.wikidata.org/wiki/Q49369988) |
+| Santa Rita, Venezuela (130154) | Santa Rita | [Q976847](https://www.wikidata.org/wiki/Q976847) |
+| Northwest, Virgin Islands (US) (149577) | points of the compass | [Q31972269](https://www.wikidata.org/wiki/Q31972269) |
+| Southwest, Virgin Islands (US) (149580) | points of the compass | [Q65041146](https://www.wikidata.org/wiki/Q65041146) |
+| Centenary District, Zimbabwe (131413) | Centenary | [Q1709322](https://www.wikidata.org/wiki/Q1709322) |
