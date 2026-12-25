@@ -159460,3 +159460,19 @@ I link 376 more Chinese city rows to their county row, and complete 10 Chinese n
 **Left alone.** 516 Chinese city rows still have no county link. Most are towns with no item or no stored parent, so I can't yet prove which county they belong to. 25 of them hold the item of a unit with a different name, so I left those as they are. 12 more, such as Gucheng (故城, 158169), have a point outside the unit their parent belongs to, so I can't tell which of the two is wrong.
 
 No row is added or removed, and no other field changes. The cn_links2_v6x ledger holds the proof for each row.
+
+## China: 617 points moved to the main town (cn_seats_v6x)
+
+617 Chinese counties, districts and county-level cities stored a point more than 5 km from their main town. I move each one to the town.
+
+**Who it affects.** Someone who looks up Ergun (额尔古纳) today lands 164 km from the town. 224 rows move more than 20 km, and half move more than 15 km. Guiping (桂平), the most populous one, moves 13 km.
+
+**The new point.** It is the point on the unit's own Wikidata item. I changed a row only where three things hold: that point and the seat town in GeoNames are within 3 km of each other, both fall inside the unit, and the stored point is more than 5 km from both. GeoNames and public district boundaries were used to check only. All 617 new points also fall inside their unit on OpenStreetMap's current boundaries.
+
+**Has the government moved?** An old seat would pass those tests, so I also looked for the town named as the seat today, in Wikidata or in the place's Chinese Wikipedia article. 431 rows name one within 3 km of the new point. For the other 186 I found no clear answer that way, so they rest on the three tests above.
+
+**Left alone.** 45 more rows passed the three tests but stay as they are. 43 are city districts, where governments move more often, and I couldn't confirm the seat. Fusong (抚松) and Haiyuan (海原) are counties whose named seat is far from the new point.
+
+**Two county rows.** Gulou District in Kaifeng (鼓楼区, 27559) and Anyang County (安阳县, 27594), added in #2620, had a Wikidata point that OpenStreetMap places in the next district. Gulou now takes the GeoNames point of its seat, and Anyang County the Wikidata point of Baibi (白璧镇), a town inside it. Its government moved to Anyang New District in 2017, but I found no source that names the town, so I don't call Baibi the seat.
+
+No row is added or removed, and no other field changes. The cn_seats_v6x ledger holds the proof for each row.
