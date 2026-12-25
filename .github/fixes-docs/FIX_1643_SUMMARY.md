@@ -159376,3 +159376,11 @@ I store the Wikidata item on 169 more Chinese places, taken from each place's ow
 **Shared items.** Both rows describe the same place, so both carry the item. A join between cities and counties on `wikiDataId` will match both.
 
 No type, level, name, point or population changes. The cn_linked_v6x ledger holds the proof for each row.
+
+## Philippines: missing cities and towns (ph_towns_v6x)
+
+39 cities and municipalities had no row, among them Pasay, Malabon and Navotas. They are added with their own PSGC code in the ledger, Wikidata item, point and 2024 census count: Dolores (230000), Pilar (230001), San Juan (230002), Carmen (230003), Esperanza (230004), Loreto (230005), Rosario (230006), Oas (230007), Laua-an (230008), Libertad (230009), Pilar (230010), Samal (230011), Alicia (230012), Anda (230013), Batuan (230014), Buenavista (230015), Carmen (230016), Clarin (230017), Cortes (230018), Danao (230019), President Carlos P. Garcia (230020), Valencia (230021), Baungon (230022), Impasugong (230023), Malitbog (230024), Pangantucan (230025), Quezon (230026), San Fernando (230027), Hagonoy (230028), Alcala (230029), Claveria (230030), Santa Teresita (230031), Malabon (230032), Navotas (230033), Pasay (230034), Magsaysay (230035), Pahamuddin (230036), Naga (230037), Roseller Lim (230038).
+
+9 rows held a wrong or former name and are corrected in place: Dancagan to Dangcagan (82367), Imelda to San Lorenzo Ruiz (82736), Libog to Santo Domingo (83093), Lumbang to Lumban (83217), Mamungan to Balo-i (83481), NIA Valencia to Valencia (83731), Sugbongkogon to Sugbongcogon (84859), Tibigan to Tubigon (85096), Tucuran to Tukuran (85202).
+
+Seven of the corrected rows keep their type and an undated population that isn't proved to be the town's own. The ph_towns_v6x ledger holds the proof for each row.
