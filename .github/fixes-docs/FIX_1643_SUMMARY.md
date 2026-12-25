@@ -159583,3 +159583,33 @@ San Miguel in Bulacan, for example, showed 2,997 people. That is the figure GeoN
 **Wikidata numbers.** These rows also held old item numbers that Wikidata has replaced. Each now has the current number. The official code on the item is the municipality's own.
 
 The ph_namesake_pop_v6x ledger holds the proof for each row.
+
+## 199 cities moved to the right state (city_states_v6x)
+
+199 cities and other places were filed under the wrong state. I moved each one to the state it belongs to.
+
+| Country | Rows | Examples |
+|---|---|---|
+| United Kingdom | 41 | Allanton: East Lothian to Scottish Borders; Ardglass: Lisburn and Castlereagh to Newry, Mourne and Down |
+| Lithuania | 31 | Kudirkos Naumiestis: Marijampolė to Šakiai; Lentvaris: Vilnius to Trakai |
+| Morocco | 22 | Abadou: Safi to Al Haouz; Adassil: Safi to Chichaoua |
+| Philippines | 15 | Bitin: Occidental Mindoro to Laguna; Dipolo: Zamboanga Sibugay to Zamboanga del Sur |
+| Kazakhstan | 11 | Aqtoghay: East Kazakhstan to Abai; Auezov: East Kazakhstan to Abai |
+| Italy | 10 | Poggio Berni: Forlì-Cesena to Rimini; San Martino dei Mulini: Forlì-Cesena to Rimini |
+| Malta | 10 | Ħal Għaxaq: Għargħur to Għaxaq; Ħal Għargħur: Għajnsielem to Għargħur |
+| Aland Islands | 8 | Tjudö: Jomala to Finström; Bomarsund: Jomala to Sund |
+| Tanzania | 7 | Ibaba: Mbeya to Songwe; Ikinga: Mbeya to Songwe |
+| Finland | 5 | Heinävesi: Southern Savonia to North Karelia; Iitti: Kymenlaakso to Päijänne Tavastia |
+| Algeria | 5 | Haoud El Hamra: Sidi Bel Abbès to Ouargla; Moggar: Sidi Bel Abbès to Touggourt |
+| 22 other countries | 34 | Moutier (Switzerland): Bern to Jura; Garhi Khairo (Pakistan): Balochistan to Sindh |
+
+Most were simply filed under the wrong one. Others were right until the borders changed. Kazakhstan set up the Abai, Jetisu and Ulytau regions in 2022, five Finnish municipalities changed region in 2021, and Moutier moved from Bern to Jura on 1 January 2026.
+
+**Proof.** Every move passed three checks:
+1. OpenStreetMap's boundaries put the row's point inside the new state and outside the old one. I used them to check only and copied nothing.
+2. Wikidata, GeoNames or both name the new state, and neither names a different one.
+3. A separate source confirms it, mostly the country's statistics office or official gazette. The ledger has the link for each row.
+
+**Left alone.** Other rows also have a point outside their state, but I didn't move them here. In some the point is wrong and the state is right. Some places lie on both sides of a border. For others the new state already has a row for the same place.
+
+The city_states_v6x ledger holds the proof for each row.
