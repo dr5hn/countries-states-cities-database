@@ -159640,3 +159640,26 @@ By country: Brazil 1,158, China 171, Colombia 59, Philippines 47, Australia 39, 
 4. OpenStreetMap's boundary for the place holds both the old and the new point, so it is the same place. 45 rows are the exception: their old point was outside the place altogether, so I went through the evidence for each of them before moving it.
 
 For Brazil, the independent source is the statistics office's own list of town seats (IBGE), which confirms 1,158 of the points.
+
+## 1,335 local names corrected (local_names_v6x)
+
+1,335 cities had a wrong local name, mostly one that a machine seems to have made up from the Latin spelling. I replaced each one with the name used locally.
+
+| City | Old local name | New local name |
+|---|---|---|
+| Mashhad, Iran | مشحد | مشهد |
+| Isfahan, Iran | اشفاهان | اصفهان |
+| Irkutsk, Russia | Іркутськ | Иркутск |
+| Urmia, Iran | اورمیا | ارومیه |
+| Tanta, Egypt | تاندا | طنطا |
+| Kerman, Iran | کرمن | کرمان |
+| Dezful, Iran | دزول | دزفول |
+| Ardabil, Iran | اردابیل | اردبیل |
+
+Some were plain translations of the English letters: Birjand in Iran had the Persian word for "unsaid", and Fasa the word for "phase". Several Russian cities, such as Irkutsk, had the Ukrainian spelling.
+
+By country: Iran 447, Russia 147, Greece 117, Yemen 116, Algeria 88, Saudi Arabia 62, Morocco 34, Georgia 33, and 291 in 25 others.
+
+**The new name** is the one the row's own Wikidata item has in the country's main language. For 40 rows it comes from GeoNames, because an official list showed a better spelling there. Every name was also checked against another source, such as Iran's list of divisions or the Greek government gazette, and the ledger names it for each row. Where our translation in the same language had the same error, I fixed that too (213 rows).
+
+**Left alone.** Rows in disputed areas, rows where the sources disagree, and names in India, China, Cambodia, Sri Lanka, Nepal, Bangladesh, Ethiopia and Serbia, which need their own check first.
