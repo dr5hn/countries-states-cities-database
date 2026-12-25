@@ -159449,14 +159449,14 @@ I move the points of 20 Chinese districts and counties whose stored point lay ou
 
 No row is added or removed, and no other field changes. The cn_ptfix_v6x ledger holds the proof for each row.
 
-## China: 390 more county links and 10 full names (cn_links2_v6x)
+## China: 376 more county links and 10 full names (cn_links2_v6x)
 
-I link 390 more Chinese city rows to their county row, and complete 10 Chinese names that had lost their last character. None of the 390 had a county link before.
+I link 376 more Chinese city rows to their county row, and complete 10 Chinese names that had lost their last character. None of the 376 had a county link before.
 
-**The links.** 283 rows store the same Wikidata item as the county row and share its native name: 114 are prefecture-level units and 169 are counties, districts or county-level cities. 35 more have no item, but share the Chinese name, class and prefecture of exactly one county row. The other 72 sit under a parent row that is already linked, so they take the parent's county.
+**The links.** 283 rows store the same Wikidata item as the county row and share its native name: 114 are prefecture-level units and 169 are counties, districts or county-level cities. 36 more have no item, but share the Chinese name, class and prefecture of exactly one county row. The other 57 sit under a parent row that is already linked, so they take the parent's county. I checked each of those 93 rows against OpenStreetMap's boundaries, and its point falls inside the unit it is linked to.
 
 **The names.** 10 rows stored only the first character of their Chinese name, such as 泽 for 泽州. The full name is already in the row's own `zh-CN` translation and on its county row.
 
-**Left alone.** 502 Chinese city rows still have no county link. Most are towns with no item or no stored parent, so I can't yet prove which county they belong to. 25 of them hold the item of a unit with a different name, so I left those as they are.
+**Left alone.** 516 Chinese city rows still have no county link. Most are towns with no item or no stored parent, so I can't yet prove which county they belong to. 25 of them hold the item of a unit with a different name, so I left those as they are. 12 more, such as Gucheng (故城, 158169), have a point outside the unit their parent belongs to, so I can't tell which of the two is wrong.
 
 No row is added or removed, and no other field changes. The cn_links2_v6x ledger holds the proof for each row.
