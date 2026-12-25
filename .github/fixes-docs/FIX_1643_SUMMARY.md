@@ -159613,3 +159613,30 @@ Most were simply filed under the wrong one. Others were right until the borders 
 **Left alone.** Other rows also have a point outside their state, but I didn't move them here. In some the point is wrong and the state is right. Some places lie on both sides of a border. For others the new state already has a row for the same place.
 
 The city_states_v6x ledger holds the proof for each row.
+
+## 1,582 points moved to their town (main_town_points_v6x)
+
+1,582 cities and towns had a map point 10 km or more from the town itself. I moved each one to the town.
+
+Someone who looked up Dalian used to land 109 km away, near another town. 597 rows move 20 km or more, and half move more than 16 km. Most held the middle of the whole municipality, which can be a long way from the town.
+
+| City | How far the old point was |
+|---|---|
+| Istanbul, Turkey | 23 km |
+| Zhoukou, China | 32 km |
+| Quanzhou, China | 40 km |
+| Dalian, China | 109 km |
+| Bijie, China | 12 km |
+| Rio de Janeiro, Brazil | 13 km |
+| Shaoyang, China | 60 km |
+| Shangrao, China | 64 km |
+
+By country: Brazil 1,158, China 171, Colombia 59, Philippines 47, Australia 39, Nigeria 33, United States 23, Japan 10, and 42 in 21 others.
+
+**The new point** is the one on the row's own Wikidata item. I moved a row only when all of these held:
+1. GeoNames has a town of that name within 3 km of the new point, and another independent source puts the town within 5 km. The ledger names that source for each row.
+2. The new point is inside the row's own state.
+3. No other row with the same name or the same Wikidata item already stands there.
+4. OpenStreetMap's boundary for the place holds both the old and the new point, so it is the same place. 45 rows are the exception: their old point was outside the place altogether, so I went through the evidence for each of them before moving it.
+
+For Brazil, the independent source is the statistics office's own list of town seats (IBGE), which confirms 1,158 of the points.
