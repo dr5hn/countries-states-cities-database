@@ -51,4 +51,4 @@ INSERT INTO `regions` (`id`, `name`, `translations`, `created_at`, `updated_at`,
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-24 15:48:43
+-- Dump completed on 2026-12-25 12:00:48
