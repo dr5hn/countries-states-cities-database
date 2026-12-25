@@ -18,11 +18,11 @@ Total Regions : 6 <br>
 Total Sub Regions : 22 <br>
 Total Countries : 250 <br>
 Total States/Regions/Municipalities : 5,327 <br>
-Total Counties : 14,280 <br>
-Total Cities/Towns/Districts : 178,507 <br>
+Total Counties : 15,203 <br>
+Total Cities/Towns/Districts : 178,546 <br>
 Total Postcodes : 728,556 (117 countries) <br>
 Total Timezones : 427 (100% IANA coverage) <br>
-Last Updated On: December 24, 2026
+Last Updated On: December 25, 2026
 
 ---
 
@@ -147,7 +147,7 @@ ZIP and source archive downloads leave out the per-record evidence. Read it on G
 
 ## What's in the data
 
-- **250** countries · **5,327** states / regions · **14,280** counties · **178,507** cities · **728,556** postcodes across 117 countries
+- **250** countries · **5,327** states / regions · **15,203** counties · **178,546** cities · **728,556** postcodes across 117 countries
 - **19 languages** of country and state names plus native script
 - **100% IANA timezone coverage** for cities
 - **Validated foreign keys** on every contribution
