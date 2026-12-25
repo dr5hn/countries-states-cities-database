@@ -159508,8 +159508,10 @@ Wuxi (巫溪), a county in Chongqing, stored 7,462,135. That is the 2020 count o
 | Sun Valley (Sun Valley), US-AZ | 127240 | 1,783 | Sun Valley, US-ID (127241) | 2020 |
 | Wilmington (Wilmington), US-CA | 157017 | 1,139 | Wilmington, US-NY (193670) | 2020 |
 
-**Filled.** Wuxi (巫溪, 157111) now has 388,685 and Tiexi (铁西, 158616) now has 1,335,935. Each is the dated 2020 figure on the place's own Wikidata item, and it matches the official bulletin of Chongqing's or Shenyang's statistics bureau. In both bulletins the parts add up to the city's total. The other 18 rows stay empty for now. For the Chinese ones, I couldn't confirm a count that covers the whole place.
+**Filled.** Wuxi (巫溪, 157111) now has 388,685 and Tiexi (铁西, 158616) now has 1,335,935. Each is the dated 2020 figure on the place's own Wikidata item, and it matches the official bulletin of Chongqing's or Shenyang's statistics bureau. In both bulletins the parts add up to the city's total. The other 18 rows stay empty for now. For the Chinese ones, I couldn't confirm a count that covers the whole place. Kaiping and Xincheng do have a 2020 figure on their own items (279,432 and 699,672). But Hohhot's bulletin lists its development zone separately from Xincheng, and the units of Tangshan, Kaiping's city, fall 364,249 people short of the city's total. So both figures may leave people out.
+
+**Wrong item.** Two rows named Malinao, 144231 in Bohol and 83436 in the Davao region, held Q31812176. It redirects to the municipality of Malinao in Albay, which has its own row (83437), so I took it off both.
 
 **Left alone.** Łubowo (88800) in Poland looks like the same mistake, but I couldn't confirm the other village's figure.
 
-No other field changes. The copied_pop_v6x ledger holds the proof for each row.
+The copied_pop_v6x ledger holds the proof for each row.
