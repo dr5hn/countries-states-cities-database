@@ -159704,9 +159704,9 @@ By country: United States 106, Iran 78, Philippines 67, Tanzania 59, Netherlands
 
 I left a row out when its population was the exact count of another place with the same name, when a like-named place nearby was better known, or when the country has separate items for the town and its district, as Turkey does.
 
-## 502 more cities given a Wikidata item (fill_items2_v6x)
+## 503 more cities given a Wikidata item (fill_items2_v6x)
 
-502 more cities and towns had no Wikidata item. I gave each one its own. 9 of them also had their map point on a smaller place with the same name, so I moved those to the right town.
+503 more cities and towns had no Wikidata item. I gave each one its own. 10 of them also had their map point on a smaller place with the same name, so I moved those to the right town.
 
 | City | Item |
 |---|---|
@@ -159717,7 +159717,7 @@ I left a row out when its population was the exact count of another place with t
 | Cochabamba, Bolivia | [Q183124](https://www.wikidata.org/wiki/Q183124) |
 | Wrocław, Poland | [Q1799](https://www.wikidata.org/wiki/Q1799) |
 
-By country: France 168, Peru 74, Switzerland 58, Germany 38, Luxembourg 19, and 145 in 58 others.
+By country: France 168, Peru 74, Switzerland 58, Germany 39, Luxembourg 19, and 145 in 58 others.
 
 **How I chose the item.** Each of these places had two or more possible items nearby.
 - 380 rows are filed as a unit such as a French commune or a Peruvian district, and only one live item is that unit.
@@ -159726,7 +159726,7 @@ By country: France 168, Peru 74, Switzerland 58, Germany 38, Luxembourg 19, and 
 
 Every item lies in the row's own state, isn't a former place, and is within 5 km of the row's point. No other city row has it. 8 are also on the state row and 6 on the county row, because both rows are the same place, such as Bamako or Daegu.
 
-**The 9 moved points.** The population showed which town each row means. The new point agrees with a second source, GeoNames, within 3 km.
+**The 10 moved points.** The population showed which town each row means. Wikidata and GeoNames agree on each new point to within 3 km. I used Wikidata's, except for Sobolivka, where it is rounded, so that one is GeoNames'.
 
 | City | Moved |
 |---|---|
@@ -159734,6 +159734,7 @@ Every item lies in the row's own state, isn't a former place, and is within 5 km
 | Löcknitz, Germany | 163 km |
 | Sobolivka, Ukraine | 100 km |
 | Stallwang, Germany | 63 km |
+| Lüdersdorf, Germany | 61 km |
 | Gägelow, Germany | 41 km |
 | Plößberg, Germany | 35 km |
 | Gützkow, Germany | 31 km |
