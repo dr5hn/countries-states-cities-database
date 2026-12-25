@@ -159394,3 +159394,13 @@ Seven of the corrected rows keep their type and an undated population that isn't
 **Populations.** 13 rows stored, with no year, the count of a same-named town elsewhere. 7 now hold their own 2011 census count: Govindgarh (132003), Koregaon (132582), Puttur (133519), Patan (133555), Ramnagar (133701), Ramnagar (133704), Shahpur (133901). The other 6 become empty, because their own count isn't proved yet: Indapur (132168), Raigarh (133588), Shahpur (133899), Sultanpur (134038), Gopalpur (141950), Khanapur (147789).
 
 Nothing else changes. The in_tail_v6x ledger holds the proof for each row.
+
+## China: 49 missing prefecture rows and 495 county links (cn_pref_v6x)
+
+I add the 49 Chinese prefecture-level units that had no row in the counties file, such as Chengdu, Zhengzhou, Zunyi and Nanyang, and link 495 city rows to them. None of those city rows had a county link before.
+
+**The new rows.** The Ministry of Civil Affairs 2023 list has 333 prefecture-level units, and these 49 were the only ones we didn't hold as counties. 39 are prefecture-level cities, 6 autonomous prefectures, 3 leagues and 1 a prefecture. Each one's Wikidata item carries the same official code and states the same class. The name is the English Wikipedia title, without the province where the title adds one (Suzhou and Nanyang). The point is the item's own.
+
+**The links.** 445 rows are city districts, counties, autonomous counties, banners and county-level cities whose own item carries an official code inside the prefecture. The stored native name fits the unit that code belongs to, though it is often the short form, such as 道真 for 道真仡佬族苗族自治县. The other 50 are the city rows for the prefectures themselves, linked the same way as in the earlier China packages.
+
+No city row is added or removed, and no other field changes. The cn_pref_v6x ledger holds the proof for each row.
