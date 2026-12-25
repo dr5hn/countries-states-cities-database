@@ -159741,9 +159741,9 @@ Every item lies in the row's own state, isn't a former place, and is within 5 km
 | Lützelbach, Germany | 23 km |
 | Hohberg, Germany | 11 km |
 
-## 75 towns given their own Wikidata item in place of the district's (wider_items_v6x)
+## 74 towns given their own Wikidata item in place of the district's (wider_items_v6x)
 
-75 towns pointed at the Wikidata item of the district, province or other unit around them. Each one now has the town's own item. 27 of them also had their map point on that wider unit, so I moved those to the town.
+74 towns pointed at the Wikidata item of the district, province or other unit around them. Each one now has the town's own item. 27 of them also had their map point on that wider unit, so I moved those to the town.
 
 | Town | Was | Now |
 |---|---|---|
@@ -159754,11 +159754,11 @@ Every item lies in the row's own state, isn't a former place, and is within 5 km
 | Nellore, India | Q15383, district of India | [Q61434](https://www.wikidata.org/wiki/Q61434) |
 | Vellore, India | Q15206, district of India | [Q300577](https://www.wikidata.org/wiki/Q300577) |
 
-By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 25 in 13 others.
+By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 24 in 12 others.
 
 **The districts' items.** The 26 Indian districts among them had no item on their own district row, because the town had it. Those rows have it now.
 
-**How I chose the item.** Most are the town that Wikidata names as the unit's capital, and all have the same name as the row and lie in its state. No other city row has the item, and none is a former place. I left out rows that really are the wider unit, such as Olosega, Faleasao and Gopalganj.
+**How I chose the item.** Most are the town that Wikidata names as the unit's capital, and all have the same name as the row and lie in its state. No other city row has the item, and none is a former place. In Niger, and for Zagora in Morocco, Wikidata has one item for the town and its commune. I left out rows that really are the wider unit, such as Olosega, Faleasao and Gopalganj.
 
 **The 27 moved points.** A second source agrees with each new point to within 3 km. That is GeoNames, except for the 7 where Wikidata's point is a copy of GeoNames' (Abalak, Erode, Fria, Qeshm, Shibam, Udupi and Yarīm). I checked those against Wikipedia. I used Wikidata's points, except for Almora, Bageshwar and Cuttack, where its point is at the edge of the town, so those three are GeoNames'.
 
