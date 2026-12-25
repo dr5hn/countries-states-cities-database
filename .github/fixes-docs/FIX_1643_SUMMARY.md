@@ -159530,19 +159530,21 @@ Wikidata merges duplicate items, and the old number then points to the item that
 
 The stale_items_v6x ledger holds the proof for each row.
 
-## 124 Wikidata item corrections (own_items2_v6x)
+## 125 Wikidata item corrections (own_items2_v6x)
 
-I corrected the Wikidata item on 124 city rows. Each one was checked on its own or by its official number.
+I corrected the Wikidata item on 125 city rows. Each one was checked on its own or by its official number.
 
 **52 Mexican municipalities** held the item of a town inside them, nearly always the main town. Each now has the municipality's own item. INEGI's number for the town starts with the number of the municipality, and the state and name match too.
 
-**38 rows lose their item**, because it describes something else. Usually that's a different place with the same name. Sometimes it's the wider district, the main town of the district, or not a place at all. Stepnoye (101617) in Stavropol, for example, held the item of a Stepnoye in Saratov, about 810 km away.
+**39 rows lose their item**, because it describes something else. Usually that's a different place with the same name. Sometimes it's the wider district, the main town of the district, or not a place at all. Stepnoye (101617) in Stavropol, for example, held the item of a Stepnoye in Saratov, about 810 km away.
 
 **18 rows get the current number** of their own item. Wikidata had replaced the old number.
 
-**13 rows move to the right spot** and also get the current number. The item describes the right place, but our point was off. The new point is the one on the item. Kuminskiy (99441) uses GeoNames' point instead, because the item's point is just outside the town.
+**12 rows move to the right spot** and also get the current number. The item describes the right place, but our point was off. The new point is the one on the item. Kuminskiy (99441) uses GeoNames' point instead, because the item's point is just outside the town.
 
 **3 rows get the current municipality.** Concarneau (41127), Ceaucé (40631) and Wichtrach (18744) held a number that now leads to a former municipality.
+
+**Peterhof (100645) gets its item.** The row had none, and Petrodvorets (100648) held an old number that now leads to Peterhof. Petrodvorets is the old name of the same city, so that row loses the item. The two rows are a duplicate, which can only be merged in v7.
 
 **Five populations go.** None had a year. Each equals the count Wikidata gives for the other place, on the item I take off the row:
 
