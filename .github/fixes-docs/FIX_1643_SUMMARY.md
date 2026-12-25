@@ -159791,3 +159791,38 @@ By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 24 in 12 others.
 | Shibam, Yemen | 7 km |
 | Fria, Guinea | 6 km |
 | Bayt al Faqīh, Yemen | 5 km |
+
+## 51 Indian districts given their Wikidata item (in_districts_v6x)
+
+51 Indian districts had no Wikidata item. Each one has its own now. For 15 of them a row in the city list had the district's item, so I put those city rows right too.
+
+**10 towns get their own item.**
+
+| Town | Was | Now |
+|---|---|---|
+| Golaghat, Assam | Golaghat district | [Q1708160](https://www.wikidata.org/wiki/Q1708160) |
+| Bokaro, Jharkhand | Bokaro district | [Q861827](https://www.wikidata.org/wiki/Q861827) |
+| Raigarh, Chhattisgarh | Raigarh district | [Q1922254](https://www.wikidata.org/wiki/Q1922254) |
+| Medak, Telangana | Medak district | [Q2330577](https://www.wikidata.org/wiki/Q2330577) |
+| Chikkamagaluru, Karnataka | Chikmagalur district | [Q980917](https://www.wikidata.org/wiki/Q980917) |
+| Idukki, Kerala | Idukki district | [Q1756169](https://www.wikidata.org/wiki/Q1756169) |
+| Sivaganga, Tamil Nadu | Sivaganga district | [Q1025396](https://www.wikidata.org/wiki/Q1025396) |
+| Noney, Manipur | Noney district | [Q28174144](https://www.wikidata.org/wiki/Q28174144) |
+| Alipur, Delhi | Aligarh district | [Q583709](https://www.wikidata.org/wiki/Q583709) |
+| Paralakhemundi, Odisha | none | [Q2352208](https://www.wikidata.org/wiki/Q2352208) |
+
+**7 city rows lose a wrong item and get none.** Each is a second row for a place that has its own row with its own item, so I left the field empty.
+
+| City row | Item it had | What the row is |
+|---|---|---|
+| Ballalpur (57829) | Ballia district | Ballarpur, row 147695 in cities |
+| Sant Ravi Das Nagar (133793) | Sant Kabir Nagar district | Bhadohi, row 10800 in counties |
+| Parlakimidi (133361) | Parbhani district | Paralakhemundi, row 167532 in cities |
+| Katni (132424) | Katni district | Murwara, row 133042 in cities |
+| Chikkaballapur (131551) | Chikkaballapura district | Chik Ballapur, row 131547 in cities |
+| Ramanagara (133598) | Bengaluru South District | Closepet, row 131616 in cities |
+| Gomati (131979) | Golaghat | Gomati, row 11153 in counties |
+
+**One point moves.** Sivaganga in Tamil Nadu was on the middle of the district. It moves 11 km to the town, on Wikidata's point. GeoNames has the town 0.2 km from there.
+
+**How I checked.** Every district item is a current district of India in the row's own state, and no other row has it. I left out districts whose city row stands for the whole district, and Tirap and Ukhrul.
