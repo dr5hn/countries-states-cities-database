@@ -159443,7 +159443,7 @@ I move the points of 20 Chinese districts and counties whose stored point lay ou
 
 **How I found them.** I compared the points of the Chinese city and county rows I could tie to a county-level unit with public district boundaries, used only as a check. These 20 sat 1 km or more outside their own unit. Wuxi (巫溪) moves furthest, 85 km.
 
-**The new points.** 13 take the point on the unit's own Wikidata item. 5 take the point of the town where the unit's government sits, from GeoNames or that town's Wikidata item. The two county rows, Donghu (东湖区) and Lianxi (濂溪区), take the GeoNames point for the district. Each new point falls inside the unit. Where GeoNames marks a seat town in the unit, the new city point is within 3 km of it.
+**The new points.** 13 take the point on the unit's own Wikidata item. 6 take the point of the town where the unit's government sits, from GeoNames or that town's Wikidata item. One county row, Donghu (东湖区), takes the GeoNames point for the district. Each new point falls inside the unit. Where GeoNames marks a seat town in the unit, the new city point is within 3 km of it.
 
 **Left alone.** Hutang (湖塘, 19688) and Linxia (临夏, 157327) also sit outside, but I can't yet prove which place each row describes.
 
