@@ -159428,3 +159428,11 @@ I add 874 Chinese county-level units that had no row in the counties file, and l
 **The links.** 888 are the units' own city rows: 866 already store the same Wikidata item, and 22 have no item but share the Chinese name, class and province. 12 units have no city row that I could prove, so nothing links to them yet. The other 62 are towns and subdistricts whose stored parent is one of those rows. 144 had no county link before, and the other 806 pointed to the prefecture above.
 
 No city row is added or removed, and no other field changes. The cn_units_v6x ledger holds the proof for each row.
+
+## China: Wikidata items on 673 county rows (cn_ctyitems_v6x)
+
+I store the Wikidata item on 673 Chinese county rows that had none: 255 prefecture-level units such as Suzhou and Guangzhou, and 418 counties, districts and county-level cities.
+
+**How each one is matched.** The row's native name, province and parent prefecture point to exactly one unit in the Ministry of Civil Affairs 2023 code list, and exactly one Wikidata item holds that unit's code today. 668 of the units already store the same item on their own city row. One row stays empty: 海东市, because no item holds its code.
+
+No row is added or removed, and no other field changes. The cn_ctyitems_v6x ledger holds the proof for each row.
