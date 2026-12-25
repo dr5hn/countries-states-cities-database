@@ -159413,6 +159413,8 @@ No city row is added or removed, and no other field changes. The cn_pref_v6x led
 
 **Populations.** 1 of them also stored the whole city's count with no year, equal to the figure on the city's own row. That figure becomes empty: Chengxiang (19394).
 
+**The cities.** That frees the items of 7 cities and districts whose own row had none: Penglai (158921), Fengcheng (158524), Linzhou (158019), Changyi (158939), Jiaohe (158567), Mengzi (159400), Yuzhou (158057). I store each item on that row. Its official code, class and Chinese name all match the unit the row describes.
+
 **Left alone.** 18 more rows also hold a city's or district's item, but I couldn't prove a single item of their own: Chengtangcun (19393), Chongshan (19406), Dalai (19418), Guli (19576), Jianshe (19708), Licheng (19832), Lingbao Chengguanzhen (19839), Linxia Chengguanzhen (19854), Qianzhou (20010), Qingnian (20020), Qingping (20021), Taihe (20155), Tanbei (20166), Ximei (20287), Xishan (20322), Xiulin (20323), Yanshi Chengguanzhen (20354), Yushan (20405).
 
 Nothing else changes. The cn_towns_v6x ledger holds the proof for each row.
