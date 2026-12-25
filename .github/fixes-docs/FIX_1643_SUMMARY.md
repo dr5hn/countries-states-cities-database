@@ -159681,6 +159681,6 @@ Nador in Morocco, for example, pointed to Nador Province, so anyone following th
 
 By country: Bangladesh 55, Morocco 21, Guinea 4, Ireland 3, and 26 in 19 others.
 
-37 of them also had a map point well away from the town, mostly in the middle of the district or province. I moved those to the town. Figuig was the furthest out, at 124 km. Each new point is the one on the town's own item. GeoNames has a town of that name within 5 km, and so does a third source: OpenStreetMap for 26 rows, and a map, register or official report for the other 11. The ledger names it for each row.
+38 of them also had a map point well away from the town, mostly in the middle of the district or province. I moved those to the town. Figuig was the furthest out, at 124 km. Each new point is the one on the town's own item. GeoNames has a town of that name within 5 km, and so does a third source: OpenStreetMap for 26 rows, and a map, register or official report for the other 12. The ledger names it for each row.
 
 **How I checked the items.** Each new item describes the row's own place, lies in the row's own state, and isn't on any other row.
