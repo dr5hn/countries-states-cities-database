@@ -275,13 +275,28 @@ def read_jsonl(path, what):
     return out
 
 
+def ledger_files(path):
+    """The closed parts beside the ledger (events_v5.jsonl, then later majors), oldest first, then the ledger itself."""
+    path = Path(path)
+    parts = [(int(m[1]), p) for p in path.parent.glob(f'{path.stem}_v*{path.suffix}')
+             if (m := re.fullmatch(rf'{re.escape(path.stem)}_v(\d+)', p.stem))]
+    return [p for _, p in sorted(parts)] + [path]
+
+
+def read_ledger(path):
+    """Every ledger line in order across its files; a line in a closed part is named with its file, as events_v5.jsonl:12."""
+    path = Path(path)
+    return [(n if part == path else f'{part.name}:{n}', event)
+            for part in ledger_files(path) for n, event in read_jsonl(part, 'ledger')]
+
+
 def ledger_events(path):
     """Expand removal batches before the ordinary per-event schema and history checks.
 
     Batch row indexes are one-based and retained in every loader diagnostic.
     """
     keys = {'old_id', 'before_path', 'before_row_sha256'}
-    for n, event in read_jsonl(path, 'ledger'):
+    for n, event in read_ledger(path):
         if not isinstance(event, dict) or event.get('event_type') != 'removal_batch':
             if isinstance(event, dict) and 'rows' in event:
                 raise MigrationError(f'ledger line {n} row 0 (shared): only removal_batch may contain rows')
@@ -1165,7 +1180,7 @@ def main(argv=None):
     p.add_argument('--pending-pr', type=int, help='bind this PR number to --to (PR merge preview only)')
     p.add_argument('--pr-commits', help='saved GitHub PR associations (default: pr_commits.jsonl beside ledger)')
     p.add_argument('--ledger-tip', help='pinned ledger history tip, including later events (default: HEAD)')
-    p.add_argument('--ledger', required=True, help='reviewed events, one JSON object per line (migrations/events.jsonl)')
+    p.add_argument('--ledger', required=True, help='reviewed events, one JSON object per line (migrations/events.jsonl); closed parts beside it are read too')
     p.add_argument('--baseline', help='reviewed unresolved snapshot (default: unresolved_baseline.jsonl beside --ledger)')
     p.add_argument('--reserved', required=True, help='ids retired before --from, {"table","id"} per line')
     p.add_argument('--meta', required=True, help='release metadata JSON: versions and notices')

@@ -1063,6 +1063,23 @@ class HistoryTest(Case):
         self.assertEqual(removed[0]['current_targets'], [{'table': None, 'id': None, 'end': 'no_successor',
                                                           'relations': ['merged_same_entity', 'restored'], 'automatic_redirect': False}])
 
+    def test_closed_parts_are_one_ledger(self):
+        """Events split between a closed part and events.jsonl give the same output, and an error names its file."""
+        c0 = self.repo.commit({**self.base_files, CITY: [city(1, 'One'), city(2, 'Two'), city(3, 'Three')]})
+        c1 = self.repo.commit({CITY: [city(1, 'One'), city(3, 'Three')]})
+        c2 = self.repo.commit({CITY: [city(1, 'One')]})
+        first = removal('cities', 2, c1, c0, CITY, city(2, 'Two'), 'no_successor', [])
+        second = removal('cities', 3, c2, c1, CITY, city(3, 'Three'), 'no_successor', [])
+        whole, _ = self.gen(c0, c2, [first, second], out='whole')
+        part = self.dir / 'events_v5.jsonl'
+        part.write_text(json.dumps(first) + '\n')
+        split, _ = self.gen(c0, c2, [second], out='split')
+        self.assertEqual(split, whole)
+        self.assertEqual([p.name for p in m.ledger_files(self.dir / 'events.jsonl')], ['events_v5.jsonl', 'events.jsonl'])
+        self.refused(c0, c2, [first, second], 'appears twice')
+        part.write_text(json.dumps({**first, 'outcome': 'nonsense'}) + '\n')
+        self.refused(c0, c2, [second], r'ledger line events_v5\.jsonl:1')
+
     def test_runs_from_a_subdirectory(self):
         """--repo may name any folder inside the repository: pathspecs resolve from its top level, so a run from a
         subdirectory reads the same files instead of an empty tree."""

@@ -29,7 +29,7 @@ import sys
 import tarfile
 from pathlib import Path
 
-from migrations import MigrationError, load_pr_commits, read_jsonl, resolve
+from migrations import MigrationError, load_pr_commits, read_ledger, resolve
 
 FEATURE = re.compile(r'^v?(\d+)\.(\d+)(?:\.(\d+))?$')
 EXPORT = re.compile(r'^v?(\d+)\.(\d+)(?:\.(\d+))?-export\.(\d+)$')
@@ -129,7 +129,7 @@ def github_pr_commits(repo, ledger, saved, pending_pr=None, preview=None):
     """Fetch authoritative merge SHAs for PR-only keys, including removal_batch lines; a saved association must agree with GitHub.
     The returned JSONL is kept with export artifacts for offline generator replay. No subject is proof."""
     known = load_pr_commits(saved) if Path(saved).exists() else {}
-    numbers = {e['event_pr'] for _, e in read_jsonl(ledger, 'ledger')
+    numbers = {e['event_pr'] for _, e in read_ledger(ledger)
                if isinstance(e, dict) and 'event_commit' not in e and type(e.get('event_pr')) is int
                and e['event_pr'] > 0}
     if pending_pr is not None:
