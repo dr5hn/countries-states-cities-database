@@ -159419,12 +159419,12 @@ No city row is added or removed, and no other field changes. The cn_pref_v6x led
 
 Nothing else changes. The cn_towns_v6x ledger holds the proof for each row.
 
-## China: 874 missing county-level rows and 948 county links (cn_units_v6x)
+## China: 874 missing county-level rows and 950 county links (cn_units_v6x)
 
-I add 874 Chinese county-level units that had no row in the counties file, and link 948 city rows to them.
+I add 874 Chinese county-level units that had no row in the counties file, and link 950 city rows to them.
 
 **The new rows.** They are 429 counties, 273 city districts, 102 county-level cities, 49 banners, 17 autonomous counties, 3 autonomous banners, 1 special district. Each one's Wikidata item carries the unit's code in the Ministry of Civil Affairs 2023 list. The native name and class come from that list, and the parent is the prefecture the code belongs to. Jiyuan (济源市) has no parent, because its province runs it directly. The name is the English Wikipedia title plus District, City, County or Banner where the title leaves it out, as on the existing Chinese rows. Points come from Wikidata, except for nine units whose Wikidata point falls outside the unit. 7 of them take the point of the town where the unit's government sits, 3 from GeoNames and 4 from the town's own Wikidata item. The other two, Yeji (叶集区) and Guanshanhu (观山湖区), take our city row's point.
 
-**The links.** 886 are the units' own city rows: 866 already store the same Wikidata item, and 20 have no item but share the native name, class and province. 14 units have no city row that I could prove, so nothing links to them yet. The other 62 are towns and subdistricts whose stored parent is one of those rows. 143 had no county link before, and the other 805 pointed to the prefecture above.
+**The links.** 888 are the units' own city rows: 866 already store the same Wikidata item, and 22 have no item but share the Chinese name, class and province. 12 units have no city row that I could prove, so nothing links to them yet. The other 62 are towns and subdistricts whose stored parent is one of those rows. 144 had no county link before, and the other 806 pointed to the prefecture above.
 
 No city row is added or removed, and no other field changes. The cn_units_v6x ledger holds the proof for each row.
