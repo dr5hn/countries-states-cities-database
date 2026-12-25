@@ -159529,3 +159529,33 @@ Wikidata merges duplicate items, and the old number then points to the item that
 **Left alone.** I didn't change 306 rows where the evidence was weaker. In some, two of our rows describe the same place. In others, the current item covers a larger or smaller area than the row, or is a former municipality. The next section corrects 122 of them.
 
 The stale_items_v6x ledger holds the proof for each row.
+
+## 124 Wikidata item corrections (own_items2_v6x)
+
+I corrected the Wikidata item on 124 city rows. Each one was checked on its own or by its official number.
+
+**52 Mexican municipalities** held the item of a town inside them, nearly always the main town. Each now has the municipality's own item. INEGI's number for the town starts with the number of the municipality, and the state and name match too.
+
+**38 rows lose their item**, because it describes something else. Usually that's a different place with the same name. Sometimes it's the wider district, the main town of the district, or not a place at all. Stepnoye (101617) in Stavropol, for example, held the item of a Stepnoye in Saratov, about 810 km away.
+
+**18 rows get the current number** of their own item. Wikidata had replaced the old number.
+
+**13 rows move to the right spot** and also get the current number. The item describes the right place, but our point was off. The new point is the one on the item. Kuminskiy (99441) uses GeoNames' point instead, because the item's point is just outside the town.
+
+**3 rows get the current municipality.** Concarneau (41127), Ceaucé (40631) and Wichtrach (18744) held a number that now leads to a former municipality.
+
+**Five populations go.** None had a year. Each equals the count Wikidata gives for the other place, on the item I take off the row:
+
+| Row | id | Figure removed | Belongs to | Year |
+|---|---|---|---|---|
+| La Unión, EC-A | 31519 | 1,896 | La Unión rural parish, Chordeleg canton, Azuay | 2021 |
+| Chernitsyno, RU-KRS | 98168 | 3,046 | Chernitsyno, Oktyabrsky District, Kursk Oblast | 2010 |
+| Sorokino, RU-ALT | 101478 | 6,252 | Sorokino, Biysk urban district, Altai Krai | 2002 |
+| Stepnoye, RU-STA | 101617 | 12,355 | Stepnoye, Sovetsky District, Saratov Oblast | 2021 |
+| Uspenka, RU-TYU | 102102 | 3,699 | Uspenka, Tyumensky District, Tyumen Oblast | 2021 |
+
+**Left alone.** Dukwe (15732) in Botswana also needs a different district, so I'll fix it separately.
+
+**Still open.** 184 rows keep a replaced number for now, because the evidence doesn't settle which place or which size of area they describe: AF 123; AL 202, 203, 206, 213, 233, 260, 277; AR 1288; AT 143810; AZ 8101; BA 8435; BR 10187, 10806, 12011; BW 15732; CH 17464, 17934, 17971, 18382, 18569, 18806; CI 18871; CM 19190; CO 20793; CR 21742; CZ 22973; DE 25414, 30162; EC 31496, 31538; EG 149225; ES 33632, 34808, 34893, 152459, 153065, 153087, 153121; FR 40515, 43893; GH 52167; GR 53276; ID 56261, 56268, 56701, 56709, 56832, 56873, 56905, 56932, 56953, 56962, 56971, 57029; IN 57968, 132355, 132847, 132999, 133099, 133364, 133401, 134104, 134212; IT 62288, 139442, 141032; JP 63321, 63993; KZ 65752; LA 65861, 65869; LT 66577, 66625; LU 66749; MK 67466; MX 68091, 70934, 72338, 75711; NI 77205; NL 77662, 78092, 78393, 78497, 78599; PH 81861, 81865, 82062, 82635, 82636, 82977, 83024, 83173, 83190, 84011, 84564, 84616, 84663, 84760, 84768, 84779, 84971, 84978, 85148, 85275, 144032, 144084, 144090, 144254, 144414, 144420, 144501, 144570, 144591, 144598, 144600, 144601, 144602, 144604, 144614, 144674, 144689, 144704, 144823, 144844, 144934, 145045, 145053, 145182, 145183, 145190, 145214, 145274, 145290, 145452, 145456, 145474, 145709, 145901, 145902, 146058; PT 89003, 89152, 143513; RU 97917, 97924, 98213, 98353, 98557, 98562, 98703, 99518, 100541, 100944, 101159, 101312, 101382, 102566, 102630, 105859, 105876, 105888, 105911, 105964, 105967; RU counties 9124; SA 102809, 102894; TM 106883; US 143137, 143144, 143177, 143199, 143208, 143222, 143231; US counties 727; UZ 129942, 129948, 130009, 130019; VN 130194; YE 130989.
+
+The own_items2_v6x ledger holds the proof for each row.
