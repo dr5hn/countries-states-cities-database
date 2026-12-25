@@ -159684,3 +159684,22 @@ By country: Bangladesh 55, Morocco 21, Guinea 4, Ireland 3, and 26 in 19 others.
 38 of them also had a map point well away from the town, mostly in the middle of the district or province. I moved those to the town. Figuig was the furthest out, at 124 km. Each new point is the one on the town's own item. GeoNames has a town of that name within 5 km, and so does a third source: OpenStreetMap for 26 rows, and a map, register or official report for the other 12. The ledger names it for each row.
 
 **How I checked the items.** Each new item describes the row's own place, lies in the row's own state, and isn't on any other row.
+
+## 1,212 cities given a Wikidata item (fill_items_v6x)
+
+1,212 cities and towns had no Wikidata item. I gave each one its own, so anyone using the data can now go from the row straight to its Wikidata page.
+
+| City | Item |
+|---|---|
+| Kragujevac, Serbia | [Q167394](https://www.wikidata.org/wiki/Q167394) |
+| Dunedin, New Zealand | [Q133073](https://www.wikidata.org/wiki/Q133073) |
+| Kota Bharu, Malaysia | [Q651131](https://www.wikidata.org/wiki/Q651131) |
+| Pushkin, Russia | [Q7947](https://www.wikidata.org/wiki/Q7947) |
+| Ségou, Mali | [Q333476](https://www.wikidata.org/wiki/Q333476) |
+| Gabès, Tunisia | [Q215661](https://www.wikidata.org/wiki/Q215661) |
+
+By country: United States 107, Iran 78, Philippines 67, Tanzania 59, Netherlands 54, and 847 in 117 others.
+
+**How I matched them.** GeoNames has a place of that name, and it links to the item or the item carries its GeoNames number. For 7 rows a review found a better item for the same spot, and I used that one. Every item is within 2 km of the row's point, 1,039 of them within 1 km. It lies in the row's own state, it isn't a former place, and no other row has it.
+
+I left a row out when its population was the exact count of another place with the same name, when a like-named place nearby was better known, or when the country has separate items for the town and its district, as Turkey does.
