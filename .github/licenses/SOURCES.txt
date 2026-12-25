@@ -4974,3 +4974,17 @@ cn_towns_v6x — 43 Chinese towns and street offices given their own item, and 7
 Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 24 and 25 December 2026. Field: wikiDataId on 50 rows.
 The Ministry of Civil Affairs 2023 code list (https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html) was used to check only.
 City rows: 19273, 19312, 19321, 19328, 19388, 19390, 19392, 19394, 19452, 19468, 19476, 19490, 19559, 19670, 19671, 19673, 19701, 19769, 19782, 19807, 19822, 19866, 19881, 19923, 19927, 19928, 20044, 20054, 20102, 20137, 20218, 20220, 20298, 20307, 20310, 20319, 20338, 20362, 20375, 20376, 20443, 20447, 20465, 158921, 158524, 158019, 158939, 158567, 159400, 158057.
+
+China cn_units_v6x — Ministry of Civil Affairs 2023 county-and-above code register
+Data: https://www.mca.gov.cn/mzsj/xzqh/2023/202301xzqh.html
+Terms: https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html
+Credit: Ministry of Civil Affairs of the People's Republic of China, 2023 edition.
+Rights: PRC Copyright Law Article 5(1), official administrative facts.
+Fields: native, type_local, level and parent_id on 874 added county rows, and 950 county links. No population or coordinates.
+Dataset: Wikidata, CC0 1.0 (https://www.wikidata.org/), queried 25 December 2026.
+Fields: wikiDataId, latitude and longitude on the added county rows, except the 5 points below; also used to match the county links.
+Dataset: GeoNames, China file, 25 December 2026. Data URL: https://download.geonames.org/export/dump/CN.zip. Terms URL: https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames (https://www.geonames.org/), CC BY 4.0. Processed by CSC.
+Fields: latitude and longitude on 3 added county rows: 27141, 27448, 27619. Two more, 27525 and 27890, take our own city row's point.
+Dataset: English Wikipedia (https://en.wikipedia.org/), article titles only. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Field: name on the added county rows.
+County rows: 27100 to 27973.
