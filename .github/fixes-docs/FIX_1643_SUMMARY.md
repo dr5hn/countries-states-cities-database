@@ -159404,3 +159404,17 @@ I add the 49 Chinese prefecture-level units that had no row in the counties file
 **The links.** 445 rows are city districts, counties, autonomous counties, banners and county-level cities whose own item carries an official code inside the prefecture. The stored native name fits the unit that code belongs to, though it is often the short form, such as 道真 for 道真仡佬族苗族自治县. The other 50 are the city rows for the prefectures themselves, linked the same way as in the earlier China packages.
 
 No city row is added or removed, and no other field changes. The cn_pref_v6x ledger holds the proof for each row.
+
+## China: 43 towns that held their city's item (cn_towns_v6x)
+
+43 Chinese towns and street offices carried the Wikidata item of the whole city or district around them. Bamiantong, for example, held the item for Muling city. I give each one its own item.
+
+**Proof.** The old item carries the official code of a city or district with a different name. The new item has the row's own Chinese name, with or without the word for town, township or subdistrict (城厢 and 城厢镇). It is classed as one of those three and is listed inside that same city or district. Each is the only such match, lies within 10 km of the row, and is used by no other Chinese row.
+
+**Populations.** 1 of them also stored the whole city's count with no year, equal to the figure on the city's own row. That figure becomes empty: Chengxiang (19394).
+
+**The cities.** That frees the items of 7 cities and districts whose own row had none: Penglai (158921), Fengcheng (158524), Linzhou (158019), Changyi (158939), Jiaohe (158567), Mengzi (159400), Yuzhou (158057). I store each item on that row. Its official code, class and Chinese name all match the unit the row describes.
+
+**Left alone.** 18 more rows also hold a city's or district's item, but I couldn't prove a single item of their own: Chengtangcun (19393), Chongshan (19406), Dalai (19418), Guli (19576), Jianshe (19708), Licheng (19832), Lingbao Chengguanzhen (19839), Linxia Chengguanzhen (19854), Qianzhou (20010), Qingnian (20020), Qingping (20021), Taihe (20155), Tanbei (20166), Ximei (20287), Xishan (20322), Xiulin (20323), Yanshi Chengguanzhen (20354), Yushan (20405).
+
+Nothing else changes. The cn_towns_v6x ledger holds the proof for each row.
