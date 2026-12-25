@@ -159384,3 +159384,13 @@ No type, level, name, point or population changes. The cn_linked_v6x ledger hold
 9 rows held a wrong or former name and are corrected in place: Dancagan to Dangcagan (82367), Imelda to San Lorenzo Ruiz (82736), Libog to Santo Domingo (83093), Lumbang to Lumban (83217), Mamungan to Balo-i (83481), NIA Valencia to Valencia (83731), Sugbongkogon to Sugbongcogon (84859), Tibigan to Tubigon (85096), Tucuran to Tukuran (85202).
 
 Seven of the corrected rows keep their type and an undated population that isn't proved to be the town's own. The ph_towns_v6x ledger holds the proof for each row.
+
+## India: towns that held a district's or a namesake's values (in_tail_v6x)
+
+**Wikidata items.** 25 towns get their own item. 19 of them carried the item of the district around them, such as Bhagalpur, Durg and Hassan. Pratapgarh in Uttar Pradesh (133488) loses the item of Pratapgarh in Rajasthan, which goes to the Rajasthan row (167580). The Uttar Pradesh town already has a row as Bela (57920), which gets the Bela Pratapgarh item. Raigarh in Maharashtra (133588) loses the item of a district in Chhattisgarh. I matched each item through the town's GeoNames number or its point.
+
+**Points.** 7 towns move to their own GeoNames point, which their Wikidata item agrees with to within 5 km: Puduvayal (385 km), Barasat (54 km), Balangir (26 km), Balaghat (22 km), Nawada (16 km), Shajapur (9 km), Hassan (6 km).
+
+**Populations.** 13 rows stored, with no year, the count of a same-named town elsewhere. 7 now hold their own 2011 census count: Govindgarh (132003), Koregaon (132582), Puttur (133519), Patan (133555), Ramnagar (133701), Ramnagar (133704), Shahpur (133901). The other 6 become empty, because their own count isn't proved yet: Indapur (132168), Raigarh (133588), Shahpur (133899), Sultanpur (134038), Gopalpur (141950), Khanapur (147789).
+
+Nothing else changes. The in_tail_v6x ledger holds the proof for each row.
