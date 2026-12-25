@@ -159663,3 +159663,24 @@ By country: Iran 447, Russia 141, Yemen 115, Greece 103, Algeria 88, Saudi Arabi
 **The new name** is the one the row's own Wikidata item has in the country's main language. For 38 rows it comes from GeoNames, because an official list showed a better spelling there. Every name was also checked against another source, such as Iran's list of divisions or the Greek government gazette, and the ledger names it for each row. Where our translation in the same language had the same error, I fixed that too (203 rows).
 
 **Left alone.** Rows in disputed areas, rows where the sources disagree, places that were renamed and still have their old English name here, and names in India, China, Cambodia, Sri Lanka, Nepal, Bangladesh, Ethiopia and Serbia, which need their own check first.
+
+## 109 towns given their own Wikidata item (town_items_v6x)
+
+109 cities and towns had the Wikidata item of another place, mostly the district or province around them. I gave each one its own item.
+
+Nador in Morocco, for example, pointed to Nador Province, so anyone following the link got the province's facts instead of the city's.
+
+| City | Old item | New item |
+|---|---|---|
+| Nador, Morocco | Nador Province (Q367864) | Nador (Q824594) |
+| Bor, Serbia | Bor District (Q477586) | Bor (Q462461) |
+| Khulna, Bangladesh | Khulna District (Q2093344) | Khulna (Q243325) |
+| Sligo, Ireland | County Sligo (Q179325) | Sligo (Q190002) |
+| Bharatpur, India | Bharatpur division (Q854846) | Bharatpur (Q559834) |
+| Constantine, Algeria | Cirta (Q1093156) | Constantine (Q187346) |
+
+By country: Bangladesh 55, Morocco 21, Guinea 4, Ireland 3, and 26 in 19 others.
+
+37 of them also had a map point well away from the town, mostly in the middle of the district or province. I moved those to the town. Figuig was the furthest out, at 124 km. Each new point is the one on the town's own item. GeoNames has a town of that name within 5 km, and so does a third source: OpenStreetMap for 26 rows, and a map, register or official report for the other 11. The ledger names it for each row.
+
+**How I checked the items.** Each new item describes the row's own place, lies in the row's own state, and isn't on any other row.
