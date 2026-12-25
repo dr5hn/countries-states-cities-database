@@ -43,6 +43,18 @@ class RetiredIdFloorTest(unittest.TestCase):
             {'table': 'postcodes', 'id': 900000}, {'table': 'cities', 'id': 166350}, ''])
         self.assertEqual(retired_id_floor(self.dir), {'cities': 166400, 'postcodes': 900000})
 
+    def test_closed_parts_count_too(self):
+        """Removals in the closed parts beside events.jsonl still hold their ids; other files there are ignored."""
+        write_lines(os.path.join(self.dir, 'events.jsonl'), [{'old_table': 'cities', 'old_id': 7}])
+        write_lines(os.path.join(self.dir, 'events_v5.jsonl'), [{'old_table': 'cities', 'old_id': 900}])
+        write_lines(os.path.join(self.dir, 'events_v10.jsonl'), [
+            {'event_type': 'removal_batch', 'old_table': 'postcodes', 'rows': [{'old_id': 41}]}])
+        write_lines(os.path.join(self.dir, 'events_v5.jsonl.bak'), [{'old_table': 'cities', 'old_id': 5000}])
+        self.assertEqual(retired_id_floor(self.dir), {'cities': 900, 'postcodes': 41})
+        write_lines(os.path.join(self.dir, 'events_v5.jsonl'), ['{not json'])
+        with self.assertRaisesRegex(SystemExit, r'events_v5\.jsonl:1'):
+            retired_id_floor(self.dir)
+
     def test_batch_rows_set_floor(self):
         """Every batch row contributes its id, alongside ordinary removals and reserved ids."""
         write_lines(os.path.join(self.dir, 'events.jsonl'), [

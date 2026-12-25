@@ -5,7 +5,7 @@ release's, so you can update ids stored in your own systems. They are generated,
 [`bin/scripts/release/migrations.py`](../bin/scripts/release/migrations.py) from this folder's ledger and the git
 history of `contributions/`.
 
-**Status:** `events.jsonl` holds every removal since v4.0 and the 1509 restoration, and every one is
+**Status:** the ledger (`events.jsonl` and its closed part, `events_v5.jsonl`) holds every removal since v4.0 and the 1509 restoration, and every one is
 reviewed. The generator accepts the cumulative interval from v4.0, and the export workflow (below) attaches its files
 to each export release. A removal whose successor could not be proved is recorded as `no_successor` with no target;
 it claims nothing beyond that.
@@ -14,7 +14,7 @@ For removals before v4.0, the v4.0 release carries `removed_ids_v3.2_to_v4.0.csv
 v4.0, so it misses ids added after the v3.2 tag and removed before v4.0. Four city ids fall in that gap, and only
 four in any table: 161665, 161678, 161784 and 162015, French communes published in v3.2-export.3 to v3.2-export.33
 and merged by [#1767](https://github.com/dr5hn/countries-states-cities-database/pull/1767) into 39474, 39762, 42375
-and 46477 the day before v4.0. `events.jsonl` records each as a reviewed removal at #1767's commit, with its
+and 46477 the day before v4.0. The ledger records each as a reviewed removal at #1767's commit, with its
 successor and the proof. The release migration files only cover changes since their start release, from v4.0 on,
 so they never list these four. To map any id from a v3.2 export, read the v4.0 file together with
 [`removed_ids_v3.2_to_v4.0_supplement.csv`](removed_ids_v3.2_to_v4.0_supplement.csv), which lists the four in the
@@ -140,6 +140,12 @@ id a reviewed removal retired may return only this way, before `--from` as well 
 may not be present at `--from` or return inside the interval without it.
 
 ## The ledger (`events.jsonl`)
+
+The ledger is kept in two files, so that neither gets near GitHub's 100 MB limit. `events_v5.jsonl` holds the events
+recorded up to v5.0.0 and is closed: correct a mistake in it, but never append to it. New events go in `events.jsonl`.
+Every reader loads the closed parts first (`events_v<major>.jsonl`, lowest number first), then `events.jsonl`, and
+treats them as one ledger. When `events.jsonl` grows past about 40 MB, rename it to the next closed part and start a
+new one in the same pull request.
 
 There is one JSON object per line, cumulative across releases. A removal event has:
 
@@ -303,10 +309,10 @@ line. Removals in ledger events before `--from` are added automatically. The lis
 published `removed_ids_v3.2_to_v4.0.csv`: its 4,492 ids are in [`reserved_ids.jsonl`](reserved_ids.jsonl). The
 four French ids that file missed (see the status above) are reserved through their ledger events.
 
-The importer (`bin/scripts/sync/import_json_to_mysql.py`) reads the same files, `events.jsonl` (its removals) and
+The importer (`bin/scripts/sync/import_json_to_mysql.py`) reads the same files, `events.jsonl` and its closed parts (their removals) and
 `migrations/reserved_ids.jsonl`, and starts the ids it assigns to new records above the highest retired or reserved id
 of each table, so a retired id is never handed to a new record. MySQL also keeps them above the highest id present. A
-malformed line in either file stops the import.
+malformed line in any of them stops the import.
 
 ## What makes the generator refuse
 

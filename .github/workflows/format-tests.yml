@@ -227,6 +227,7 @@ jobs:
           if ((status)); then exit "$status"; fi
           mysqladmin ping -h127.0.0.1 -uroot -proot --silent --wait=30
           test -s migrations/events.jsonl
+          test -s migrations/events_v5.jsonl
           test -s migrations/reserved_ids.jsonl
 
       - name: Migration up, down and refused down
