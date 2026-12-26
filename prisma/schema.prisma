@@ -101,6 +101,8 @@ model State {
   timezone    String?   @db.VarChar(255)
   translations String? @db.Text
   wikiDataId  String?   @db.VarChar(255)
+  population  String?   @db.VarChar(255)   // text in MySQL too
+  populationYear Int?   @map("population_year") @db.UnsignedSmallInt
   flag        Boolean   @default(true) @db.TinyInt
   createdAt   DateTime  @default(dbgenerated("'2014-01-01 12:01:01'")) @map("created_at") @db.Timestamp(0)
   updatedAt   DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamp(0)
@@ -161,6 +163,7 @@ model County {
   longitude    Decimal   @db.Decimal(11, 8)
   native       String?   @db.VarChar(255)
   population   BigInt?   @db.UnsignedBigInt
+  populationYear Int?    @map("population_year") @db.UnsignedSmallInt
   timezone     String?   @db.VarChar(255)
   translations String?   @db.Text
   wikiDataId   String?   @db.VarChar(255)

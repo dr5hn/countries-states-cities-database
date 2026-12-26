@@ -237,6 +237,7 @@ jobs:
         run: |
           php bin/db/tests/test_nullable_city_state_migration.php
           php bin/db/tests/test_county_states_migration.php
+          php bin/db/tests/test_population_year_migration.php
 
       - name: Import the data with a test-only city that has no state
         if: needs.inputs.outputs.round_trip != 'true'

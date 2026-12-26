@@ -161295,3 +161295,29 @@ Only the link is added. No name, point or other value changes.
 
 - **What it counts.** Registered residents who are Korean nationals. Foreign residents are not in it.
 - **Which row.** Many of these places also have an older row for the town at their centre. The count covers the whole city (시) or county (군), so it goes only on the row that stands for that. The older rows are not touched.
+
+## Populations of states and American counties, with their year (state_county_populations_v6x)
+
+States and counties can now say which year their population is from, and 587 states and provinces and all 3,144 counties of the United States get a checked count with its year.
+
+**Why.** 1,218 American counties showed the figure of another county with the same name, and 434 states were out by more than double, often because they had the count of their capital or of a namesake abroad. Without a year nobody could tell.
+
+| Place | Was | Now |
+|---|---|---|
+| Punjab, India | 190,000,000 | 27,743,338 (2011) |
+| Maryland, Liberia | 6,263,220 | 172,587 (2022) |
+| Salé, Morocco | 1 | 1,089,554 (2024) |
+| Harris, Georgia, US | 4,731,145 | 37,280 (2025) |
+| Dallas County, Texas, US | 99,678 | 2,661,397 (2025) |
+
+**The new field.** `population_year` is a whole number on states and counties, empty where I don't know the year. It works the way it already does on cities. It is in the MySQL schema (with a migration that can be rolled back), the validator, the JSON and SQL Server exporters and Prisma. The other formats take it from the JSON. The compact `countries+states` files don't change.
+
+**States and provinces: 587 in 17 countries.** 518 figures are replaced, 59 were empty, and 10 were right and only get their year. Each count was compared with the statistics office's own table. By country: Slovenia 211 (2019/2020/2021/2023/2024), Uganda 89 (2024), Czech Republic 68 (2023/2026), Morocco 45 (2024), Thailand 38 (2020), North Macedonia 29 (2021), Latvia 28 (2026), Moldova 28 (2024), Spain 18 (2024), Philippines 12 (2024), Liberia 6 (2022), India 4 (2011), Palestine 4 (2017/2022), Taiwan 4 (2026), Brazil 1 (2026), France 1 (2023), Georgia 1 (2024).
+
+The four in Taiwan are the household registrations at the end of April 2026. The four Palestinian governorates count Palestinian residents: two from the 2017 census and two from the statistics bureau's projection for 2022.
+
+**Counties of the United States: all 3,144.** Each one has the Census Bureau's estimate for 1 July 2025, matched by its five-digit county code. 3,023 figures are replaced, 119 were empty and 2 only get the year.
+
+**What is still open.** Other states keep the figure they had, without a year, until I have checked it against an official table. Some of those are wrong too. In six countries I have the right counts, but the statistics office doesn't clearly allow reuse, so those rows wait.
+
+The state_county_populations_v6x ledger holds the official table for each state and the county code for each county.
