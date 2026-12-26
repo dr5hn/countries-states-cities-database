@@ -161323,3 +161323,17 @@ The four Palestinian governorates count Palestinian residents: two from the 2017
 **28 city rows now show more people than their state or county.** Some of them are fair. Amarillo lies in two counties, and Brooklyn's figure is from the 2020 census. The others look wrong, 12 of them in North Macedonia. They were wrong before this change too, and I am checking them for a separate fix.
 
 The state_county_populations_v6x ledger holds the official table for each state and the county code for each county.
+
+## Main names of 33 states and provinces (state_renames_v6x)
+
+**33 states and provinces get their correct main name.** Three kinds of fault are corrected.
+
+- **The name was another place's.** Poland's Opole was called "Upper Silesia", a historical region that the province only partly covers. Ísafjarðarbær in Iceland carried the name of its main town.
+- **The name was out of date, cut short or only an adjective.** "Western Samar" has been Samar by law since 1969. "Jewish" is now Jewish Autonomous Oblast, "Carriacou" is Carriacou and Petite Martinique, and "Chechen", "Udmurt" and "Chuvash" are Chechnya, Udmurtia and Chuvashia.
+- **Letters or accents were missing.** For example "Caceres" is now Cáceres, "Noo" is Nõo and "Boueni" is Bouéni.
+
+The local name is corrected on 9 of these rows. 313 translations that repeated the old name are corrected too. 12 that gave the old name or only part of the place, and had no better value to take their place, are removed. No id, code, border or country changes.
+
+Rows by country: Russia 6, Algeria 3, Spain 3, Estonia 3, Mayotte 2, Iceland 2, North Macedonia 1, Hungary 1, Panama 1, Poland 1, Chile 1, Qatar 1, Peru 1, Grenada 1, New Zealand 1, Puerto Rico 1, Philippines 1, Paraguay 1, Burkina Faso 1, Sao Tome and Principe 1.
+
+**Three more rows get only their local name corrected.** In Azerbaijani, Qubadli is written Qubadlı and Agdam is written Ağdam. The commune of Bandrélé in Mayotte is Bandrele in the official list of the French statistics office (INSEE). Their main names stay.
