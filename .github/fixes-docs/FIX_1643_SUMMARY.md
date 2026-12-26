@@ -160262,3 +160262,23 @@ By country: Iran 400, Philippines 308, Austria 108, Mexico 79, Netherlands 66, C
 | Cruz Bay, Virgin Islands (US) (149570) | Cruz Bay | [Q2663801](https://www.wikidata.org/wiki/Q2663801) |
 | East End, Virgin Islands (US) (149571) | East End Bay | [Q5328288](https://www.wikidata.org/wiki/Q5328288) |
 | Thamud, Yemen (130989) | Q4117622 | [Q7710073](https://www.wikidata.org/wiki/Q7710073) |
+
+## Translations that translated the word, not the place (literal_translations_v6x)
+
+2,940 translations on 833 places were wrong. Most of them translate the word in the name instead of naming the place. A few name somewhere else.
+
+| Place | Language | Old | New |
+|---|---|---|---|
+| Same, Timor-Leste | German | Dasselbe (means "the same") | Same |
+| Best, Netherlands | Italian | Migliore (means "best") | Best |
+| Anger, Austria | Spanish | Enojo (means "anger") | Anger |
+| Love, United States | French | Comté d'Amour (means "county of love") | Comté de Love |
+| Treasure, United States | Spanish | Condado del tesoro (means "county of the treasure") | Condado de Treasure |
+| Niedersachswerfen, Germany | Spanish | Baja Sajonia (means "Lower Saxony, a German state") | Niedersachswerfen |
+| Könitz, Germany | Polish | Królewiec (means "Königsberg, another city") | Könitz |
+
+By country: United States 196, Germany 83, Austria 77, India 65, Netherlands 62, Philippines 46, Mexico 45, and 259 in 60 others.
+
+**What replaces them.** 922 now use the place's own Wikidata label. 1,333 use the place's name, because Wikidata has no label in that language that fits. That is only done for languages written in the Latin alphabet. The other 685 are in languages such as Russian, Hindi or Arabic and had no usable label, so I removed them. A missing translation is better than a wrong one.
+
+**How I found them.** I listed the places where a translation looks unlike the name and Wikidata does not use it, and every value on that list was read before anything changed. Places outside the list can still have the same fault. Places in disputed areas are left as they are.
