@@ -160038,3 +160038,227 @@ By country: Iran 400, Philippines 308, Austria 108, Mexico 79, Netherlands 66, C
 **Where the new names come from.** 1,348 are in both Wikidata and GeoNames, 366 only in GeoNames and 236 only in Wikidata. For the last 42 neither had one, so I used the row's own name. The ledger names the source for each row. In 52 rows a translation had the same error or was a wrong Persian spelling, so I fixed that too. 3 of those already had the right local name. Some of these places still have word-for-word translations in other languages, and I will fix those separately.
 
 **Left alone.** Rows in disputed areas, names that are right in another local language, such as Basque and Gaelic, and rows where I found no local spelling I could trust.
+
+## 164 rows linked to the right place on Wikidata (not_places_v6x)
+
+194 rows were linked to a Wikidata item that is not their place or no longer exists, or had none. 164 have the right item now, and 30 lose a wrong one.
+
+**Some of the old items were not places at all.** Korhogo in Ivory Coast was linked to a device that measures radiation, Tuen Mun in Hong Kong to a skin infection, Rochor in Singapore to an island on Titan, and Hir in Iran to a pronoun. Another 135 rows had an item that Wikidata has since merged into another one or deleted.
+
+**9 places also move, because their point was in the wrong place.** For eight of them Wikidata and GeoNames agree. Wikidata has no point for Talangnan, so I compared GeoNames' point for the village with its point for the barangay.
+
+| Row | Moves | Point from | Second source |
+|---|---|---|---|
+| Guzhen, China (157168) | 30.2 km | Wikidata | GeoNames, 1.3 km away |
+| Diyarb Negm, Egypt (149225) | 4.9 km | GeoNames | Wikidata, 1.72 km away |
+| Mytilene, Greece (154261) | 3.3 km | Wikidata | GeoNames, 0.37 km away |
+| Adamiyah, Iraq (153202) | 2.1 km | Wikidata | GeoNames, 0.17 km away |
+| Santa Teresa, Nicaragua (77275) | 8.7 km | Wikidata | GeoNames, 0.09 km away |
+| Talangnan, Philippines (84971) | 189.6 km | GeoNames | GeoNames, 1.21 km away |
+| Goubellat, Tunisia (106956) | 41.1 km | Wikidata | GeoNames, 0.05 km away |
+| Gremda, Tunisia (106957) | 7.6 km | Wikidata | GeoNames, 0.32 km away |
+| Thamud, Yemen (130989) | 38.8 km | Wikidata | GeoNames, 0.89 km away |
+
+**30 rows get no item.**
+
+| Row | Item it had | Why it is empty now |
+|---|---|---|
+| Andura, India (147681) | Andura | It is a village in Maharashtra, and the old item is a meteorite |
+| Mahalingpur, India (132847) | Q2237479 | It is the town, and the item left covers Mahalingapur (Rural) |
+| Mitsukaidō, Japan (63993) | Q35730791 | It is a former city that is now part of Jōsō, row 63653 |
+| Wesu, Kenya (154628) | Wesu District Hospital | It is a place near Wundanyi, and the old item is a hospital |
+| Muang Champasak, Laos (65869) | Q2310194 | It is Champasak district, and the item is on the town, row 65860 |
+| China Town, Mauritius (153428) | Chinatown | It is Port Louis' Chinatown, and the old item is about Chinatowns in general |
+| Cerro La Calera, Mexico (68931) | Q20257912 | It is a village in Zinacantepec, and I found no item for it |
+| Miguel Hidalgo, Mexico (72130) | Miguel Hidalgo | It is the urban locality, and I found only the borough's item |
+| Tlalpan, Mexico (75649) | Tlalpan | It is the urban locality, and I found only the borough's item |
+| Venustiano Carranza, Mexico (75960) | Venustiano Carranza | It is the urban locality, and I found only the borough's item |
+| Bulalacao, Philippines (81865) | Q31517307 | It is the town, and I found only the municipality's item |
+| Don Marcelino, Philippines (144934) | Q31569992 | It is the town, and I found only the municipality's item |
+| Echague (town), Philippines (145190) | Q31575314 | It is the town, and I found only the municipality's item |
+| Gambang, Philippines (82557) | Gambang | It is a barangay of Bakun, and the old item is a place in Malaysia |
+| Guinisiliban, Philippines (82635) | Q31811367 | It is the town, and I found only the municipality's item |
+| Guiwanon, Philippines (82651) | Olongapo–Bugallon Road | It is a barangay of Bantayan, and the old item is a road |
+| Lagindingan, Philippines (82977) | Q31811736 | It is the town, and I found only the municipality's item |
+| Lantapan, Philippines (83024) | Q31811792 | It is the town, and I found only the municipality's item |
+| Lu-uk, Philippines (83190) | Q31811963 | It is the town, and I found only the municipality's item |
+| Parabcan, Philippines (84011) | Q31463029 | It is the seat of Presentacion, and I found no item for it |
+| Ramon (municipal capital), Philippines (145274) | Q31483795 | It is the town, and I found only the municipality's item |
+| San Andres, Philippines (82062) | Q31528638 | It is the town, and I found only the municipality's item |
+| San Fernando Poblacion, Philippines (146058) | Q31559521 | It is the centre of San Fernando, and I found only the whole city's item |
+| San Teodoro, Philippines (84616) | Q31508361 | It is the town, and I found only the municipality's item |
+| Santa Monica, Philippines (144501) | Q31511695 | It is the town, and I found only the municipality's item |
+| Sebu, Philippines (144084) | Q31515335 | It is the town, and I found only the municipality's item |
+| Sibutao, Philippines (84779) | Q31518743 | It is the town, and I found only the municipality's item |
+| Gorodoviki, Russia (98562) | Q37804341 | It is a place next to Burul, and the item is Gorodovikovsk's, row 98563 |
+| Xàbia/Jávea, Spain (34808) | Q23984892 | It is the main town of Xàbia, and its item is on the municipality, row 152176 |
+| Củ Chi, Vietnam (130194) | Q55963184 | It is the former township, and the item left also covers the new Củ Chi commune, which is elsewhere |
+
+**The 164 rows with a new item.**
+
+| Row | Was | Now |
+|---|---|---|
+| Sayed Abad, Afghanistan (157063) | Q7429446 | [Q48769517](https://www.wikidata.org/wiki/Q48769517) |
+| Shīnḏanḏ, Afghanistan (123) | Q3944388 | [Q2497882](https://www.wikidata.org/wiki/Q2497882) |
+| Fushë-Arrëz, Albania (202) | Q22005048 | [Q516116](https://www.wikidata.org/wiki/Q516116) |
+| Fushë-Krujë, Albania (203) | Q22012409 | [Q597122](https://www.wikidata.org/wiki/Q597122) |
+| Himarë, Albania (206) | Q5765138 | [Q622764](https://www.wikidata.org/wiki/Q622764) |
+| Krrabë, Albania (213) | Q22009668 | [Q13041139](https://www.wikidata.org/wiki/Q13041139) |
+| Orikum, Albania (233) | Q22009845 | [Q947125](https://www.wikidata.org/wiki/Q947125) |
+| Rrogozhinë, Albania (260) | Q22008389 | [Q1007425](https://www.wikidata.org/wiki/Q1007425) |
+| Vorë, Albania (277) | Q22007611 | [Q652896](https://www.wikidata.org/wiki/Q652896) |
+| Monte Cristo, Argentina (1288) | Q21837558 | [Q9034733](https://www.wikidata.org/wiki/Q9034733) |
+| Hill River, Australia (149559) | Hill River | [Q55448766](https://www.wikidata.org/wiki/Q55448766) |
+| Khizi, Azerbaijan (8101) | Q2468528 | [Q6093319](https://www.wikidata.org/wiki/Q6093319) |
+| Herselt, Belgium (8818) | Herselt | [Q280182](https://www.wikidata.org/wiki/Q280182) |
+| Flatts, Bermuda (153512) | Arirang bond | [Q2181148](https://www.wikidata.org/wiki/Q2181148) |
+| St. George's, Bermuda (153514) | 1241 | [Q28063](https://www.wikidata.org/wiki/Q28063) |
+| Čitluk, Bosnia and Herzegovina (8435) | Q8079790 | [Q341585](https://www.wikidata.org/wiki/Q341585) |
+| Koza, Cameroon (19190) | Q23672974 | [Q11744500](https://www.wikidata.org/wiki/Q11744500) |
+| Guzhen, China (157168) | Guzhen | [Q1334688](https://www.wikidata.org/wiki/Q1334688) |
+| El Carmen, Colombia (20793) | Q23693022 | [Q1525675](https://www.wikidata.org/wiki/Q1525675) |
+| Praha 20, Czech Republic (22973) | Q23820229 | [Q106070574](https://www.wikidata.org/wiki/Q106070574) |
+| Cañar, Ecuador (31496) | Q23885206 | [Q17623836](https://www.wikidata.org/wiki/Q17623836) |
+| Palenque, Ecuador (31538) | Q23875490 | [Q20870954](https://www.wikidata.org/wiki/Q20870954) |
+| Diyarb Negm, Egypt (149225) | Q23951814 | [Q6411560](https://www.wikidata.org/wiki/Q6411560) |
+| La Jubaudière, France (42787) | La Jubaudière | [Q1163343](https://www.wikidata.org/wiki/Q1163343) |
+| Marseille 10, France (43893) | Q35725340 | [Q163932](https://www.wikidata.org/wiki/Q163932) |
+| Emmerich, Germany (24989) | Emmerich | [Q57006](https://www.wikidata.org/wiki/Q57006) |
+| Föritz, Germany (25323) | Föritz | [Q701602](https://www.wikidata.org/wiki/Q701602) |
+| Gelenau, Germany (25414) | Q33438119 | [Q57757](https://www.wikidata.org/wiki/Q57757) |
+| Wennigsen, Germany (30162) | Q33514780 | [Q621469](https://www.wikidata.org/wiki/Q621469) |
+| Bolgatanga, Ghana (52167) | Q166513 | [Q4939409](https://www.wikidata.org/wiki/Q4939409) |
+| Mytilene, Greece (154261) | Mytilene Municipality | [Q189059](https://www.wikidata.org/wiki/Q189059) |
+| Thespiés, Greece (53276) | Q7348696 | [Q12877906](https://www.wikidata.org/wiki/Q12877906) |
+| Nebaj, Guatemala (53603) | Nebaj | [Q109408857](https://www.wikidata.org/wiki/Q109408857) |
+| Tuen Mun, Hong Kong S.A.R. (153491) | boil | [Q986383](https://www.wikidata.org/wiki/Q986383) |
+| Bhawanipur, India (57974) | Bhawanipur, Bihar | [Q113464178](https://www.wikidata.org/wiki/Q113464178) |
+| Bhusawar, India (57968) | Q26791337 | [Q796779](https://www.wikidata.org/wiki/Q796779) |
+| Kalmeshwar, India (132355) | Q26788279 | [Q2317479](https://www.wikidata.org/wiki/Q2317479) |
+| Morsi, India (132999) | Q26782328 | [Q2546870](https://www.wikidata.org/wiki/Q2546870) |
+| Mul, India (133099) | Q3824950 | [Q2768880](https://www.wikidata.org/wiki/Q2768880) |
+| Parola, India (133364) | Q3786783 | [Q2764242](https://www.wikidata.org/wiki/Q2764242) |
+| Peddapalli, India (133401) | Q7159047 | [Q7159046](https://www.wikidata.org/wiki/Q7159046) |
+| Tengnoupal, India (153524) | Kingdom of Middag | [Q7699819](https://www.wikidata.org/wiki/Q7699819) |
+| Trimbak, India (134212) | Q26778822 | [Q2719283](https://www.wikidata.org/wiki/Q2719283) |
+| Driyorejo, Indonesia (56268) | Q24977114 | [Q11199479](https://www.wikidata.org/wiki/Q11199479) |
+| Kartasura, Indonesia (56701) | Q25080317 | [Q11242179](https://www.wikidata.org/wiki/Q11242179) |
+| Labuhan Deli, Indonesia (56832) | Q24822162 | [Q12493359](https://www.wikidata.org/wiki/Q12493359) |
+| Munduk, Indonesia (56879) | Munduk waterfall | [Q3327834](https://www.wikidata.org/wiki/Q3327834) |
+| Perbaungan, Indonesia (56932) | Q24819339 | [Q3361933](https://www.wikidata.org/wiki/Q3361933) |
+| Sawangan, Indonesia (56962) | Q24842063 | [Q2096658](https://www.wikidata.org/wiki/Q2096658) |
+| Senggigi, Indonesia (56966) | Pantai Senggigi | [Q12513615](https://www.wikidata.org/wiki/Q12513615) |
+| Baharestan, Iran (150207) | Baharestan | [Q430773](https://www.wikidata.org/wiki/Q430773) |
+| Bahman, Iran (150625) | Bahman | [Q888259](https://www.wikidata.org/wiki/Q888259) |
+| Charbagh, Iran (150288) | charbagh | [Q2437702](https://www.wikidata.org/wiki/Q2437702) |
+| Fin, Iran (150984) | fin | [Q2620745](https://www.wikidata.org/wiki/Q2620745) |
+| Hir, Iran (150184) | neopronoun | [Q4358207](https://www.wikidata.org/wiki/Q4358207) |
+| Jam, Iran (150325) | fruit preserves | [Q862336](https://www.wikidata.org/wiki/Q862336) |
+| Mud, Iran (150427) | mud | [Q83699](https://www.wikidata.org/wiki/Q83699) |
+| Sahand, Iran (150110) | Sahand | [Q4358682](https://www.wikidata.org/wiki/Q4358682) |
+| Satar, Iran (150816) | za'atar | [Q4357568](https://www.wikidata.org/wiki/Q4357568) |
+| Suq, Iran (150835) | bazaar | [Q1768817](https://www.wikidata.org/wiki/Q1768817) |
+| Tohid, Iran (150306) | Ebrat Museum | [Q4370903](https://www.wikidata.org/wiki/Q4370903) |
+| Adamiyah, Iraq (153202) | Adamiyah Clock Tower | [Q3348058](https://www.wikidata.org/wiki/Q3348058) |
+| Corteolona e Genzone, Italy (138065) | Q3702780 | [Q21964271](https://www.wikidata.org/wiki/Q21964271) |
+| Fosso Ghiaia, Italy (138679) | Fosso Ghiaia | [Q18445994](https://www.wikidata.org/wiki/Q18445994) |
+| Lemna, Italy (139442) | Q18487625 | [Q13100877](https://www.wikidata.org/wiki/Q13100877) |
+| Osteno, Italy (141032) | Q18487731 | [Q13101032](https://www.wikidata.org/wiki/Q13101032) |
+| Villa Adriana, Italy (61984) | Hadrian's Villa | [Q3558434](https://www.wikidata.org/wiki/Q3558434) |
+| Villa d'Agri, Italy (62033) | Q18429174 | [Q108307901](https://www.wikidata.org/wiki/Q108307901) |
+| Zuni, Italy (62288) | Q18436859 | [Q4024990](https://www.wikidata.org/wiki/Q4024990) |
+| Arrah, Ivory Coast (18871) | Q4795810 | [Q2863566](https://www.wikidata.org/wiki/Q2863566) |
+| Ferkéssédougou, Ivory Coast (160017) | Q849717 | [Q2855736](https://www.wikidata.org/wiki/Q2855736) |
+| Korhogo, Ivory Coast (160016) | bolometer | [Q985627](https://www.wikidata.org/wiki/Q985627) |
+| Qarazhal, Kazakhstan (65752) | Q27352595 | [Q1010149](https://www.wikidata.org/wiki/Q1010149) |
+| Akmenė, Lithuania (66577) | Q27485851 | [Q1023044](https://www.wikidata.org/wiki/Q1023044) |
+| Kupiskis, Lithuania (66625) | Q27484028 | [Q820024](https://www.wikidata.org/wiki/Q820024) |
+| Clervaux, Luxembourg (66749) | Q13103610 | [Q836075](https://www.wikidata.org/wiki/Q836075) |
+| Le Morne, Mauritius (153388) | Le Morne Brabant | [Q1810005](https://www.wikidata.org/wiki/Q1810005) |
+| Ixtepec, Mexico (70934) | Q20140723 | [Q5770638](https://www.wikidata.org/wiki/Q5770638) |
+| Nocupétaro, Mexico (72338) | Q20255256 | [Q6044290](https://www.wikidata.org/wiki/Q6044290) |
+| Tláhuac, Mexico (75711) | Q20237411 | [Q408181](https://www.wikidata.org/wiki/Q408181) |
+| Enschede, Netherlands (77662) | Q33435365 | [Q134486510](https://www.wikidata.org/wiki/Q134486510) |
+| Harderwijk, Netherlands (78092) | Q33443124 | [Q58931](https://www.wikidata.org/wiki/Q58931) |
+| Midden-Groningen, Netherlands (78393) | Q23991032 | [Q23987486](https://www.wikidata.org/wiki/Q23987486) |
+| Oldenzaal, Netherlands (78497) | Q33469242 | [Q10016](https://www.wikidata.org/wiki/Q10016) |
+| Purmerend, Netherlands (78599) | Q33474175 | [Q110423208](https://www.wikidata.org/wiki/Q110423208) |
+| Dumbéa, New Caledonia (153632) | Dumbéa | [Q9712](https://www.wikidata.org/wiki/Q9712) |
+| La Paz Centro, Nicaragua (77205) | Q21052193 | [Q31810120](https://www.wikidata.org/wiki/Q31810120) |
+| Santa Teresa, Nicaragua (77275) | Santa Teresita | [Q137424105](https://www.wikidata.org/wiki/Q137424105) |
+| Labunista, North Macedonia (67466) | Q20932344 | [Q614871](https://www.wikidata.org/wiki/Q614871) |
+| Usta Muhammad, Pakistan (85760) | Q10388486 | [Q2580372](https://www.wikidata.org/wiki/Q2580372) |
+| Lince, Peru (160108) | Q2711642 | [Q2723652](https://www.wikidata.org/wiki/Q2723652) |
+| Guinlo, Philippines (82636) | Q31811369 | [Q18707646](https://www.wikidata.org/wiki/Q18707646) |
+| Muntinlupa, Philippines (161635) | Defter | [Q17176](https://www.wikidata.org/wiki/Q17176) |
+| Santa Cruz, Philippines (145709) | Q31510657 | [Q56656](https://www.wikidata.org/wiki/Q56656) |
+| Santa Maria, Philippines (145053) | Q31511482 | [Q314980](https://www.wikidata.org/wiki/Q314980) |
+| Sibagat, Philippines (84768) | Q31518319 | [Q627260](https://www.wikidata.org/wiki/Q627260) |
+| Talangnan, Philippines (84971) | Q31543461 | [Q28874215](https://www.wikidata.org/wiki/Q28874215) |
+| Valenzuela, Philippines (161641) | Q205070 | [Q1623](https://www.wikidata.org/wiki/Q1623) |
+| Aveiro, Portugal (89003) | Q3344926 | [Q134913949](https://www.wikidata.org/wiki/Q134913949) |
+| Esposende, Portugal (89152) | Q49349843 | [Q552011](https://www.wikidata.org/wiki/Q552011) |
+| Odivelas, Portugal (89353) | Odivelas | [Q33698940](https://www.wikidata.org/wiki/Q33698940) |
+| Odivelas Municipality, Portugal (143513) | Q3348715 | [Q850837](https://www.wikidata.org/wiki/Q850837) |
+| San Germán, Puerto Rico (153612) | San Germán | [Q125777756](https://www.wikidata.org/wiki/Q125777756) |
+| Al Wakrah, Qatar (89859) | none | [Q310893](https://www.wikidata.org/wiki/Q310893) |
+| Al Wakrah, Qatar (state row 3179) | Al Wakrah | [Q22811096](https://www.wikidata.org/wiki/Q22811096) |
+| Beya, Russia (97917) | Q31915169 | [Q4086137](https://www.wikidata.org/wiki/Q4086137) |
+| Bibirevo, Russia (97924) | Q31915575 | [Q2367665](https://www.wikidata.org/wiki/Q2367665) |
+| Chuchkovo, Russia (98213) | Q34794014 | [Q4518391](https://www.wikidata.org/wiki/Q4518391) |
+| Chunskiy, Russia (105859) | Q34794105 | [Q909079](https://www.wikidata.org/wiki/Q909079) |
+| Dul’durga, Russia (98353) | Q37784033 | [Q4170497](https://www.wikidata.org/wiki/Q4170497) |
+| Gorod Zelënodol’sk, Russia (98557) | Q21639766 | [Q128478529](https://www.wikidata.org/wiki/Q128478529) |
+| Isheyevka, Russia (98703) | Q37808780 | [Q3626628](https://www.wikidata.org/wiki/Q3626628) |
+| Kazachinskoye, Russia (105876) | Q37824794 | [Q4208192](https://www.wikidata.org/wiki/Q4208192) |
+| Kutulik, Russia (105888) | Q35705811 | [Q4249662](https://www.wikidata.org/wiki/Q4249662) |
+| Kyra, Russia (99518) | Q35706411 | [Q11874007](https://www.wikidata.org/wiki/Q11874007) |
+| Novonukutskiy, Russia (105911) | Q37898547 | [Q4324752](https://www.wikidata.org/wiki/Q4324752) |
+| Osinnikovskiy Urban Okrug, Russia (county row 9124) | Q19907019 | [Q10803311](https://www.wikidata.org/wiki/Q10803311) |
+| Paran’ga, Russia (100541) | Q37959326 | [Q2045449](https://www.wikidata.org/wiki/Q2045449) |
+| Selty, Russia (101159) | Q37958141 | [Q2511164](https://www.wikidata.org/wiki/Q2511164) |
+| Siva, Russia (101382) | Q37957532 | [Q2949626](https://www.wikidata.org/wiki/Q2949626) |
+| Yelantsy, Russia (105964) | Q37963083 | [Q4174564](https://www.wikidata.org/wiki/Q4174564) |
+| Yermish’, Russia (102566) | Q33523415 | [Q4176556](https://www.wikidata.org/wiki/Q4176556) |
+| Zaigrayevo, Russia (102630) | Q37963049 | [Q4184166](https://www.wikidata.org/wiki/Q4184166) |
+| Zalari, Russia (105967) | Q37963046 | [Q909067](https://www.wikidata.org/wiki/Q909067) |
+| Guadalupe, Sao Tome and Principe (160120) | 84th meridian west | [Q1552608](https://www.wikidata.org/wiki/Q1552608) |
+| Ad Dilam, Saudi Arabia (102809) | Q31868886 | [Q108777536](https://www.wikidata.org/wiki/Q108777536) |
+| Al Quwayiyah, Saudi Arabia (160558) | Q12192352 | [Q28747846](https://www.wikidata.org/wiki/Q28747846) |
+| Şabyā, Saudi Arabia (102894) | Q32219237 | [Q97290972](https://www.wikidata.org/wiki/Q97290972) |
+| Bukit Panjang, Singapore (153482) | Q199242 | [Q2224065](https://www.wikidata.org/wiki/Q2224065) |
+| Jurong West, Singapore (153480) | Q190717 | [Q6315392](https://www.wikidata.org/wiki/Q6315392) |
+| Marine Parade, Singapore (153459) | Q185477 | [Q6764201](https://www.wikidata.org/wiki/Q6764201) |
+| Novena, Singapore (153461) | Q165441 | [Q985660](https://www.wikidata.org/wiki/Q985660) |
+| Rochor, Singapore (153465) | Mayda Insula | [Q7354099](https://www.wikidata.org/wiki/Q7354099) |
+| Singapore, Singapore (104057) | Q191698 | [Q334](https://www.wikidata.org/wiki/Q334) |
+| Woodlands, Singapore (104058) | Singapore | [Q5254438](https://www.wikidata.org/wiki/Q5254438) |
+| Chilches/Xilxes, Spain (33632) | Q23986898 | [Q24011890](https://www.wikidata.org/wiki/Q24011890) |
+| Iza/Itza, Spain (153065) | Q120173397 | [Q24012435](https://www.wikidata.org/wiki/Q24012435) |
+| Ochagavía/Otsagabia, Spain (153087) | Q120173387 | [Q24012396](https://www.wikidata.org/wiki/Q24012396) |
+| Silos Los, Spain (152459) | Q120171270 | [Q107607570](https://www.wikidata.org/wiki/Q107607570) |
+| Urzainqui/Urzainki, Spain (153121) | Q120172888 | [Q24012355](https://www.wikidata.org/wiki/Q24012355) |
+| Karmah an Nuzul, Sudan (102955) | Kerma | [Q49356168](https://www.wikidata.org/wiki/Q49356168) |
+| Bernex, Switzerland (17464) | Q22397978 | [Q65259](https://www.wikidata.org/wiki/Q65259) |
+| Horn, Switzerland (17934) | Q22640420 | [Q66195](https://www.wikidata.org/wiki/Q66195) |
+| Kappelen, Switzerland (17971) | Q22535153 | [Q65924](https://www.wikidata.org/wiki/Q65924) |
+| Roggwil, Switzerland (18382) | Q22459385 | [Q68015](https://www.wikidata.org/wiki/Q68015) |
+| Sâles, Switzerland (18569) | Q22389567 | [Q67736](https://www.wikidata.org/wiki/Q67736) |
+| Yverdon-les-Bains, Switzerland (18790) | Yverdon-les-Bains railway station | [Q63946](https://www.wikidata.org/wiki/Q63946) |
+| Yvonand, Switzerland (18791) | Yvonand railway station | [Q68492](https://www.wikidata.org/wiki/Q68492) |
+| Zweisimmen, Switzerland (18806) | Q22659075 | [Q69417](https://www.wikidata.org/wiki/Q69417) |
+| Béja, Tunisia (106930) | Q177099 | [Q814982](https://www.wikidata.org/wiki/Q814982) |
+| Goubellat, Tunisia (106956) | Q1759416 | [Q2370331](https://www.wikidata.org/wiki/Q2370331) |
+| Gremda, Tunisia (106957) | Goubellat | [Q3100382](https://www.wikidata.org/wiki/Q3100382) |
+| Zayed City, United Arab Emirates (49) | Mohammed Bin Zayed City | [Q12241857](https://www.wikidata.org/wiki/Q12241857) |
+| Denver County, United States (county row 727) | Q15906757 | [Q13052701](https://www.wikidata.org/wiki/Q13052701) |
+| Moca, United States (143136) | Moca | [Q125777740](https://www.wikidata.org/wiki/Q125777740) |
+| Moca Municipio, United States (143137) | Q33694327 | [Q2288079](https://www.wikidata.org/wiki/Q2288079) |
+| San Germán Municipio, United States (143199) | Q33713968 | [Q1598808](https://www.wikidata.org/wiki/Q1598808) |
+| Kirguli, Uzbekistan (129948) | Q31932288 | [Q4221197](https://www.wikidata.org/wiki/Q4221197) |
+| To‘rqao‘rg‘on, Uzbekistan (130009) | Q32036936 | [Q722993](https://www.wikidata.org/wiki/Q722993) |
+| Yangi Marg‘ilon, Uzbekistan (130019) | Q31934372 | [Q4537922](https://www.wikidata.org/wiki/Q4537922) |
+| Coral Bay, Virgin Islands (US) (149569) | Coral Bay | [Q5169446](https://www.wikidata.org/wiki/Q5169446) |
+| Cruz Bay, Virgin Islands (US) (149570) | Cruz Bay | [Q2663801](https://www.wikidata.org/wiki/Q2663801) |
+| East End, Virgin Islands (US) (149571) | East End Bay | [Q5328288](https://www.wikidata.org/wiki/Q5328288) |
+| Thamud, Yemen (130989) | Q4117622 | [Q7710073](https://www.wikidata.org/wiki/Q7710073) |
