@@ -161188,7 +161188,7 @@ Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 
 
 ## Translations of 604 states and provinces (state_translations_v6x)
 
-1,457 translations on 604 states and provinces in 157 countries were wrong. Some translate the word instead of naming the place. Others name a different place, leave the name in the wrong alphabet or misspell it.
+1,472 translations on 604 states and provinces in 157 countries were wrong. Some translate the word instead of naming the place. Others name a different place, leave the name in the wrong alphabet or misspell it.
 
 | Row | Place | Language | Old | What it meant | New |
 |---|---|---|---|---|---|
@@ -161199,7 +161199,7 @@ Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 
 | 4985 | Cher, France | Chinese | 雪儿 | Cher, the singer | 谢尔省 |
 | 1992 | Capital, Bahrain | Persian | سرمایه | capital, as in money | استان عاصمه |
 
-**What replaces them.** 1,187 now use the place's own Wikidata label or alias. I left out words such as "province" where most of the country's other names in that language do. 135 use the place's own name, because Wikidata has no label in that language that fits. That is only done for languages written in the Latin alphabet. 9 are corrected by hand. Wikidata's Korean label for Saint Peter in Montserrat has a spelling slip. In Portuguese, four Czech regions have the same label as the district inside them, so I added "Região de" in both Portuguese versions. The other 126 had no usable label, so I removed them. A missing translation is better than a wrong one.
+**What replaces them.** 1,202 now use the place's own Wikidata label or alias. I left out words such as "province" where most of the country's other names in that language do. 135 use the place's own name, because Wikidata has no label in that language that fits. That is only done for languages written in the Latin alphabet. 17 are corrected by hand. Wikidata's Korean label for Saint Peter in Montserrat has a spelling slip. Eight Czech regions have the same Portuguese label as the district or city inside them, so I added "Região de". Two of them get "Région de" in French for the same reason. The other 118 had no usable label, so I removed them. Six of those do have a label, but it names another place or only translates the word again. A missing translation is better than a wrong one.
 
 **How I found them.** I listed 2,675 translations on 1,225 states and provinces that looked unlike the place's name. Each one was read, together with the other translations on the same rows. Another 137 could not be settled, so they stay as they are. Rows where the name or the territory is disputed are not in this change.
 
