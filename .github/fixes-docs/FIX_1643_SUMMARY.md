@@ -161185,3 +161185,22 @@ Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 
 **16 translations.** Buena Vista and Buenavista were "good view" in Hindi, Colonial Heights had the Hindi word for "colonial", and Galax was "galaxy" in Korean. Those are removed. Lexington in Arabic and Portsmouth in Persian had a misspelling, and now read like our other rows with that name.
 
 **The District of Columbia.** Its county row had no translations. It now has the 18 that its state row holds, all but the Hindi one, which has a grammar mistake.
+
+## Translations of 604 states and provinces (state_translations_v6x)
+
+1,457 translations on 604 states and provinces in 157 countries were wrong. Some translate the word instead of naming the place. Others name a different place, leave the name in the wrong alphabet or misspell it.
+
+| Row | Place | Language | Old | What it meant | New |
+|---|---|---|---|---|---|
+| 5654 | Lib, Marshall Islands | Chinese | 图书馆 | library | 利布岛 |
+| 1985 | Northwestern, Zambia | Chinese | 西北大学 | Northwestern University | 西北省 |
+| 3761 | Canaries, Saint Lucia | Russian | Канарейки | canary birds | Канарис |
+| 268 | Orange Walk, Belize | Dutch | Oranjewandeling | an orange stroll | Orange Walk |
+| 4985 | Cher, France | Chinese | 雪儿 | Cher, the singer | 谢尔省 |
+| 1992 | Capital, Bahrain | Persian | سرمایه | capital, as in money | استان عاصمه |
+
+**What replaces them.** 1,187 now use the place's own Wikidata label or alias. I left out words such as "province" where most of the country's other names in that language do. 135 use the place's own name, because Wikidata has no label in that language that fits. That is only done for languages written in the Latin alphabet. 9 are corrected by hand. Wikidata's Korean label for Saint Peter in Montserrat has a spelling slip. In Portuguese, four Czech regions have the same label as the district inside them, so I added "Região de" in both Portuguese versions. The other 126 had no usable label, so I removed them. A missing translation is better than a wrong one.
+
+**How I found them.** I listed 2,675 translations on 1,225 states and provinces that looked unlike the place's name. Each one was read, together with the other translations on the same rows. Another 137 could not be settled, so they stay as they are. Rows where the name or the territory is disputed are not in this change.
+
+Rows by country: Slovenia 39, Czech Republic 30, France 24, Iceland 20, Vietnam 16, Malta 11, Turkey 11, Moldova 11, Anguilla 11, The Bahamas 10, and 421 in 147 others.
