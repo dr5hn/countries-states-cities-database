@@ -161277,3 +161277,14 @@ Several of the old names were ordinary words. In Mayotte, Sada read "Maintenant"
 **Three country rows.** North Korea's local name is now the one used there, 조선. Israel's loses its vowel marks, and Kosovo gets the ten translations it was missing. Nothing else on these rows changes.
 
 States and provinces by country: Mayotte 9, Azerbaijan 8, Montenegro 6, Cyprus 6, Israel 6, Guyana 4, Ethiopia 1, Belgium 1, Italy 1, Russia 1, Pakistan 1, France 1.
+
+## Wikidata links on 139 county rows (shared_items2_v6x)
+
+**82 Indian districts and 57 American counties had no Wikidata link.** The database stores each of these places twice, once as a county and once as a city, and only the city row had the link. Now both have it.
+
+- **India.** Each item is a current district of India, in the same state as our row.
+- **United States.** Most are independent cities in Virginia, where the city is also the county. The others are Baltimore, St. Louis, Carson City, San Francisco, Washington, Juneau, Yakutat, Maui, the Bronx and ten counties in South Carolina. Each item carries the county's official Census code. San Francisco is the one exception, because Wikidata has its code on a county that was abolished in 1856, so the row takes the item of today's city and county.
+
+**12 county rows still have no link.** They are Bandipora, Budgam, Damoh, Jammu, Kathua, Poonch, Rajouri, Shopian, Tirap, Udhampur and Ukhrul in India, and Wrangell in Alaska. I have not settled the right item for them, so they are left out on purpose.
+
+Only the link is added. No name, point or other value changes.
