@@ -161340,7 +161340,7 @@ Rows by country: Russia 6, Algeria 3, Spain 3, Estonia 3, Mayotte 2, Iceland 2, 
 
 ## Time zones of states, counties and cities (time_zones_v6x)
 
-**377 rows had the wrong time zone, and 847 counties had none.** They now have the zone their own point falls in.
+**377 rows had the wrong time zone, and 847 counties had none.** They now have the zone their own point falls in, apart from the three rows named below.
 
 **29 of the 377 gave the wrong time of day.** Guam, American Samoa and the Northern Mariana Islands were on New York time. Mayotte, Réunion, French Polynesia and eight other French overseas territories were on Paris time. The Galápagos Islands had the time of the Ecuadorian mainland. These are 20 states and provinces, and 9 cities.
 
@@ -161354,7 +161354,9 @@ Rows by country: Russia 6, Algeria 3, Spain 3, Estonia 3, Mayotte 2, Iceland 2, 
 
 **Six countries listed zone names that no longer exist, or another country's zone.** Eleven names are corrected. Canada loses `America/Nipigon`, `America/Pangnirtung`, `America/Rainy_River`, `America/Thunder_Bay` and `America/Yellowknife`. Australia loses `Australia/Currie`, Mongolia `Asia/Choibalsan`, and Ukraine `Europe/Uzhgorod` and `Europe/Zaporozhye`. The zone that replaced each of these was already in the list. Kiribati now has `Pacific/Kanton` instead of `Pacific/Enderbury`, and Sint Maarten has `America/Lower_Princes` instead of `America/Anguilla`. If you stored one of the old names, most software still accepts it.
 
-**Where a state has several zones,** it takes the one its capital and most of its towns use.
+**Where a state has several zones,** it takes the one its capital and most of its towns use. That is why Coahuila in Mexico has `America/Monterrey`, although its middle lies in the area of `America/Matamoros`.
+
+**Two Canadian counties follow their main towns too,** because their point falls just inside a small neighbouring zone. Central Kootenay has `America/Vancouver`, like Nelson, Castlegar and Nakusp. Only Creston, next to the point, uses `America/Creston`. Minganie has `America/Toronto`, like its main town Havre-Saint-Pierre.
 
 **Left as they are.** Northern Vietnam keeps `Asia/Ho_Chi_Minh`, because that is the country's own zone name. Rows in disputed places are not in this change. 31 counties still have no time zone, because two zones overlap there or the place is disputed.
 
