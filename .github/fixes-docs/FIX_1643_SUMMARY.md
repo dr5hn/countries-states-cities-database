@@ -160954,3 +160954,41 @@ Four local names had a wrong capital letter and are corrected: Baillif, Anse-Ber
 | 162124 | Remire-Montjoly | Rémire-Montjoly → Remire-Montjoly | 97309 |
 
 The French translation follows the local name. A translation in another language changes only where it repeated the old spelling.
+
+## Links for 139 rows and 25 points (unlinked_v6x)
+
+139 rows had no Wikidata link and now have their own item. 25 rows had a point outside the place, and it moves onto the place itself.
+
+**Links.** These rows are spread over 26 countries: Iran 40, Bolivia 19, France 15, Honduras 10, Zimbabwe 6, United States 6, and 43 in 20 others. Each item has the row's name among its labels, lies in the same country, and is no more than 15 km from the row's point. No other row held any of these items.
+
+**Points.** Each new point is GeoNames' point for that place. A second source agrees: Wikidata's own point where it isn't a copy of GeoNames, an official list, or a boundary map.
+
+| Row | Moved | New point from |
+|---|---|---|
+| Pithoragarh, India (133464) | 46.5 km | [GeoNames 1259503](https://www.geonames.org/1259503) |
+| Teocaltiche, Mexico (142910) | 44.0 km | [GeoNames 3982034](https://www.geonames.org/3982034) |
+| Pherzawl, India (153525) | 36.8 km | [GeoNames 11875591](https://www.geonames.org/11875591) |
+| Eqlid, Iran (134856) | 36.0 km | [GeoNames 135355](https://www.geonames.org/135355) |
+| Mabuhay, Philippines (144218) | 31.0 km | [GeoNames 7443319](https://www.geonames.org/7443319) |
+| Maidan Shahr, Afghanistan (157059) | 30.0 km | [GeoNames 1456960](https://www.geonames.org/1456960) |
+| Jolfa, Iran (134898) | 27.1 km | [GeoNames 130081](https://www.geonames.org/130081) |
+| Siahkal, Iran (135055) | 24.6 km | [GeoNames 114489](https://www.geonames.org/114489) |
+| Chebiemit, Kenya (154645) | 24.6 km | [GeoNames 199771](https://www.geonames.org/199771) |
+| Kapcherop, Kenya (154646) | 22.4 km | [GeoNames 10345085](https://www.geonames.org/10345085) |
+| Osku, Iran (134992) | 21.3 km | [GeoNames 121781](https://www.geonames.org/121781) |
+| Shahbaz, Iran (150970) | 19.2 km | [GeoNames 140982](https://www.geonames.org/140982) |
+| Maku, Iran (134967) | 17.6 km | [GeoNames 125205](https://www.geonames.org/125205) |
+| Kashan, Iran (134935) | 17.3 km | [GeoNames 128476](https://www.geonames.org/128476) |
+| Provincia Pantaleón Dalence, Bolivia (9969) | 15.6 km | [GeoNames 3908591](https://www.geonames.org/3908591) |
+| Izeh, Iran (135093) | 14.6 km | [GeoNames 130697](https://www.geonames.org/130697) |
+| Nueva Frontera, Honduras (54148) | 14.1 km | [GeoNames 8062438](https://www.geonames.org/8062438) |
+| Asaluyeh, Iran (135103) | 12.7 km | [GeoNames 142857](https://www.geonames.org/142857) |
+| Lali, Iran (134945) | 11.9 km | [GeoNames 125938](https://www.geonames.org/125938) |
+| Chesoi, Kenya (154649) | 11.4 km | [GeoNames 199425](https://www.geonames.org/199425) |
+| Shazand, Iran (135044) | 10.4 km | [GeoNames 142567](https://www.geonames.org/142567) |
+| Southwest, Virgin Islands (US) (149580) | 8.3 km | [GeoNames 9252023](https://www.geonames.org/9252023) |
+| Meru, Malaysia (161579) | 6.4 km | [GeoNames 1732902](https://www.geonames.org/1732902) |
+| Tuzi, Montenegro (67372) | 5.8 km | [GeoNames 3188584](https://www.geonames.org/3188584) |
+| El Juncal, Honduras (53957) | 5.6 km | [GeoNames 3611481](https://www.geonames.org/3611481) |
+
+**What stays.** I checked 817 rows whose point couldn't be tested before, mostly because they had no usable item. 202 of those points were already fine. Most of the others stay as they are, because the evidence doesn't settle them.
