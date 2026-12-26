@@ -161547,7 +161547,7 @@ The row called London is only the City of London. Florida is the municipality in
 
 **127 wrong figures are now empty.** An official count shows that each one is wrong, but the office's terms don't clearly allow me to store the count. The largest are Punjab, Pakistan (190,000,000), Dar es Salaam, Tanzania (7,776,000), Montana, Bulgaria (1,137,233), Santo Domingo, Dominican Republic (1,029,110), Edo, Nigeria (1,000,000), Dodoma, Tanzania (765,179). By country: Azerbaijan 16, Malawi 13, Tanzania 12, Peru 8, Bhutan 7, Bulgaria 6, Cambodia 6, Timor-Leste 6, Dominican Republic 5, Sri Lanka 5, Tunisia 5, Angola 4, Iran 4, Turkey 4, Niger 3, Botswana 2, Chile 2, Costa Rica 2, Jordan 2, Nigeria 2, Saint Lucia 2, Uzbekistan 2, Cape Verde 1, Jamaica 1, Monaco 1, Morocco 1, Mozambique 1, Pakistan 1, Paraguay 1, Senegal 1, Suriname 1.
 
-**57 figures were right and only get their year.** By country: Nigeria 10, Guam 9, Palau 9, Namibia 6, The Bahamas 5, Philippines 4, Angola 2, Nauru 2, North Macedonia 2, Tanzania 2, Czech Republic 1, Dominican Republic 1, Guyana 1, Malta 1, Moldova 1, Russia 1.
+**57 figures were right and only get their year.** Each equals an official count exactly, and `SOURCES.txt` names the table I compared it with. By country: Nigeria 10, Guam 9, Palau 9, Namibia 6, The Bahamas 5, Philippines 4, Angola 2, Nauru 2, North Macedonia 2, Tanzania 2, Czech Republic 1, Dominican Republic 1, Guyana 1, Malta 1, Moldova 1, Russia 1.
 
 **What is still open.** 156 other states whose figure has no year are not settled yet and keep it.
 
