@@ -161402,7 +161402,7 @@ Corrected rows by country: United States 220, Argentina 29, Marshall Islands 25,
 | Maitland Municipality | New South Wales, Australia | 100,439 | 2025 | ABS |
 | Dhulian | West Bengal, India | 95,706 | 2011 | Census of India |
 
-The other 26 are smaller. By country: Australia 11, India 10, Philippines 6, Austria 3, Morocco 2, Canada 1, Czech Republic 1, Spain 1, Hungary 1, Poland 1, Slovenia 1.
+The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines 6, Austria 3, Morocco 2, Canada 1, Czech Republic 1, Spain 1, Hungary 1, Poland 1, Slovenia 1.
 
 **Rows for a whole council, district or province get the count of that whole area.** Halton in Ontario is the regional municipality, and Penrith is the City of Penrith council area.
 
