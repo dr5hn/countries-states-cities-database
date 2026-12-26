@@ -160014,3 +160014,27 @@ Every new item has the right class of unit, the right country and the row's name
 **Left alone.** Some points in disputed areas also lie outside their unit, such as Martuni (568), Famagusta (749), Oued Ed-Dahab (3319) and Peć (5690). I didn't change any of those. Skagabyggð (5602), Skorradalshreppur (5603) and Tálknafjarðarhreppur (5612) in Iceland have merged into a neighbour, so there's no current boundary to check their points against. Woqooyi Galbeed (5700) in Somalia keeps its item, because neither of the two candidates clearly covers the whole ISO region.
 
 The state_items_v6x ledger holds the proof for each row.
+
+## 1,992 more local names corrected (local_names2_v6x)
+
+1,992 places had a wrong local name. I replaced each one.
+
+| Place | Old local name | New local name |
+|---|---|---|
+| Kashan, Iran | است (means "is") | کاشان |
+| Jam, Iran | مربا (means "jam") | جم |
+| Haid, Austria | Menstruation | Haid |
+| Mabuhay, Philippines | Live | Mabuhay |
+| Alas, Timor-Leste | Infelizmente (means "unfortunately") | Alas |
+| Ada, United States | There is a county | Ada County |
+| Kariba, Zimbabwe | Caribbean | Kariba |
+| Trelew, Argentina | Treleo | Trelew |
+| Oulu, Finland | Oula | Oulu |
+
+Many look like a machine translation of the place name, like the first seven. Most of the others are misspelt, some only by a letter or two.
+
+By country: Iran 400, Philippines 308, Austria 108, Mexico 79, Netherlands 66, Czech Republic 58, Jersey 50, Germany 48, and 875 in 105 others.
+
+**Where the new names come from.** 1,348 are in both Wikidata and GeoNames, 366 only in GeoNames and 236 only in Wikidata. For the last 42 neither had one, so I used the row's own name. The ledger names the source for each row. In 52 rows a translation had the same error or was a wrong Persian spelling, so I fixed that too. 3 of those already had the right local name. Some of these places still have word-for-word translations in other languages, and I will fix those separately.
+
+**Left alone.** Rows in disputed areas, names that are right in another local language, such as Basque and Gaelic, and rows where I found no local spelling I could trust.
