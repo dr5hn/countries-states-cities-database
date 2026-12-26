@@ -161444,7 +161444,7 @@ The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines
 
 ## Translations in the wrong alphabet on 4,014 rows (city_alphabets_v6x)
 
-**4,693 translations on 4,014 rows were wholly or partly in Latin letters, in languages that don't use them.** They are in 133 countries, on 4,008 cities and 6 counties.
+**This corrects 4,693 translations on 4,014 rows that were wholly or partly in Latin letters, in languages that don't use them.** They are in 133 countries, on 4,008 cities and 6 counties.
 
 | Row | Place | Language | Old | What the old text said | New |
 |---|---|---|---|---|---|
@@ -161454,9 +161454,11 @@ The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines
 | 39752 | Ballan-Miré, France | Hindi | Ballan-कीचड़ | mud, for Miré | removed |
 | 82098 | Can-Avid, Philippines | Hindi | Can-शौकीन चावला | an avid fan, for Avid | removed |
 
-- **3,255 have a new value.** 3,173 use the place's own Wikidata label. I took off words such as "city" or "district" where most names in that country don't have them. 68 keep their own text and only lose a tag such as "[Fraccionamiento]". The other 14 were corrected one by one.
-- **1,438 are removed.** They are half translated, such as "Ballan-कीचड़", and I found no usable label. A missing translation is better than a wrong one.
+- **3,248 have a new value.** 3,166 use the place's own Wikidata label. I took off words such as "city" or "district" where most names in that country don't have them. 68 keep their own text and only lose a tag such as "[Fraccionamiento]". The other 14 were corrected one by one.
+- **1,445 are removed.** 1,416 are half translated, such as "Ballan-कीचड़", and I found no usable label. For the other 29 the only label belongs to another place or is wrong, such as the Hindi name of Delhi on Delingha. A missing translation is better than a wrong one.
+
+**This is a first batch, not all of them.** 16,020 more values on 10,209 rows still have Latin letters. 12,994 are exactly the place's own name, such as "Fuentes de Oñoro" in Arabic, and 1,637 are another Latin spelling of it or a similar text. 1,389 mix both alphabets, and 1,365 of those only for an initial, a number or a name in brackets. Of all 16,020, 1,671 have no Wikidata link, 234 are in the places I left out, and for the rest I found no label I could use. A name in its own spelling is a gap, but it isn't wrong about the place, so I kept it. A half translated one can say something false, so I removed those that held a whole Latin word. 24 of that kind are still there: 17 in the places I left out, and 7 that need a closer look.
 
 By language: Hindi 2,275, Russian 1,018, Chinese 347, Arabic 242, Korean 236, Persian 230, Ukrainian 218, Japanese 127.
 
-**How I checked.** Every new value was compared with the sound of the place's name, except the Chinese ones, which were all read. About a third of all values were read one by one, starting with the ones that sounded least alike. The rest passed only the automatic check, so a few weak labels may be left. Places in disputed territories, India, Morocco and Ukraine are not in this change.
+**How I checked.** Every new value was compared with the sound of the place's name, except the Chinese ones, which were all read. About a third of all values were read one by one, starting with the ones that sounded least alike. I also compared the new values, except the Chinese ones, with the names of every country and every city of a million people, to find labels that belong to another place. The rest passed only the automatic check, so a few weak labels may be left. Places in disputed territories, India, Morocco and Ukraine are not in this change.
