@@ -161523,3 +161523,32 @@ Jarque de Moncayo still shows two people more than its municipality, because Spa
 **Four places in Taiwan get the interior ministry's count for September 2026:** Taichung 2,866,367, Tainan 1,845,313, Changhua 1,200,447, Miaoli 529,012. Two of them showed a figure that was far too low, and two had none.
 
 **Left as they are:** Gulu and Mbarara in Uganda and Verdun-sur-le-Doubs in France, where the wider area is the wrong comparison. Other cities also show more people than a wider area whose own figure has no year. There the wider area's figure is often the wrong one, so I'm checking those first.
+
+## Second round of state and province populations (state_populations2_v6x)
+
+**248 states and provinces get their official population and its year.** 194 of them were out by more than double, often because they showed only their main town.
+
+| Place | Was | Now |
+|---|---:|---:|
+| Florida, Puerto Rico | 23,372,215 | 11,371 (2025) |
+| London, United Kingdom | 9,089,736 | 15,631 (2025) |
+| Moscow, Russia | 13,010,112 | 7,231,068 (2015) |
+| Lesser Poland, Poland | 9,000,000 | 3,428,677 (2026) |
+| Krasnodar, Russia | 744,995 | 5,453,329 (2015) |
+| Rostov, Russia | 1,089,261 | 4,242,080 (2015) |
+| Stavropol, Russia | 398,539 | 2,799,473 (2015) |
+| Chelyabinsk, Russia | 1,130,132 | 3,497,274 (2015) |
+| Kemerovo, Russia | 532,981 | 2,724,990 (2015) |
+| Samara, Russia | 1,164,685 | 3,212,676 (2015) |
+
+By country: Italy 61, Lithuania 41, Russia 38, North Macedonia 12, Switzerland 12, Malta 11, Luxembourg 9, Estonia 8, Thailand 8, Japan 5, Hungary 4, Kazakhstan 4, Slovakia 4, Ireland 3, Liechtenstein 3, Romania 3, United Kingdom 3, Belgium 2, Latvia 2, Poland 2, Serbia 2, Sweden 2, Austria 1, Croatia 1, Greece 1, Liberia 1, Montenegro 1, Portugal 1, Puerto Rico 1, Spain 1, Uganda 1.
+
+The row called London is only the City of London. Florida is the municipality in Puerto Rico. Russia's counts are from 1 January 2015, the newest open table I have, and Krasnodar's includes Sirius, which has been run separately since. Thailand's are preliminary results of the 2025 census. Italy's are the provisional figures for 1 January 2026, added up from the municipalities of each province on today's borders.
+
+**127 wrong figures are now empty.** An official count shows that each one is wrong, but the office's terms don't clearly allow me to store the count. The largest are Punjab, Pakistan (190,000,000), Dar es Salaam, Tanzania (7,776,000), Montana, Bulgaria (1,137,233), Santo Domingo, Dominican Republic (1,029,110), Edo, Nigeria (1,000,000), Dodoma, Tanzania (765,179). By country: Azerbaijan 16, Malawi 13, Tanzania 12, Peru 8, Bhutan 7, Bulgaria 6, Cambodia 6, Timor-Leste 6, Dominican Republic 5, Sri Lanka 5, Tunisia 5, Angola 4, Iran 4, Turkey 4, Niger 3, Botswana 2, Chile 2, Costa Rica 2, Jordan 2, Nigeria 2, Saint Lucia 2, Uzbekistan 2, Cape Verde 1, Jamaica 1, Monaco 1, Morocco 1, Mozambique 1, Pakistan 1, Paraguay 1, Senegal 1, Suriname 1.
+
+**57 figures were right and only get their year.** Each equals an official count exactly, and `SOURCES.txt` names the table I compared it with. By country: Nigeria 10, Guam 9, Palau 9, Namibia 6, The Bahamas 5, Philippines 4, Angola 2, Nauru 2, North Macedonia 2, Tanzania 2, Czech Republic 1, Dominican Republic 1, Guyana 1, Malta 1, Moldova 1, Russia 1.
+
+**What is still open.** 156 other states whose figure has no year are not settled yet and keep it.
+
+The state_populations2_v6x ledger links the official table for each row.
