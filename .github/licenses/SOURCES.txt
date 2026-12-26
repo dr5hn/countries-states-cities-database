@@ -5258,3 +5258,9 @@ Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/public
 English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): article titles only, no article text. Credit: Wikipedia contributors. Field: name, on the 33 renamed rows.
 Insee, Code officiel géographique 2026, https://www.insee.fr/fr/metadonnees/geographie/commune/97603-bandrele (Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence/): the local name of Bandrélé. Credit: Source : Insee.
 Changes by CSC: words such as "Province" taken off; where an item has no label in a language, the corrected name is used.
+
+time_zones_v6x — time zones of 1,230 countries, states, counties and cities
+Fields: timezone, and timezones on country rows. The rows are listed in .github/fixes-docs/ledgers/time_zones_v6x.jsonl.
+timezone-boundary-builder 2026e, https://github.com/evansiroky/timezone-boundary-builder/releases/tag/2026e (Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors, https://www.openstreetmap.org/copyright: the zone at each row's own point.
+IANA time zone database, https://www.iana.org/time-zones (public domain): zones by country.
+Changes by CSC: each row's point was matched to a zone; where a state or county has several zones, the one most of its towns use.

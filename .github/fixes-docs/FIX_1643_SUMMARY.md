@@ -161337,3 +161337,25 @@ The local name is corrected on 9 of these rows. 313 translations that repeated t
 Rows by country: Russia 6, Algeria 3, Spain 3, Estonia 3, Mayotte 2, Iceland 2, North Macedonia 1, Hungary 1, Panama 1, Poland 1, Chile 1, Qatar 1, Peru 1, Grenada 1, New Zealand 1, Puerto Rico 1, Philippines 1, Paraguay 1, Burkina Faso 1, Sao Tome and Principe 1.
 
 **Three more rows get only their local name corrected.** In Azerbaijani, Qubadli is written Qubadlı and Agdam is written Ağdam. The commune of Bandrélé in Mayotte is Bandrele in the official list of the French statistics office (INSEE). Their main names stay.
+
+## Time zones of states, counties and cities (time_zones_v6x)
+
+**377 rows had the wrong time zone, and 847 counties had none.** They now have the zone their own point falls in.
+
+**29 of the 377 gave the wrong time of day.** Guam, American Samoa and the Northern Mariana Islands were on New York time. Mayotte, Réunion, French Polynesia and eight other French overseas territories were on Paris time. The Galápagos Islands had the time of the Ecuadorian mainland. These are 20 states and provinces, and 9 cities.
+
+**The other 348 show the right time today, but under another area's name.** The counties of Michigan had `America/New_York` instead of `America/Detroit`, for example. That matters for older dates, and if the rules of one area change.
+
+| | Corrected | Filled |
+|---|---|---|
+| States and provinces | 117 | 0 |
+| Counties | 232 | 847 |
+| Cities | 28 | 0 |
+
+**Six countries listed zone names that no longer exist, or another country's zone.** Eleven names are corrected. Canada loses `America/Nipigon`, `America/Pangnirtung`, `America/Rainy_River`, `America/Thunder_Bay` and `America/Yellowknife`. Australia loses `Australia/Currie`, Mongolia `Asia/Choibalsan`, and Ukraine `Europe/Uzhgorod` and `Europe/Zaporozhye`. The zone that replaced each of these was already in the list. Kiribati now has `Pacific/Kanton` instead of `Pacific/Enderbury`, and Sint Maarten has `America/Lower_Princes` instead of `America/Anguilla`. If you stored one of the old names, most software still accepts it.
+
+**Where a state has several zones,** it takes the one its capital and most of its towns use.
+
+**Left as they are.** Northern Vietnam keeps `Asia/Ho_Chi_Minh`, because that is the country's own zone name. Rows in disputed places are not in this change. 31 counties still have no time zone, because two zones overlap there or the place is disputed.
+
+Corrected rows by country: United States 220, Argentina 29, Marshall Islands 25, Ukraine 25, Mongolia 17, Mexico 11, France 11, Uzbekistan 8, Australia 5, Kazakhstan 4, Malaysia 4, Russia 3, Bonaire, Sint Eustatius and Saba 3, Canada 2, Indonesia 2, Chile 2, Norway 1, Kiribati 1, Portugal 1, Ecuador 1, United States Minor Outlying Islands 1, Greenland 1. Filled counties: Australia 540, Canada 159, Ukraine 126, China 22.
