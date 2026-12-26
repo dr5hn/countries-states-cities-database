@@ -608,7 +608,7 @@ France uses Insee's Code officiel géographique (COG 2026) for the current legal
 | Quartier | `section` | `quartier` | Parent's level + 1 |
 | Inhabited named place | `locality` | `lieu-dit habité` | Parent's level + 1 |
 
-Communes in overseas collectivities without departments and arrondissements, such as Nouméa in New Caledonia, stay unclassified until an overseas level model is documented.
+The communes of Guadeloupe, Martinique, French Guiana and Réunion, which have their own country rows (GP, MQ, GF, RE), are `municipality / commune` with no level yet. Communes in overseas collectivities without departments and arrondissements, such as Nouméa in New Caledonia, stay unclassified until an overseas level model is documented.
 
 A commune déléguée or associée links by `parent_id` to its COG `COMPARENT` commune where that commune has an independently proved CSC row. An unresolved parent remains null. A former commune keeps its own identity and population; a code reused by a successor does not transfer the successor's class or population.
 
