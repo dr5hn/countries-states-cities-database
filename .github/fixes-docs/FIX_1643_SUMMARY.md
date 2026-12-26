@@ -161145,3 +161145,14 @@ The others were cut short ("Nzérékor" for Nzérékoré), had broken capitals (
 **One link.** Kwun Tong in Hong Kong pointed at the neighbourhood of that name. It now points at the district.
 
 Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 20, Malawi 18, Hong Kong S.A.R. 18, Guinea 17, Slovenia 16, Poland 14, Finland 13, Iceland 13, and 440 in 127 others.
+
+## American county rows and missing populations (us_county_rows_v6x)
+
+72 American county rows had no local name, time zone or translations, and no Wikidata link. They include San Francisco, the Bronx and Manhattan's New York County, Virginia's independent cities and Connecticut's planning regions.
+
+- All 72 now have a local name and a time zone.
+- 71 have translations, 1,067 in all. For an independent city they are the ones its city row already uses. For the others they are Wikidata's names. I left out the ones that translate the words instead of the name.
+- 15 have a Wikidata link. I matched each by its official Census county code. The items of the other 57 are already on a city row, so those stay without a link for now.
+- Wrangell in Alaska had the item of City View, a village in South Carolina. I removed it.
+
+**Populations.** 32 places that had no population now have the official count of exactly that place, with its year: 22 towns in India (2011 census), 7 municipalities in Puerto Rico (2020 census), one province in Morocco (2024 census), Teresópolis district in Brazil (2022 census) and Warsaw's Wola district (June 2026). For the Indian towns it is the town's own count, without the settlements around it.
