@@ -160015,9 +160015,9 @@ Every new item has the right class of unit, the right country and the row's name
 
 The state_items_v6x ledger holds the proof for each row.
 
-## 1,768 more local names corrected (local_names2_v6x)
+## 1,992 more local names corrected (local_names2_v6x)
 
-1,768 places had a wrong local name. I replaced each one.
+1,992 places had a wrong local name. I replaced each one.
 
 | Place | Old local name | New local name |
 |---|---|---|
@@ -160033,8 +160033,8 @@ The state_items_v6x ledger holds the proof for each row.
 
 Many look like a machine translation of the place name, like the first seven. Most of the others are misspelt, some only by a letter or two.
 
-By country: Philippines 308, Iran 178, Austria 108, Mexico 79, Netherlands 66, Czech Republic 58, Jersey 50, Germany 48, and 873 in 105 others.
+By country: Iran 400, Philippines 308, Austria 108, Mexico 79, Netherlands 66, Czech Republic 58, Jersey 50, Germany 48, and 875 in 105 others.
 
-**Where the new names come from.** 1,186 are in both Wikidata and GeoNames, 342 only in GeoNames and 198 only in Wikidata. For the last 42 neither had one, so I used the row's own name. The ledger names the source for each row. In 40 rows a translation had the same error or was a wrong Persian spelling, so I fixed that too. 3 of those already had the right local name.
+**Where the new names come from.** 1,348 are in both Wikidata and GeoNames, 366 only in GeoNames and 236 only in Wikidata. For the last 42 neither had one, so I used the row's own name. The ledger names the source for each row. In 52 rows a translation had the same error or was a wrong Persian spelling, so I fixed that too. 3 of those already had the right local name. Some of these places still have word-for-word translations in other languages, and I will fix those separately.
 
 **Left alone.** Rows in disputed areas, names that are right in another local language, such as Basque and Gaelic, and rows where I found no local spelling I could trust.
