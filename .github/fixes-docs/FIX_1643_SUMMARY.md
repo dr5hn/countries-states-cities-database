@@ -161025,3 +161025,96 @@ Most of the Turkish ones had lost the dotless ı, for example "Hirvatistan" for 
 **Links (3).** Réunion pointed at a disambiguation page. Pitcairn and Saint Helena pointed at the single island, and now point at the whole territory that the ISO code covers.
 
 **Nationality (2).** "Verdean" is now "Cape Verdean", and "Albanian" loses a space at the end.
+
+## Spelling of 413 place names (city_names_v6x)
+
+413 places had a name or local name with broken capitals, a misspelling, or in a few cases a machine translation. Examples are "MellaU" for Mellau in Austria, "Poggio A Caiano" for Poggio a Caiano in Italy, "Guajará Mirim" for Guajará-Mirim in Brazil and "Oyster bay" for Baie aux Huîtres in Mauritius.
+
+**How I checked.** In Austria, Italy and Brazil, 139 rows now use the official list's spelling, matched by the municipality code on the row's Wikidata item. I kept our spelling where the place's own Wikipedia uses it, and kept "Sankt" written out in Austria. For 241 rows the spelling comes from the row's own Wikidata item. For the other 33, the local name was broken or shortened, and it now matches the row's own name.
+
+**Main names that change (78).** The other 335 rows change only in `native` or its copies.
+
+| Row | Country | Name |
+|---|---|---|
+| 11022 | Brazil | CanaBrava do Norte → Canabrava do Norte |
+| 11226 | Brazil | Ceará Mirim → Ceará-Mirim |
+| 11383 | Brazil | Conquista D'oeste → Conquista d'Oeste |
+| 11717 | Brazil | Ererê → Ereré |
+| 11865 | Brazil | Fortaleza do Tabocão → Tabocão |
+| 11980 | Brazil | Governador Dix Sept Rosado → Governador Dix-Sept Rosado |
+| 12019 | Brazil | Guajará Mirim → Guajará-Mirim |
+| 12182 | Brazil | Igarapé Açu → Igarapé-Açu |
+| 12184 | Brazil | Igarapé Miri → Igarapé-Miri |
+| 12629 | Brazil | Ji Paraná → Ji-Paraná |
+| 12804 | Brazil | Lauro Muller → Lauro Müller |
+| 13171 | Brazil | Mojuí Dos Campos → Mojuí dos Campos |
+| 13675 | Brazil | Pariquera Açu → Pariquera-Açu |
+| 13715 | Brazil | Pau D'arco do Piauí → Pau d'Arco do Piauí |
+| 14632 | Brazil | Santo Antônio do Leverger → Santo Antônio de Leverger |
+| 15520 | Brazil | Varjão de MInas → Varjão de Minas |
+| 15642 | Brazil | Xique Xique → Xique-Xique |
+| 142980 | Brazil | São Luís → São Luiz do Anauá |
+| 58750 | Italy | Poggio A Caiano → Poggio a Caiano |
+| 59028 | Italy | Prato Allo Stelvio → Prato allo Stelvio |
+| 59417 | Italy | Riva Presso Chieri → Riva presso Chieri |
+| 59457 | Italy | Robecchetto Con Induno → Robecchetto con Induno |
+| 59468 | Italy | Rocca De' Baldi → Rocca de' Baldi |
+| 59601 | Italy | Ronco All'Adige → Ronco all'Adige |
+| 59976 | Italy | San Giorgio la Molara → San Giorgio La Molara |
+| 59981 | Italy | San Giovanni A Piro → San Giovanni a Piro |
+| 60103 | Italy | San Maurizio D'Opaglio → San Maurizio d'Opaglio |
+| 60117 | Italy | San Michele All'Adige → San Michele all'Adige |
+| 60270 | Italy | San Vincenzo la Costa → San Vincenzo La Costa |
+| 60278 | Italy | San Vito Sullo Ionio → San Vito sullo Ionio |
+| 60333 | Italy | Sant'Alessio Con Vialone → Sant'Alessio con Vialone |
+| 60353 | Italy | Sant'Angelo A Cupolo → Sant'Angelo a Cupolo |
+| 60354 | Italy | Sant'Angelo A Fasanella → Sant'Angelo a Fasanella |
+| 60355 | Italy | Sant'Angelo A Scala → Sant'Angelo a Scala |
+| 60372 | Italy | Sant'Angelo le Fratte → Sant'Angelo Le Fratte |
+| 60457 | Italy | Santa Maria A Vico → Santa Maria a Vico |
+| 61377 | Italy | Torre le Nocelle → Torre Le Nocelle |
+| 61756 | Italy | Vaprio D'Agogna → Vaprio d'Agogna |
+| 61762 | Italy | Varano De' Melegari → Varano de' Melegari |
+| 61871 | Italy | Vertemate Con Minoprio → Vertemate con Minoprio |
+| 136094 | Italy | Boffalora Sopra Ticino → Boffalora sopra Ticino |
+| 136816 | Italy | Capriati A Volturno → Capriati a Volturno |
+| 137236 | Italy | Castelletto Sopra Ticino → Castelletto sopra Ticino |
+| 137373 | Italy | Castrignano De' Greci → Castrignano de' Greci |
+| 137423 | Italy | Cavaria Con Premezzo → Cavaria con Premezzo |
+| 137570 | Italy | Cerrina → Cerrina Monferrato |
+| 138100 | Italy | Costa di Serina → Costa Serina |
+| 138558 | Italy | Fiè Allo Sciliar → Fiè allo Sciliar |
+| 138602 | Italy | Fontaneto D'Agogna → Fontaneto d'Agogna |
+| 138688 | Italy | Fragneto L'Abate → Fragneto l'Abate |
+| 139431 | Italy | Lecce Nei Marsi → Lecce nei Marsi |
+| 140584 | Italy | Montorio Nei Frentani → Montorio nei Frentani |
+| 140631 | Italy | Morra de Sanctis → Morra De Sanctis |
+| 140913 | Italy | Oltre Il Colle → Oltre il Colle |
+| 1868 | Austria | Drassburg → Draßburg |
+| 1999 | Austria | Fliess → Fließ |
+| 2140 | Austria | Grossgmain → Großgmain |
+| 2141 | Austria | Grosshöflein → Großhöflein |
+| 2142 | Austria | Grosspetersdorf → Großpetersdorf |
+| 2143 | Austria | Grossraming → Großraming |
+| 2148 | Austria | Groß-Gerungs → Groß Gerungs |
+| 2552 | Austria | Lassnitzhöhe → Laßnitzhöhe |
+| 3380 | Austria | Schlüsslberg → Schlüßlberg |
+| 3456 | Austria | Sigless → Sigleß |
+| 3471 | Austria | Sooss → Sooß |
+| 3482 | Austria | St Anton am Arlberg → St. Anton am Arlberg |
+| 3545 | Austria | Strasswalchen → Straßwalchen |
+| 3771 | Austria | Weissenbach am Lech → Weißenbach am Lech |
+| 3773 | Austria | Weisskirchen an der Traun → Weißkirchen an der Traun |
+| 2146 | Austria | Groß-Engersdorf → Großengersdorf |
+| 7577 | Australia | Tumbi Vmbi → Tumbi Umbi |
+| 77199 | Nicaragua | LLano de La Cruz → Llano de La Cruz |
+| 87031 | Poland | Miedzno → Miedźno |
+| 149265 | China | XuZhou → Xuzhou |
+| 149270 | China | HuaiAn → Huai'an |
+| 104398 | Slovakia | HrochoťSlovakia → Hrochoť |
+| 151082 | Spain | Páramo O → O Páramo |
+| 11257 | India | MAUGANJ → Mauganj |
+
+Rows by country: Austria 90, Italy 40, Philippines 32, Brazil 27, Romania 26, Poland 24, Mexico 22, United States 21, Germany 20, Switzerland 17, Australia 14, Czech Republic 10, and 70 in 40 others.
+
+A translation changes only where it repeated the old spelling or had the same broken capitals.
