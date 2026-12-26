@@ -160830,3 +160830,17 @@ All 1,412 rows, with both sources for each, are in the shifted_points_v6x ledger
 | Korostyshiv Raion, Ukraine (109803) | none | Korostyshiv Raion, former raion of Ukraine, [Q2995775](https://www.wikidata.org/wiki/Q2995775) |
 | Luhyny Raion, Ukraine (109942) | none | Luhyny Raion, former raion of Ukraine, [Q2620746](https://www.wikidata.org/wiki/Q2620746) |
 | South Nutfield, United Kingdom (51362) | none | South Nutfield, village, [Q24637509](https://www.wikidata.org/wiki/Q24637509) |
+
+## French overseas communes: class on 112 rows and 2023 population on 107 (fr_overseas_v6x)
+
+The communes of Guadeloupe, Martinique, French Guiana and Réunion now have the same type as communes in mainland France, and 107 rows get an official population they never had.
+
+**The type.** 112 rows become `municipality` with the local type `commune`. `level` stays empty, because the rules do not yet say how to count levels in these territories. Until now they were a mix of `city`, `capital`, `adm3`, `adm4` and `locality`, and all 22 in French Guiana had no type.
+
+**The population.** 107 rows had none, among them Saint-Denis, Saint-Paul, Saint-Pierre and Le Tampon. They get INSEE's 2023 count of residents (population municipale) with the year: 31 in Guadeloupe, 30 in Martinique, 22 in French Guiana, 22 in Réunion, 2 in Saint Pierre and Miquelon.
+
+**How I matched them.** INSEE's list has 32 communes in Guadeloupe, 34 in Martinique, 22 in French Guiana and 24 in Réunion, and so does this database. Every name matches one to one, and each row's Wikidata item carries the same INSEE code.
+
+**What stays.** Seven rows already hold a different figure with no year, and I left those alone. The two communes of Saint-Pierre and Miquelon get a population but no type change, because TYPE_FIELD.md leaves collectivities without departments unclassified for now.
+
+Four local names had a wrong capital letter and are corrected: Baillif, Anse-Bertrand and Saint-Joseph (Martinique and Réunion).
