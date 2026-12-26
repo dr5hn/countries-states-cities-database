@@ -161361,3 +161361,24 @@ Rows by country: Russia 6, Algeria 3, Spain 3, Estonia 3, Mayotte 2, Iceland 2, 
 **Left as they are.** Northern Vietnam keeps `Asia/Ho_Chi_Minh`, because that is the country's own zone name. Rows in disputed places are not in this change. 31 counties still have no time zone, because two zones overlap there or the place is disputed.
 
 Corrected rows by country: United States 220, Argentina 29, Marshall Islands 25, Ukraine 25, Mongolia 17, Mexico 11, France 11, Uzbekistan 8, Australia 5, Kazakhstan 4, Malaysia 4, Russia 3, Bonaire, Sint Eustatius and Saba 3, Canada 2, Indonesia 2, Chile 2, Norway 1, Kiribati 1, Portugal 1, Ecuador 1, United States Minor Outlying Islands 1, Greenland 1. Filled counties: Australia 540, Canada 159, Ukraine 126, China 22.
+
+## Five places in Uruguay and five Wikidata links (small_fixes2_v6x)
+
+**Eight places move to where they really are, and five rows get the right Wikidata link.** That is 10 rows in all.
+
+**Five places in Uruguay** were 4 to 13 km away from their own spot. They take the point the national statistics office (INE) gives them. GeoNames has four of them within 2 km of that point. The fifth, Cuchilla Verde, is a locality of the 2023 census, and INE's 1963 list puts it in the same spot.
+
+| Place | Moves by |
+|---|---|
+| El Aguila | 13.3 km |
+| Nuevo Paysandu | 9.9 km |
+| Colonia Española | 5.6 km |
+| Cuchilla Verde | 4.9 km |
+| Ahogados | 3.5 km |
+
+**Three towns sat at the middle of their district or province.**
+- Kangpokpi in India moves 118 km, and gets a Wikidata link. It had none.
+- Tan-Tan in Morocco moves 39 km. It held the link of Tan-Tan Province.
+- Tata in Morocco moves 16 km. It held the link of Tata Province.
+
+**Two links belonged to another place.** Bagheyn in Iran held a village in Jask, about 500 km away. Jaljūlya in Israel held Jaffa.
