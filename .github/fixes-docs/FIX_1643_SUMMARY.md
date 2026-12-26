@@ -161267,3 +161267,13 @@ The city_populations_v6x ledger holds the finding for each row.
 | Tata | Tata |
 
 Morocco's 2024 census register lists each one there, and OpenStreetMap's boundaries put every point inside the new province and none inside Assa-Zag. Only the province changes, not a name, point or country.
+
+## Local names of 45 more states and 2 countries (state_natives2_v6x)
+
+**45 more states and provinces get their correct local name.** Some of them are in places where the territory or the name is disputed, such as Cyprus, Jerusalem and the districts around Karabakh. Only the local name changes: Greek in Cyprus, Hebrew in Israel and Azerbaijani in Azerbaijan. No main name, country, code or border changes.
+
+Several of the old names were ordinary words. In Mayotte, Sada read "Maintenant" ("now") and Pamandzi read "En ville" ("in town").
+
+**Three country rows.** North Korea's local name is now the one used there, 조선. Israel's loses its vowel marks, and Kosovo gets the ten translations it was missing. Nothing else on these rows changes.
+
+States and provinces by country: Mayotte 9, Azerbaijan 8, Montenegro 6, Cyprus 6, Israel 6, Guyana 4, Ethiopia 1, Belgium 1, Italy 1, Russia 1, Pakistan 1, France 1.
