@@ -160282,3 +160282,187 @@ By country: United States 196, Germany 83, Austria 77, India 65, Netherlands 62,
 **What replaces them.** 922 now use the place's own Wikidata label. 1,333 use the place's name, because Wikidata has no label in that language that fits. That is only done for languages written in the Latin alphabet. The other 685 are in languages such as Russian, Hindi or Arabic and had no usable label, so I removed them. A missing translation is better than a wrong one.
 
 **How I found them.** I listed the places where a translation looks unlike the name and Wikidata does not use it, and every value on that list was read before anything changed. Places outside the list can still have the same fault. Places in disputed areas are left as they are.
+
+## 136 rows linked to their own place on Wikidata (far_links_v6x)
+
+164 rows were linked to the Wikidata item of a different place, usually one with the same or a similar name, or of the district around them. Another 2 had no item. 136 rows have the right item now, and 30 lose a wrong one.
+
+**Some examples.** Sollentuna in Sweden was linked to Sollefteå, Biel in Switzerland to Biberist, Fribourg to Frenkendorf, and Shushary in Saint Petersburg to a district in Siberia. 97 of the wrong items were 100 km away or more.
+
+**How I found them.** I compared each row's point with the point of its item and went through about 500 rows where the two are at least 10 km apart. Most of the others are right: the item is the district around the town, or only one of the two points is rough. Rows whose own point looks wrong are not changed here. Those come in a separate fix.
+
+**30 rows get no item.** I found none for the right place, or another row already has it.
+
+| Row | Item it had | What that item was |
+|---|---|---|
+| Departamento de Albardón, Argentina (821) | Capital Department | A department of Salta, 777 km away; row 644 has Albardón's item |
+| Ndom, Cameroon (19234) | Ndom | Another commune called Ndom, 139 km away |
+| Pöhl, Germany (28414) | Pähl | Pähl in Bavaria, 288 km away |
+| Bamor Kalan, India (58122) | Bamor | Bamor in Morena, 162 km away |
+| Bandia, India (147580) | Bandia | A village in Uttarakhand, 1,238 km away |
+| Gandhi Nagar, India (132045) | Gandhinagar | Gandhi Nagar in Vellore, 121 km away |
+| Indergarh, India (132164) | Indergarh | Indergarh in Madhya Pradesh, 158 km away |
+| Kotwa, India (132611) | Kotwa | Kotwa in Uttar Pradesh, 330 km away |
+| Mattur, India (133091) | Mattur | Mattur in Karnataka, 488 km away |
+| Nabagram, India (142033) | Nabagram | Nabagram in Murshidabad, 216 km away |
+| Pasan, India (133375) | Pasan | Pasan in Madhya Pradesh, 43 km away |
+| Pennathur, India (133408) | Pennathur | Pennathur in Vellore, 68 km away |
+| Ramapuram, India (133712) | Ramapuram | Ramapuram near Tada, 309 km away |
+| Sagar, India (134061) | Sagar division | The whole division; row 133826 Saugor is the same city |
+| Saitlaw, India (134063) | Saitual | The town of Saitual, 50 km away |
+| Mercato, Italy (140076) | Mercato | A quarter of Naples, 58 km away |
+| Majengo, Kenya (154635) | Majengo | A neighbourhood of Mombasa, 727 km away |
+| Balibago, Philippines (81467) | Balibago | A barangay in Angeles City, 138 km away |
+| Liberty, Philippines (143988) | Liberty | Liberty in South Cotabato |
+| San Pedro, Philippines (84587) | Q75933 | San Pedro in Laguna, 558 km away |
+| Tagum, Philippines (144307) | Tagum | The city of Tagum in Davao del Norte, 331 km away |
+| Tocok, Philippines (85156) | Tocok | Another barangay called Tocok, 45 km away |
+| Nogayskiy Rayon, Russia (100190) | Nogaysky District | A district in Karachay-Cherkessia, 322 km away; county row 9599 has the right item |
+| Skuratovskiy, Russia (101394) | Skovorodinsky District | A district in Amur Oblast, 5,629 km away |
+| Zhulebino, Russia (102746) | Zhukovsky District | A district in Kaluga Oblast, 101 km away |
+| Catllar, Spain (151919) | Catllar | The French village of Catllar, 186 km away; row 203547 is the same place |
+| Karantaba, The Gambia (52265) | Q1728955 | The Karantaba in Lower River, 58 km away, which row 52264 also has |
+| Tynne, Ukraine (110642) | Tinne | A village in Sarny Raion, 74 km away |
+| Butte-Silver Bow (Balance), United States (113128) | Butte County | A county in South Dakota, 718 km away; row 113123 has Butte's item |
+| Tanglewilde, United States (127416) | Tangipahoa Parish | Tangipahoa Parish in Louisiana |
+
+**The 136 rows with a new item.**
+
+| Row | Was | Distance | Now |
+|---|---|---|---|
+| Departamento de Independencia, Argentina (910) | Independencia | 776 km | [Q1190620](https://www.wikidata.org/wiki/Q1190620) |
+| Basen, Armenia (352) | Musayelyan | 27 km | [Q2642813](https://www.wikidata.org/wiki/Q2642813) |
+| Rockdale, Australia (7042) | City of Rockdale | 11 km | [Q3400385](https://www.wikidata.org/wiki/Q3400385) |
+| Əhmədbəyli, Azerbaijan (8214) | Əhmədbəyli | 80 km | [Q8083751](https://www.wikidata.org/wiki/Q8083751) |
+| Tsirang, Bhutan (15727) | Trongsa | 67 km | [Q728922](https://www.wikidata.org/wiki/Q728922) |
+| Bolivar, Bolivia (9836) | Bolívar Province | 58 km | [Q891707](https://www.wikidata.org/wiki/Q891707) |
+| Okinawa Número Uno, Bolivia (9890) | Okinawa Uno Municipality | 11 km | [Q1319313](https://www.wikidata.org/wiki/Q1319313) |
+| Provincia Sajama, Bolivia (9977) | Nor Carangas Province | 76 km | [Q1425459](https://www.wikidata.org/wiki/Q1425459) |
+| Kampong Chhnang, Cambodia (64945) | Kampong Cham Municipality | 91 km | [Q1048147](https://www.wikidata.org/wiki/Q1048147) |
+| Vilcún, Chile (19126) | Vilcún | 52 km | [Q23660600](https://www.wikidata.org/wiki/Q23660600) |
+| Chang'an, China (158773) | Chang'an | 19 km | [Q1061858](https://www.wikidata.org/wiki/Q1061858) |
+| Puerto Guzmán, Colombia (21243) | Puerto Guzmán | 20 km | [Q23717758](https://www.wikidata.org/wiki/Q23717758) |
+| San Cristóbal, Colombia (21350) | San Cristóbal | 61 km | [Q31843769](https://www.wikidata.org/wiki/Q31843769) |
+| San José de la Montaña, Colombia (21366) | San José | 636 km | [Q1655028](https://www.wikidata.org/wiki/Q1655028) |
+| Sopetrán, Colombia (21476) | Sonsón | 102 km | [Q1525131](https://www.wikidata.org/wiki/Q1525131) |
+| Ubalá, Colombia (21565) | Ubalá | 111 km | [Q23681487](https://www.wikidata.org/wiki/Q23681487) |
+| Aserrí, Costa Rica (21646) | Aserrí Canton | 14 km | [Q3624939](https://www.wikidata.org/wiki/Q3624939) |
+| San Ramón, Costa Rica (21770) | San Ramón Canton | 20 km | [Q535835](https://www.wikidata.org/wiki/Q535835) |
+| Hradištko, Czech Republic (22415) | Hradišťko | 22 km | [Q1295587](https://www.wikidata.org/wiki/Q1295587) |
+| Kangasniemi, Finland (38821) | Kangaslampi | 90 km | [Q1025714](https://www.wikidata.org/wiki/Q1025714) |
+| Brunn, Germany (24359) | Brunn | 500 km | [Q31923143](https://www.wikidata.org/wiki/Q31923143) |
+| Heimbach, Germany (26006) | Heimbach | 78 km | [Q32055806](https://www.wikidata.org/wiki/Q32055806) |
+| Petershagen, Germany (28265) | Petershagen | 86 km | [Q133888279](https://www.wikidata.org/wiki/Q133888279) |
+| Rhede, Germany (28602) | Rhede | 142 km | [Q654138](https://www.wikidata.org/wiki/Q654138) |
+| Schwabhausen, Germany (29041) | Schwabenheim | 295 km | [Q512162](https://www.wikidata.org/wiki/Q512162) |
+| Schülp, Germany (29137) | Schöppingen | 286 km | [Q666297](https://www.wikidata.org/wiki/Q666297) |
+| Begoro, Ghana (52163) | Bechem | 198 km | [Q4880592](https://www.wikidata.org/wiki/Q4880592) |
+| Kileler, Greece (154217) | Kileler Municipality | 1 km | [Q18647966](https://www.wikidata.org/wiki/Q18647966) |
+| Azacualpa, Honduras (53865) | Azacualpa | 85 km | [Q25279724](https://www.wikidata.org/wiki/Q25279724) |
+| Ayyampettai, India (57776) | Ayyampettai | 221 km | [Q1320672](https://www.wikidata.org/wiki/Q1320672) |
+| Chetput, India (131522) | Cherthala | 566 km | [Q5094191](https://www.wikidata.org/wiki/Q5094191) |
+| Dandi, India (147590) | Dandi | 52 km | [Q2760604](https://www.wikidata.org/wiki/Q2760604) |
+| Khandala, India (147790) | Khandala | 103 km | [Q6400213](https://www.wikidata.org/wiki/Q6400213) |
+| Kodoli, India (132543) | Kodoli | 90 km | [Q108933936](https://www.wikidata.org/wiki/Q108933936) |
+| Narharpur, India (133168) | Narharpur | 732 km | [Q12435116](https://www.wikidata.org/wiki/Q12435116) |
+| Ramachandrapuram, India (133691) | Ramachandrapuram | 404 km | [Q721277](https://www.wikidata.org/wiki/Q721277) |
+| Saugor, India (133826) | none |  | [Q1006355](https://www.wikidata.org/wiki/Q1006355) |
+| Arjmand, Iran (150377) | Deh-e Arjomand | 951 km | [Q4358618](https://www.wikidata.org/wiki/Q4358618) |
+| Mazhin, Iran (150309) | Mazhin | 171 km | [Q5868397](https://www.wikidata.org/wiki/Q5868397) |
+| Torbat Heydariyeh, Iran (135063) | Heydariyeh | 228 km | [Q765528](https://www.wikidata.org/wiki/Q765528) |
+| Vanak, Iran (150240) | Vanak | 472 km | [Q80815](https://www.wikidata.org/wiki/Q80815) |
+| Al Qā’im, Iraq (165089) | Al-Qa'im | 0 km | [Q4119520](https://www.wikidata.org/wiki/Q4119520) |
+| Al-Ubaidi, Iraq (153209) | Al Ubaidi | 257 km | [Q4703307](https://www.wikidata.org/wiki/Q4703307) |
+| Aleksotas, Lithuania (66579) | Akmenė District Municipality | 170 km | [Q2640897](https://www.wikidata.org/wiki/Q2640897) |
+| Jurbarkas, Lithuania (66609) | Jurbarkas District Municipality | 13 km | [Q835838](https://www.wikidata.org/wiki/Q835838) |
+| Naujamiestis, Lithuania (66641) | Molėtai | 62 km | [Q6981178](https://www.wikidata.org/wiki/Q6981178) |
+| Tijigja, Mauritania (153947) | Tijikja Department | 164 km | [Q757041](https://www.wikidata.org/wiki/Q757041) |
+| Plutarco Elías Calles (La Y Griega), Mexico (72819) | Plutarco Elías Calles | 251 km | [Q61294463](https://www.wikidata.org/wiki/Q61294463) |
+| Santa María del Oro, Mexico (74814) | Santa María del Oro | 749 km | [Q18419392](https://www.wikidata.org/wiki/Q18419392) |
+| Tzimol, Mexico (75840) | Q20290753 | 12 km | [Q1769090](https://www.wikidata.org/wiki/Q1769090) |
+| Larreynaga, Nicaragua (77209) | Larreynaga | 15 km | [Q22696380](https://www.wikidata.org/wiki/Q22696380) |
+| Puerto Morazán, Nicaragua (77251) | Puerto Morazán | 10 km | [Q113941752](https://www.wikidata.org/wiki/Q113941752) |
+| Selje, Norway (79492) | Selje | 12 km | [Q6978952](https://www.wikidata.org/wiki/Q6978952) |
+| Asentamiento Humano Nicolas de Pierola, Peru (80563) | Ascope | 537 km | [Q49344673](https://www.wikidata.org/wiki/Q49344673) |
+| Ayna, Peru (80570) | Ayaviri | 438 km | [Q49345026](https://www.wikidata.org/wiki/Q49345026) |
+| Cahuanuyo, Peru (80579) | Bellavista | 979 km | [Q34789193](https://www.wikidata.org/wiki/Q34789193) |
+| Callanca, Peru (80586) | Calca | 130 km | [Q34789306](https://www.wikidata.org/wiki/Q34789306) |
+| Chicama, Peru (80611) | Malabrigo | 35 km | [Q5095925](https://www.wikidata.org/wiki/Q5095925) |
+| Chignayhua, Peru (80613) | Chiclayo | 1,229 km | [Q34793023](https://www.wikidata.org/wiki/Q34793023) |
+| Chipispaya, Peru (80618) | Chinchero | 496 km | [Q34793099](https://www.wikidata.org/wiki/Q34793099) |
+| Chuquitira, Peru (80626) | Chupaca | 805 km | [Q34794117](https://www.wikidata.org/wiki/Q34794117) |
+| Conchopata, Peru (80631) | Concepción | 526 km | [Q34796313](https://www.wikidata.org/wiki/Q34796313) |
+| Cullcuyre, Peru (80635) | Cotahuasi | 209 km | [Q34797954](https://www.wikidata.org/wiki/Q34797954) |
+| Hacienda Huancane, Peru (80645) | Guadalupe | 1,324 km | [Q33442632](https://www.wikidata.org/wiki/Q33442632) |
+| Huarancante, Peru (80655) | Huaral | 777 km | [Q33446454](https://www.wikidata.org/wiki/Q33446454) |
+| Huarichancara, Peru (80657) | Huaraz | 970 km | [Q33446484](https://www.wikidata.org/wiki/Q33446484) |
+| Huayna Alcalde, Peru (80661) | Huaura | 786 km | [Q33446542](https://www.wikidata.org/wiki/Q33446542) |
+| Jatun Orcochiri, Peru (80673) | Ilo | 211 km | [Q33449038](https://www.wikidata.org/wiki/Q33449038) |
+| La Breita, Peru (80686) | Junín | 940 km | [Q33454239](https://www.wikidata.org/wiki/Q33454239) |
+| La Unión, Peru (80691) | La Unión | 657 km | [Q3826644](https://www.wikidata.org/wiki/Q3826644) |
+| Minas de Marcona, Peru (80714) | Matucana | 399 km | [Q33462619](https://www.wikidata.org/wiki/Q33462619) |
+| Mosoc Cancha, Peru (80723) | Morropón | 1,393 km | [Q33464250](https://www.wikidata.org/wiki/Q33464250) |
+| Pacocha, Peru (80743) | Pacasmayo | 1,434 km | [Q33470926](https://www.wikidata.org/wiki/Q33470926) |
+| Pilcomay, Peru (80761) | Picota | 582 km | [Q33472626](https://www.wikidata.org/wiki/Q33472626) |
+| Pujocucho, Peru (80921) | Supe Puerto | 1,056 km | [Q33474096](https://www.wikidata.org/wiki/Q33474096) |
+| Ricardo Palma, Peru (80933) | Quilmaná | 118 km | [Q33475284](https://www.wikidata.org/wiki/Q33475284) |
+| Totoral, Peru (80997) | Tocache | 1,215 km | [Q33507214](https://www.wikidata.org/wiki/Q33507214) |
+| Alfragide, Portugal (88933) | Alferrarede | 122 km | [Q142278541](https://www.wikidata.org/wiki/Q142278541) |
+| Algoz, Portugal (88935) | none |  | [Q97146733](https://www.wikidata.org/wiki/Q97146733) |
+| Algueirão, Portugal (88936) | Algoz | 203 km | [Q9603522](https://www.wikidata.org/wiki/Q9603522) |
+| Mem Martins, Portugal (89292) | Melres | 266 km | [Q10328498](https://www.wikidata.org/wiki/Q10328498) |
+| Manturovskiy Rayon, Russia (99786) | Manturovsky District | 878 km | [Q1653098](https://www.wikidata.org/wiki/Q1653098) |
+| Mariyenburg, Russia (99798) | Mariinsko-Posadsky District | 1,066 km | [Q4281389](https://www.wikidata.org/wiki/Q4281389) |
+| Pargolovo, Russia (100549) | Parfinsky District | 249 km | [Q905431](https://www.wikidata.org/wiki/Q905431) |
+| Severnyy-Kospashskiy, Russia (101210) | Severny District | 1,213 km | [Q13636474](https://www.wikidata.org/wiki/Q13636474) |
+| Shushary, Russia (101355) | Shuryshkarsky District | 2,017 km | [Q2667658](https://www.wikidata.org/wiki/Q2667658) |
+| Sudoverf’, Russia (101646) | Sudogodsky District | 274 km | [Q4445477](https://www.wikidata.org/wiki/Q4445477) |
+| Thiès Nones, Senegal (104765) | Thiès Department | 12 km | [Q49369015](https://www.wikidata.org/wiki/Q49369015) |
+| Grabovac, Serbia (97215) | Gornji Milanovac | 71 km | [Q3104356](https://www.wikidata.org/wiki/Q3104356) |
+| Mulleriyawa, Sri Lanka (66515) | Moratuwa | 16 km | [Q25637744](https://www.wikidata.org/wiki/Q25637744) |
+| Angered, Sweden (103003) | Aneby Municipality | 160 km | [Q3274356](https://www.wikidata.org/wiki/Q3274356) |
+| Brunn, Sweden (103091) | Bromölla Municipality | 424 km | [Q2636132](https://www.wikidata.org/wiki/Q2636132) |
+| Enbacka, Sweden (103142) | Emmaboda Municipality | 422 km | [Q2636944](https://www.wikidata.org/wiki/Q2636944) |
+| Gamla Stan, Sweden (103199) | Gagnef Municipality | 215 km | [Q579854](https://www.wikidata.org/wiki/Q579854) |
+| Ljusne, Sweden (103488) | Ljusnarsberg Municipality | 189 km | [Q145648](https://www.wikidata.org/wiki/Q145648) |
+| Mullsjö, Sweden (103550) | Motala Municipality | 97 km | [Q505076](https://www.wikidata.org/wiki/Q505076) |
+| Norsjö, Sweden (103590) | Norrtälje Municipality | 573 km | [Q507644](https://www.wikidata.org/wiki/Q507644) |
+| Orust, Sweden (103620) | Orsa Municipality | 370 km | [Q338752](https://www.wikidata.org/wiki/Q338752) |
+| Partille, Sweden (103632) | Pajala Municipality | 1,245 km | [Q125222](https://www.wikidata.org/wiki/Q125222) |
+| Sollentuna, Sweden (103737) | Sollefteå Municipality | 418 km | [Q503746](https://www.wikidata.org/wiki/Q503746) |
+| Storvik, Sweden (103767) | Storuman Municipality | 170 km | [Q49368362](https://www.wikidata.org/wiki/Q49368362) |
+| Sunne, Sweden (103788) | Sundsvall Municipality | 368 km | [Q501205](https://www.wikidata.org/wiki/Q501205) |
+| Södermalm, Sweden (103823) | Söderköping Municipality | 136 km | [Q740149](https://www.wikidata.org/wiki/Q740149) |
+| Torup, Sweden (103868) | Torsås Municipality | 188 km | [Q2481233](https://www.wikidata.org/wiki/Q2481233) |
+| Vara, Sweden (103922) | Vansbro Municipality | 261 km | [Q501428](https://www.wikidata.org/wiki/Q501428) |
+| Årsta, Sweden (104013) | Årjäng Municipality | 336 km | [Q1782644](https://www.wikidata.org/wiki/Q1782644) |
+| Ödsmål, Sweden (104029) | Ödeshög Municipality | 165 km | [Q2209102](https://www.wikidata.org/wiki/Q2209102) |
+| Biel/Bienne, Switzerland (17526) | Biberist | 24 km | [Q1034](https://www.wikidata.org/wiki/Q1034) |
+| Eschlikon, Switzerland (17771) | Q22421820 | 22 km | [Q65026](https://www.wikidata.org/wiki/Q65026) |
+| Fraubrunnen, Switzerland (17802) | Franches-Montagnes District | 45 km | [Q10317](https://www.wikidata.org/wiki/Q10317) |
+| Fribourg, Switzerland (17809) | Frenkendorf | 89 km | [Q36378](https://www.wikidata.org/wiki/Q36378) |
+| Giffers, Switzerland (17832) | Q22638501 | 84 km | [Q66476](https://www.wikidata.org/wiki/Q66476) |
+| La Chaux-de-Fonds, Switzerland (18021) | Q22565182 | 99 km | [Q68124](https://www.wikidata.org/wiki/Q68124) |
+| Lauterbrunnen, Switzerland (18051) | Lausen | 98 km | [Q64011](https://www.wikidata.org/wiki/Q64011) |
+| Le Locle, Switzerland (18057) | Q22385481 | 24 km | [Q64093](https://www.wikidata.org/wiki/Q64093) |
+| Liestal, Switzerland (18083) | Q22426676 | 25 km | [Q68972](https://www.wikidata.org/wiki/Q68972) |
+| Löhningen, Switzerland (18110) | Q22614554 | 62 km | [Q66373](https://www.wikidata.org/wiki/Q66373) |
+| Menzingen, Switzerland (18152) | Q22496025 | 31 km | [Q66050](https://www.wikidata.org/wiki/Q66050) |
+| Neuhausen, Switzerland (18217) | Neuenkirch | 72 km | [Q69372](https://www.wikidata.org/wiki/Q69372) |
+| Rorschach, Switzerland (18392) | Q22462138 | 69 km | [Q68250](https://www.wikidata.org/wiki/Q68250) |
+| Rotkreuz, Switzerland (18395) | Q22467400 | 45 km | [Q1630904](https://www.wikidata.org/wiki/Q1630904) |
+| Saint-Maurice, Switzerland (18428) | Saint-Livres | 57 km | [Q69545](https://www.wikidata.org/wiki/Q69545) |
+| Sainte-Croix, Switzerland (18431) | Saint-Prex | 38 km | [Q70090](https://www.wikidata.org/wiki/Q70090) |
+| Sarnen, Switzerland (18447) | Q22425870 | 46 km | [Q63964](https://www.wikidata.org/wiki/Q63964) |
+| Stetten, Switzerland (18556) | Q22390227 | 31 km | [Q69180](https://www.wikidata.org/wiki/Q69180) |
+| Unterseen, Switzerland (18635) | Q22388614 | 82 km | [Q67097](https://www.wikidata.org/wiki/Q67097) |
+| Welschenrohr, Switzerland (18734) | Q22559926 | 95 km | [Q66376](https://www.wikidata.org/wiki/Q66376) |
+| Mwembe, Tanzania (149060) | Mwembe | 12 km | [Q35736081](https://www.wikidata.org/wiki/Q35736081) |
+| Mae On, Thailand (105506) | Mae Mo | 63 km | [Q475945](https://www.wikidata.org/wiki/Q475945) |
+| Hacılar, Turkey (107767) | Hacıbektaş | 84 km | [Q785077](https://www.wikidata.org/wiki/Q785077) |
+| Avdiyivka, Ukraine (109334) | Avdiivka | 529 km | [Q4055535](https://www.wikidata.org/wiki/Q4055535) |
+| Lukiv, Ukraine (109943) | Lukiv | 76 km | [Q4269004](https://www.wikidata.org/wiki/Q4269004) |
+| Vil’ne, Ukraine (110719) | Prosyana | 129 km | [Q4124640](https://www.wikidata.org/wiki/Q4124640) |
+| Jefferson Valley-Yorktown, United States (119204) | Jefferson Parish | 1,874 km | [Q964693](https://www.wikidata.org/wiki/Q964693) |
+| Az Zahir, Yemen (130804) | Az Zahir | 277 km | [Q4117810](https://www.wikidata.org/wiki/Q4117810) |
+| Mangwe, Zimbabwe (131465) | Bulilimamangwe District | 0 km | [Q60769763](https://www.wikidata.org/wiki/Q60769763) |
