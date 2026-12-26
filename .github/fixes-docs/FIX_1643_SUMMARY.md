@@ -161382,3 +161382,28 @@ Corrected rows by country: United States 220, Argentina 29, Marshall Islands 25,
 - Tata in Morocco moves 16 km. It held the link of Tata Province.
 
 **Two links belonged to another place.** Bagheyn in Iran held a village in Jask, about 500 km away. Jaljūlya in Israel held Jaffa.
+
+## Official counts for 38 places (city_counts_v6x)
+
+**38 places get their official population and its year.** Their old figure belonged to another place, and #2659 removed it. Each new one is an open official count of exactly the same place.
+
+| Place | Where | Population | Year | Source |
+|---|---|---|---|---|
+| Halton | Ontario, Canada | 596,637 | 2021 | Statistics Canada |
+| Bhatpara | West Bengal, India | 383,762 | 2011 | Census of India |
+| Panihati | West Bengal, India | 377,347 | 2011 | Census of India |
+| Kamarhati | West Bengal, India | 330,211 | 2011 | Census of India |
+| Penrith Municipality | New South Wales, Australia | 231,701 | 2025 | ABS |
+| Moreland | Victoria, Australia | 189,108 | 2025 | ABS |
+| Gondia | Maharashtra, India | 132,813 | 2011 | Census of India |
+| Apayao | Cordillera Administrative, Philippines | 126,587 | 2024 | PSA |
+| Playford | South Australia, Australia | 115,790 | 2025 | ABS |
+| Talipao | Sulu, Philippines | 107,901 | 2024 | PSA |
+| Maitland Municipality | New South Wales, Australia | 100,439 | 2025 | ABS |
+| Dhulian | West Bengal, India | 95,706 | 2011 | Census of India |
+
+The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines 6, Austria 3, Morocco 2, Canada 1, Czech Republic 1, Spain 1, Hungary 1, Poland 1, Slovenia 1.
+
+**Rows for a whole council, district or province get the count of that whole area.** Halton in Ontario is the regional municipality, and Penrith is the City of Penrith council area.
+
+**Three rows stay empty.** City of Urdaneta, City of Gapan and the Klagenfurt district row repeat a city that already has this count on its own row.
