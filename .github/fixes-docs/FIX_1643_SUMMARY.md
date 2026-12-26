@@ -160529,3 +160529,167 @@ By country: United States 196, Germany 83, Austria 77, India 65, Netherlands 62,
 | Salyan, Nepal (153803) | 40 km | 28.3981, 82.17316 |
 
 All 1,412 rows, with both sources for each, are in the shifted_points_v6x ledger.
+
+## 81 far-off points and 67 links corrected (far_points_v6x)
+
+81 places had a point far from where they are, and 67 rows had a wrong Wikidata link or none.
+
+**The points.** 81 rows move, 9 of them by 100 km or more. The biggest moves are Westcourt in Australia, 1,181 km; Khesht in Iran, 332 km; Sarupathar in India, 294 km; Kamenskiy Rayon in Russia, 243 km. 35 of the old points were within 3 km of a place that GeoNames lists under the same name. 72 new points come from the place's own Wikidata item and 9 from GeoNames. I checked each one against a second source, and the last column of the table names it.
+
+**The links.** 66 rows get the item of their own place. 44 of them had none, because an earlier fix had taken a wrong link away, and I found the right item by searching around the row's point or by its name. Maneh va Samalqan (134968) loses its item and gets none: the item is one district of the former county the row describes, which was split.
+
+**Two rows in the wrong state.** St. Johns (150062) and Zion's Hill (150065) are on Saba but were filed under Bonaire. Wikidata and GeoNames both have them on Saba.
+
+| Row | Moved | New point | From | Checked against |
+|---|---|---|---|---|
+| La Costa, Argentina (154374) | 65 km | -36.56667, -56.68333 | [Q1038912](https://www.wikidata.org/wiki/Q1038912) | Wikipedia: Partido de La Costa article, Atlantic shoreline and seat |
+| Westcourt, Australia (7819) | 1,181 km | -16.93044, 145.75296 | [GeoNames 8348570](https://www.geonames.org/8348570) | Geoscape Queensland gazetted locality polygons |
+| Bever, Belgium (8662) | 35 km | 50.71667, 3.93333 | [Q839017](https://www.wikidata.org/wiki/Q839017) | Wikipedia: Bever/Biévène municipality article |
+| Provincia Tomás Barron, Bolivia (9988) | 88 km | -17.61667, -67.45000 | [Q658062](https://www.wikidata.org/wiki/Q658062) | GeoBolivia provincial polygons via geoBoundaries |
+| Puerto Quijarro, Bolivia (9999) | 136 km | -19.00387, -57.71376 | [Q2117434](https://www.wikidata.org/wiki/Q2117434) | Wikipedia: Puerto Quijarro article, Brazilian border and Corumbá |
+| Sud Carangas, Bolivia (10032) | 87 km | -18.83333, -67.50000 | [Q1360805](https://www.wikidata.org/wiki/Q1360805) | GeoBolivia provincial polygons via geoBoundaries |
+| Kracheh, Cambodia (64958) | 21 km | 12.48640, 106.02300 | [Q4929457](https://www.wikidata.org/wiki/Q4929457) | Open Development Cambodia district polygons via geoBoundaries |
+| Llanquihue, Chile (19058) | 31 km | -41.25603, -73.00649 | [GeoNames 3882957](https://www.geonames.org/3882957) | Chilean Ministry of the Environment, Llanquihue municipal plan |
+| Providencia, Colombia (21224) | 92 km | 13.35000, -81.36667 | [Q3408299](https://www.wikidata.org/wiki/Q3408299) | Wikipedia: Providencia and Santa Catalina Islands article, island geography |
+| Pocosol, Costa Rica (21732) | 46 km | 10.75106, -84.45565 | [Q3906875](https://www.wikidata.org/wiki/Q3906875) | Wikipedia: Pocosol district article, Santa Rosa and San Carlos |
+| Tamayo, Dominican Republic (31203) | 12 km | 18.39470, -71.20290 | [Q32750457](https://www.wikidata.org/wiki/Q32750457) | Wikipedia: Tamayo municipality article, Yaque del Sur and Vicente Noble |
+| Palestina, Ecuador (31539) | 45 km | -1.62630, -79.97700 | [Q7127272](https://www.wikidata.org/wiki/Q7127272) | GeoNames Palestina cantonal seat 3653583 |
+| Santa Lucía, Ecuador (31575) | 52 km | -1.71389, -79.98500 | [Q13190708](https://www.wikidata.org/wiki/Q13190708) | GeoNames Santa Lucía cantonal seat 3651412 |
+| El Husseiniya, Egypt (149226) | 38 km | 30.86167, 31.91806 | [Q5949897](https://www.wikidata.org/wiki/Q5949897) | Wikipedia: Arabic El Husseiniya article, city and Tell Fir’awn |
+| Hvannasund, Faroe Islands (153763) | 15 km | 62.29528, -6.51611 | [Q933117](https://www.wikidata.org/wiki/Q933117) | Faroe Environment Agency national village register |
+| Porkeri, Faroe Islands (153766) | 15 km | 61.48306, -6.74333 | [Q943723](https://www.wikidata.org/wiki/Q943723) | Faroe Environment Agency national village register |
+| Skopun, Faroe Islands (153762) | 13 km | 61.90285, -6.88234 | [GeoNames 2613660](https://www.geonames.org/2613660) | Faroe Environment Agency national village register |
+| Conca, France (155130) | 15 km | 41.73500, 9.33333 | [Q780807](https://www.wikidata.org/wiki/Q780807) | Wikipedia: Conca article, separate village coordinate and GR20 terminus |
+| Aham, Germany (23499) | 31 km | 48.53333, 12.46667 | [Q253496](https://www.wikidata.org/wiki/Q253496) | Wikipedia: Aham article, Vils valley and Landshut district |
+| Neubrück, Germany (27702) | 37 km | 50.93580, 7.05972 | [Q389803](https://www.wikidata.org/wiki/Q389803) | Wikipedia: Neubrück (Köln) article, street boundaries |
+| Schwabhausen, Germany (29041) | 11 km | 48.30306, 11.35556 | [Q512162](https://www.wikidata.org/wiki/Q512162) | Wikipedia: Schwabhausen (Oberbayern) article, Rothbach and Dachau |
+| Stammham, Germany (29337) | 68 km | 48.85000, 11.46667 | [Q525838](https://www.wikidata.org/wiki/Q525838) | Wikipedia: Stammham (bei Ingolstadt) article, Eichstätt district |
+| Asutifi North, Ghana (149072) | 43 km | 6.98333, -2.38333 | [Q55555112](https://www.wikidata.org/wiki/Q55555112) | Ghana Statistical Service district polygons via geoBoundaries |
+| Quebo, Guinea-Bissau (53819) | 29 km | 11.53606, -14.76585 | [Q2622522](https://www.wikidata.org/wiki/Q2622522) | Wikipedia: Quebo article, formerly Aldeia Formosa |
+| Baneswar, India (141875) | 43 km | 26.39436, 89.49583 | [Q4854849](https://www.wikidata.org/wiki/Q4854849) | West Bengal Tourism, Baneswar Siva temple and Cooch Behar geography |
+| Etah, India (131845) | 11 km | 27.55879, 78.65692 | [GeoNames 1271992](https://www.geonames.org/1271992) | Nagar Palika Parishad Etah, city geography |
+| Kyathampalle, India (132674) | 127 km | 18.92862, 79.45712 | [GeoNames 10916655](https://www.geonames.org/10916655) | India Post coordinate for Kyathanpalli branch office, reproduced by DIGIPIN |
+| Mahabaleshwar, India (132844) | 49 km | 17.92500, 73.65750 | [Q463273](https://www.wikidata.org/wiki/Q463273) | GeoNames Mahabaleshwar hill station 12501201 |
+| Osmanabad, India (133305) | 15 km | 18.16667, 76.05000 | [Q2462135](https://www.wikidata.org/wiki/Q2462135) | GeoNames Dharashiv city 1261012 |
+| Sarupathar, India (133809) | 294 km | 26.19546, 93.86240 | [Q638291](https://www.wikidata.org/wiki/Q638291) | GeoNames Sarupathar town 12523445 |
+| Sonada, India (142092) | 13 km | 26.96200, 88.26837 | [Q7560731](https://www.wikidata.org/wiki/Q7560731) | GeoNames Sonāda 1255806 |
+| Talode, India (147913) | 64 km | 21.56139, 74.21250 | [Q2570716](https://www.wikidata.org/wiki/Q2570716) | Wikipedia: Talode article, town coordinates and Nandurbar setting |
+| Deiyai, Indonesia (56395) | 56 km | -4.10032, 136.43507 | [Q27386](https://www.wikidata.org/wiki/Q27386) | Statistics Indonesia regency polygons via geoBoundaries |
+| Kabupaten Sijunjung, Indonesia (56631) | 88 km | -0.70056, 100.97750 | [Q6055](https://www.wikidata.org/wiki/Q6055) | Statistics Indonesia regency polygons via geoBoundaries |
+| Musi Rawas Utara, Indonesia (56550) | 52 km | -2.73515, 102.90147 | [Q18511812](https://www.wikidata.org/wiki/Q18511812) | Statistics Indonesia regency polygons via geoBoundaries |
+| Aq Qala, Iran (135082) | 20 km | 37.01389, 54.45500 | [Q2572706](https://www.wikidata.org/wiki/Q2572706) | Wikipedia: Aqqala article, county seat and separate coordinate |
+| Arvand Kenar, Iran (150510) | 12 km | 29.97889, 48.52056 | [Q744176](https://www.wikidata.org/wiki/Q744176) | GeoNames Arvand Kenār city 403707 |
+| Astara, Iran (135087) | 14 km | 38.43083, 48.87000 | [Q645855](https://www.wikidata.org/wiki/Q645855) | Wikipedia: Astara, Iran article, Caspian coast and Azerbaijan border |
+| Bazar Jomeh, Iran (150894) | 26 km | 37.40583, 49.12556 | [Q1753986](https://www.wikidata.org/wiki/Q1753986) | GeoNames Bāzār Jom‘eh-ye Shānderman 69018 |
+| Golgir, Iran (150562) | 30 km | 31.76472, 49.49750 | [Q5580669](https://www.wikidata.org/wiki/Q5580669) | Wikipedia: Golgir article, Masjed Soleyman County and separate town coordinate |
+| Khesht, Iran (150679) | 332 km | 29.56333, 51.33667 | [Q888109](https://www.wikidata.org/wiki/Q888109) | Wikipedia: Khesht article, Kazerun County and 2016 census |
+| Manoojan, Iran (150802) | 41 km | 27.35000, 57.61667 | [Q1286524](https://www.wikidata.org/wiki/Q1286524) | Iran county polygons via geoBoundaries |
+| Pol-e Dokhtar, Iran (134728) | 27 km | 33.15361, 47.71361 | [Q2004387](https://www.wikidata.org/wiki/Q2004387) | GeoNames Poldokhtar city 120949 |
+| Torbat Heydariyeh, Iran (135063) | 24 km | 35.27389, 59.21944 | [Q765528](https://www.wikidata.org/wiki/Q765528) | Wikipedia: Torbat-e Heydarieh article, county seat and separate urban coordinate |
+| Pomaretto, Italy (58809) | 71 km | 44.95598, 7.18278 | [Q10197](https://www.wikidata.org/wiki/Q10197) | GeoNames Pomaretto comune 6542074 and seat 3170351 |
+| Trapani, Italy (61440) | 24 km | 38.01750, 12.51500 | [Q13664](https://www.wikidata.org/wiki/Q13664) | GeoNames Trapani comune 6542155 and seat 2522876 |
+| Aktogay, Kazakhstan (65606) | 29 km | 48.31444, 74.97694 | [Q4060136](https://www.wikidata.org/wiki/Q4060136) | GeoNames Aktogay district seat 1526572 |
+| Aqbaqay, Kazakhstan (65610) | 16 km | 45.12564, 72.67322 | [Q13664515](https://www.wikidata.org/wiki/Q13664515) | GeoNames Akbakay 1526900 |
+| Sayaq, Kazakhstan (65770) | 12 km | 46.90806, 77.35389 | [Q2213430](https://www.wikidata.org/wiki/Q2213430) | GeoNames Sayaq 1519462 |
+| Chepkorio, Kenya (154648) | 10 km | 0.37894, 35.54074 | [GeoNames 199563](https://www.geonames.org/199563) | Kenya Master Health Facility Registry, Chepkorio centre and road |
+| Daerah Johor Baharu, Malaysia (76438) | 27 km | 1.45681, 103.75007 | [Q2193190](https://www.wikidata.org/wiki/Q2193190) | GeoNames Johor Bahru district 1732751 and capital 1732752 |
+| Tijigja, Mauritania (153947) | 164 km | 18.55475, -11.43236 | [Q757041](https://www.wikidata.org/wiki/Q757041) | GeoNames Tidjikja regional capital 2376193 |
+| Ayutla Jalisco, Mexico (142202) | 90 km | 20.03333, -104.43333 | [Q2875055](https://www.wikidata.org/wiki/Q2875055) | INEGI Marco Geoestadístico, Ayutla municipality 14017 |
+| Santa Cruz del Valle, Mexico (142881) | 10 km | 20.54750, -103.33389 | [Q20296665](https://www.wikidata.org/wiki/Q20296665) | INEGI Marco Geoestadístico and locality 140970035 |
+| Villa de Tututepec de Melchor Ocampo, Mexico (76069) | 12 km | 16.12833, -97.60861 | [Q7930550](https://www.wikidata.org/wiki/Q7930550) | INEGI Marco Geoestadístico and census locality 203340001 |
+| Tses, Namibia (76668) | 12 km | -25.88489, 18.12469 | [GeoNames 3352609](https://www.geonames.org/3352609) | Tses Village Council township site map |
+| Esit Eket, Nigeria (161604) | 19 km | 4.66056, 8.06667 | [Q5397964](https://www.wikidata.org/wiki/Q5397964) | GRID3 Nigeria LGA boundaries, Esit Eket |
+| Eti-Osa, Nigeria (153666) | 22 km | 6.43744, 3.56459 | [Q5404527](https://www.wikidata.org/wiki/Q5404527) | GRID3 Nigeria LGA boundaries, Eti Osa |
+| Ini, Nigeria (161614) | 23 km | 5.40417, 7.74889 | [Q13140466](https://www.wikidata.org/wiki/Q13140466) | GRID3 Nigeria LGA boundaries, Ini |
+| Llata, Peru (80703) | 15 km | -9.54987, -76.81660 | [Q3344864](https://www.wikidata.org/wiki/Q3344864) | Wikipedia: Llata article, town coordinates and Marañón plateau |
+| Requena, Peru (147954) | 229 km | -5.06369, -73.85856 | [Q8560940](https://www.wikidata.org/wiki/Q8560940) | Wikipedia: Requena District article, provincial seat and location |
+| Datu Abdullah Sangki, Philippines (154692) | 8 km | 6.76634, 124.48167 | [Q212310](https://www.wikidata.org/wiki/Q212310) | NAMRIA/PSA Philippines administrative boundary archive |
+| Hadji Panglima Tahil, Philippines (154816) | 16 km | 6.16667, 120.91667 | [Q155983](https://www.wikidata.org/wiki/Q155983) | NAMRIA/PSA Philippines administrative boundary archive |
+| Kabuntalan, Philippines (144533) | 8 km | 7.11848, 124.36460 | [Q212603](https://www.wikidata.org/wiki/Q212603) | NAMRIA/PSA Philippines administrative boundary archive |
+| San Isidro, Philippines (154563) | 8 km | 16.73333, 121.61667 | [GeoNames 1689639](https://www.geonames.org/1689639) | NAMRIA/PSA municipal polygons and BSWM San Isidro municipal map |
+| Mădăraș, Romania (95235) | 15 km | 46.50000, 25.75000 | [Q875852](https://www.wikidata.org/wiki/Q875852) | GeoNames Mădăraș village seat 674216 |
+| Kamenskiy Rayon, Russia (98822) | 243 km | 50.70000, 39.41667 | [Q3812685](https://www.wikidata.org/wiki/Q3812685) | GeoNames Voronezh Kamensky District 553410 |
+| Karaginsky, Russia (98863) | 235 km | 59.24694, 163.06250 | [Q1042648](https://www.wikidata.org/wiki/Q1042648) | Wikipedia: Karaginsky District article, Ossora seat |
+| Al Hair, Saudi Arabia (149018) | 15 km | 24.41102, 46.84211 | [Q23048600](https://www.wikidata.org/wiki/Q23048600) | GeoNames Al Ḩā’ir 109716 |
+| O Páramo, Spain (35850) | 22 km | 42.82756, -7.51494 | [Q1617334](https://www.wikidata.org/wiki/Q1617334) | GeoNames O Páramo municipality 3114318 |
+| Alunda, Sweden (102994) | 29 km | 60.06637, 18.07662 | [Q2137552](https://www.wikidata.org/wiki/Q2137552) | GeoNames Alunda locality 2726353 |
+| Buvuma, Uganda (110886) | 67 km | 0.23300, 33.26700 | [Q3321608](https://www.wikidata.org/wiki/Q3321608) | Buvuma district boundary via geoBoundaries |
+| Verbivka, Ukraine (110699) | 94 km | 49.48826, 36.82966 | [Q4107475](https://www.wikidata.org/wiki/Q4107475) | GeoNames Balakliia-area Verbivka 689969 |
+| Liwa Oasis, United Arab Emirates (17) | 63 km | 23.13333, 53.78333 | [Q615949](https://www.wikidata.org/wiki/Q615949) | Abu Dhabi Culture, Liwa Oasis |
+| Ras Al Khaimah, United Arab Emirates (43) | 37 km | 25.78510, 55.94790 | [Q2126436](https://www.wikidata.org/wiki/Q2126436) | GeoNames, emirate capital 291074 |
+| Umm Al Quwain, United Arab Emirates (47) | 19 km | 25.55980, 55.55720 | [Q2788830](https://www.wikidata.org/wiki/Q2788830) | GeoNames, emirate capital 290594 |
+| Arroyo Seco, Uruguay (153690) | 12 km | -34.88575, -56.19125 | [Q97168938](https://www.wikidata.org/wiki/Q97168938) | Former Arroyo Seco tram depot, georeferenced heritage site |
+| Lezica, Uruguay (153711) | 7 km | -34.79062, -56.25476 | [GeoNames 10098127](https://www.geonames.org/10098127) | Montevideo Intendencia, drainage study defining urban Lezica |
+| Punta de Rieles, Uruguay (153723) | 14 km | -34.82419, -56.10161 | [Q2118579](https://www.wikidata.org/wiki/Q2118579) | Montevideo Intendencia, INE barrio polygons |
+| Tres Ombues, Uruguay (153724) | 13 km | -34.86311, -56.24158 | [Q1304029](https://www.wikidata.org/wiki/Q1304029) | Montevideo Intendencia, INE barrio polygons |
+| Gia Lâm, Vietnam (154457) | 20 km | 21.02917, 105.97500 | [Q1134500](https://www.wikidata.org/wiki/Q1134500) | Government of Viet Nam and OCHA district polygons via geoBoundaries |
+
+| Row | Item it had | Now |
+|---|---|---|
+| Masis, Armenia (458) | Masis, village in Armenia, [Q1993763](https://www.wikidata.org/wiki/Q1993763) | Masis, city or town in Armenia, [Q2001643](https://www.wikidata.org/wiki/Q2001643) |
+| Metsamor, Armenia (469) | Metsamor, village in Armenia, [Q1828101](https://www.wikidata.org/wiki/Q1828101) | Metsamor, city or town in Armenia, [Q1136307](https://www.wikidata.org/wiki/Q1136307) |
+| Bever, Belgium (8662) | Bever, village, [Q21770305](https://www.wikidata.org/wiki/Q21770305) | Bever, municipalities with language facilities, [Q839017](https://www.wikidata.org/wiki/Q839017) |
+| Mbanga, Cameroon (19212) | none | Mbanga, commune of Cameroon, [Q3303483](https://www.wikidata.org/wiki/Q3303483) |
+| La Merced, Colombia (20992) | La Merced, human settlement, [Q23688526](https://www.wikidata.org/wiki/Q23688526) | La Merced, municipality of Colombia, [Q1574759](https://www.wikidata.org/wiki/Q1574759) |
+| San Miguel, Colombia (21388) | none | San Miguel, municipality of Colombia, [Q2434034](https://www.wikidata.org/wiki/Q2434034) |
+| Remetinec, Croatia (54858) | Remetinec, settlement in Croatia, [Q847871](https://www.wikidata.org/wiki/Q847871) | Remetinec, settlement in Croatia, [Q6501325](https://www.wikidata.org/wiki/Q6501325) |
+| Montreuil, France (44307) | none | Montreuil-sur-Mer, commune of France, [Q213344](https://www.wikidata.org/wiki/Q213344) |
+| Aham, Germany (23499) | Aham, village with a church, [Q31872166](https://www.wikidata.org/wiki/Q31872166) | Aham, municipality without town privileges in Germany, [Q253496](https://www.wikidata.org/wiki/Q253496) |
+| Bunkpurugu-Nyakpanduri, Ghana (149098) | Bunkpurugu-Yunyoo District, former district of Ghana, [Q631255](https://www.wikidata.org/wiki/Q631255) | Bunkpurugu-Nakpanduri District, district of Ghana, [Q107070882](https://www.wikidata.org/wiki/Q107070882) |
+| Bolanikhodan, India (58079) | none | human settlement, [Q26791392](https://www.wikidata.org/wiki/Q26791392) |
+| Gandhi Nagar, India (132045) | none | Gandhi Nagar, human settlement, [Q5520711](https://www.wikidata.org/wiki/Q5520711) |
+| Kizhake Chalakudi, India (132536) | none | Chalakudy, town, [Q861830](https://www.wikidata.org/wiki/Q861830) |
+| Laungowal, India (132760) | none | Longowal, human settlement, [Q2241519](https://www.wikidata.org/wiki/Q2241519) |
+| Mahgawan, India (132835) | none | Mehgaon, human settlement, [Q736251](https://www.wikidata.org/wiki/Q736251) |
+| Malkapur, India (132872) | none | Malkapur, Karad, town, [Q24932356](https://www.wikidata.org/wiki/Q24932356) |
+| Nabagram, India (142033) | none | Nabagram, village in India, [Q60624889](https://www.wikidata.org/wiki/Q60624889) |
+| Vriddhachalam, India (134375) | none | Virudhachalam, human settlement, [Q2465654](https://www.wikidata.org/wiki/Q2465654) |
+| Damavand, Iran (134840) | Damavand, city of Iran, [Q745055](https://www.wikidata.org/wiki/Q745055) | Damavand County, county of Iran, [Q1282194](https://www.wikidata.org/wiki/Q1282194) |
+| Dargaz, Iran (134613) | Dargaz, city of Iran, [Q719986](https://www.wikidata.org/wiki/Q719986) | Dargaz County, county of Razavi Khorasan Province, [Q265274](https://www.wikidata.org/wiki/Q265274) |
+| Fuman, Iran (134877) | Fuman, city of Iran, [Q2151629](https://www.wikidata.org/wiki/Q2151629) | Fuman County, county of Iran, [Q1289677](https://www.wikidata.org/wiki/Q1289677) |
+| Khalkhal, Iran (134911) | Khalkhal, city of Iran, [Q10967863](https://www.wikidata.org/wiki/Q10967863) | Khalkhal County, county of Iran, [Q721735](https://www.wikidata.org/wiki/Q721735) |
+| Maneh va Samalqan, Iran (134968) | Samalqan District, district of Iran, [Q7408530](https://www.wikidata.org/wiki/Q7408530) | none: the old item is one district of the former county the row describes, which was split |
+| Manoojan, Iran (150802) | Manujan, city of Iran, [Q385569](https://www.wikidata.org/wiki/Q385569) | Manujan County, county of Iran, [Q1286524](https://www.wikidata.org/wiki/Q1286524) |
+| Marvdasht, Iran (134696) | Marvdasht, city of Iran, [Q604990](https://www.wikidata.org/wiki/Q604990) | Marvdasht County, county of Iran, [Q764511](https://www.wikidata.org/wiki/Q764511) |
+| Semirom, Iran (135034) | Semirom, city of Iran, [Q2718234](https://www.wikidata.org/wiki/Q2718234) | Semirom County, county of Iran, [Q1286493](https://www.wikidata.org/wiki/Q1286493) |
+| Tengrela, Ivory Coast (160021) | none | Tengréla, human settlement, [Q3518087](https://www.wikidata.org/wiki/Q3518087) |
+| Copándaro (Copándaro del Cuatro), Mexico (69475) | none | Copándaro del Cuatro, locality of Mexico, [Q61237738](https://www.wikidata.org/wiki/Q61237738) |
+| Mazatlán, Mexico (72046) | none | Mazatlán, locality of Mexico, [Q50006406](https://www.wikidata.org/wiki/Q50006406) |
+| Nawalparasi (West of Bardaghat Susta), Nepal (79752) | Nawalparasi District, former administrative territorial entity, [Q28588](https://www.wikidata.org/wiki/Q28588) | Parasi District, district of Nepal, [Q50824791](https://www.wikidata.org/wiki/Q50824791) |
+| Andoas, Peru (147944) | Andoas, human settlement, [Q3649471](https://www.wikidata.org/wiki/Q3649471) | Andoas District, district of Peru, [Q4754521](https://www.wikidata.org/wiki/Q4754521) |
+| Requena, Peru (147954) | Requena, city, [Q3344103](https://www.wikidata.org/wiki/Q3344103) | Requena District, district of Peru, [Q8560940](https://www.wikidata.org/wiki/Q8560940) |
+| Baliuag Nuevo, Philippines (81486) | none | barangay of the Philippines in the municipality of Minalabac, Camarines Sur, [Q138464617](https://www.wikidata.org/wiki/Q138464617) |
+| Buenavista, Philippines (144396) | none | Buenavista, municipality of the Philippines, [Q627390](https://www.wikidata.org/wiki/Q627390) |
+| Buluang, Philippines (81888) | none | Buluang, barangay of the Philippines in the municipality of Busuanga, Palawan, [Q18417460](https://www.wikidata.org/wiki/Q18417460) |
+| Calantas, Philippines (82027) | none | Calantas, barangay in Calaca, Batangas, Calabarzon, Philippines, [Q134980433](https://www.wikidata.org/wiki/Q134980433) |
+| Gabi, Philippines (144172) | none | Gabi, barangay in Ubay, Bohol, [Q5515387](https://www.wikidata.org/wiki/Q5515387) |
+| Guiwanon, Philippines (82651) | none | Guiwanon, barangay in Bantayan, Cebu, [Q28823670](https://www.wikidata.org/wiki/Q28823670) |
+| Panalingaan, Philippines (83948) | none | Panalingaan, barangay of the Philippines in the municipality of Rizal, Palawan, [Q19845283](https://www.wikidata.org/wiki/Q19845283) |
+| Salvacion, Philippines (84418) | none | Salvacion, barangay of the Philippines in the municipality of Busuanga, Palawan, [Q18402270](https://www.wikidata.org/wiki/Q18402270) |
+| San Rafael, Philippines (144284) | none | San Rafael, barangay of the Philippines in the municipality of Mabini, Bohol, [Q28657058](https://www.wikidata.org/wiki/Q28657058) |
+| San Vicente, Philippines (84624) | none | San Vicente, barangay of the Philippines in the municipality of Gumaca, Quezon, [Q123459347](https://www.wikidata.org/wiki/Q123459347) |
+| Valencia, Philippines (85277) | none | Valencia, village, [Q100269114](https://www.wikidata.org/wiki/Q100269114) |
+| Yapak, Philippines (85318) | none | Yapak, barangay of the Philippines in the municipality of Malay, Aklan, [Q31594582](https://www.wikidata.org/wiki/Q31594582) |
+| Komsomol’skiy, Russia (99174) | none | Komsomolsky, posyolok, [Q4230208](https://www.wikidata.org/wiki/Q4230208) |
+| Novoorlovsk, Russia (100273) | none | Novoorlovsk, urban-type settlement in Russia, [Q4324792](https://www.wikidata.org/wiki/Q4324792) |
+| Petrogradka, Russia (100649) | none | Petrograd Side, historic district, [Q1716654](https://www.wikidata.org/wiki/Q1716654) |
+| Skuratovskiy, Russia (101394) | none | former settlement, [Q4422753](https://www.wikidata.org/wiki/Q4422753) |
+| Stepnoye, Russia (101617) | none | Stepnoe, village, [Q4442111](https://www.wikidata.org/wiki/Q4442111) |
+| Uspenka, Russia (102102) | none | human settlement, [Q108787458](https://www.wikidata.org/wiki/Q108787458) |
+| Voznesenskoye, Russia (102410) | none | Voznesenskoye, Voznesensky District, Nizhny Novgorod Oblast, work settlement of Russia, [Q4114895](https://www.wikidata.org/wiki/Q4114895) |
+| Zhulebino, Russia (102746) | none | Zhelubino, district of Moscow, [Q4181590](https://www.wikidata.org/wiki/Q4181590) |
+| Opčina Ljubljana-Bežigrad, Slovenia (104211) | Bežigrad, district of Ljubljana, [Q2469185](https://www.wikidata.org/wiki/Q2469185) | Občina Ljubljana-Bežigrad, former municipality, [Q19935633](https://www.wikidata.org/wiki/Q19935633) |
+| Opština Ljubljana-Center, Slovenia (104212) | Center, district of Ljubljana, [Q2000244](https://www.wikidata.org/wiki/Q2000244) | Občina Ljubljana-Center, former municipality, [Q19935635](https://www.wikidata.org/wiki/Q19935635) |
+| Opština Ljubljana-Moste-Polje, Slovenia (104213) | none | former municipality, [Q106435949](https://www.wikidata.org/wiki/Q106435949) |
+| Opština Ljubljana-Vič-Rudnik, Slovenia (104214) | none | former municipality, [Q106484945](https://www.wikidata.org/wiki/Q106484945) |
+| Opština [historical] Ljubljana-Šiška, Slovenia (104215) | Šiška, district of Ljubljana, [Q2354591](https://www.wikidata.org/wiki/Q2354591) | Občina Ljubljana-Šiška, former municipality, [Q12797717](https://www.wikidata.org/wiki/Q12797717) |
+| Catllar, Spain (151919) | none | Catllar, el, Catalan historical locality, [Q126596653](https://www.wikidata.org/wiki/Q126596653) |
+| Breíl, Switzerland (17559) | none | Breil/Brigels, municipality of Switzerland, [Q64920](https://www.wikidata.org/wiki/Q64920) |
+| Bizerte Sud, Tunisia (106927) | Bizerte, municipality of Tunisia, [Q189546](https://www.wikidata.org/wiki/Q189546) | delegation of Bizerte Sud, delegation, [Q2905018](https://www.wikidata.org/wiki/Q2905018) |
+| Merkez, Turkey (153353) | Çankırı, municipality, [Q209925](https://www.wikidata.org/wiki/Q209925) | Çankırı, district of Turkey, [Q2739668](https://www.wikidata.org/wiki/Q2739668) |
+| Kryva Hora, Ukraine (109874) | none | Kryva Hora, human settlement, [Q12114621](https://www.wikidata.org/wiki/Q12114621) |
+| Tynne, Ukraine (110642) | none | human settlement, [Q136647516](https://www.wikidata.org/wiki/Q136647516) |
+| Butte-Silver Bow (Balance), United States (113128) | none | Butte–Silver Bow (balance), balance, [Q49347613](https://www.wikidata.org/wiki/Q49347613) |
+| Yangiqo‘rg‘on, Uzbekistan (130021) | none | Yangiqoʻrgʻon, town, [Q4537936](https://www.wikidata.org/wiki/Q4537936) |
+| Củ Chi, Vietnam (130194) | none | Củ Chi, commune-level town of Vietnam, [Q10752739](https://www.wikidata.org/wiki/Q10752739) |
+| Chipinge District, Zimbabwe (131421) | none | Chipinge District, district of Zimbabwe, [Q16798851](https://www.wikidata.org/wiki/Q16798851) |
