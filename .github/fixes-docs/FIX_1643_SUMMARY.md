@@ -161407,3 +161407,37 @@ The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines
 **Rows for a whole council, district or province get the count of that whole area.** Halton in Ontario is the regional municipality, and Penrith is the City of Penrith council area.
 
 **Three rows stay empty.** City of Urdaneta, City of Gapan and the Klagenfurt district row repeat a city that already has this count on its own row.
+
+## 23 towns placed at the middle of their district (town_points_v6x)
+
+**23 towns sat at the middle of their district, and now sit at the town.** Montréal was 7 km off, and Ballari in India 40 km.
+
+| Town | Where | Moves by |
+|---|---|---|
+| Kavieng | New Ireland, Papua New Guinea | 83.8 km |
+| Hanumangarh | Rajasthan, India | 58.7 km |
+| Giridih | Jharkhand, India | 40.4 km |
+| Ballari | Karnataka, India | 40.1 km |
+| San Felipe | Guainía, Colombia | 39.5 km |
+| Qasr-e Shirin | Kermanshah, Iran | 35.4 km |
+| Zaječar | Zaječar, Serbia | 31.8 km |
+| Buldana | Maharashtra, India | 24.9 km |
+| Kishanganj | Bihar, India | 22.4 km |
+| Lindås | Vestland, Norway | 21.9 km |
+| Namdalseid | Trøndelag, Norway | 19.4 km |
+| Chamrajnagar | Karnataka, India | 16.9 km |
+| Thiruvallur | Tamil Nadu, India | 15.4 km |
+| Cuddapah | Andhra Pradesh, India | 10.6 km |
+| La Chorrera | Amazonas, Colombia | 8.4 km |
+| Sitamarhi | Bihar, India | 8.2 km |
+| Rupnagar | Punjab, India | 7.9 km |
+| Wokha | Nagaland, India | 7.8 km |
+| Montréal | Quebec, Canada | 7.4 km |
+| Kankintú | Ngöbe-Buglé Comarca, Panama | 7.3 km |
+| Rajkot | Gujarat, India | 6.2 km |
+| Sheikhpura | Bihar, India | 6.0 km |
+| Katihar | Bihar, India | 5.2 km |
+
+**Wikidata links.** 14 of these rows had no link and now have the town's own. 4 held the link of the area around the town: Kavieng, Lindås, Montréal, Namdalseid. They now have the town's. Kishanganj and La Chorrera stay without a link, because I found no item for the town itself.
+
+**Not changed here.** Ballari, Katihar, Sitamarhi, Rupnagar and Wokha still show the population of their whole district. That needs a separate decision.
