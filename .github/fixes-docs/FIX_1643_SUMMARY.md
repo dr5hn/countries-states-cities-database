@@ -160847,7 +160847,7 @@ Four local names had a wrong capital letter and are corrected: Baillif, Anse-Ber
 
 ## 419 towns filed under their own province, and 12 points (own_province_v6x)
 
-419 towns were filed under a whole region, or in a few cases the wrong state, although the database has their own province or county. They now sit in the smaller unit, which is what rule 1 of ADMINISTRATIVE_STRUCTURE.md asks for. Other towns in these countries are already filed this way: in Belgium 526 are, and these 13 were the only ones left on a region.
+419 towns were filed under a whole region, or in a few cases the wrong state, although the database has their own province or county. They now sit in the smaller unit, which is what rule 1 of ADMINISTRATIVE_STRUCTURE.md asks for. Other towns in these countries are already filed this way: in Belgium 526 are, and these 13 were the last ones that could move. Brussels and Anderlecht stay under Brussels-Capital, which has no provinces.
 
 **What this means for users.** A list of cities by province now shows these towns. For example, Tallaght appears under County Dublin and Meknes under the prefecture of Meknès. A list by region alone no longer shows them, so use the region's provinces as well.
 
@@ -160892,3 +160892,65 @@ Four local names had a wrong capital letter and are corrected: Baillif, Anse-Ber
 | Canaries, Saint Lucia (66040) | 0.3 km | [Wikidata Q1032796](https://www.wikidata.org/wiki/Q1032796) |
 
 **What stays.** Rows that would repeat a town the province already lists stay where they are, and so do towns whose sources disagree. Towns in Philippine cities that belong to no province, such as Davao City, stay under their region. Burkina Faso's towns use the provinces this database holds, which are the ones from before the 2025 reform.
+
+## Names of 51 French communes (fr_names_v6x)
+
+51 French communes were spelt differently from INSEE's official list, and now follow it. Many lacked an accent or a hyphen, such as "Ceret" for Céret and "Portvendres" for Port-Vendres. Five in Pyrénées-Orientales had only their Catalan name, such as "Cervera de la Marenda" for Cerbère. Others had a shorter or older name, such as Louhans for Louhans-Châteaurenaud.
+
+**How I checked.** Each row's Wikidata item carries an INSEE commune code, and the local name is INSEE's name for that code. The main name is the commune's English Wikipedia title, so it can differ slightly: Waldighofen is Waldighoffen in French.
+
+| Row | Name | Local name | INSEE code |
+|---|---|---|---|
+| 39422 | Annoeullin → Annœullin | Annoeullin → Annœullin | 59011 |
+| 40087 | Bois-de-Céné | Bois-de-Cené → Bois-de-Céné | 85024 |
+| 40645 | Ceret → Céret | Ceret → Céret | 66049 |
+| 40656 | Cervera de la Marenda → Cerbère | Cervera de la Marenda → Cerbère | 66048 |
+| 40937 | Château-Chinon(Ville) → Château-Chinon (Ville) | Château-Chinon(Ville) → Château-Chinon (Ville) | 58062 |
+| 41086 | Coise → Coise-Saint-Jean-Pied-Gauthier | Coise → Coise-Saint-Jean-Pied-Gauthier | 73089 |
+| 41296 | Cransac-les-Thermes | Cransac → Cransac-les-Thermes | 12083 |
+| 41396 | Céreste → Céreste-en-Luberon | Céreste → Céreste-en-Luberon | 04045 |
+| 41429 | Dannemarie-sur-Crête → Dannemarie-sur-Crète | Dannemarie-sur-Crête → Dannemarie-sur-Crète | 25195 |
+| 41682 | Entre-Deux-Guiers → Entre-deux-Guiers | Entre-Deux-Guiers → Entre-deux-Guiers | 38155 |
+| 41740 | Etaux → Eteaux | Etaux → Eteaux | 74116 |
+| 41748 | Exideuil-sur-Vienne | Exideuil → Exideuil-sur-Vienne | 16134 |
+| 42778 | La Génétouze → La Genétouze | La Génétouze → La Genétouze | 85098 |
+| 43070 | Larequille → Durdat-Larequille | Larequille → Durdat-Larequille | 03106 |
+| 43124 | Le Ban Saint-Martin → Le Ban-Saint-Martin | Le Ban Saint-Martin → Le Ban-Saint-Martin | 57049 |
+| 43334 | Le Vigan → Le Vigan-en-Quercy | Le Vigan → Le Vigan-en-Quercy | 46334 |
+| 43603 | Louhans → Louhans-Châteaurenaud | Louhans → Louhans-Châteaurenaud | 71263 |
+| 44210 | Montcourt-Fromonville → Moncourt-Fromonville | Montcourt-Fromonville → Moncourt-Fromonville | 77302 |
+| 44244 | Montgaillard → Montgailhard | Montgaillard → Montgailhard | 09207 |
+| 44356 | Morlaàs | Morlaas → Morlaàs | 64405 |
+| 44728 | Oissel-sur-Seine | Oissel → Oissel-sur-Seine | 76484 |
+| 44748 | Oppède le Vieux → Oppède | Oppède le Vieux → Oppède | 84086 |
+| 44828 | Paimboeuf → Paimbœuf | Paimboeuf → Paimbœuf | 44116 |
+| 45246 | Portvendres → Port-Vendres | Portvendres → Port-Vendres | 66148 |
+| 45278 | Prats de Molló → Prats-de-Mollo-la-Preste | Prats de Molló → Prats-de-Mollo-la-Preste | 66150 |
+| 45318 | Puicheric → Puichéric | Puicheric → Puichéric | 11301 |
+| 45385 | Quiers-sur-Bézonde → Quiers-sur-Bezonde | Quiers-sur-Bézonde → Quiers-sur-Bezonde | 45259 |
+| 45499 | Riec-sur-Belon → Riec-sur-Bélon | Riec-sur-Belon → Riec-sur-Bélon | 29236 |
+| 45556 | Roeschwoog → Rœschwoog | Roeschwoog → Rœschwoog | 67405 |
+| 45656 | Roézé-sur-Sarthe → Roëzé-sur-Sarthe | Roézé-sur-Sarthe → Roëzé-sur-Sarthe | 72253 |
+| 45773 | Saint-Antoine-l'Abbaye → Saint Antoine l'Abbaye | Saint-Antoine-l'Abbaye → Saint Antoine l'Abbaye | 38359 |
+| 45854 | Saint-Christol-lès-Alès | Saint-Christol-lès-Alès → Saint-Christol-lez-Alès | 30243 |
+| 45925 | Saint-Etienne-de-Cuines → Saint-Étienne-de-Cuines | Saint-Etienne-de-Cuines → Saint-Étienne-de-Cuines | 73231 |
+| 45926 | Saint-Etienne-de-Tulmont → Saint-Étienne-de-Tulmont | Saint-Etienne-de-Tulmont → Saint-Étienne-de-Tulmont | 82161 |
+| 46175 | Saint-Laurent-de-Brévedent → Saint-Laurent-de-Brèvedent | Saint-Laurent-de-Brévedent → Saint-Laurent-de-Brèvedent | 76596 |
+| 46372 | Saint-Nom-la-Bretêche → Saint-Nom-la-Bretèche | Saint-Nom-la-Bretêche → Saint-Nom-la-Bretèche | 78571 |
+| 46792 | Sant Andreu de Sureda → Saint-André | Sant Andreu de Sureda → Saint-André | 66168 |
+| 46794 | Sant Llorenç de Cerdans → Saint-Laurent-de-Cerdans | Sant Llorenç de Cerdans → Saint-Laurent-de-Cerdans | 66179 |
+| 46982 | Seyne-les-Alpes → Seyne | Seyne-les-Alpes → Seyne | 04205 |
+| 47237 | Thiron Gardais → Thiron-Gardais | Thiron Gardais → Thiron-Gardais | 28387 |
+| 47704 | Vilallonga dels Monts → Villelongue-dels-Monts | Vilallonga dels Monts → Villelongue-dels-Monts | 66225 |
+| 47920 | Vrigne-aux-Bois | Vrigne-aux-Bois → Vrigne aux Bois | 08491 |
+| 47938 | Waldighofen | Waldighofen → Waldighoffen | 68355 |
+| 47991 | Woerth → Wœrth | Woerth → Wœrth | 67550 |
+| 48089 | Éragny → Éragny-sur-Oise | Éragny → Éragny-sur-Oise | 95218 |
+| 155589 | Ventalon-en-Cévennes | Ventalon-en-Cévennes → Ventalon en Cévennes | 48152 |
+| 155633 | Blecourt → Blécourt | Blecourt → Blécourt | 52055 |
+| 155734 | Éclaron-Braucourt Sainte-Livière → Éclaron-Braucourt-Sainte-Livière | Éclaron-Braucourt Sainte-Livière → Éclaron-Braucourt-Sainte-Livière | 52182 |
+| 162120 | Montsinéry-Tonnegrande | Montsinéry-Tonnégrande → Montsinéry-Tonnegrande | 97313 |
+| 162122 | Papaichton | Papaïchton → Papaichton | 97362 |
+| 162124 | Remire-Montjoly | Rémire-Montjoly → Remire-Montjoly | 97309 |
+
+The French translation follows the local name. A translation in another language changes only where it repeated the old spelling.
