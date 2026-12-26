@@ -11,14 +11,14 @@ use Phinx\Db\Adapter\MysqlAdapter;
  */
 final class AddPopulationYearToStatesAndCounties extends AbstractMigration
 {
-    /** Add the nullable column after population on both tables; phinx can reverse it. */
+    /** Add the nullable column at the end of both tables, so that no other column moves; phinx can reverse it. */
     public function change(): void
     {
         foreach (['states', 'counties'] as $name) {
             $this->table($name)
                 ->addColumn('population_year', 'integer', [
                     'signed' => false, 'limit' => MysqlAdapter::INT_SMALL, 'null' => true, 'default' => null,
-                    'after' => 'population', 'comment' => 'Reference year of population (census or official estimate)',
+                    'comment' => 'Reference year of population (census or official estimate)',
                 ])
                 ->update();
         }
