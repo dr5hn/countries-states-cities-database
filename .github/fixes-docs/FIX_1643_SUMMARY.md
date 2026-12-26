@@ -161030,9 +161030,9 @@ Most of the Turkish ones had lost the dotless ı, for example "Hirvatistan" for 
 
 413 places had a name or local name with broken capitals, a misspelling, or in a few cases a machine translation. Examples are "MellaU" for Mellau in Austria, "Poggio A Caiano" for Poggio a Caiano in Italy, "Guajará Mirim" for Guajará-Mirim in Brazil and "Oyster bay" for Baie aux Huîtres in Mauritius.
 
-**How I checked.** In Austria, Italy and Brazil, 139 rows now use the official list's spelling, matched by the municipality code on the row's Wikidata item. I kept our spelling where the place's own Wikipedia uses it, and kept "Sankt" written out in Austria. For 241 rows the spelling comes from the row's own Wikidata item. For the other 33, the local name was broken or shortened, and it now matches the row's own name.
+**How I checked.** In Austria, Italy and Brazil, 139 rows now use the official list's spelling, matched by the municipality code on the row's Wikidata item. I kept our spelling where the place's own Wikipedia uses it, and kept "Sankt" written out in Austria. For 240 rows the spelling comes from the row's own Wikidata item. For 33 more, the local name was broken or shortened, and it now matches the row's own name. The last one, the Swiss district of Sursee, uses the German name on Wikidata's item for the district.
 
-**Main names that change (78).** The other 335 rows change only in `native` or its copies.
+**Main names that change (79).** The other 334 rows change only in `native` or its copies.
 
 | Row | Country | Name |
 |---|---|---|
@@ -161107,6 +161107,7 @@ Most of the Turkish ones had lost the dotless ı, for example "Hirvatistan" for 
 | 3773 | Austria | Weisskirchen an der Traun → Weißkirchen an der Traun |
 | 2146 | Austria | Groß-Engersdorf → Großengersdorf |
 | 7577 | Australia | Tumbi Vmbi → Tumbi Umbi |
+| 68295 | Mexico | Apas → Apaz |
 | 77199 | Nicaragua | LLano de La Cruz → Llano de La Cruz |
 | 87031 | Poland | Miedzno → Miedźno |
 | 149265 | China | XuZhou → Xuzhou |
