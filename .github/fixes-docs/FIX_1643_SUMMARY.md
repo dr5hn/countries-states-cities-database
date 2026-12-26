@@ -160844,3 +160844,51 @@ The communes of Guadeloupe, Martinique, French Guiana and Réunion now have the 
 **What stays.** Seven rows already hold a different figure with no year, and I left those alone. The two communes of Saint-Pierre and Miquelon get a population but no type change, because TYPE_FIELD.md leaves collectivities without departments unclassified for now.
 
 Four local names had a wrong capital letter and are corrected: Baillif, Anse-Bertrand and Saint-Joseph (Martinique and Réunion).
+
+## 419 towns filed under their own province, and 12 points (own_province_v6x)
+
+419 towns were filed under a whole region, or in a few cases the wrong state, although the database has their own province or county. They now sit in the smaller unit, which is what rule 1 of ADMINISTRATIVE_STRUCTURE.md asks for. Other towns in these countries are already filed this way: in Belgium 526 are, and these 13 were the only ones left on a region.
+
+**What this means for users.** A list of cities by province now shows these towns. For example, Tallaght appears under County Dublin and Meknes under the prefecture of Meknès. A list by region alone no longer shows them, so use the region's provinces as well.
+
+| Country | Towns moved | Example |
+|---|---|---|
+| Ireland | 95 | Tallaght: Leinster to Dublin |
+| Philippines | 71 | Cambanugoy: Davao to Davao del Norte |
+| Uganda | 60 | Mbarara: Western to Mbarara |
+| Burkina Faso | 47 | Ouagadougou: Centre to Kadiogo |
+| Sri Lanka | 32 | Trincomalee: Eastern to Trincomalee |
+| Guinea | 31 | Nzérékoré: Nzérékoré (administrative region) to Nzérékoré (prefecture) |
+| Morocco | 31 | Meknes: Fès-Meknès to Meknès |
+| Azerbaijan | 14 | Ordubad: Nakhchivan to Ordubad |
+| Belgium | 13 | Deurne: Flanders to Antwerp |
+| Czech Republic | 6 | Jihlava: Kraj Vysočina to Jihlava |
+| Estonia | 6 | Kose: Harju to Tallinn |
+| Malawi | 4 | Liwonde: Southern to Machinga |
+| Russia | 3 | Semënovskoye: Moscow (administrative region) to Moscow (autonomous city) |
+| Lithuania | 2 | Anykščiai: Utena to Anykščiai |
+| Bangladesh | 1 | Mātuail: Dhaka (division) to Dhaka (district) |
+| Peru | 1 | San Luis: Lima to Municipalidad Metropolitana de Lima |
+| Saint Lucia | 1 | Canaries: Anse la Raye to Canaries |
+| India | 1 | Mukteshwar: Uttar Pradesh to Uttarakhand |
+
+**How I checked.** Every point lies inside the new province on a border map. GeoNames or Wikidata also puts the place in that province for all but three rows. Those three (98902, 101170 and 100788) lie inside the city of Moscow on the map, but GeoNames still lists them under the region around it. The border maps are only a check, and nothing is copied from them.
+
+**Points.** 12 places also had a point outside the town itself, often on the middle of their district, and move onto the town.
+
+| Row | Moved | New point from |
+|---|---|---|
+| Otaua, New Zealand (163964) | 19.0 km | [GeoNames 2185300](https://www.geonames.org/2185300) |
+| Yomou, Guinea (52373) | 13.0 km | [GeoNames 2414079](https://www.geonames.org/2414079) |
+| Dalaba, Guinea (52329) | 8.4 km | [GeoNames 2422383](https://www.geonames.org/2422383) |
+| Kilkenny, Ireland (57279) | 7.5 km | [Wikidata Q109092](https://www.wikidata.org/wiki/Q109092) |
+| Koubia, Guinea (52341) | 6.7 km | [GeoNames 2418764](https://www.geonames.org/2418764) |
+| Kouroussa, Guinea (52344) | 4.1 km | [GeoNames 2418437](https://www.geonames.org/2418437) |
+| Taebla, Estonia (31715) | 1.6 km | [Wikidata Q3458520](https://www.wikidata.org/wiki/Q3458520) |
+| Ignalina, Lithuania (66604) | 1.1 km | [GeoNames 598998](https://www.geonames.org/598998) |
+| Kõrveküla, Estonia (31646) | 1.0 km | [Wikidata Q6453800](https://www.wikidata.org/wiki/Q6453800) |
+| Turba, Estonia (31727) | 0.9 km | [Wikidata Q3058505](https://www.wikidata.org/wiki/Q3058505) |
+| Kurepalu, Estonia (31642) | 0.6 km | [Wikidata Q165937](https://www.wikidata.org/wiki/Q165937) |
+| Canaries, Saint Lucia (66040) | 0.3 km | [Wikidata Q1032796](https://www.wikidata.org/wiki/Q1032796) |
+
+**What stays.** Rows that would repeat a town the province already lists stay where they are, and so do towns whose sources disagree. Towns in Philippine cities that belong to no province, such as Davao City, stay under their region. Burkina Faso's towns use the provinces this database holds, which are the ones from before the 2025 reform.
