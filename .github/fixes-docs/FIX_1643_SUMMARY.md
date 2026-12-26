@@ -160466,3 +160466,66 @@ By country: United States 196, Germany 83, Austria 77, India 65, Netherlands 62,
 | Jefferson Valley-Yorktown, United States (119204) | Jefferson Parish | 1,874 km | [Q964693](https://www.wikidata.org/wiki/Q964693) |
 | Az Zahir, Yemen (130804) | Az Zahir | 277 km | [Q4117810](https://www.wikidata.org/wiki/Q4117810) |
 | Mangwe, Zimbabwe (131465) | Bulilimamangwe District | 0 km | [Q60769763](https://www.wikidata.org/wiki/Q60769763) |
+
+## 1,412 points moved back east (shifted_points_v6x)
+
+1,412 places had a point too far west. An old import kept the latitude about right but stored a wrong longitude, so the point lay to the west of the place's own point. Most were 1 to 6 km off, 155 were 10 km or more, and 35 were 50 km or more. Parsa in Nepal was 127 km away, and Hao in French Polynesia 473 km.
+
+**How I know it is one fault.** In France I found 962 communes whose Wikidata point lies half a kilometre or more to the east of ours, and none to the west. Rough points would lean both ways.
+
+**Where.** France 849, Iran 167, Philippines 83, Nepal 66, Serbia 60, French Polynesia 27, Argentina 18, Guadeloupe 16, Nigeria 14, Ghana 14, Vietnam 14, Martinique 14, and 70 more in 23 other countries.
+
+**The new points.** 1,320 come from the place's own Wikidata item, with a GeoNames place of the same name close by. 86 are GeoNames' own point for a district, commune or island, where it has our latitude. The other 6 use GeoNames' point for the town, neighbourhood or island, because Wikidata's was at sea or further from it. I left a row alone when the two sources didn't agree closely enough, or when a place of that name lies near the old point.
+
+**What was checked.** I compared 177 of the moves, including all those of 20 km or more, with official borders, other published borders or satellite images. In 24 of them the old point was off-centre but still inside the area. I found no published city limits for Iran, so there I went by the built-up area. The other 1,235 moves rest on the two sources.
+
+**Not included.** Some more rows have the same fault, but their sources need a closer look, so they aren't in this change. In Spain, Romania and the United States the points lean both ways, so I left those alone.
+
+**The 42 moves of 40 km or more.**
+
+| Row | Moved | New point |
+|---|---|---|
+| Hao, French Polynesia (154890) | 473 km | -18.257778, -140.873333 |
+| Tichit, Mauritania (153946) | 277 km | 18.440389, -9.494111 |
+| Maupiti, French Polynesia (154874) | 270 km | -16.441944, -152.268611 |
+| Parsa, Nepal (153814) | 127 km | 27.22345, 84.82706 |
+| Pangutaran, Philippines (144662) | 120 km | 6.3, 120.583333 |
+| Mustang, Nepal (79730) | 119 km | 28.9479, 83.90062 |
+| Rasuwa, Nepal (79737) | 118 km | 28.17637, 85.48227 |
+| Nuwakot, Nepal (79733) | 117 km | 27.92591, 85.24866 |
+| Evros, Greece (154183) | 115 km | 41.166667, 26.083333 |
+| Manang, Nepal (79721) | 114 km | 28.67278, 84.16906 |
+| Moudjeria, Mauritania (153945) | 113 km | 17.880694, -12.332556 |
+| Nuku-Hiva, French Polynesia (154881) | 111 km | -8.858611, -140.121667 |
+| Moorea-Maiao, French Polynesia (154906) | 109 km | -17.530278, -149.838056 |
+| Mugu, Nepal (153802) | 86 km | 29.67828, 82.53081 |
+| Pila, Argentina (154406) | 86 km | -36.00418, -58.14107 |
+| Sindhuli, Nepal (79740) | 82 km | 27.18513, 86.07026 |
+| Solukhumbu, Nepal (153794) | 75 km | 27.72579, 86.78169 |
+| West Gonja, Ghana (149118) | 73 km | 9.084, -1.818 |
+| Bajhang, Nepal (153817) | 72 km | 29.72334, 81.24605 |
+| Bajura, Nepal (153818) | 72 km | 29.61066, 81.57668 |
+| Tain, Ghana (149096) | 70 km | 7.871, -2.317 |
+| Central Gonja, Ghana (149113) | 69 km | 8.9242, -1.32349 |
+| Gorkha, Nepal (79709) | 68 km | 28.27387, 84.84087 |
+| Kailali, Nepal (153822) | 67 km | 28.73141, 80.9043 |
+| Dolakha, Nepal (79722) | 65 km | 27.82413, 86.22166 |
+| Taplejung, Nepal (153796) | 65 km | 27.61054, 87.82166 |
+| Surkhet, Nepal (153804) | 65 km | 28.65801, 81.51394 |
+| Dolpa, Nepal (79719) | 64 km | 29.21419, 83.03685 |
+| Nukutavake, French Polynesia (154895) | 63 km | -19.28076, -138.78556 |
+| West Mamprusi, Ghana (149102) | 62 km | 10.35, -0.8 |
+| Dhading, Nepal (79713) | 61 km | 28.00784, 84.9066 |
+| Humla, Nepal (79724) | 59 km | 30.02599, 81.83431 |
+| Mahottari, Nepal (153813) | 57 km | 26.88494, 85.7975 |
+| Sankhuwasabha, Nepal (153793) | 57 km | 27.54785, 87.22658 |
+| Udayapur, Nepal (153798) | 51 km | 26.93308, 86.51994 |
+| East Gonja, Ghana (149115) | 47 km | 8.57151, -0.67731 |
+| Arue, French Polynesia (154902) | 45 km | -17.52764, -149.53437 |
+| San Vicente, Philippines (154761) | 45 km | 10.528056, 119.254167 |
+| Arghakhanchi, Nepal (79708) | 43 km | 27.93212, 83.14584 |
+| Chitwan, Nepal (79707) | 42 km | 27.61796, 84.45318 |
+| Syangja, Nepal (79739) | 41 km | 28.04502, 83.82719 |
+| Salyan, Nepal (153803) | 40 km | 28.3981, 82.17316 |
+
+All 1,412 rows, with both sources for each, are in the shifted_points_v6x ledger.
