@@ -161253,3 +161253,17 @@ The city_populations_v6x ledger holds the finding for each row.
 | Salfit | 32.111, 34.958 | 32.118, 35.090 | 12.5 |
 | Tubas | 32.294, 34.851 | 32.324, 35.487 | 59.8 |
 | Tulkarm | 32.328, 34.923 | 32.312, 35.031 | 10.3 |
+
+## 17 places in southern Morocco (moroccan_places_v6x)
+
+**17 places in southern Morocco move from Assa-Zag to their own province or prefecture:** Taroudannt, Tiznit, Agadir-Ida-Ou-Tanane, Chtouka-Ait Baha or Tata. All 17 lie north of Western Sahara.
+
+| Province or prefecture | Places |
+|---|---|
+| Taroudannt | Agadir Melloul, Arazane, Argana, Bigoudine, Taliouine, Taroudannt |
+| Tiznit | Ouijjane, Reggada, Tafraout, Tarsouat, Tiznit |
+| Agadir-Ida-Ou-Tanane | Agadir-Ida-ou-Tnan, Tadrart, Tamri |
+| Chtouka-Ait Baha | Chtouka-Ait-Baha, Tanalt |
+| Tata | Tata |
+
+Morocco's 2024 census register lists each one there, and OpenStreetMap's boundaries put every point inside the new province and none inside Assa-Zag. Only the province changes, not a name, point or country.
