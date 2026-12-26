@@ -161234,3 +161234,22 @@ The own counts are only for comparison. An empty figure is better than a wrong o
 Ullava in Finland (39088) and Sobolivka in Ukraine (110496) were on my list too. Their figures turned out to be their own, so both keep them.
 
 The city_populations_v6x ledger holds the finding for each row.
+
+## Points of 12 Palestinian governorates (ps_governorate_points_v6x)
+
+**12 Palestinian governorates had points 6 to 60 km too far west.** Each one now has Wikidata's point for that governorate. OpenStreetMap has no usable boundaries for these, so I checked them on the Palestine Monetary Authority's map of the governorates: every new point is inside its own governorate, and no old one was. Only the points change, not a name, country or border.
+
+| Governorate | Point was | Point now | Moved, km |
+|---|---|---|---|
+| Deir El Balah | 31.420, 34.286 | 31.420, 34.350 | 6.1 |
+| Gaza | 31.487, 34.150 | 31.520, 34.450 | 28.7 |
+| Jenin | 32.426, 35.086 | 32.460, 35.300 | 20.5 |
+| Jericho | 31.968, 35.135 | 32.025, 35.445 | 29.9 |
+| Jerusalem (Quds) | 31.802, 34.960 | 31.800, 35.300 | 32.1 |
+| Khan Yunis | 31.330, 34.225 | 31.350, 34.300 | 7.4 |
+| North Gaza | 31.548, 34.428 | 31.550, 34.500 | 6.8 |
+| Rafah | 31.297, 34.112 | 31.300, 34.250 | 13.1 |
+| Ramallah | 31.943, 34.865 | 31.933, 35.205 | 32.1 |
+| Salfit | 32.111, 34.958 | 32.118, 35.090 | 12.5 |
+| Tubas | 32.294, 34.851 | 32.324, 35.487 | 59.8 |
+| Tulkarm | 32.328, 34.923 | 32.312, 35.031 | 10.3 |
