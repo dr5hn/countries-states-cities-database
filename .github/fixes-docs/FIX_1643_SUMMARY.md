@@ -161205,16 +161205,16 @@ Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 
 
 Rows by country: Slovenia 39, Czech Republic 30, France 24, Iceland 20, Vietnam 16, Malta 11, Turkey 11, Moldova 11, Anguilla 11, The Bahamas 10, and 421 in 147 others.
 
-## 724 city populations that belonged to another place, and 7 French towns (city_populations_v6x)
+## 722 city populations that belonged to another place, and 7 French towns (city_populations_v6x)
 
-724 cities, towns and villages in 93 countries showed a population that belongs to another place or doesn't fit the place at all, so I empty those figures. Seven towns in Guadeloupe, Martinique and Réunion get INSEE's 2023 count instead of a wrong one.
+722 cities, towns and villages in 93 countries showed a population that belongs to another place or doesn't fit the place at all, so I empty those figures. Seven towns in Guadeloupe, Martinique and Réunion get INSEE's 2023 count instead of a wrong one.
 
-None of the 724 figures had a year.
+None of the 722 figures had a year.
 
 - **303** are exactly the population GeoNames gives a different place within 20 km.
-- **75** are exactly the population of a place with the same name, at least 30 km away.
+- **74** are exactly the population of a place with the same name, at least 30 km away.
 - **30** match the whole district, province or atoll around the town, two of them only roughly.
-- **227** more belong to some other place, and **31** are only the main town's count on a row for a whole district or municipality.
+- **226** more belong to some other place, and **31** are only the main town's count on a row for a whole district or municipality.
 - **58** are far from every count I found for the place, and I couldn't find out whose they are.
 
 | Row | id | Figure removed | Whose it is | The place's own count |
@@ -161230,5 +161230,7 @@ The own counts are only for comparison. An empty figure is better than a wrong o
 **The seven French towns.** Capesterre-Belle-Eau 17,684 (was 10,134), Le Lorrain 6,566 (was 1,815), Le François 15,778 (was 17,394), Le Marin 8,486 (was 13,359), Le Vauclin 8,483 (was 13,359), L'Étang-Salé 14,464 (was 29,278), Saint-Louis 54,941 (was 11,434).
 
 **What I'm less sure of.** Some own counts have only one source or no year, and some use older boundaries. I also can't say how the wrong figures got in.
+
+Ullava in Finland (39088) and Sobolivka in Ukraine (110496) were on my list too. Their figures turned out to be their own, so both keep them.
 
 The city_populations_v6x ledger holds the finding for each row.
