@@ -160693,3 +160693,140 @@ All 1,412 rows, with both sources for each, are in the shifted_points_v6x ledger
 | Yangiqo‘rg‘on, Uzbekistan (130021) | none | Yangiqoʻrgʻon, town, [Q4537936](https://www.wikidata.org/wiki/Q4537936) |
 | Củ Chi, Vietnam (130194) | none | Củ Chi, commune-level town of Vietnam, [Q10752739](https://www.wikidata.org/wiki/Q10752739) |
 | Chipinge District, Zimbabwe (131421) | none | Chipinge District, district of Zimbabwe, [Q16798851](https://www.wikidata.org/wiki/Q16798851) |
+
+## 94 points outside their own unit, 9 wrong states and 15 links (border_points_v6x)
+
+94 places had a point in the wrong place, 9 rows were filed under the wrong state, and 15 rows had a wrong Wikidata link or none.
+
+**The points.** I tested every one on a border map. The old point was outside the row's own district, council or town, and the new point is inside it. The biggest moves are Rokupr in Sierra Leone, 73 km; North 24 Parganas in India, 68 km; Provincia Nor Lípez in Bolivia, 67 km. 14 new points come from Wikidata and 80 from GeoNames. The border maps are only a check, and nothing is copied from them.
+
+**The states.** 9 rows move to the state they lie in. One of them, "Santa Luċija, Gozo" (67807), is really the town on Malta's main island, so ", Gozo" also comes off its name and translations. South Nutfield (51362) also gets its district, Tandridge.
+
+**The links.** 15 rows get the item of their own place. In Ukraine these are the districts as they were before the 2020 reform, because that is what the rows stand for.
+
+| Row | Moved | Old point was in | New point is in | New point from |
+|---|---|---|---|---|
+| Ceibas, Argentina (745) | 9 km | no unit on the map | Ceibas | [GeoNames 3435570](https://www.geonames.org/3435570) |
+| Florentino Ameghino, Argentina (1080) | 9 km | no unit on the map | Florentino Ameghino | [GeoNames 3433919](https://www.geonames.org/3433919) |
+| Tres de Febrero, Argentina (154439) | 9 km | Hurlingham | Tres de Febrero | [GeoNames 3427655](https://www.geonames.org/3427655) |
+| Röschitz, Austria (3225) | 6 km | Eggenburg | Röschitz | [GeoNames 2767221](https://www.geonames.org/2767221) |
+| Provincia Alonzo de Ibáñez, Bolivia (9900) | 41 km | Rafael Bustillo | Alonso de Ibáñez | [GeoNames 3924205](https://www.geonames.org/3924205) |
+| Provincia Aroma, Bolivia (9904) | 35 km | Gualberto Villarroel | Aroma | [GeoNames 3923690](https://www.geonames.org/3923690) |
+| Provincia Ingavi, Bolivia (9938) | 17 km | Pacajes | Ingavi | [GeoNames 3914178](https://www.geonames.org/3914178) |
+| Provincia Nicolás Suárez, Bolivia (9960) | 20 km | Manuripi | Nicolás Suárez | [GeoNames 3909533](https://www.geonames.org/3909533) |
+| Provincia Nor Lípez, Bolivia (9963) | 67 km | no unit on the map | Nor Lipez | [GeoNames 3909491](https://www.geonames.org/3909491) |
+| Provincia Nor Yungas, Bolivia (9964) | 31 km | Caranavi | Nor Yungas | [GeoNames 3909486](https://www.geonames.org/3909486) |
+| Municipio de Guantánamo, Cuba (21916) | 18 km | Manuel Tames | Guantánamo | [GeoNames 3557686](https://www.geonames.org/3557686) |
+| East Wellega Zone, Ethiopia (38628) | 40 km | Horo Guduru | East Wellega | [Q1109870](https://www.wikidata.org/wiki/Q1109870) |
+| Eystur, Faroe Islands (153748) | 7 km | Runavík | Eystur | [GeoNames 7798678](https://www.geonames.org/7798678) |
+| Kvívík, Faroe Islands (153760) | 8 km | no unit on the map | Kvívík | [GeoNames 2618085](https://www.geonames.org/2618085) |
+| Bourmont-entre-Meuse-et-Mouzon, France (155642) | 5 km | Illoud | Bourmont-entre-Meuse-et-Mouzon | [GeoNames 6449609](https://www.geonames.org/6449609) |
+| Casamaccioli, France (155241) | 9 km | Albertacce | Casamaccioli | [GeoNames 6448159](https://www.geonames.org/6448159) |
+| Castifao, France (155247) | 6 km | Vallica | Castifao | [GeoNames 6448162](https://www.geonames.org/6448162) |
+| Foce, France (155137) | 9 km | Sartène | Foce | [GeoNames 6453939](https://www.geonames.org/6453939) |
+| Le Born, France (155500) | 7 km | Chastel-Nouvel | Le Born | [GeoNames 6456936](https://www.geonames.org/6456936) |
+| Lozzi, France (155289) | 9 km | Manso | Lozzi | [GeoNames 6616399](https://www.geonames.org/6616399) |
+| Monts-de-Randon, France (155528) | 13 km | Peyre en Aubrac | Monts-de-Randon | [GeoNames 6614524](https://www.geonames.org/6614524) |
+| Pourcharesses, France (155539) | 9 km | Cubières | Pourcharesses | [GeoNames 2985769](https://www.geonames.org/2985769) |
+| Saint-Paul-le-Froid, France (155574) | 9 km | Saint-Alban-sur-Limagnole | Saint-Paul-le-Froid | [GeoNames 6435172](https://www.geonames.org/6435172) |
+| San-Giuliano, France (155384) | 5 km | Pietra-di-Verde | San-Giuliano | [GeoNames 6431249](https://www.geonames.org/6431249) |
+| Mahina, French Polynesia (154905) | 6 km | Pirae | Mahina | [GeoNames 4034307](https://www.geonames.org/4034307) |
+| Reao, French Polynesia (154898) | 6 km | no unit on the map | Reao | [GeoNames 11427336](https://www.geonames.org/11427336) |
+| Taputapuatea, French Polynesia (154876) | 11 km | Tumaraa | Taputapuatea | [GeoNames 10297427](https://www.geonames.org/10297427) |
+| Teva I Uta, French Polynesia (154914) | 8 km | Papara | Teva I Uta | [GeoNames 10297429](https://www.geonames.org/10297429) |
+| Krachi East, Ghana (149107) | 34 km | Krachi West | Krachi East Municipal | [GeoNames 7647501](https://www.geonames.org/7647501) |
+| Krachi West, Ghana (149109) | 42 km | Sene East | Krachi West | [GeoNames 7647502](https://www.geonames.org/7647502) |
+| Nkoranza North, Ghana (149079) | 15 km | Nkoranza South | Nkoranza North | [GeoNames 7647503](https://www.geonames.org/7647503) |
+| Nkoranza South, Ghana (149080) | 13 km | Nkoranza North | Nkoranza South | [GeoNames 7649018](https://www.geonames.org/7649018) |
+| Nkwanta North, Ghana (149110) | 35 km | Kpandai | Nkwanta North | [GeoNames 7647497](https://www.geonames.org/7647497) |
+| Tano South, Ghana (149068) | 16 km | Tano North Municipal | Tano South Municipal | [GeoNames 7649053](https://www.geonames.org/7649053) |
+| La Désirade, Guadeloupe (154969) | 12 km | no unit on the map | La Désirade | [GeoNames 3579423](https://www.geonames.org/3579423) |
+| Mahbubnagar, India (132828) | 29 km | Narayanpet | Mahabubnagar | [GeoNames 1264408](https://www.geonames.org/1264408) |
+| North 24 Parganas, India (142045) | 68 km | South Twenty Four Parganas | North Twenty Four Parganas | [GeoNames 8335144](https://www.geonames.org/8335144) |
+| Agrigento, Italy (135318) | 16 km | Sant'Angelo Muxaro | Agrigento | [GeoNames 6541860](https://www.geonames.org/6541860) |
+| Enna, Italy (138360) | 13 km | Assoro | Enna | [GeoNames 6541871](https://www.geonames.org/6541871) |
+| Kaptarakwa, Kenya (154647) | 6 km | Soy North | Kaptarakwa | [GeoNames 193964](https://www.geonames.org/193964) |
+| Baltoji Vokė, Lithuania (66586) | 17 km | Vilniaus rajono savivaldybė | Šalčininkų rajono savivaldybė | [GeoNames 600689](https://www.geonames.org/600689) |
+| Vilnius District Municipality, Lithuania (66704) | 8 km | Vilniaus miesto savivaldybė | Vilniaus rajono savivaldybė | [GeoNames 593120](https://www.geonames.org/593120) |
+| Lezayre, Man (Isle of) (154084) | 8 km | Ballaugh | Lezayre | [GeoNames 9782176](https://www.geonames.org/9782176) |
+| Lonan, Man (Isle of) (154085) | 4 km | Braddan | Lonan | [GeoNames 9782180](https://www.geonames.org/9782180) |
+| Onchan, Man (Isle of) (154087) | 7 km | Marown | Onchan | [GeoNames 9782186](https://www.geonames.org/9782186) |
+| Dar-Naim, Mauritania (150085) | 9 km | Arafat | Dar Naim | [GeoNames 11496397](https://www.geonames.org/11496397) |
+| Oujda-Angad, Morocco (67186) | 61 km | Jerada | Oujda-Angad | [Q1734717](https://www.wikidata.org/wiki/Q1734717) |
+| Le Mont-Dore, New Caledonia (153631) | 14 km | Dumbéa | Le Mont-Dore | [GeoNames 2140065](https://www.geonames.org/2140065) |
+| Essien Udim, Nigeria (161605) | 25 km | Uyo / Akwa Ibom | Essien Udim / Akwa Ibom | [GeoNames 8638452](https://www.geonames.org/8638452) |
+| Ibeno, Nigeria (161608) | 4 km | no unit on the map | Ibeno / Akwa Ibom | [GeoNames 8638468](https://www.geonames.org/8638468) |
+| Ifako-Ijaiye, Nigeria (153671) | 9 km | Ado Odo/Ota / Ogun | Ifako/Ijaye / Lagos | [GeoNames 9485475](https://www.geonames.org/9485475) |
+| Ika, Nigeria (161611) | 16 km | Ukanafun / Akwa Ibom | Ika / Akwa Ibom | [GeoNames 8638453](https://www.geonames.org/8638453) |
+| Ikono, Nigeria (161612) | 15 km | Essien Udim / Akwa Ibom | Ikono / Akwa Ibom | [GeoNames 8638448](https://www.geonames.org/8638448) |
+| Isiala-Ngwa North, Nigeria (174474) | 14 km | Isiala-Ngwa South / Abia | Isiala-Ngwa North / Abia | [GeoNames 9485480](https://www.geonames.org/9485480) |
+| Mbo, Nigeria (161615) | 27 km | no unit on the map | Mbo / Akwa Ibom | [GeoNames 8638469](https://www.geonames.org/8638469) |
+| Nsit-Atai, Nigeria (161617) | 43 km | Abak / Akwa Ibom | Nsit Atai / Akwa Ibom | [GeoNames 7730394](https://www.geonames.org/7730394) |
+| Nsit-Ibom, Nigeria (161618) | 14 km | Abak / Akwa Ibom | Nsit Ibom / Akwa Ibom | [GeoNames 8638460](https://www.geonames.org/8638460) |
+| Okobo, Nigeria (161621) | 31 km | Ibeno / Akwa Ibom | Okobo / Akwa Ibom | [GeoNames 8638478](https://www.geonames.org/8638478) |
+| Onna, Nigeria (161622) | 22 km | Nsit Ubium / Akwa Ibom | Onna / Akwa Ibom | [GeoNames 7730397](https://www.geonames.org/7730397) |
+| Oruk Anam, Nigeria (161624) | 20 km | Etim Ekpo / Akwa Ibom | Oruk Anam / Akwa Ibom | [GeoNames 7701383](https://www.geonames.org/7701383) |
+| Udung-Uko, Nigeria (161625) | 50 km | no unit on the map | Udung Uko / Akwa Ibom | [GeoNames 8638474](https://www.geonames.org/8638474) |
+| Ukanafun, Nigeria (161626) | 26 km | Abak / Akwa Ibom | Ukanafun / Akwa Ibom | [GeoNames 8638459](https://www.geonames.org/8638459) |
+| Warri South West, Nigeria (174769) | 13 km | Warri North / Delta | Warri South-West / Delta | [GeoNames 7729946](https://www.geonames.org/7729946) |
+| Distrito de Bugaba, Panama (80095) | 16 km | Tierras Altas | Bugaba | [GeoNames 3713665](https://www.geonames.org/3713665) |
+| Alfonso Lista, Philippines (154542) | 16 km | Aguinaldo / Ifugao | Alfonso Lista (Potia) / Ifugao | [GeoNames 1692845](https://www.geonames.org/1692845) |
+| Bacolod-Kalawi, Philippines (144615) | 6 km | Madalum / Lanao del Sur | Bacolod-Kalawi (Bacolod Grande) / Lanao del Sur | [Q273657](https://www.wikidata.org/wiki/Q273657) |
+| Datu Odin Sinsuat, Philippines (144685) | 24 km | Datu Blah T. Sinsuat / Maguindanao del Norte | Datu Odin Sinsuat (Dinaig) / Maguindanao del Norte | [GeoNames 1714782](https://www.geonames.org/1714782) |
+| Datu Paglas, Philippines (144686) | 5 km | Buluan / Maguindanao del Sur | Datu Paglas / Maguindanao del Sur | [Q212463](https://www.wikidata.org/wiki/Q212463) |
+| Dinalungan, Philippines (154486) | 20 km | Nagtipunan / Quirino | Dinalungan / Aurora | [GeoNames 1714770](https://www.geonames.org/1714770) |
+| Leon B. Postigo, Philippines (154850) | 12 km | Salug / Zamboanga del Norte | Bacungan (Leon T. Postigo) / Zamboanga del Norte | [Q132540](https://www.wikidata.org/wiki/Q132540) |
+| Nampicuan, Philippines (145576) | 2 km | Anao / Tarlac | Nampicuan / Nueva Ecija | [Q55560](https://www.wikidata.org/wiki/Q55560) |
+| Picong, Philippines (154675) | 20 km | no unit on the map | Picong (Sultan Gumander) / Lanao del Sur | [GeoNames 1685382](https://www.geonames.org/1685382) |
+| South Upi, Philippines (144726) | 6 km | Upi / Maguindanao del Norte | South Upi / Maguindanao del Sur | [Q212784](https://www.wikidata.org/wiki/Q212784) |
+| Sultan sa Barongis, Philippines (144730) | 9 km | Rajah Buayan / Maguindanao del Sur | Sultan Sa Barongis (Lambayong) / Maguindanao del Sur | [GeoNames 1685374](https://www.geonames.org/1685374) |
+| Taguitic, Philippines (84951) | 3 km | Aurora / Zamboanga del Sur | Kapatagan / Lanao del Norte | [GeoNames 12068581](https://www.geonames.org/12068581) |
+| Bras-Panon, Reunion (155014) | 14 km | Salazie | Bras-Panon | [Q691092](https://www.wikidata.org/wiki/Q691092) |
+| L'Étang-Salé, Reunion (155031) | 6 km | Saint-Leu | L'Étang-Salé | [Q1014771](https://www.wikidata.org/wiki/Q1014771) |
+| Mânăstirea Cașin, Romania (92369) | 6 km | Cașin | Mănăstirea Cașin | [Q2534782](https://www.wikidata.org/wiki/Q2534782) |
+| Gornomariyskiy Rayon, Russia (98530) | 16 km | Kilemarsky District | Gornomariysky District | [GeoNames 559774](https://www.geonames.org/559774) |
+| Nurimanovskiy Rayon, Russia (100369) | 63 km | Iglinsky District | Nurimanovsky District | [GeoNames 516722](https://www.geonames.org/516722) |
+| Petushinskiy Rayon, Russia (100667) | 33 km | Sobinsky District | Petushinsky District | [GeoNames 509702](https://www.geonames.org/509702) |
+| Prikubanskiy Rayon, Russia (100825) | 26 km | Ust-Dzhegutinsky District | Prikubansky District | [GeoNames 505340](https://www.geonames.org/505340) |
+| Sarpinskiy Rayon, Russia (101123) | 49 km | Maloderbetovsky District | Sarpinsky District | [GeoNames 498505](https://www.geonames.org/498505) |
+| Suzdal’skiy Rayon, Russia (101691) | 34 km | Vladimir | Suzdalsky District | [GeoNames 485819](https://www.geonames.org/485819) |
+| Rokupr, Sierra Leone (104674) | 73 km | Tonkolili | Kambia | [GeoNames 2404302](https://www.geonames.org/2404302) |
+| La Figuera, Spain (151928) | 45 km | Tarragona | La Figuera | [Q985602](https://www.wikidata.org/wiki/Q985602) |
+| La Torre de l'Espanyol, Spain (151993) | 52 km | Tarragona | La Torre de l'Espanyol | [Q1233485](https://www.wikidata.org/wiki/Q1233485) |
+| Mbozi, Tanzania (154661) | 60 km | Rungwe | Mbozi | [GeoNames 154331](https://www.geonames.org/154331) |
+| Ubungo, Tanzania (153779) | 6 km | Makurumla | Ubungo | [GeoNames 11003999](https://www.geonames.org/11003999) |
+| South Nutfield, United Kingdom (51362) | 23 km | West Sussex | Surrey | [Q24637509](https://www.wikidata.org/wiki/Q24637509) |
+| Atahualpa, Uruguay (153691) | 7 km | Colon Centro y Noroeste | Atahualpa | [GeoNames 10098015](https://www.geonames.org/10098015) |
+| Colón, Uruguay (153701) | 8 km | Brazo Oriental | Colon Centro y Noroeste | [Q984425](https://www.wikidata.org/wiki/Q984425) |
+| Paso de la Arena, Uruguay (153719) | 8 km | Tres Ombues, Victoria | Paso de la Arena | [GeoNames 10098244](https://www.geonames.org/10098244) |
+| Hoài Đức, Vietnam (154458) | 9 km | Thach That | Hoai Duc | [GeoNames 1905039](https://www.geonames.org/1905039) |
+
+| Row | State it had | Now | Why |
+|---|---|---|---|
+| Dukwe, Botswana (15732) | North-East | Central | Wikidata puts the village in Central District, and every other North-East town in this database lies east of 27.2 |
+| Baltoji Vokė, Lithuania (66586) | Vilnius | Šalčininkai | Wikidata and GeoNames both put the town in Šalčininkai district |
+| Imsida, Malta (67775) | Kirkop | Msida | Imsida is Msida: the row and the local council have the same Wikidata item |
+| Mġarr, Malta (67791) | Kalkara | Għajnsielem | Mġarr on Gozo is the harbour village of Għajnsielem |
+| Santa Luċija, Gozo, Malta (67807) | St. Paul's Bay | Santa Luċija | the point, population and GeoNames record are the town's on the main island |
+| Żebbuġ, Malta (67823) | Żebbuġ Malta | Żebbuġ Gozo | Żebbuġ on Gozo: the row and the local council have the same Wikidata item |
+| Buliok, Philippines (81876) | Autonomous Region in Muslim Mindanao | Special Geographic Area | the point is in the Special Geographic Area on the OCHA map |
+| Taguitic, Philippines (84951) | Zamboanga Sibugay | Lanao del Norte | the barangay is in Kapatagan, Lanao del Norte, on the OCHA map and in GeoNames |
+| South Nutfield, United Kingdom (51362) | Brighton and Hove | Surrey | South Nutfield is a village in Nutfield parish, Surrey |
+
+| Row | Item it had | Now |
+|---|---|---|
+| Dukwe, Botswana (15732) | no English name, item, [Q21858508](https://www.wikidata.org/wiki/Q21858508) (merged into Q170728) | Dukwi, village, [Q170728](https://www.wikidata.org/wiki/Q170728) |
+| Florencia, Colombia (20849) | Florencia, municipality of Colombia, [Q2308980](https://www.wikidata.org/wiki/Q2308980) | Florencia, big city, [Q849859](https://www.wikidata.org/wiki/Q849859) |
+| Bardaskan, Iran (134581) | Bardaskan, city of Iran, [Q4576750](https://www.wikidata.org/wiki/Q4576750) | Bardaskan County, county of Razavi Khorasan Province, [Q32084](https://www.wikidata.org/wiki/Q32084) |
+| Baltoji Vokė, Lithuania (66586) | none | Baltoji Vokė, city, [Q2045352](https://www.wikidata.org/wiki/Q2045352) |
+| Santa Luċija, Gozo, Malta (67807) | no English name, locality, [Q20922931](https://www.wikidata.org/wiki/Q20922931) | Santa Luċija, local council of Malta, [Q1087776](https://www.wikidata.org/wiki/Q1087776) |
+| Bras-Panon, Reunion (155014) | canton of Bras-Panon, canton of France, [Q1568055](https://www.wikidata.org/wiki/Q1568055) | Bras-Panon, commune of France, [Q691092](https://www.wikidata.org/wiki/Q691092) |
+| Rokupr, Sierra Leone (104674) | none | Rokupr, human settlement, [Q3012883](https://www.wikidata.org/wiki/Q3012883) |
+| Berdychivskyy Rayon, Ukraine (109371) | none | Berdychiv Raion, former raion of Ukraine, [Q962724](https://www.wikidata.org/wiki/Q962724) |
+| Borodyans’kyy Rayon, Ukraine (109429) | none | Borodianka Raion, former raion of Ukraine, [Q2883763](https://www.wikidata.org/wiki/Q2883763) |
+| Chernihiv Raion, Ukraine (109481) | Chernihiv, city of regional significance of Ukraine, [Q157053](https://www.wikidata.org/wiki/Q157053) | Chernihiv Raion, former raion of Ukraine, [Q2991543](https://www.wikidata.org/wiki/Q2991543) |
+| Chernyakhivskyy Rayon, Ukraine (109495) | none | Cherniakhiv Raion, former raion of Ukraine, [Q2620426](https://www.wikidata.org/wiki/Q2620426) |
+| Chudniv Raion, Ukraine (109521) | none | Chudniv Raion, former raion of Ukraine, [Q2620113](https://www.wikidata.org/wiki/Q2620113) |
+| Korostyshiv Raion, Ukraine (109803) | none | Korostyshiv Raion, former raion of Ukraine, [Q2995775](https://www.wikidata.org/wiki/Q2995775) |
+| Luhyny Raion, Ukraine (109942) | none | Luhyny Raion, former raion of Ukraine, [Q2620746](https://www.wikidata.org/wiki/Q2620746) |
+| South Nutfield, United Kingdom (51362) | none | South Nutfield, village, [Q24637509](https://www.wikidata.org/wiki/Q24637509) |
