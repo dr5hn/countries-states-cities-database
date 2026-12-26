@@ -161462,3 +161462,36 @@ The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines
 By language: Hindi 2,275, Russian 1,018, Chinese 347, Arabic 242, Korean 236, Persian 230, Ukrainian 218, Japanese 127.
 
 **How I checked.** Every new value was compared with the sound of the place's name, except the Chinese ones, which were all read. About a third of all values were read one by one, starting with the ones that sounded least alike. I also compared the new values, except the Chinese ones, with the names of every country and every city of a million people, to find labels that belong to another place. The rest passed only the automatic check, so a few weak labels may be left. Places in disputed territories, India, Morocco and Ukraine are not in this change.
+
+## 69 more city populations that were not the city's own (city_populations2_v6x)
+
+**69 cities showed a population that is not their own.** 20 get their own census count, and 49 are emptied, because I hold no open count of the place itself.
+
+| Place | Was | Now | Year |
+|---|---|---|---|
+| Rajkot, Gujarat | 2,043,000 | 1,286,678 | 2011 |
+| Bokaro, Jharkhand | 564,319 | 414,820 | 2011 |
+| Ballari, Karnataka | 2,452,595 | 410,445 | 2011 |
+| Katihar, Bihar | 3,071,029 | 226,261 | 2011 |
+| Neemuch, Madhya Pradesh | 826,067 | 128,095 | 2011 |
+| Mezhdurechensk, Kemerovo | 2,726 | 98,831 | 2015 |
+| Novotroitsk, Orenburg | 215 | 91,640 | 2015 |
+| Kropotkin, Krasnodar | 1,036 | 79,795 | 2015 |
+| Troitsk, Chelyabinsk | 504 | 76,453 | 2015 |
+| Sitamarhi, Bihar | 3,423,574 | 67,818 | 2011 |
+| Belogorsk, Amur | 2,287 | 67,216 | 2015 |
+| Rupnagar, Punjab | 684,627 | 56,038 | 2011 |
+| Alexeyevka, Belgorod | 1,936 | 38,626 | 2015 |
+| Wokha, Nagaland | 166,343 | 35,004 | 2011 |
+| Sheohar, Bihar | 656,246 | 28,116 | 2011 |
+| Zunheboto, Nagaland | 140,757 | 22,633 | 2011 |
+| Zhukovka, Bryansk | 340 | 17,147 | 2015 |
+| Anna, Voronezh | 392 | 16,729 | 2015 |
+| Gorakhpur, Haryana | 1,324,570 | 13,068 | 2011 |
+| Bishnupur, Manipur | 67,783 | 12,167 | 2011 |
+
+**In India** most of the old figures were the whole district's. Sitamarhi showed 3,423,574, for example, and the town has 67,818 people. **In Russia** the old figures were far too small, such as 215 for Novotroitsk.
+
+**The 49 emptied figures** were the count of a wider area, a part of the place, or another place. The biggest are Cavite in Philippines (4,573,884), Kuwait City in Kuwait (2,989,000), Jalore in India (1,828,730), Budta in Philippines (1,273,715). By country: South Korea 7, Iran 6, Brazil 5, Thailand 3, Colombia 3, Philippines 2, India 2, Japan 2, Chile 2, United States 2, Honduras 2, Kuwait 1, China 1, Senegal 1, Indonesia 1, Pakistan 1, Russia 1, North Korea 1, Sweden 1, North Macedonia 1, Kazakhstan 1, Argentina 1, Hong Kong S.A.R. 1, Bosnia and Herzegovina 1.
+
+**83 states and provinces are emptied too.** Their figure was more than a quarter away from the official count, and 78 of them showed half of it or less. The department of Florida in Uruguay showed the population of the American state. I can't put the official counts in, because these statistics offices don't clearly allow reuse. By country: Bangladesh 32, Algeria 27, Kenya 13, Egypt 9, Uruguay 2.

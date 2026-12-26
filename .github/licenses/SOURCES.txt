@@ -5298,3 +5298,9 @@ city_alphabets_v6x — translations of 4,014 cities and counties
 Fields: cities and counties translations. The rows and languages are listed in .github/fixes-docs/ledgers/city_alphabets_v6x.jsonl.
 Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 3,166 labels.
 Changes by CSC: words for city or district taken off where the country's other names have none; Chinese turned into simplified characters.
+
+city_populations2_v6x — census counts of 20 towns
+Fields: cities population, population_year. The rows are listed in .github/fixes-docs/ledgers/city_populations2_v6x.jsonl.
+Source: Office of the Registrar General & Census Commissioner, India, Census of India 2011, town and village tables, https://censusindia.gov.in/nada/index.php/catalog/42559 (Government Open Data Licence - India).
+Source: Federal State Statistics Service (Rosstat), resident population of settlements, 2015, https://rosstat.gov.ru/opendata/7708234640-population (Rosstat open data terms).
+Changes by CSC: each count was matched to our row by its official code; figures copied unchanged.
