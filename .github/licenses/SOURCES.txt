@@ -5153,7 +5153,8 @@ Fields: name, native, translations. The rows are listed in .github/fixes-docs/le
 Publisher: Institut national de la statistique et des études économiques (INSEE).
 Code officiel géographique, 1 January 2026: https://www.insee.fr/fr/information/8740222
 Licence Ouverte 2.0: https://github.com/etalab/licence-ouverte/blob/master/LO.md
-Wikidata, https://www.wikidata.org/ (CC0 1.0): the INSEE code and English Wikipedia title of each row.
+Wikidata, https://www.wikidata.org/ (CC0 1.0): the INSEE code of each row.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): article titles only, no article text. Credit: Wikipedia contributors.
 Credit: Source : Insee, Code officiel géographique 2026. Processed by CSC.
 
 unlinked_v6x — Wikidata links of 139 rows, and points of 25
@@ -5174,7 +5175,8 @@ Fields: name, native, translations. The rows are listed in .github/fixes-docs/le
 Statistik Austria, municipalities on 1 January 2026 (CC BY 4.0): https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang
 IBGE, municipalities of Brazil: https://servicodados.ibge.gov.br/api/v1/localidades/municipios
 Istat, list of Italian municipalities (CC BY 4.0): https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/
-Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the municipality codes, labels and Wikipedia titles.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the municipality codes and labels.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): article titles only, no article text. Credit: Wikipedia contributors.
 Credit: Statistik Austria; Istat; IBGE. Processed by CSC.
 
 state_natives_v6x — local names of 685 states and provinces
@@ -5249,3 +5251,10 @@ Source: Palestinian Central Bureau of Statistics. "PCBS grants a universal, free
 Source: National Statistical Office, Thailand, Population and Housing Census. "สามารถนำไปใช้ ทำซ้ำ แจกจ่ายหรือดัดแปลงงานนั้นได้โดยไม่เสียค่าใช้จ่าย ทั้งเพื่อวัตถุประสงค์เชิงพาณิชย์และไม่เชิงพาณิชย์" https://www.nso.go.th/nsoweb/main/website_policy
 The other offices are credited earlier in this file. Every state count was compared with the office's table: censusindia.gov.in, csu.gov.cz, legis.senado.gov.br, microdata.pcbs.gov.ps, psa.gov.ph, stat.gov.lv, statistica.gov.md, update.lisgis.gov.lr, www.geostat.ge, www.hcp.ma, www.ine.es, www.insee.fr, www.nso.go.th, www.pcbs.gov.ps, www.stat.gov.mk, www.stat.si, www.ubos.org.
 Changes by CSC: selected the total for each unit and added the year; no endorsement by any office.
+
+state_renames_v6x — main names of 33 states and provinces, with their local names and translations
+Fields: states name, native, translations. The rows are listed in .github/fixes-docs/ledgers/state_renames_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the labels, and the link from each place to its article.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): article titles only, no article text. Credit: Wikipedia contributors. Field: name, on the 33 renamed rows.
+Insee, Code officiel géographique 2026, https://www.insee.fr/fr/metadonnees/geographie/commune/97603-bandrele (Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence/): the local name of Bandrélé. Credit: Source : Insee.
+Changes by CSC: words such as "Province" taken off; where an item has no label in a language, the corrected name is used.
