@@ -5271,3 +5271,47 @@ Fuente: Instituto Nacional de Estadística (INE), Uruguay. List of populated pla
 Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the points of the three other rows, and the links.
 GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): second check only.
 Changes by CSC: points written with eight decimals.
+
+city_counts_v6x — official counts of 38 places
+Fields: cities population, population_year. The rows are listed in .github/fixes-docs/ledgers/city_counts_v6x.jsonl.
+Source: Australian Bureau of Statistics (ABS), Regional population 2024-25 (30 June 2025) and 2021 Census, https://www.abs.gov.au/statistics/people/population/regional-population/2024-25 (CC BY 4.0).
+Source: Office of the Registrar General & Census Commissioner, India, Census of India 2011, town and village tables, https://censusindia.gov.in/nada/index.php/catalog/42559 (Government Open Data Licence - India).
+Source: Philippine Statistics Authority (PSA), 2024 Census of Population, https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president (CC BY 4.0).
+Source: Statistik Austria, population on 1 January 2026, https://www.statistik.at/fileadmin/pages/405/Bev_Zeitreihe_Jahresbeginn_Gebietseinheiten.ods (CC BY 4.0).
+Source: Haut-Commissariat au Plan (HCP), Morocco, legal population 2024, https://www.hcp.ma/ (CC BY 4.0).
+Source: Statistics Canada, table 98-10-0002, 2021 census, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201 (Statistics Canada Open Licence).
+Source: Czech Statistical Office (ČSÚ), 2021 census, https://apl2.czso.cz/irso4/ (CC BY 4.0).
+Source: Instituto Nacional de Estadística (INE), Spain, Nomenclátor 2025, https://www.ine.es/nomen2/ (CC BY 4.0).
+Source: Hungarian Central Statistical Office (KSH), Detailed Gazetteer 2026, https://www.ksh.hu/ (CC BY 4.0).
+Source: Statistics Poland (GUS), population on 30 June 2026, https://stat.gov.pl/en/copyright/ (free use with credit).
+Source: Statistical Office of the Republic of Slovenia (SURS), SiStat 05C5003S, 1 January 2026, https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05C5003S.px/ (free use with credit).
+Changes by CSC: each count was matched to our row by its official code; figures copied unchanged.
+
+town_points_v6x — points and Wikidata links of 23 towns
+Fields: cities latitude, longitude, wikiDataId. The rows are listed in .github/fixes-docs/ledgers/town_points_v6x.jsonl.
+GeoNames, https://www.geonames.org/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the points.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): the links.
+English Wikipedia, https://en.wikipedia.org/ (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/): used only to check the points of 13 towns. Nothing from it is stored.
+Changes by CSC: points written with eight decimals.
+
+city_alphabets_v6x — translations of 4,014 cities and counties
+Fields: cities and counties translations. The rows and languages are listed in .github/fixes-docs/ledgers/city_alphabets_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 3,166 labels.
+Changes by CSC: words for city or district taken off where the country's other names have none; Chinese turned into simplified characters.
+
+city_populations2_v6x — census counts of 20 towns
+Fields: cities population, population_year. The rows are listed in .github/fixes-docs/ledgers/city_populations2_v6x.jsonl.
+Source: Office of the Registrar General & Census Commissioner, India, Census of India 2011, town and village tables, https://censusindia.gov.in/nada/index.php/catalog/42559 (Government Open Data Licence - India).
+Source: Federal State Statistics Service (Rosstat), resident population of settlements, 2015, https://rosstat.gov.ru/opendata/7708234640-population (Rosstat open data terms).
+Changes by CSC: each count was matched to our row by its official code; figures copied unchanged.
+
+city_populations3_v6x — official counts of 15 cities and 4 states
+Fields: cities and states population, population_year. The rows are listed in .github/fixes-docs/ledgers/city_populations3_v6x.jsonl.
+Source: Australian Bureau of Statistics, Census 2021, General Community Profile, suburbs and localities, https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SAL_for_AUS_short-header.zip (CC BY 4.0).
+Source: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Nomenclátor, 1 January 2025, https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177010&idp=1254735572981 (CC BY 4.0).
+Source: Statistics Portugal (INE), Census 2021, places, https://mapas.ine.pt/download/index2021Lugares.phtml (CC BY 4.0).
+Source: Istituto Nazionale di Statistica (Istat), Census 2021, localities, https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip (CC BY 4.0).
+Source: Institutul Național de Statistică, România, Census 2021, Table 1.22, https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.22.xlsx (Law 226/2009, article 32(5), reuse with the source named).
+Source: United States Census Bureau, 2020 Census, https://www.census.gov/quickfacts/ (work of the United States government, public domain).
+Source: Ministry of the Interior, Taiwan, household registration, ODRP013, September 2026, https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11509 (Open Government Data License 1.0, https://data.gov.tw/en/license).
+Changes by CSC: each count was matched to our row by its official code; for Taiwan the villages of each county or city were added up.

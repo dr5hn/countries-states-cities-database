@@ -161382,3 +161382,144 @@ Corrected rows by country: United States 220, Argentina 29, Marshall Islands 25,
 - Tata in Morocco moves 16 km. It held the link of Tata Province.
 
 **Two links belonged to another place.** Bagheyn in Iran held a village in Jask, about 500 km away. Jaljūlya in Israel held Jaffa.
+
+## Official counts for 38 places (city_counts_v6x)
+
+**38 places get their official population and its year.** Their old figure belonged to another place, and #2659 removed it. Each new one is an open official count of exactly the same place.
+
+| Place | Where | Population | Year | Source |
+|---|---|---|---|---|
+| Halton | Ontario, Canada | 596,637 | 2021 | Statistics Canada |
+| Bhatpara | West Bengal, India | 383,762 | 2011 | Census of India |
+| Panihati | West Bengal, India | 377,347 | 2011 | Census of India |
+| Kamarhati | West Bengal, India | 330,211 | 2011 | Census of India |
+| Penrith Municipality | New South Wales, Australia | 231,701 | 2025 | ABS |
+| Moreland | Victoria, Australia | 189,108 | 2025 | ABS |
+| Gondia | Maharashtra, India | 132,813 | 2011 | Census of India |
+| Apayao | Cordillera Administrative, Philippines | 126,587 | 2024 | PSA |
+| Playford | South Australia, Australia | 115,790 | 2025 | ABS |
+| Talipao | Sulu, Philippines | 107,901 | 2024 | PSA |
+| Maitland Municipality | New South Wales, Australia | 100,439 | 2025 | ABS |
+| Dhulian | West Bengal, India | 95,706 | 2011 | Census of India |
+
+The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines 6, Austria 3, Morocco 2, Canada 1, Czech Republic 1, Spain 1, Hungary 1, Poland 1, Slovenia 1.
+
+**Rows for a whole council, district or province get the count of that whole area.** Halton in Ontario is the regional municipality, and Penrith is the City of Penrith council area.
+
+**Three rows stay empty.** City of Urdaneta, City of Gapan and the Klagenfurt district row repeat a city that already has this count on its own row.
+
+## 23 towns placed at the middle of their district (town_points_v6x)
+
+**23 towns sat at the middle of their district, and now sit at the town.** Montréal was 7 km off, and Ballari in India 40 km.
+
+| Town | Where | Moves by |
+|---|---|---|
+| Kavieng | New Ireland, Papua New Guinea | 83.8 km |
+| Hanumangarh | Rajasthan, India | 58.7 km |
+| Giridih | Jharkhand, India | 40.4 km |
+| Ballari | Karnataka, India | 40.1 km |
+| San Felipe | Guainía, Colombia | 39.5 km |
+| Qasr-e Shirin | Kermanshah, Iran | 35.4 km |
+| Zaječar | Zaječar, Serbia | 31.8 km |
+| Buldana | Maharashtra, India | 24.9 km |
+| Kishanganj | Bihar, India | 22.4 km |
+| Lindås | Vestland, Norway | 21.9 km |
+| Namdalseid | Trøndelag, Norway | 19.4 km |
+| Chamrajnagar | Karnataka, India | 16.9 km |
+| Thiruvallur | Tamil Nadu, India | 15.4 km |
+| Cuddapah | Andhra Pradesh, India | 10.6 km |
+| La Chorrera | Amazonas, Colombia | 8.4 km |
+| Sitamarhi | Bihar, India | 8.2 km |
+| Rupnagar | Punjab, India | 7.9 km |
+| Wokha | Nagaland, India | 7.8 km |
+| Montréal | Quebec, Canada | 7.4 km |
+| Kankintú | Ngöbe-Buglé Comarca, Panama | 7.3 km |
+| Rajkot | Gujarat, India | 6.2 km |
+| Sheikhpura | Bihar, India | 6.0 km |
+| Katihar | Bihar, India | 5.2 km |
+
+**Wikidata links.** 14 of these rows had no link and now have the town's own. 4 held the link of the area around the town: Kavieng, Lindås, Montréal, Namdalseid. They now have the town's. Kishanganj and La Chorrera stay without a link, because I found no item for the town itself.
+
+**Not changed here.** Ballari, Katihar, Sitamarhi, Rupnagar and Wokha still show the population of their whole district. That needs a separate decision.
+
+## Translations in the wrong alphabet on 4,014 rows (city_alphabets_v6x)
+
+**This corrects 4,693 translations on 4,014 rows that were wholly or partly in Latin letters, in languages that don't use them.** They are in 133 countries, on 4,008 cities and 6 counties.
+
+| Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|
+| 24273 | Brake (Unterweser), Germany | Japanese | ブレーキ（Unterweser） | a car's brake | ブラーケ |
+| 59098 | Proves/Proveis, Italy | Russian | Доказывает - Proveis | it proves | Провес |
+| 55278 | Budapest XX. kerület, Hungary | Russian | Budapest XX. kerület | nothing, it was still in Hungarian | 20-й район Будапешта |
+| 39752 | Ballan-Miré, France | Hindi | Ballan-कीचड़ | mud, for Miré | removed |
+| 82098 | Can-Avid, Philippines | Hindi | Can-शौकीन चावला | an avid fan, for Avid | removed |
+
+- **3,248 have a new value.** 3,166 use the place's own Wikidata label. I took off words such as "city" or "district" where most names in that country don't have them. 68 keep their own text and only lose a tag such as "[Fraccionamiento]". The other 14 were corrected one by one.
+- **1,445 are removed.** 1,416 are half translated, such as "Ballan-कीचड़", and I found no usable label. For the other 29 the only label belongs to another place or is wrong, such as the Hindi name of Delhi on Delingha. A missing translation is better than a wrong one.
+
+**This is a first batch, not all of them.** 16,020 more values on 10,209 rows still have Latin letters. 12,994 are exactly the place's own name, such as "Fuentes de Oñoro" in Arabic, and 1,637 are another Latin spelling of it or a similar text. 1,389 mix both alphabets, and 1,365 of those only for an initial, a number or a name in brackets. Of all 16,020, 1,671 have no Wikidata link, 234 are in the places I left out, and for the rest I found no label I could use. A name in its own spelling is a gap, but it isn't wrong about the place, so I kept it. A half translated one can say something false, so I removed those that held a whole Latin word. 24 of that kind are still there: 17 in the places I left out, and 7 that need a closer look.
+
+By language: Hindi 2,275, Russian 1,018, Chinese 347, Arabic 242, Korean 236, Persian 230, Ukrainian 218, Japanese 127.
+
+**How I checked.** Every new value was compared with the sound of the place's name, except the Chinese ones, which were all read. About a third of all values were read one by one, starting with the ones that sounded least alike. I also compared the new values, except the Chinese ones, with the names of every country and every city of a million people, to find labels that belong to another place. The rest passed only the automatic check, so a few weak labels may be left. Places in disputed territories, India, Morocco and Ukraine are not in this change.
+
+## 69 more city populations that were not the city's own (city_populations2_v6x)
+
+**69 cities showed a population that is not their own.** 20 get their own census count, and 49 are emptied, because I hold no open count of the place itself.
+
+| Place | Was | Now | Year |
+|---|---|---|---|
+| Rajkot, Gujarat | 2,043,000 | 1,286,678 | 2011 |
+| Bokaro, Jharkhand | 564,319 | 414,820 | 2011 |
+| Ballari, Karnataka | 2,452,595 | 410,445 | 2011 |
+| Katihar, Bihar | 3,071,029 | 226,261 | 2011 |
+| Neemuch, Madhya Pradesh | 826,067 | 128,095 | 2011 |
+| Mezhdurechensk, Kemerovo | 2,726 | 98,831 | 2015 |
+| Novotroitsk, Orenburg | 215 | 91,640 | 2015 |
+| Kropotkin, Krasnodar | 1,036 | 79,795 | 2015 |
+| Troitsk, Chelyabinsk | 504 | 76,453 | 2015 |
+| Sitamarhi, Bihar | 3,423,574 | 67,818 | 2011 |
+| Belogorsk, Amur | 2,287 | 67,216 | 2015 |
+| Rupnagar, Punjab | 684,627 | 56,038 | 2011 |
+| Alexeyevka, Belgorod | 1,936 | 38,626 | 2015 |
+| Wokha, Nagaland | 166,343 | 35,004 | 2011 |
+| Sheohar, Bihar | 656,246 | 28,116 | 2011 |
+| Zunheboto, Nagaland | 140,757 | 22,633 | 2011 |
+| Zhukovka, Bryansk | 340 | 17,147 | 2015 |
+| Anna, Voronezh | 392 | 16,729 | 2015 |
+| Gorakhpur, Haryana | 1,324,570 | 13,068 | 2011 |
+| Bishnupur, Manipur | 67,783 | 12,167 | 2011 |
+
+**In India** most of the old figures were the whole district's. Sitamarhi showed 3,423,574, for example, and the town has 67,818 people. **In Russia** the old figures were far too small, such as 215 for Novotroitsk.
+
+**The 49 emptied figures** were the count of a wider area, a part of the place, or another place. The biggest are Cavite in Philippines (4,573,884), Kuwait City in Kuwait (2,989,000), Jalore in India (1,828,730), Budta in Philippines (1,273,715). By country: South Korea 7, Iran 6, Brazil 5, Thailand 3, Colombia 3, Philippines 2, India 2, Japan 2, Chile 2, United States 2, Honduras 2, Kuwait 1, China 1, Senegal 1, Indonesia 1, Pakistan 1, Russia 1, North Korea 1, Sweden 1, North Macedonia 1, Kazakhstan 1, Argentina 1, Hong Kong S.A.R. 1, Bosnia and Herzegovina 1.
+
+**83 states and provinces are emptied too.** Their figure was more than a quarter away from the official count, and 78 of them showed half of it or less. The department of Florida in Uruguay showed the population of the American state. I can't put the official counts in, because these statistics offices don't clearly allow reuse. By country: Bangladesh 32, Algeria 27, Kenya 13, Egypt 9, Uruguay 2.
+
+## 69 cities larger than the area they lie in (city_populations3_v6x)
+
+**69 city populations are corrected.** These cities showed more people than the state, county or town they belong to. 11 get their own official count. 4 were right and only gain their year. 54 are emptied, because the figure doesn't fit the place and I hold no open count for exactly that place.
+
+| Place | Was | Now | Year |
+|---|---|---|---|
+| San Sebastiano, Italy | 23,228 | 21,220 | 2021 |
+| Newman, Australia | 12,316 | 6,456 | 2021 |
+| Predeal, Romania | 5,615 | 3,409 | 2021 |
+| Los Navalucillos, Spain | 2,748 | 1,738 | 2025 |
+| Atzeneta del Maestrat, Spain | 1,462 | 1,035 | 2025 |
+| Rossell, Spain | 952 | 851 | 2025 |
+| Ota, Portugal | 1,289 | 849 | 2021 |
+| Vimeiro, Portugal | 1,753 | 787 | 2021 |
+| Echo, Spain | 977 | 538 | 2025 |
+| Jarque de Moncayo, Spain | 558 | 375 | 2025 |
+| Castronuevo de los Arcos, Spain | 339 | 216 | 2025 |
+
+Jarque de Moncayo still shows two people more than its municipality, because Spain's place register and its municipal register differ by two there.
+
+**The 54 emptied figures** were the count of a wider area or a namesake, or far too high for a place that size. The biggest are Al Hoceïma in Morocco (395,644), Minato in Japan (375,339), Mubi in Nigeria (225,705), Portsmouth Heights in United States (99,049). By country: North Macedonia 11, France 10, United Kingdom 7, Germany 7, United States 5, Switzerland 3, Mexico 2, Slovenia 2, Italy 2, Morocco 1, Japan 1, Nigeria 1, Poland 1, Canada 1. The 11 in North Macedonia have a 2021 census count, but I could only read it in a copy on another site, so they stay empty for now.
+
+**The 4 that gain a year** are Brooklyn, Queens, The Bronx, Juneau: their figure is the 2020 census count. Their county shows the estimate for July 2025, which is lower.
+
+**Four places in Taiwan get the interior ministry's count for September 2026:** Taichung 2,866,367, Tainan 1,845,313, Changhua 1,200,447, Miaoli 529,012. Two of them showed a figure that was far too low, and two had none.
+
+**Left as they are:** Gulu and Mbarara in Uganda and Verdun-sur-le-Doubs in France, where the wider area is the wrong comparison. Other cities also show more people than a wider area whose own figure has no year. There the wider area's figure is often the wrong one, so I'm checking those first.
