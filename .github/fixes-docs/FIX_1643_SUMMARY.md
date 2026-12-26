@@ -160992,3 +160992,36 @@ The French translation follows the local name. A translation in another language
 | El Juncal, Honduras (53957) | 5.6 km | [GeoNames 3611481](https://www.geonames.org/3611481) |
 
 **What stays.** I checked 817 rows whose point couldn't be tested before, mostly because they had no usable item. 202 of those points were already fine. Most of the others stay as they are, because the evidence doesn't settle them.
+
+## Wrong values on 120 country rows (countries_v6x)
+
+120 rows in the countries table had a wrong value. I compared every country's names, capital, currency, phone code and Wikidata link with Wikidata and with CLDR, Unicode's list of country names.
+
+**Translations.** 171 were wrong, misspelled or out of date, and 16 were missing and are now filled in. Examples:
+
+| Country | Language | Before | What it was | Now |
+|---|---|---|---|---|
+| Mexico | German | Mexibr | not a word | Mexiko |
+| Monaco | Polish | Monabr | not a word | Monako |
+| Jordan | Russian | Джордан | the first name Jordan | Иордания |
+| Reunion | Russian | Воссоединение | “reunification” | Реюньон |
+| Chile | Korean | 칠리 | “chilli” | 칠레 |
+| Vatican City State (Holy See) | French | voir Saint | “see Saint” | Vatican |
+| Guyana | French | Guyane | French Guiana | Guyana |
+| Man (Isle of) | Hindi | आदमी (आइल) | “man (isle)” | आइल ऑफ़ मैन |
+| Ecuador | Turkish | Ekvator | “equator” | Ekvador |
+| Dominica | Chinese | 多米尼加 | the Dominican Republic | 多米尼克 |
+
+Most of the Turkish ones had lost the dotless ı, for example "Hirvatistan" for Hırvatistan. I left other accepted spellings as they are.
+
+**Local names (10).** Bangladesh and the Maldives only had the English name. Bhutan, Cambodia and Sri Lanka were in Latin letters. All five are now in their own script. French Southern Territories was cut off in the middle of a word, and Eswatini still had its old name. Belarus and Yemen lose pronunciation marks, and Ivory Coast gets its accent.
+
+**Currency symbols (14).** Bouvet Island ko → kr; Norway ko → kr; Svalbard and Jan Mayen Islands ko → kr; Sweden ko → kr; Iceland ko → kr; Ethiopia Nkf → Br; Switzerland CHf → CHF; Liechtenstein CHf → CHF; Kazakhstan лв → ₸; Kyrgyzstan лв → сом; Uzbekistan лв → soʻm; Azerbaijan m → ₼; Cambodia KHR → ៛; Georgia ლ → ₾.
+
+**Capitals (7).** Equatorial Guinea Malabo → Ciudad de la Paz; Libya Tripolis → Tripoli; Singapore Singapur → Singapore; Mexico Ciudad de México → Mexico City; Mongolia Ulan Bator → Ulaanbaatar; Man (Isle of) Douglas, Isle of Man → Douglas; Palau Melekeok → Ngerulmud. Equatorial Guinea named Ciudad de la Paz its capital in [decree-law 1/2026](https://www.guineaecuatorialpress.com/noticias/decreto_ley_por_el_que_se_declara_la_ciudad_de_la_paz_djibloho_capital_de_la_republica_de_guinea_ecuatorial), and its offices have a year to move. The others had a German, Spanish or older spelling, an extra qualifier, or the name of the wider area. Spellings without accents, such as Brasilia, stay as they are.
+
+**Phone codes (2).** Bouvet Island had Brazil's code with 00 in front. I found no code of its own for it, so it now has Norway's, 47. Pitcairn uses New Zealand's, 64.
+
+**Links (3).** Réunion pointed at a disambiguation page. Pitcairn and Saint Helena pointed at the single island, and now point at the whole territory that the ISO code covers.
+
+**Nationality (2).** "Verdean" is now "Cape Verdean", and "Albanian" loses a space at the end.
