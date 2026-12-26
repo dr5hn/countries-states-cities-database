@@ -159992,3 +159992,25 @@ By country: India 26, Yemen 10, Saudi Arabia 7, Iran 7, and 24 in 12 others.
 | Northwest, Virgin Islands (US) (149577) | points of the compass | [Q31972269](https://www.wikidata.org/wiki/Q31972269) |
 | Southwest, Virgin Islands (US) (149580) | points of the compass | [Q65041146](https://www.wikidata.org/wiki/Q65041146) |
 | Centenary District, Zimbabwe (131413) | Centenary | [Q1709322](https://www.wikidata.org/wiki/Q1709322) |
+
+## 149 state items and 109 state points (state_items_v6x)
+
+I gave 149 states and municipalities their own Wikidata item, and moved 109 points that were in the wrong place.
+
+**72 rows held the item of something else**, mostly municipalities in Iceland (25) and Estonia (36). Reykjanesbær held "US Airways", Mosfellsbær held "chainsaw" and Venice held "1985 in Manitoba".
+
+**39 rows had no item.** 25 are municipalities in Puerto Rico, whose wrong items were cleared in #2286.
+
+**29 rows held the item of a unit that no longer exists.** 23 are Latvian municipalities: the 2021 reform set up new ones with the same names, and Wikidata has separate items for them.
+
+**9 rows held the item of the town, or of an older region**, instead of the unit itself. The council area of Glasgow, for example, held the item of the city.
+
+Every new item has the right class of unit, the right country and the row's name. No two states share one.
+
+**109 points move.** Each old point was outside its own unit. Dudley's was in North Tyneside, about 290 km away. The new point comes from the unit's Wikidata item, or from GeoNames for 17 rows, and it lies inside the unit. For Exuma, Qeqertalik, Vientiane Province, Halton, Klaipėda district and Mopti I used the main town, because the other point was in water or belonged to a smaller unit. I used OpenStreetMap's boundaries to check, but copied nothing from them.
+
+**Four city rows change with them.** Casablanca (67098) and Húsavík (135194) held the item of the prefecture and of the municipality. They now have the city's own item. Cayman Brac (153943) and Little Cayman (153944) held the same wrong items as their state rows, and now have the island's item too. I checked every other city, county and state row that still has one of the old items, and there it's the right one.
+
+**Left alone.** Some points in disputed areas also lie outside their unit, such as Martuni (568), Famagusta (749), Oued Ed-Dahab (3319) and Peć (5690). I didn't change any of those. Skagabyggð (5602), Skorradalshreppur (5603) and Tálknafjarðarhreppur (5612) in Iceland have merged into a neighbour, so there's no current boundary to check their points against. Woqooyi Galbeed (5700) in Somalia keeps its item, because neither of the two candidates clearly covers the whole ISO region.
+
+The state_items_v6x ledger holds the proof for each row.

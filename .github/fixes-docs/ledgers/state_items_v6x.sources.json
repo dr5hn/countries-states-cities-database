@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "base_commit": "6290da08bf42232dac586e5588c938ad9694b3c4",
+ "ledger_sha256": "9e7821e54f696858ad0a81f8a8fd0cc88d7b986e1d42dfaaeff53b8998c3acf1",
+ "sources": [
+  {
+   "path": "evidence/items.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 61965,
+   "sha256": "0a3d7f438a77699ab653890b52832e1d6fe5e19b367c1a91612091c44cfad8cb",
+   "licence": "CC0-1.0; name, class, country and end date of each stored and new item; supplies wikiDataId"
+  },
+  {
+   "path": "evidence/items2.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 45579,
+   "sha256": "d6dc3e6d0acbfe2584e62e94840b734952d077e4b5eb81feafcef7f4cefad5d7",
+   "licence": "CC0-1.0; the same facts for the second list; supplies wikiDataId"
+  },
+  {
+   "path": "evidence/cities.json",
+   "url": "https://query.wikidata.org/sparql",
+   "retrieved_at": "2026-12-25",
+   "size": 1176,
+   "sha256": "785572b47cd2aaa97d3736a2d007f2b21354a4137f74f9049378092edd7925eb",
+   "licence": "CC0-1.0; the own items of Casablanca, Húsavík, Cayman Brac and Little Cayman; supplies wikiDataId on four city rows"
+  },
+  {
+   "path": "evidence/points.json",
+   "url": "https://www.wikidata.org/",
+   "retrieved_at": "2026-12-25",
+   "size": 20615,
+   "sha256": "9b3850d2b7a2f9561fd62ed0f276ebf31ae8afe3889a15b4dda017bc54b4f024",
+   "licence": "CC0-1.0 for the points from Wikidata; CC-BY-4.0 for the points from GeoNames, https://download.geonames.org/export/dump/allCountries.zip; supplies latitude and longitude"
+  }
+ ]
+}
