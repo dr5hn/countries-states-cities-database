@@ -161179,9 +161179,9 @@ Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 
 
 **5 places.**
 - The Swiss districts of Entlebuch, Sursee and Willisau held the Wikidata item of a settlement with the same name. They now have the item of the district, and Entlebuch and Willisau have their German names.
-- "Untolovo" in Russia is Yuntolovo, in Saint Petersburg. It was filed in Leningrad Oblast and held the item of a district in Kirov Oblast. Its point was already right.
+- "Untolovo" in Russia is Yuntolovo, in Saint Petersburg. It was filed in Leningrad Oblast and held the item of a district in Kirov Oblast. Its point was already right. Its translations had the old spelling too: Russian now takes Wikidata's label, languages in the Latin alphabet take "Yuntolovo", and the seven others are removed because Wikidata has no label for them.
 - Colón in Montevideo gets the accent in its local name.
 
-**11 translations.** Buena Vista was "good view" in Hindi, Colonial Heights had the Hindi word for "colonial", and Galax was "galaxy" in Korean. Those are removed. Lexington in Arabic and Portsmouth in Persian had a misspelling, and now read like our other rows with that name.
+**16 translations.** Buena Vista and Buenavista were "good view" in Hindi, Colonial Heights had the Hindi word for "colonial", and Galax was "galaxy" in Korean. Those are removed. Lexington in Arabic and Portsmouth in Persian had a misspelling, and now read like our other rows with that name.
 
 **The District of Columbia.** Its county row had no translations. It now has the 18 that its state row holds, all but the Hindi one, which has a grammar mistake.
