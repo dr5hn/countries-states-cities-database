@@ -160009,7 +160009,7 @@ Every new item has the right class of unit, the right country and the row's name
 
 **109 points move.** Each old point was outside its own unit. Dudley's was in North Tyneside, about 290 km away. The new point comes from the unit's Wikidata item, or from GeoNames for 17 rows, and it lies inside the unit. For Exuma, Qeqertalik, Vientiane Province, Halton, Klaipėda district and Mopti I used the main town, because the other point was in water or belonged to a smaller unit. I used OpenStreetMap's boundaries to check, but copied nothing from them.
 
-**Two city rows change with them.** Casablanca (67098) and Húsavík (135194) held the item of the prefecture and of the municipality. They now have the city's own item.
+**Four city rows change with them.** Casablanca (67098) and Húsavík (135194) held the item of the prefecture and of the municipality. They now have the city's own item. Cayman Brac (153943) and Little Cayman (153944) held the same wrong items as their state rows, and now have the island's item too. I checked every other city, county and state row that still has one of the old items, and there it's the right one.
 
 **Left alone.** Some points in disputed areas also lie outside their unit, such as Martuni (568), Famagusta (749), Oued Ed-Dahab (3319) and Peć (5690). I didn't change any of those. Skagabyggð (5602), Skorradalshreppur (5603) and Tálknafjarðarhreppur (5612) in Iceland have merged into a neighbour, so there's no current boundary to check their points against. Woqooyi Galbeed (5700) in Somalia keeps its item, because neither of the two candidates clearly covers the whole ISO region.
 
