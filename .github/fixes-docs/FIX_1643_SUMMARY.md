@@ -161288,3 +161288,10 @@ States and provinces by country: Mayotte 9, Azerbaijan 8, Montenegro 6, Cyprus 6
 **12 county rows still have no link.** They are Bandipora, Budgam, Damoh, Jammu, Kathua, Poonch, Rajouri, Shopian, Tirap, Udhampur and Ukhrul in India, and Wrangell in Alaska. I have not settled the right item for them, so they are left out on purpose.
 
 Only the link is added. No name, point or other value changes.
+
+## Populations of 28 South Korean cities and counties (kr_populations_v6x)
+
+**28 cities and counties in South Korea had no population.** They now have the resident register's count for 30 November 2026, from the Ministry of the Interior and Safety. The five biggest are Bucheon-si (753,300), Namyangju-si (727,388), Cheonan-si (667,381), Jeonju (616,983) and Gimhae-si (533,221).
+
+- **What it counts.** Registered residents who are Korean nationals. Foreign residents are not in it.
+- **Which row.** Many of these places also have an older row for the town at their centre. The count covers the whole city (시) or county (군), so it goes only on the row that stands for that. The older rows are not touched.
