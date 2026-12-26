@@ -102,13 +102,13 @@ model State {
   translations String? @db.Text
   wikiDataId  String?   @db.VarChar(255)
   population  String?   @db.VarChar(255)   // text in MySQL too
-  populationYear Int?   @map("population_year") @db.UnsignedSmallInt
   flag        Boolean   @default(true) @db.TinyInt
   createdAt   DateTime  @default(dbgenerated("'2014-01-01 12:01:01'")) @map("created_at") @db.Timestamp(0)
   updatedAt   DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamp(0)
 
   country    Country  @relation(fields: [countryId], references: [id])
   countryId  Int      @map("country_id") @db.UnsignedMediumInt
+  populationYear Int? @map("population_year") @db.UnsignedSmallInt   // last, as in MySQL
   cities     City[]
   counties   County[]
   countyRegions CountyState[]
@@ -163,13 +163,13 @@ model County {
   longitude    Decimal   @db.Decimal(11, 8)
   native       String?   @db.VarChar(255)
   population   BigInt?   @db.UnsignedBigInt
-  populationYear Int?    @map("population_year") @db.UnsignedSmallInt
   timezone     String?   @db.VarChar(255)
   translations String?   @db.Text
   wikiDataId   String?   @db.VarChar(255)
   createdAt    DateTime  @default(dbgenerated("'2014-01-01 12:01:01'")) @map("created_at") @db.Timestamp(0)
   updatedAt    DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamp(0)
   flag         Boolean   @default(true)
+  populationYear Int?    @map("population_year") @db.UnsignedSmallInt   // last, as in MySQL
 
   state        State?    @relation(fields: [stateId], references: [id], onDelete: Restrict)   // as the MySQL foreign key
   country      Country   @relation(fields: [countryId], references: [id])
