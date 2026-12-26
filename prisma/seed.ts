@@ -91,10 +91,10 @@ async function main() {
   // Seed States
   const states = await fetchData('states');
   const stateData = states
-    .map(({ name, country_code, fips_code, iso2, type, type_local, latitude, longitude, wikiDataId }) => {
+    .map(({ name, country_code, fips_code, iso2, type, type_local, latitude, longitude, wikiDataId, population, population_year }) => {
       const countryId = countryMap.get(country_code);
       return countryId
-        ? { name, countryCode: country_code, fipsCode: fips_code, iso2, type, typeLocal: type_local ?? null, latitude, longitude, wikiDataId, countryId }
+        ? { name, countryCode: country_code, fipsCode: fips_code, iso2, type, typeLocal: type_local ?? null, latitude, longitude, wikiDataId, population: population == null ? null : String(population), populationYear: population_year ?? null, countryId }
         : null;
     })
     .filter(Boolean);
@@ -119,6 +119,7 @@ async function main() {
       type: c.type, typeLocal: c.type_local ?? null, level: c.level,
       latitude: c.latitude, longitude: c.longitude, native: c.native,
       population: c.population == null ? null : BigInt(c.population),
+      populationYear: c.population_year ?? null,
       timezone: c.timezone,
       translations: c.translations == null ? null : JSON.stringify(c.translations),
       wikiDataId: c.wikiDataId,

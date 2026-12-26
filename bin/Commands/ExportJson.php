@@ -192,6 +192,7 @@ class ExportJson extends Command
                         $statesArray[$i]['translations'] = $state['translations'] !== null ? json_decode($state['translations'], true) : null;
                         $statesArray[$i]['wikiDataId'] = $state['wikiDataId'];
                         $statesArray[$i]['population'] = $state['population'] !== null ? (int)$state['population'] : null;
+                        $statesArray[$i]['population_year'] = isset($state['population_year']) ? (int)$state['population_year'] : null;
 
                         // For Country State Array
                         $stateArr = array(
@@ -346,6 +347,7 @@ class ExportJson extends Command
                     $county['longitude'] = $row['longitude'];
                     $county['native'] = $row['native'];
                     $county['population'] = $row['population'] !== null ? (int)$row['population'] : null;
+                    $county['population_year'] = isset($row['population_year']) ? (int)$row['population_year'] : null;
                     $county['timezone'] = $row['timezone'];
                     $county['translations'] = $row['translations'] !== null ? json_decode($row['translations'], true) : null;
                     $county['wikiDataId'] = $row['wikiDataId'];

@@ -127,6 +127,21 @@ test('population_year is a known optional field on cities', () => {
   assert.deepEqual(validateRecord(city, 'cities', 0), { errors: [], warnings: [] });
 });
 
+test('population_year is a known optional field on states and counties', () => {
+  const state = { name: 'Punjab', country_id: 101, country_code: 'IN', population: 27743338 };
+  const county = {
+    name: 'Orange County', state_id: 1416, state_code: 'CA', country_id: 233, country_code: 'US',
+    latitude: '33.67', longitude: '-117.78', population: 3186989,
+  };
+  for (const [record, entity] of [[state, 'states'], [county, 'counties']]) {
+    assert.deepEqual(validateRecord(record, entity, 0), { errors: [], warnings: [] }, `${entity} without the year`);
+    assert.deepEqual(validateRecord({ ...record, population_year: 2020 }, entity, 0), { errors: [], warnings: [] });
+    for (const year of [new Date().getFullYear() + 1, 22, '2020', [2020]]) {
+      assert.match(validateRecord({ ...record, population_year: year }, entity, 0).warnings.join('\n'), /population_year/, JSON.stringify(year));
+    }
+  }
+});
+
 test('a population_year that is not a past year is flagged', () => {
   const base = {
     name: 'X', state_id: 1, state_code: 'X', country_id: 1, country_code: 'FR',

@@ -11,6 +11,9 @@ const { execFileSync } = require('child_process');
 const AUTO_MANAGED_FIELDS = ['id', 'created_at', 'updated_at', 'flag'];
 
 // Schema definitions derived from schema.sql
+// Reference year of `population` (census or official estimate); no future years.
+const POPULATION_YEAR = { type: 'integer', jsonNumber: true, min: 1800, max: new Date().getFullYear() };
+
 const SCHEMA = {
   regions: {
     required: ['name'],
@@ -46,13 +49,12 @@ const SCHEMA = {
       longitude: { type: 'coordinate', min: -180, max: 180 },
       wikiDataId: { type: 'string', pattern: /^Q\d+$/ },
       type_local: { type: 'string', maxLength: 191 },
-      // Reference year of `population` (census or official estimate); no future years.
-      population_year: { type: 'integer', jsonNumber: true, min: 1800, max: new Date().getFullYear() },
+      population_year: POPULATION_YEAR,
     },
   },
   states: {
     required: ['name', 'country_id', 'country_code'],
-    optional: ['fips_code', 'iso2', 'iso3166_2', 'type', 'type_local', 'level', 'parent_id', 'native', 'latitude', 'longitude', 'timezone', 'translations', 'population', 'country_name', 'state_code', 'wikiDataId'],
+    optional: ['fips_code', 'iso2', 'iso3166_2', 'type', 'type_local', 'level', 'parent_id', 'native', 'latitude', 'longitude', 'timezone', 'translations', 'population', 'population_year', 'country_name', 'state_code', 'wikiDataId'],
     rules: {
       name: { type: 'string', maxLength: 255, nonEmpty: true },
       country_id: { type: 'integer', positive: true },
@@ -62,6 +64,7 @@ const SCHEMA = {
       type_local: { type: 'string', maxLength: 191 },
       latitude: { type: 'coordinate', min: -90, max: 90 },
       longitude: { type: 'coordinate', min: -180, max: 180 },
+      population_year: POPULATION_YEAR,
       wikiDataId: { type: 'string', pattern: /^Q\d+$/ },
     },
   },
@@ -109,7 +112,7 @@ const SCHEMA = {
     // v5 (decision B6): a county of several regions has state_id and state_code both null and lists them in states
     nullablePairs: [['state_id', 'state_code']],
     optional: [
-      'type', 'type_local', 'native', 'level', 'parent_id', 'population', 'timezone',
+      'type', 'type_local', 'native', 'level', 'parent_id', 'population', 'population_year', 'timezone',
       'translations', 'state_name', 'country_name', 'wikiDataId', 'states',
     ],
     rules: {
@@ -122,6 +125,7 @@ const SCHEMA = {
       type_local: { type: 'string', maxLength: 191 },
       latitude: { type: 'coordinate', min: -90, max: 90 },
       longitude: { type: 'coordinate', min: -180, max: 180 },
+      population_year: POPULATION_YEAR,
       wikiDataId: { type: 'string', pattern: /^Q\d+$/ },
     },
   },
