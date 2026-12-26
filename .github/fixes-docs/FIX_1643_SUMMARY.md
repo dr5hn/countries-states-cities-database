@@ -161120,9 +161120,9 @@ Rows by country: Austria 90, Italy 40, Philippines 32, Brazil 27, Romania 26, Po
 
 A translation changes only where it repeated the old spelling or had the same broken capitals.
 
-## Local names of 686 states and provinces (state_natives_v6x)
+## Local names of 685 states and provinces (state_natives_v6x)
 
-686 states and provinces in 140 countries had a local name that was wrong, cut short or in English. Many of them look like an old machine translation, which turned place names into ordinary words. Some of those words are offensive.
+685 states and provinces in 139 countries had a local name that was wrong, cut short or in English. Many of them look like an old machine translation, which turned place names into ordinary words. Some of those words are offensive.
 
 | Row | Place | Local name before | What it meant | Local name now |
 |---|---|---|---|---|
@@ -161136,12 +161136,12 @@ A translation changes only where it repeated the old spelling or had the same br
 
 The others were cut short ("Nzérékor" for Nzérékoré), had broken capitals ("LERIBE"), or were in English where the country has its own name ("Kuyavia-Pomerania" for Kujawsko-pomorskie).
 
-**How I checked.** 679 of the new names are written on the row's own Wikidata item, as a label, alias or official name. I only removed words such as "province" where the country's other rows leave them out. The other 7 are short names in Serbia and Armenia. There the item only has a longer form such as "Топлички управни округ", so I used the name of the river, region or town it comes from, here Топлица.
+**How I checked.** 675 of the new names are written on the row's own Wikidata item, as a label, alias or official name. I only removed words such as "province" where the country's other rows leave them out. The other 10 are short names in Serbia and Armenia. The items of the 8 Serbian districts have the short name in Latin letters, such as "Okrug Zapadna Bačka", and I wrote it in Cyrillic like the other districts. The 2 Armenian provinces take the name of the town or old region they are named after.
 
-**What stays.** Correct short names stay as they are, for example Калуга in Russia. Burkina Faso keeps the names from before its 2025 reform, like the rest of its rows. Rows where the name or the territory is disputed are not in this change.
+**What stays.** Correct short names stay as they are, for example Калуга in Russia. Burkina Faso keeps the names from before its 2025 reform, like the rest of its rows. Five Hong Kong districts keep 區 ("district"), because without it their names are only ordinary words such as "east" or "outlying islands". Rows where the name or the territory is disputed are not in this change.
 
-**Translations.** 154 translations on these rows had the same fault, such as "zombie" in Chinese for Zombo in Uganda, and now have the right name. 5 more had no name I could trust, so they are removed.
+**Translations.** 223 translations on these rows had the same fault, such as "zombie" in Chinese for Zombo in Uganda, and now have the right name. Some spelled out the old, wrong name, such as "Poltsamaa" for Põltsamaa in Estonia. 19 more had no name I could trust, so they are removed.
 
 **One link.** Kwun Tong in Hong Kong pointed at the neighbourhood of that name. It now points at the district.
 
-Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 20, Malawi 18, Hong Kong S.A.R. 18, Guinea 17, Slovenia 16, Poland 14, Finland 13, Iceland 13, and 441 in 128 others.
+Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 20, Malawi 18, Hong Kong S.A.R. 18, Guinea 17, Slovenia 16, Poland 14, Finland 13, Iceland 13, and 440 in 127 others.
