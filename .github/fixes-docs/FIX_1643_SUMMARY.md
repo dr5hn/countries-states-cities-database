@@ -161156,3 +161156,32 @@ Rows by country: Uganda 41, Azerbaijan 34, Maldives 21, Bhutan 20, Burkina Faso 
 - Wrangell in Alaska had the item of City View, a village in South Carolina. I removed it.
 
 **Populations.** 32 places that had no population now have the official count of exactly that place, with its year: 22 towns in India (2011 census), 7 municipalities in Puerto Rico (2020 census), one province in Morocco (2024 census), Teresópolis district in Brazil (2022 census) and Warsaw's Wola district (June 2026). For the Indian towns it is the town's own count, without the settlements around it.
+
+## Country areas and other small fixes (small_fixes_v6x)
+
+**13 country areas were wrong or long out of date.** Eleven now have the World Bank's surface area for 2023. Bahrain and Monaco take Wikidata's figure, because the World Bank rounds Bahrain to 800 and gives Monaco 74.9, far more than its land.
+
+| Country | Area was, km² | Area now, km² |
+|---|---|---|
+| Bahrain | 665 | 786.5 |
+| Bhutan | 47,000 | 38,390 |
+| Botswana | 600,370 | 581,730 |
+| Ecuador | 283,560 | 256,370 |
+| Jordan | 92,300 | 89,318 |
+| Macau S.A.R. | 254 | 33.3 |
+| Monaco | 1.95 | 2.08 |
+| Oman | 212,460 | 309,500 |
+| Panama | 78,200 | 75,320 |
+| Samoa | 2,944 | 2,840 |
+| Saudi Arabia | 1,960,582 | 2,149,690 |
+| Singapore | 692.7 | 734.4 |
+| Sint Maarten (Dutch part) | 21 | 34 |
+
+**5 places.**
+- The Swiss districts of Entlebuch, Sursee and Willisau held the Wikidata item of a settlement with the same name. They now have the item of the district, and Entlebuch and Willisau have their German names.
+- "Untolovo" in Russia is Yuntolovo, in Saint Petersburg. It was filed in Leningrad Oblast and held the item of a district in Kirov Oblast. Its point was already right.
+- Colón in Montevideo gets the accent in its local name.
+
+**11 translations.** Buena Vista was "good view" in Hindi, Colonial Heights had the Hindi word for "colonial", and Galax was "galaxy" in Korean. Those are removed. Lexington in Arabic and Portsmouth in Persian had a misspelling, and now read like our other rows with that name.
+
+**The District of Columbia.** Its county row had no translations. It now has the 18 that its state row holds, all but the Hindi one, which has a grammar mistake.
