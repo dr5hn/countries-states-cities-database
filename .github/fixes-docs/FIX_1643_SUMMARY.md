@@ -161441,3 +161441,22 @@ The other 26 are smaller. All 38 by country: Australia 11, India 10, Philippines
 **Wikidata links.** 14 of these rows had no link and now have the town's own. 4 held the link of the area around the town: Kavieng, Lindås, Montréal, Namdalseid. They now have the town's. Kishanganj and La Chorrera stay without a link, because I found no item for the town itself.
 
 **Not changed here.** Ballari, Katihar, Sitamarhi, Rupnagar and Wokha still show the population of their whole district. That needs a separate decision.
+
+## Translations in the wrong alphabet on 4,014 rows (city_alphabets_v6x)
+
+**4,693 translations on 4,014 rows were wholly or partly in Latin letters, in languages that don't use them.** They are in 133 countries, on 4,008 cities and 6 counties.
+
+| Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|
+| 24273 | Brake (Unterweser), Germany | Japanese | ブレーキ（Unterweser） | a car's brake | ブラーケ |
+| 59098 | Proves/Proveis, Italy | Russian | Доказывает - Proveis | it proves | Провес |
+| 55278 | Budapest XX. kerület, Hungary | Russian | Budapest XX. kerület | nothing, it was still in Hungarian | 20-й район Будапешта |
+| 39752 | Ballan-Miré, France | Hindi | Ballan-कीचड़ | mud, for Miré | removed |
+| 82098 | Can-Avid, Philippines | Hindi | Can-शौकीन चावला | an avid fan, for Avid | removed |
+
+- **3,255 have a new value.** 3,173 use the place's own Wikidata label. I took off words such as "city" or "district" where most names in that country don't have them. 68 keep their own text and only lose a tag such as "[Fraccionamiento]". The other 14 were corrected one by one.
+- **1,438 are removed.** They are half translated, such as "Ballan-कीचड़", and I found no usable label. A missing translation is better than a wrong one.
+
+By language: Hindi 2,275, Russian 1,018, Chinese 347, Arabic 242, Korean 236, Persian 230, Ukrainian 218, Japanese 127.
+
+**How I checked.** Every new value was compared with the sound of the place's name, except the Chinese ones, which were all read. About a third of all values were read one by one, starting with the ones that sounded least alike. The rest passed only the automatic check, so a few weak labels may be left. Places in disputed territories, India, Morocco and Ukraine are not in this change.
