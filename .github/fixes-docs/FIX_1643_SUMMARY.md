@@ -161495,3 +161495,31 @@ By language: Hindi 2,275, Russian 1,018, Chinese 347, Arabic 242, Korean 236, Pe
 **The 49 emptied figures** were the count of a wider area, a part of the place, or another place. The biggest are Cavite in Philippines (4,573,884), Kuwait City in Kuwait (2,989,000), Jalore in India (1,828,730), Budta in Philippines (1,273,715). By country: South Korea 7, Iran 6, Brazil 5, Thailand 3, Colombia 3, Philippines 2, India 2, Japan 2, Chile 2, United States 2, Honduras 2, Kuwait 1, China 1, Senegal 1, Indonesia 1, Pakistan 1, Russia 1, North Korea 1, Sweden 1, North Macedonia 1, Kazakhstan 1, Argentina 1, Hong Kong S.A.R. 1, Bosnia and Herzegovina 1.
 
 **83 states and provinces are emptied too.** Their figure was more than a quarter away from the official count, and 78 of them showed half of it or less. The department of Florida in Uruguay showed the population of the American state. I can't put the official counts in, because these statistics offices don't clearly allow reuse. By country: Bangladesh 32, Algeria 27, Kenya 13, Egypt 9, Uruguay 2.
+
+## 69 cities larger than the area they lie in (city_populations3_v6x)
+
+**69 city populations are corrected.** These cities showed more people than the state, county or town they belong to. 11 get their own official count. 4 were right and only gain their year. 54 are emptied, because the figure doesn't fit the place and I hold no open count for exactly that place.
+
+| Place | Was | Now | Year |
+|---|---|---|---|
+| San Sebastiano, Italy | 23,228 | 21,220 | 2021 |
+| Newman, Australia | 12,316 | 6,456 | 2021 |
+| Predeal, Romania | 5,615 | 3,409 | 2021 |
+| Los Navalucillos, Spain | 2,748 | 1,738 | 2025 |
+| Atzeneta del Maestrat, Spain | 1,462 | 1,035 | 2025 |
+| Rossell, Spain | 952 | 851 | 2025 |
+| Ota, Portugal | 1,289 | 849 | 2021 |
+| Vimeiro, Portugal | 1,753 | 787 | 2021 |
+| Echo, Spain | 977 | 538 | 2025 |
+| Jarque de Moncayo, Spain | 558 | 375 | 2025 |
+| Castronuevo de los Arcos, Spain | 339 | 216 | 2025 |
+
+Jarque de Moncayo still shows two people more than its municipality, because Spain's place register and its municipal register differ by two there.
+
+**The 54 emptied figures** were the count of a wider area or a namesake, or far too high for a place that size. The biggest are Al Hoceïma in Morocco (395,644), Minato in Japan (375,339), Mubi in Nigeria (225,705), Portsmouth Heights in United States (99,049). By country: North Macedonia 11, France 10, United Kingdom 7, Germany 7, United States 5, Switzerland 3, Mexico 2, Slovenia 2, Italy 2, Morocco 1, Japan 1, Nigeria 1, Poland 1, Canada 1. The 11 in North Macedonia have a 2021 census count, but I could only read it in a copy on another site, so they stay empty for now.
+
+**The 4 that gain a year** are Brooklyn, Queens, The Bronx, Juneau: their figure is the 2020 census count. Their county shows the estimate for July 2025, which is lower.
+
+**Four places in Taiwan get the interior ministry's count for September 2026:** Taichung 2,866,367, Tainan 1,845,313, Changhua 1,200,447, Miaoli 529,012. Two of them showed a figure that was far too low, and two had none.
+
+**Left as they are:** Gulu and Mbarara in Uganda and Verdun-sur-le-Doubs in France, where the wider area is the wrong comparison. Other cities also show more people than a wider area whose own figure has no year. There the wider area's figure is often the wrong one, so I'm checking those first.
