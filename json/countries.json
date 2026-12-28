@@ -20,8 +20,8 @@
         "subregion_id": 14,
         "nationality": "Afghan",
         "area_sq_km": 647500,
-        "postal_code_format": "####",
-        "postal_code_regex": "^(\\d{4})$",
+        "postal_code_format": "######",
+        "postal_code_regex": "^(\\d{6})$",
         "timezones": [
             {
                 "zoneName": "Asia\/Kabul",
@@ -80,7 +80,7 @@
         "nationality": "Aland Island",
         "area_sq_km": 1580,
         "postal_code_format": "#####",
-        "postal_code_regex": "^(?:FI)*(\\d{5})$",
+        "postal_code_regex": "^(?:(?:FI|AX)-? ?)?(\\d{5})$",
         "timezones": [
             {
                 "zoneName": "Europe\/Mariehamn",
@@ -1122,8 +1122,8 @@
         "subregion_id": 11,
         "nationality": "Azerbaijani, Azeri",
         "area_sq_km": 86600,
-        "postal_code_format": "AZ ####",
-        "postal_code_regex": "^(?:AZ )*(\\d{4})$",
+        "postal_code_format": "AZ####",
+        "postal_code_regex": "^(?:AZ ?)?(\\d{4})$",
         "timezones": [
             {
                 "zoneName": "Asia\/Baku",
@@ -1239,7 +1239,7 @@
         "subregion": "Southern Asia",
         "subregion_id": 14,
         "nationality": "Bangladeshi",
-        "area_sq_km": 144000,
+        "area_sq_km": 147570,
         "postal_code_format": "####",
         "postal_code_regex": "^(\\d{4})$",
         "timezones": [
@@ -2036,21 +2036,21 @@
                 "gmtOffset": -14400,
                 "gmtOffsetName": "UTC-04:00",
                 "abbreviation": "AMT",
-                "tzName": "Amazon Time (Brazil)[3"
+                "tzName": "Amazon Time (Brazil)"
             },
             {
                 "zoneName": "America\/Campo_Grande",
                 "gmtOffset": -14400,
                 "gmtOffsetName": "UTC-04:00",
                 "abbreviation": "AMT",
-                "tzName": "Amazon Time (Brazil)[3"
+                "tzName": "Amazon Time (Brazil)"
             },
             {
                 "zoneName": "America\/Cuiaba",
                 "gmtOffset": -14400,
                 "gmtOffsetName": "UTC-04:00",
-                "abbreviation": "BRT",
-                "tzName": "Brasilia Time"
+                "abbreviation": "AMT",
+                "tzName": "Amazon Time (Brazil)"
             },
             {
                 "zoneName": "America\/Eirunepe",
@@ -2092,7 +2092,7 @@
                 "gmtOffset": -14400,
                 "gmtOffsetName": "UTC-04:00",
                 "abbreviation": "AMT",
-                "tzName": "Amazon Time (Brazil)[3"
+                "tzName": "Amazon Time (Brazil)"
             },
             {
                 "zoneName": "America\/Recife",
@@ -2676,7 +2676,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Moncton",
@@ -2864,7 +2864,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             }
         ],
         "translations": {
@@ -3593,7 +3593,7 @@
         "nationality": "Croatian",
         "area_sq_km": 56542,
         "postal_code_format": "#####",
-        "postal_code_regex": "^(?:HR)*(\\d{5})$",
+        "postal_code_regex": "^(?:HR-?)?(\\d{5})$",
         "timezones": [
             {
                 "zoneName": "Europe\/Zagreb",
@@ -3770,7 +3770,7 @@
         "nationality": "Cypriot",
         "area_sq_km": 9250,
         "postal_code_format": "####",
-        "postal_code_regex": "^(\\d{4})$",
+        "postal_code_regex": "^(?:CY-)?(\\d{4})$",
         "timezones": [
             {
                 "zoneName": "Asia\/Famagusta",
@@ -3894,8 +3894,8 @@
         "subregion_id": 2,
         "nationality": "Congolese",
         "area_sq_km": 2345410,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "#######",
+        "postal_code_regex": "^(\\d{7})$",
         "timezones": [
             {
                 "zoneName": "Africa\/Kinshasa",
@@ -4019,8 +4019,8 @@
         "subregion_id": 4,
         "nationality": "Djiboutian",
         "area_sq_km": 23000,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "77###",
+        "postal_code_regex": "^(77\\d{3})$",
         "timezones": [
             {
                 "zoneName": "Africa\/Djibouti",
@@ -4262,8 +4262,8 @@
         "subregion_id": 1,
         "nationality": "Egyptian",
         "area_sq_km": 1001450,
-        "postal_code_format": "#####",
-        "postal_code_regex": "^(\\d{5})$",
+        "postal_code_format": "#######|#####",
+        "postal_code_regex": "^(\\d{7}|\\d{5})$",
         "timezones": [
             {
                 "zoneName": "Africa\/Cairo",
@@ -4735,7 +4735,7 @@
         "nationality": "Faroese",
         "area_sq_km": 1399,
         "postal_code_format": "###",
-        "postal_code_regex": "^(?:FO)*(\\d{3})$",
+        "postal_code_regex": "^(?:FO-?)?(\\d{3})$",
         "timezones": [
             {
                 "zoneName": "Atlantic\/Faroe",
@@ -4991,7 +4991,7 @@
             "fa": "گویان فرانسه",
             "de": "Französisch-Guayana",
             "es": "Guayana Francesa",
-            "fr": "Guayane",
+            "fr": "Guyane française",
             "ja": "フランス領ギアナ",
             "it": "Guyana francese",
             "zh-CN": "法属圭亚那",
@@ -5345,8 +5345,8 @@
         "subregion_id": 3,
         "nationality": "Ghanaian",
         "area_sq_km": 239460,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "@@-###|@#-###|@@-####|@#-####|@@-###-####|@#-###-####|@@-####-####|@#-####-####",
+        "postal_code_regex": "^([A-Z][A-Z0-9]-\\d{3,4}(?:-\\d{4})?)$",
         "timezones": [
             {
                 "zoneName": "Africa\/Accra",
@@ -5557,7 +5557,7 @@
         "translations": {
             "br": "Greunland",
             "ko": "그린란드",
-            "pt-BR": "Groelândia",
+            "pt-BR": "Groenlândia",
             "pt": "Gronelândia",
             "nl": "Groenland",
             "hr": "Grenland",
@@ -5727,7 +5727,7 @@
                 "zoneName": "Pacific\/Guam",
                 "gmtOffset": 36000,
                 "gmtOffsetName": "UTC+10:00",
-                "abbreviation": "CHST",
+                "abbreviation": "ChST",
                 "tzName": "Chamorro Standard Time"
             }
         ],
@@ -6082,7 +6082,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             }
         ],
         "translations": {
@@ -6574,8 +6574,8 @@
                 "zoneName": "Asia\/Tehran",
                 "gmtOffset": 12600,
                 "gmtOffsetName": "UTC+03:30",
-                "abbreviation": "IRDT",
-                "tzName": "Iran Daylight Time"
+                "abbreviation": "IRST",
+                "tzName": "Iran Standard Time"
             }
         ],
         "translations": {
@@ -6929,7 +6929,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             }
         ],
         "translations": {
@@ -7171,15 +7171,15 @@
                 "zoneName": "Asia\/Aqtau",
                 "gmtOffset": 18000,
                 "gmtOffsetName": "UTC+05:00",
-                "abbreviation": "AQTT",
-                "tzName": "Aqtobe Time"
+                "abbreviation": "KZT",
+                "tzName": "Kazakhstan Time"
             },
             {
                 "zoneName": "Asia\/Aqtobe",
                 "gmtOffset": 18000,
                 "gmtOffsetName": "UTC+05:00",
-                "abbreviation": "AQTT",
-                "tzName": "Aqtobe Time"
+                "abbreviation": "KZT",
+                "tzName": "Kazakhstan Time"
             },
             {
                 "zoneName": "Asia\/Atyrau",
@@ -7192,8 +7192,8 @@
                 "zoneName": "Asia\/Oral",
                 "gmtOffset": 18000,
                 "gmtOffsetName": "UTC+05:00",
-                "abbreviation": "ORAT",
-                "tzName": "Oral Time"
+                "abbreviation": "KZT",
+                "tzName": "Kazakhstan Time"
             },
             {
                 "zoneName": "Asia\/Qostanay",
@@ -7317,8 +7317,8 @@
         "subregion_id": 21,
         "nationality": "I-Kiribati",
         "area_sq_km": 811,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "KI####",
+        "postal_code_regex": "^(KI\\d{4})$",
         "timezones": [
             {
                 "zoneName": "Pacific\/Kanton",
@@ -8761,8 +8761,8 @@
         "subregion_id": 4,
         "nationality": "Mauritian",
         "area_sq_km": 2040,
-        "postal_code_format": "#####",
-        "postal_code_regex": "^(\\d{5})$",
+        "postal_code_format": "#####|R####",
+        "postal_code_regex": "^(\\d{5}|R\\d{4})$",
         "timezones": [
             {
                 "zoneName": "Indian\/Mauritius",
@@ -8894,7 +8894,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Chihuahua",
@@ -9331,8 +9331,8 @@
         "subregion_id": 7,
         "nationality": "Montserratian",
         "area_sq_km": 102,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "MSR####",
+        "postal_code_regex": "^(MSR\\d{4})$",
         "timezones": [
             {
                 "zoneName": "America\/Montserrat",
@@ -9581,8 +9581,8 @@
                 "zoneName": "Africa\/Windhoek",
                 "gmtOffset": 7200,
                 "gmtOffsetName": "UTC+02:00",
-                "abbreviation": "WAST",
-                "tzName": "West Africa Summer Time"
+                "abbreviation": "CAT",
+                "tzName": "Central Africa Time"
             }
         ],
         "translations": {
@@ -9691,7 +9691,7 @@
         "subregion": "Southern Asia",
         "subregion_id": 14,
         "nationality": "Nepali, Nepalese",
-        "area_sq_km": 140800,
+        "area_sq_km": 147181,
         "postal_code_format": "#####",
         "postal_code_regex": "^(\\d{5})$",
         "timezones": [
@@ -9809,7 +9809,7 @@
         "subregion": "Melanesia",
         "subregion_id": 20,
         "nationality": "New Caledonian",
-        "area_sq_km": 19060,
+        "area_sq_km": 18576,
         "postal_code_format": "#####",
         "postal_code_regex": "^(\\d{5})$",
         "timezones": [
@@ -10591,8 +10591,8 @@
         "subregion_id": 21,
         "nationality": "Palauan",
         "area_sq_km": 458,
-        "postal_code_format": "96940",
-        "postal_code_regex": "^(96940)$",
+        "postal_code_format": "96939|96940|96939-####|96940-####",
+        "postal_code_regex": "^((?:96939|96940)(?:-\\d{4})?)$",
         "timezones": [
             {
                 "zoneName": "Pacific\/Palau",
@@ -10650,8 +10650,8 @@
         "subregion_id": 11,
         "nationality": "Palestinian",
         "area_sq_km": 5970,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "P###|P#######",
+        "postal_code_regex": "^(P[1-9]\\d{2}(?:\\d{4})?)$",
         "timezones": [
             {
                 "zoneName": "Asia\/Gaza",
@@ -10724,7 +10724,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             }
         ],
         "translations": {
@@ -10783,7 +10783,7 @@
                 "gmtOffset": 39600,
                 "gmtOffsetName": "UTC+11:00",
                 "abbreviation": "BST",
-                "tzName": "Bougainville Standard Time[6"
+                "tzName": "Bougainville Standard Time"
             },
             {
                 "zoneName": "Pacific\/Port_Moresby",
@@ -10848,8 +10848,8 @@
                 "zoneName": "America\/Asuncion",
                 "gmtOffset": -10800,
                 "gmtOffsetName": "UTC-03:00",
-                "abbreviation": "PYST",
-                "tzName": "Paraguay Summer Time"
+                "abbreviation": "PYT",
+                "tzName": "Paraguay Time"
             }
         ],
         "translations": {
@@ -11026,7 +11026,7 @@
                 "gmtOffset": -28800,
                 "gmtOffsetName": "UTC-08:00",
                 "abbreviation": "PST",
-                "tzName": "Pacific Standard Time (North America)"
+                "tzName": "Pitcairn Time"
             }
         ],
         "translations": {
@@ -11543,8 +11543,8 @@
                 "zoneName": "Asia\/Tomsk",
                 "gmtOffset": 25200,
                 "gmtOffsetName": "UTC+07:00",
-                "abbreviation": "MSD+3",
-                "tzName": "Moscow Daylight Time+3"
+                "abbreviation": "KRAT",
+                "tzName": "Krasnoyarsk Time"
             },
             {
                 "zoneName": "Asia\/Ust-Nera",
@@ -11613,8 +11613,8 @@
                 "zoneName": "Europe\/Saratov",
                 "gmtOffset": 14400,
                 "gmtOffsetName": "UTC+04:00",
-                "abbreviation": "MSD",
-                "tzName": "Moscow Daylight Time+4"
+                "abbreviation": "SAMT",
+                "tzName": "Samara Time"
             },
             {
                 "zoneName": "Europe\/Ulyanovsk",
@@ -11628,7 +11628,7 @@
                 "gmtOffset": 10800,
                 "gmtOffsetName": "UTC+03:00",
                 "abbreviation": "MSK",
-                "tzName": "Moscow Standard Time"
+                "tzName": "Moscow Time"
             }
         ],
         "translations": {
@@ -11797,8 +11797,8 @@
         "subregion_id": 7,
         "nationality": "Kittitian or Nevisian",
         "area_sq_km": 261,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "KN####",
+        "postal_code_regex": "^(KN\\d{4})$",
         "timezones": [
             {
                 "zoneName": "America\/St_Kitts",
@@ -11856,8 +11856,8 @@
         "subregion_id": 7,
         "nationality": "Saint Lucian",
         "area_sq_km": 616,
-        "postal_code_format": null,
-        "postal_code_regex": null,
+        "postal_code_format": "LC## ###",
+        "postal_code_regex": "^(LC\\d{2} {1,2}\\d{3})$",
         "timezones": [
             {
                 "zoneName": "America\/St_Lucia",
@@ -11922,8 +11922,8 @@
                 "zoneName": "America\/Miquelon",
                 "gmtOffset": -10800,
                 "gmtOffsetName": "UTC-03:00",
-                "abbreviation": "PMDT",
-                "tzName": "Pierre & Miquelon Daylight Time"
+                "abbreviation": "PMST",
+                "tzName": "Saint Pierre & Miquelon Standard Time"
             }
         ],
         "translations": {
@@ -12667,7 +12667,7 @@
         "iso3": "SXM",
         "iso2": "SX",
         "numeric_code": "534",
-        "phonecode": "1721",
+        "phonecode": "1",
         "capital": "Philipsburg",
         "currency": "XCG",
         "currency_name": "Caribbean guilder",
@@ -13177,7 +13177,7 @@
             "es": "Sudán del Sur",
             "fr": "Soudan du Sud",
             "ja": "南スーダン",
-            "it": "Sudan del sud",
+            "it": "Sudan del Sud",
             "zh-CN": "南苏丹",
             "tr": "Güney Sudan",
             "ru": "Южный Судан",
@@ -14414,8 +14414,8 @@
                 "zoneName": "Europe\/Istanbul",
                 "gmtOffset": 10800,
                 "gmtOffsetName": "UTC+03:00",
-                "abbreviation": "EET",
-                "tzName": "Eastern European Time"
+                "abbreviation": "TRT",
+                "tzName": "Turkey Time"
             }
         ],
         "translations": {
@@ -14533,7 +14533,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             }
         ],
         "translations": {
@@ -14642,7 +14642,7 @@
         "subregion": "Eastern Africa",
         "subregion_id": 4,
         "nationality": "Ugandan",
-        "area_sq_km": 236040,
+        "area_sq_km": 241551,
         "postal_code_format": null,
         "postal_code_regex": null,
         "timezones": [
@@ -14885,7 +14885,7 @@
         "subregion": "Northern America",
         "subregion_id": 6,
         "nationality": "American",
-        "area_sq_km": 9629091,
+        "area_sq_km": 9831510,
         "postal_code_format": "#####-####",
         "postal_code_regex": "^\\d{5}(-\\d{4})?$",
         "timezones": [
@@ -14929,14 +14929,14 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Indiana\/Indianapolis",
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Indiana\/Knox",
@@ -14950,14 +14950,14 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Indiana\/Petersburg",
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Indiana\/Tell_City",
@@ -14971,21 +14971,21 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Indiana\/Vincennes",
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Indiana\/Winamac",
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Juneau",
@@ -14999,14 +14999,14 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Kentucky\/Monticello",
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Los_Angeles",
@@ -15034,7 +15034,7 @@
                 "gmtOffset": -18000,
                 "gmtOffsetName": "UTC-05:00",
                 "abbreviation": "EST",
-                "tzName": "Eastern Standard Time (North America"
+                "tzName": "Eastern Standard Time (North America)"
             },
             {
                 "zoneName": "America\/Nome",
@@ -15376,7 +15376,7 @@
         "iso3": "VAT",
         "iso2": "VA",
         "numeric_code": "336",
-        "phonecode": "379",
+        "phonecode": "39",
         "capital": "Vatican City",
         "currency": "EUR",
         "currency_name": "Euro",
@@ -15421,7 +15421,7 @@
             "uk": "Держава-місто Ватикан (Святий Престол)",
             "pl": "Państwo Watykańskie (Stolica Apostolska)",
             "hi": "वेटिकन सिटी",
-            "ar": "ولاية مدينة الفاتيكان (الكرسي الرسولي)"
+            "ar": "الفاتيكان"
         },
         "latitude": "41.90000000",
         "longitude": "12.45000000",
