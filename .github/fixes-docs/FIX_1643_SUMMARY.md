@@ -161643,3 +161643,39 @@ By language: Turkish 522, Dutch 442, French 409, Portuguese 360, Brazilian Portu
 **How I checked.** Most translations in Latin letters are simply the place's name. I compared the 110,153 that differ from it with the name, leaving out words such as county. For states I also listed the values that differ from the place's own Wikidata label. For cities I listed those where one word of the name had been swapped for another, such as Nuevo for Novo. For India, Morocco and Ukraine I went through 113,543 values in the same way as in the first two parts. 12,729 values were read one by one: the ones that fitted worst, and a random draw. Of these, 712 could not be settled and stay as they are. 79 more are corrected because the same text or the same word was wrong on other places.
 
 **What is still wrong.** I drew 368 at random from the 97,288 unread values in Latin letters that differ from the name but fit it well enough. 13 of 368 were wrong. So somewhere between 2,000 and 5,800 wrong values may still be in there. Places in disputed territories are left out.
+
+## Names on 684 rows (names4_v6x)
+
+**This corrects 576 local names, 92 main names, 1,445 translations and 9 Wikidata links on 684 rows.** Many of the old names were a machine translation of an ordinary word that looks like the place's name. The rows are 680 cities, 1 county row, 3 states in 103 countries.
+
+| Row | Place | Field | Old | What the old text said | New |
+|---|---|---|---|---|---|
+| 79726 | Kathmandu, Nepal | local name | दहारी | a fragment without meaning | काठमाडौं |
+| 79737 | Rasuwa, Nepal | local name | मृत्यु | death | रसुवा |
+| 79711 | Kaski, Nepal | local name | हेलमेट | helmet | कास्की |
+| 146155 | Yatinuwara, Sri Lanka | local name | චීනය | China | යටිනුවර |
+| 134471 | Un, India | local name | संयुक्त राष्ट्र | United Nations | ऊन |
+| 148248 | Usa, Japan | local name | アメリカ合衆国 | the United States of America | 宇佐 |
+| 133765 | Salon, India | local name | सैलून | a hairdresser's salon | सलोन |
+| 80854 | Provincia de Lampa, Peru | local name | Provincia de lámpara | a lamp | Provincia de Lampa |
+
+- 1,378 translations repeated or misread a bad main name
+- 222 local names were cut off or garbled
+- 171 local names were an ordinary word
+- 144 local names were misspelt
+- 92 main names were badly written
+- 74 values carried a stray sign or letter
+- 18 local names were a former name
+- 10 local names were another place's name
+- 9 Wikidata links led to another place
+- 4 local names were wrong in another way
+
+By country: Ethiopia 55, Sri Lanka 52, Cambodia 51, Philippines 48, India 44, Mexico 41, Nepal 38, Iran 27, and 328 in 95 others.
+
+**Where the new local names come from.** 364 are the place's own Wikidata label, 75 are from GeoNames and 87 are our own text or main name, corrected. 50 are empty now, because I found no local spelling I could trust. An empty name is better than a wrong one. The ledger names the source of each value.
+
+**Where the new main names come from.** 82 of the 92 follow the title of the place's own English Wikipedia article, such as "Mamallapuram" for "Seven Pagodas" and "County Cavan" for "An Cabhán". Egypt's "New Administrative Capital of Egypt" becomes "The New Capital", its title since November 2025. The other 10 are the old name itself, corrected.
+
+**How I checked.** I listed the names that fitted the place's main name badly, looked cut off or carried stray signs, and each one was read. The local names were read from the names and labels alone. For the main names the place's Wikipedia and Wikidata pages were read too, where they could be opened. I did not check official registers or local usage.
+
+**Left alone.** Places in disputed territories, and names where the reading was unsure.
