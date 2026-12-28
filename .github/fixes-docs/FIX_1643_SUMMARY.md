@@ -159385,22 +159385,6 @@ No type, level, name, point or population changes. The cn_linked_v6x ledger hold
 
 Seven of the corrected rows keep their type and an undated population that isn't proved to be the town's own. The ph_towns_v6x ledger holds the proof for each row.
 
-## Official 2024 populations for 31 Philippine cities and towns (#2695)
-
-A contributor found these in #2695. All 31 rows now have their count from the 2024 census of the Philippine Statistics Authority (PSA).
-
-- Nine had a wrong number: Legazpi (83061) 179,481 to 210,616, Kabuntalan (144533) 41,146 to 31,863, Matanog (144593) 49,326 to 41,146, Paglat (144622) 29,244 to 21,317, Datu Odin Sinsuat (144685) 31,863 to 152,907, Datu Paglas (144686) 3,851 to 38,446, Siasi (144720) 12,566 to 100,076, South Upi (144726) 27,929 to 50,018, Sultan sa Barongis (144730) 39,182 to 27,929. Six of these held the count of another town in the two Maguindanao provinces.
-- 15 had no number: Talitay (84988), Pagalungan (144607), Shariff Aguak (144719), Kapalawan (154523), Ligawasan (154524), Nabalawag (154527), Sultan Mastura (154685), Datu Abdullah Sangki (154692), Datu Salibo (154695), Datu Saudi-Ampatuan (154696), Datu Unsay (154697), General Salipada K. Pendatun (154698), Mamasapano (154700), Rajah Buayan (154702), Hadji Panglima Tahil (154816).
-- Seven keep their number and gain the year: Cotabato City (143933), Datu Montawal (143938), Buenavista (144396), Banguingui (144635), Santa Cruz (145709), Santo Tomas (154765), Leon B. Postigo (154850).
-
-I compared all 31 counts with the PSA's own workbooks, and they match. The contributor reports that Wikidata mixes up the counts of several Maguindanao towns, so don't check these rows against Wikidata.
-
-Seven points move: Paglat (144622), Banguingui (144635), Siasi (144720), Datu Unsay (154697), Mamasapano (154700), Rajah Buayan (154702), Santo Tomas (154765). The old points lay outside the town's border. The new ones are inside it on my copy of the official border file (OCHA COD-AB). Siasi's is only 100 m from the line, and the contributor's copy puts it 250 m outside. OpenStreetMap has it inside.
-
-Legazpi (83061) was spelled "Legaspi". Its name now has the official spelling, and its translations follow it. The Korean, Japanese, Chinese, Russian and Ukrainian ones stay as they were.
-
-`type` and `level` stay as they were on all 31 rows.
-
 ## India: towns that held a district's or a namesake's values (in_tail_v6x)
 
 **Wikidata items.** 25 towns get their own item. 19 of them carried the item of the district around them, such as Bhagalpur, Durg and Hassan. Pratapgarh in Uttar Pradesh (133488) loses the item of Pratapgarh in Rajasthan, which goes to the Rajasthan row (167580). The Uttar Pradesh town already has a row as Bela (57920), which gets the Bela Pratapgarh item. Raigarh in Maharashtra (133588) loses the item of a district in Chhattisgarh. I matched each item through the town's GeoNames number or its point.
@@ -162108,3 +162092,19 @@ By language: Japanese 155, Chinese 145, Korean 98, Persian 64, Arabic 53, Russia
 **What this check could not see.** It only knows countries, states, cities of 300,000 people or more, and the names of peoples, languages and continents. A place that carries the name of a small town elsewhere is not found, and neither is a plain misspelling. In languages with Latin letters I did not search for adjectives, such as "Parsiano" for Parsian, and fixed only the ones I met. Values I was unsure about stay as they were. Places in disputed areas were left out. Wrong translations remain, so please don't treat the translations as fully checked.
 
 Only `translations` and the two local names change. No row is added or removed, and no main name changes. All rows are listed in `.github/fixes-docs/ledgers/other_place_names_v6x.jsonl`.
+
+## Official 2024 populations for 31 Philippine cities and towns (#2695)
+
+A contributor found these in #2695. All 31 rows now have their count from the 2024 census of the Philippine Statistics Authority (PSA).
+
+- Nine had a wrong number: Legazpi (83061) 179,481 to 210,616, Kabuntalan (144533) 41,146 to 31,863, Matanog (144593) 49,326 to 41,146, Paglat (144622) 29,244 to 21,317, Datu Odin Sinsuat (144685) 31,863 to 152,907, Datu Paglas (144686) 3,851 to 38,446, Siasi (144720) 12,566 to 100,076, South Upi (144726) 27,929 to 50,018, Sultan sa Barongis (144730) 39,182 to 27,929. Six of these held the count of another town in the two Maguindanao provinces.
+- 15 had no number: Talitay (84988), Pagalungan (144607), Shariff Aguak (144719), Kapalawan (154523), Ligawasan (154524), Nabalawag (154527), Sultan Mastura (154685), Datu Abdullah Sangki (154692), Datu Salibo (154695), Datu Saudi-Ampatuan (154696), Datu Unsay (154697), General Salipada K. Pendatun (154698), Mamasapano (154700), Rajah Buayan (154702), Hadji Panglima Tahil (154816).
+- Seven keep their number and gain the year: Cotabato City (143933), Datu Montawal (143938), Buenavista (144396), Banguingui (144635), Santa Cruz (145709), Santo Tomas (154765), Leon B. Postigo (154850).
+
+I compared all 31 counts with the PSA's own workbooks, and they match. The contributor reports that Wikidata mixes up the counts of several Maguindanao towns, so don't check these rows against Wikidata.
+
+Seven points move: Paglat (144622), Banguingui (144635), Siasi (144720), Datu Unsay (154697), Mamasapano (154700), Rajah Buayan (154702), Santo Tomas (154765). The old points lay outside the town's border. The new ones are inside it on my copy of the official border file (OCHA COD-AB). Siasi's is only 100 m from the line, and the contributor's copy puts it 250 m outside. OpenStreetMap has it inside.
+
+Legazpi (83061) was spelled "Legaspi". Its name now has the official spelling, and its translations follow it. The Korean, Japanese, Chinese, Russian and Ukrainian ones stay as they were.
+
+`type` and `level` stay as they were on all 31 rows.
