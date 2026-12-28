@@ -21,8 +21,8 @@
     <subregion_id>14</subregion_id>
     <nationality>Afghan</nationality>
     <area_sq_km>647500</area_sq_km>
-    <postal_code_format>####</postal_code_format>
-    <postal_code_regex>^(\d{4})$</postal_code_regex>
+    <postal_code_format>######</postal_code_format>
+    <postal_code_regex>^(\d{6})$</postal_code_regex>
     <timezones>
       <zoneName>Asia/Kabul</zoneName>
       <gmtOffset>16200</gmtOffset>
@@ -79,7 +79,7 @@
     <nationality>Aland Island</nationality>
     <area_sq_km>1580</area_sq_km>
     <postal_code_format>#####</postal_code_format>
-    <postal_code_regex>^(?:FI)*(\d{5})$</postal_code_regex>
+    <postal_code_regex>^(?:(?:FI|AX)-? ?)?(\d{5})$</postal_code_regex>
     <timezones>
       <zoneName>Europe/Mariehamn</zoneName>
       <gmtOffset>7200</gmtOffset>
@@ -1093,8 +1093,8 @@
     <subregion_id>11</subregion_id>
     <nationality>Azerbaijani, Azeri</nationality>
     <area_sq_km>86600</area_sq_km>
-    <postal_code_format>AZ ####</postal_code_format>
-    <postal_code_regex>^(?:AZ )*(\d{4})$</postal_code_regex>
+    <postal_code_format>AZ####</postal_code_format>
+    <postal_code_regex>^(?:AZ ?)?(\d{4})$</postal_code_regex>
     <timezones>
       <zoneName>Asia/Baku</zoneName>
       <gmtOffset>14400</gmtOffset>
@@ -1206,7 +1206,7 @@
     <subregion>Southern Asia</subregion>
     <subregion_id>14</subregion_id>
     <nationality>Bangladeshi</nationality>
-    <area_sq_km>144000</area_sq_km>
+    <area_sq_km>147570</area_sq_km>
     <postal_code_format>####</postal_code_format>
     <postal_code_regex>^(\d{4})$</postal_code_regex>
     <timezones>
@@ -1976,21 +1976,21 @@
       <gmtOffset>-14400</gmtOffset>
       <gmtOffsetName>UTC-04:00</gmtOffsetName>
       <abbreviation>AMT</abbreviation>
-      <tzName>Amazon Time (Brazil)[3</tzName>
+      <tzName>Amazon Time (Brazil)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Campo_Grande</zoneName>
       <gmtOffset>-14400</gmtOffset>
       <gmtOffsetName>UTC-04:00</gmtOffsetName>
       <abbreviation>AMT</abbreviation>
-      <tzName>Amazon Time (Brazil)[3</tzName>
+      <tzName>Amazon Time (Brazil)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Cuiaba</zoneName>
       <gmtOffset>-14400</gmtOffset>
       <gmtOffsetName>UTC-04:00</gmtOffsetName>
-      <abbreviation>BRT</abbreviation>
-      <tzName>Brasilia Time</tzName>
+      <abbreviation>AMT</abbreviation>
+      <tzName>Amazon Time (Brazil)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Eirunepe</zoneName>
@@ -2032,7 +2032,7 @@
       <gmtOffset>-14400</gmtOffset>
       <gmtOffsetName>UTC-04:00</gmtOffsetName>
       <abbreviation>AMT</abbreviation>
-      <tzName>Amazon Time (Brazil)[3</tzName>
+      <tzName>Amazon Time (Brazil)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Recife</zoneName>
@@ -2600,7 +2600,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Moncton</zoneName>
@@ -2784,7 +2784,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <translations>
       <br>Inizi Cayman</br>
@@ -3490,7 +3490,7 @@
     <nationality>Croatian</nationality>
     <area_sq_km>56542</area_sq_km>
     <postal_code_format>#####</postal_code_format>
-    <postal_code_regex>^(?:HR)*(\d{5})$</postal_code_regex>
+    <postal_code_regex>^(?:HR-?)?(\d{5})$</postal_code_regex>
     <timezones>
       <zoneName>Europe/Zagreb</zoneName>
       <gmtOffset>3600</gmtOffset>
@@ -3661,7 +3661,7 @@
     <nationality>Cypriot</nationality>
     <area_sq_km>9250</area_sq_km>
     <postal_code_format>####</postal_code_format>
-    <postal_code_regex>^(\d{4})$</postal_code_regex>
+    <postal_code_regex>^(?:CY-)?(\d{4})$</postal_code_regex>
     <timezones>
       <zoneName>Asia/Famagusta</zoneName>
       <gmtOffset>7200</gmtOffset>
@@ -3781,8 +3781,8 @@
     <subregion_id>2</subregion_id>
     <nationality>Congolese</nationality>
     <area_sq_km>2345410</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>#######</postal_code_format>
+    <postal_code_regex>^(\d{7})$</postal_code_regex>
     <timezones>
       <zoneName>Africa/Kinshasa</zoneName>
       <gmtOffset>3600</gmtOffset>
@@ -3902,8 +3902,8 @@
     <subregion_id>4</subregion_id>
     <nationality>Djiboutian</nationality>
     <area_sq_km>23000</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>77###</postal_code_format>
+    <postal_code_regex>^(77\d{3})$</postal_code_regex>
     <timezones>
       <zoneName>Africa/Djibouti</zoneName>
       <gmtOffset>10800</gmtOffset>
@@ -4137,8 +4137,8 @@
     <subregion_id>1</subregion_id>
     <nationality>Egyptian</nationality>
     <area_sq_km>1001450</area_sq_km>
-    <postal_code_format>#####</postal_code_format>
-    <postal_code_regex>^(\d{5})$</postal_code_regex>
+    <postal_code_format>#######|#####</postal_code_format>
+    <postal_code_regex>^(\d{7}|\d{5})$</postal_code_regex>
     <timezones>
       <zoneName>Africa/Cairo</zoneName>
       <gmtOffset>7200</gmtOffset>
@@ -4594,7 +4594,7 @@
     <nationality>Faroese</nationality>
     <area_sq_km>1399</area_sq_km>
     <postal_code_format>###</postal_code_format>
-    <postal_code_regex>^(?:FO)*(\d{3})$</postal_code_regex>
+    <postal_code_regex>^(?:FO-?)?(\d{3})$</postal_code_regex>
     <timezones>
       <zoneName>Atlantic/Faroe</zoneName>
       <gmtOffset>0</gmtOffset>
@@ -4840,7 +4840,7 @@
       <fa>گویان فرانسه</fa>
       <de>Französisch-Guayana</de>
       <es>Guayana Francesa</es>
-      <fr>Guayane</fr>
+      <fr>Guyane française</fr>
       <ja>フランス領ギアナ</ja>
       <it>Guyana francese</it>
       <zh-CN>法属圭亚那</zh-CN>
@@ -5184,8 +5184,8 @@
     <subregion_id>3</subregion_id>
     <nationality>Ghanaian</nationality>
     <area_sq_km>239460</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>@@-###|@#-###|@@-####|@#-####|@@-###-####|@#-###-####|@@-####-####|@#-####-####</postal_code_format>
+    <postal_code_regex>^([A-Z][A-Z0-9]-\d{3,4}(?:-\d{4})?)$</postal_code_regex>
     <timezones>
       <zoneName>Africa/Accra</zoneName>
       <gmtOffset>0</gmtOffset>
@@ -5388,7 +5388,7 @@
     <translations>
       <br>Greunland</br>
       <ko>그린란드</ko>
-      <pt-BR>Groelândia</pt-BR>
+      <pt-BR>Groenlândia</pt-BR>
       <pt>Gronelândia</pt>
       <nl>Groenland</nl>
       <hr>Grenland</hr>
@@ -5553,7 +5553,7 @@
       <zoneName>Pacific/Guam</zoneName>
       <gmtOffset>36000</gmtOffset>
       <gmtOffsetName>UTC+10:00</gmtOffsetName>
-      <abbreviation>CHST</abbreviation>
+      <abbreviation>ChST</abbreviation>
       <tzName>Chamorro Standard Time</tzName>
     </timezones>
     <translations>
@@ -5896,7 +5896,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <translations>
       <br>Haiti</br>
@@ -6372,8 +6372,8 @@
       <zoneName>Asia/Tehran</zoneName>
       <gmtOffset>12600</gmtOffset>
       <gmtOffsetName>UTC+03:30</gmtOffsetName>
-      <abbreviation>IRDT</abbreviation>
-      <tzName>Iran Daylight Time</tzName>
+      <abbreviation>IRST</abbreviation>
+      <tzName>Iran Standard Time</tzName>
     </timezones>
     <translations>
       <br>Iran</br>
@@ -6715,7 +6715,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <translations>
       <br>Jamaika</br>
@@ -6949,15 +6949,15 @@
       <zoneName>Asia/Aqtau</zoneName>
       <gmtOffset>18000</gmtOffset>
       <gmtOffsetName>UTC+05:00</gmtOffsetName>
-      <abbreviation>AQTT</abbreviation>
-      <tzName>Aqtobe Time</tzName>
+      <abbreviation>KZT</abbreviation>
+      <tzName>Kazakhstan Time</tzName>
     </timezones>
     <timezones>
       <zoneName>Asia/Aqtobe</zoneName>
       <gmtOffset>18000</gmtOffset>
       <gmtOffsetName>UTC+05:00</gmtOffsetName>
-      <abbreviation>AQTT</abbreviation>
-      <tzName>Aqtobe Time</tzName>
+      <abbreviation>KZT</abbreviation>
+      <tzName>Kazakhstan Time</tzName>
     </timezones>
     <timezones>
       <zoneName>Asia/Atyrau</zoneName>
@@ -6970,8 +6970,8 @@
       <zoneName>Asia/Oral</zoneName>
       <gmtOffset>18000</gmtOffset>
       <gmtOffsetName>UTC+05:00</gmtOffsetName>
-      <abbreviation>ORAT</abbreviation>
-      <tzName>Oral Time</tzName>
+      <abbreviation>KZT</abbreviation>
+      <tzName>Kazakhstan Time</tzName>
     </timezones>
     <timezones>
       <zoneName>Asia/Qostanay</zoneName>
@@ -7092,8 +7092,8 @@
     <subregion_id>21</subregion_id>
     <nationality>I-Kiribati</nationality>
     <area_sq_km>811</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>KI####</postal_code_format>
+    <postal_code_regex>^(KI\d{4})$</postal_code_regex>
     <timezones>
       <zoneName>Pacific/Kanton</zoneName>
       <gmtOffset>46800</gmtOffset>
@@ -8488,8 +8488,8 @@
     <subregion_id>4</subregion_id>
     <nationality>Mauritian</nationality>
     <area_sq_km>2040</area_sq_km>
-    <postal_code_format>#####</postal_code_format>
-    <postal_code_regex>^(\d{5})$</postal_code_regex>
+    <postal_code_format>#####|R####</postal_code_format>
+    <postal_code_regex>^(\d{5}|R\d{4})$</postal_code_regex>
     <timezones>
       <zoneName>Indian/Mauritius</zoneName>
       <gmtOffset>14400</gmtOffset>
@@ -8616,7 +8616,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Chihuahua</zoneName>
@@ -9042,8 +9042,8 @@
     <subregion_id>7</subregion_id>
     <nationality>Montserratian</nationality>
     <area_sq_km>102</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>MSR####</postal_code_format>
+    <postal_code_regex>^(MSR\d{4})$</postal_code_regex>
     <timezones>
       <zoneName>America/Montserrat</zoneName>
       <gmtOffset>-14400</gmtOffset>
@@ -9283,8 +9283,8 @@
       <zoneName>Africa/Windhoek</zoneName>
       <gmtOffset>7200</gmtOffset>
       <gmtOffsetName>UTC+02:00</gmtOffsetName>
-      <abbreviation>WAST</abbreviation>
-      <tzName>West Africa Summer Time</tzName>
+      <abbreviation>CAT</abbreviation>
+      <tzName>Central Africa Time</tzName>
     </timezones>
     <translations>
       <br>Namibia</br>
@@ -9390,7 +9390,7 @@
     <subregion>Southern Asia</subregion>
     <subregion_id>14</subregion_id>
     <nationality>Nepali, Nepalese</nationality>
-    <area_sq_km>140800</area_sq_km>
+    <area_sq_km>147181</area_sq_km>
     <postal_code_format>#####</postal_code_format>
     <postal_code_regex>^(\d{5})$</postal_code_regex>
     <timezones>
@@ -9504,7 +9504,7 @@
     <subregion>Melanesia</subregion>
     <subregion_id>20</subregion_id>
     <nationality>New Caledonian</nationality>
-    <area_sq_km>19060</area_sq_km>
+    <area_sq_km>18576</area_sq_km>
     <postal_code_format>#####</postal_code_format>
     <postal_code_regex>^(\d{5})$</postal_code_regex>
     <timezones>
@@ -10260,8 +10260,8 @@
     <subregion_id>21</subregion_id>
     <nationality>Palauan</nationality>
     <area_sq_km>458</area_sq_km>
-    <postal_code_format>96940</postal_code_format>
-    <postal_code_regex>^(96940)$</postal_code_regex>
+    <postal_code_format>96939|96940|96939-####|96940-####</postal_code_format>
+    <postal_code_regex>^((?:96939|96940)(?:-\d{4})?)$</postal_code_regex>
     <timezones>
       <zoneName>Pacific/Palau</zoneName>
       <gmtOffset>32400</gmtOffset>
@@ -10317,8 +10317,8 @@
     <subregion_id>11</subregion_id>
     <nationality>Palestinian</nationality>
     <area_sq_km>5970</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>P###|P#######</postal_code_format>
+    <postal_code_regex>^(P[1-9]\d{2}(?:\d{4})?)$</postal_code_regex>
     <timezones>
       <zoneName>Asia/Gaza</zoneName>
       <gmtOffset>7200</gmtOffset>
@@ -10388,7 +10388,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <translations>
       <br>Panamá</br>
@@ -10445,7 +10445,7 @@
       <gmtOffset>39600</gmtOffset>
       <gmtOffsetName>UTC+11:00</gmtOffsetName>
       <abbreviation>BST</abbreviation>
-      <tzName>Bougainville Standard Time[6</tzName>
+      <tzName>Bougainville Standard Time</tzName>
     </timezones>
     <timezones>
       <zoneName>Pacific/Port_Moresby</zoneName>
@@ -10508,8 +10508,8 @@
       <zoneName>America/Asuncion</zoneName>
       <gmtOffset>-10800</gmtOffset>
       <gmtOffsetName>UTC-03:00</gmtOffsetName>
-      <abbreviation>PYST</abbreviation>
-      <tzName>Paraguay Summer Time</tzName>
+      <abbreviation>PYT</abbreviation>
+      <tzName>Paraguay Time</tzName>
     </timezones>
     <translations>
       <br>Paraguay</br>
@@ -10680,7 +10680,7 @@
       <gmtOffset>-28800</gmtOffset>
       <gmtOffsetName>UTC-08:00</gmtOffsetName>
       <abbreviation>PST</abbreviation>
-      <tzName>Pacific Standard Time (North America)</tzName>
+      <tzName>Pitcairn Time</tzName>
     </timezones>
     <translations>
       <br>Inizi Pitcairn</br>
@@ -11183,8 +11183,8 @@
       <zoneName>Asia/Tomsk</zoneName>
       <gmtOffset>25200</gmtOffset>
       <gmtOffsetName>UTC+07:00</gmtOffsetName>
-      <abbreviation>MSD+3</abbreviation>
-      <tzName>Moscow Daylight Time+3</tzName>
+      <abbreviation>KRAT</abbreviation>
+      <tzName>Krasnoyarsk Time</tzName>
     </timezones>
     <timezones>
       <zoneName>Asia/Ust-Nera</zoneName>
@@ -11253,8 +11253,8 @@
       <zoneName>Europe/Saratov</zoneName>
       <gmtOffset>14400</gmtOffset>
       <gmtOffsetName>UTC+04:00</gmtOffsetName>
-      <abbreviation>MSD</abbreviation>
-      <tzName>Moscow Daylight Time+4</tzName>
+      <abbreviation>SAMT</abbreviation>
+      <tzName>Samara Time</tzName>
     </timezones>
     <timezones>
       <zoneName>Europe/Ulyanovsk</zoneName>
@@ -11268,7 +11268,7 @@
       <gmtOffset>10800</gmtOffset>
       <gmtOffsetName>UTC+03:00</gmtOffsetName>
       <abbreviation>MSK</abbreviation>
-      <tzName>Moscow Standard Time</tzName>
+      <tzName>Moscow Time</tzName>
     </timezones>
     <translations>
       <br>Rusia</br>
@@ -11432,8 +11432,8 @@
     <subregion_id>7</subregion_id>
     <nationality>Kittitian or Nevisian</nationality>
     <area_sq_km>261</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>KN####</postal_code_format>
+    <postal_code_regex>^(KN\d{4})$</postal_code_regex>
     <timezones>
       <zoneName>America/St_Kitts</zoneName>
       <gmtOffset>-14400</gmtOffset>
@@ -11489,8 +11489,8 @@
     <subregion_id>7</subregion_id>
     <nationality>Saint Lucian</nationality>
     <area_sq_km>616</area_sq_km>
-    <postal_code_format></postal_code_format>
-    <postal_code_regex></postal_code_regex>
+    <postal_code_format>LC## ###</postal_code_format>
+    <postal_code_regex>^(LC\d{2} {1,2}\d{3})$</postal_code_regex>
     <timezones>
       <zoneName>America/St_Lucia</zoneName>
       <gmtOffset>-14400</gmtOffset>
@@ -11552,8 +11552,8 @@
       <zoneName>America/Miquelon</zoneName>
       <gmtOffset>-10800</gmtOffset>
       <gmtOffsetName>UTC-03:00</gmtOffsetName>
-      <abbreviation>PMDT</abbreviation>
-      <tzName>Pierre &amp; Miquelon Daylight Time</tzName>
+      <abbreviation>PMST</abbreviation>
+      <tzName>Saint Pierre &amp; Miquelon Standard Time</tzName>
     </timezones>
     <translations>
       <br>Sant-Pêr-ha-Mikelon</br>
@@ -12272,7 +12272,7 @@
     <iso3>SXM</iso3>
     <iso2>SX</iso2>
     <numeric_code>534</numeric_code>
-    <phonecode>1721</phonecode>
+    <phonecode>1</phonecode>
     <capital>Philipsburg</capital>
     <currency>XCG</currency>
     <currency_name>Caribbean guilder</currency_name>
@@ -12764,7 +12764,7 @@
       <es>Sudán del Sur</es>
       <fr>Soudan du Sud</fr>
       <ja>南スーダン</ja>
-      <it>Sudan del sud</it>
+      <it>Sudan del Sud</it>
       <zh-CN>南苏丹</zh-CN>
       <tr>Güney Sudan</tr>
       <ru>Южный Судан</ru>
@@ -13960,8 +13960,8 @@
       <zoneName>Europe/Istanbul</zoneName>
       <gmtOffset>10800</gmtOffset>
       <gmtOffsetName>UTC+03:00</gmtOffsetName>
-      <abbreviation>EET</abbreviation>
-      <tzName>Eastern European Time</tzName>
+      <abbreviation>TRT</abbreviation>
+      <tzName>Turkey Time</tzName>
     </timezones>
     <translations>
       <br>Turkia</br>
@@ -14075,7 +14075,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <translations>
       <br>Inizi Turks ha Caicos</br>
@@ -14181,7 +14181,7 @@
     <subregion>Eastern Africa</subregion>
     <subregion_id>4</subregion_id>
     <nationality>Ugandan</nationality>
-    <area_sq_km>236040</area_sq_km>
+    <area_sq_km>241551</area_sq_km>
     <postal_code_format></postal_code_format>
     <postal_code_regex></postal_code_regex>
     <timezones>
@@ -14416,7 +14416,7 @@
     <subregion>Northern America</subregion>
     <subregion_id>6</subregion_id>
     <nationality>American</nationality>
-    <area_sq_km>9629091</area_sq_km>
+    <area_sq_km>9831510</area_sq_km>
     <postal_code_format>#####-####</postal_code_format>
     <postal_code_regex>^\d{5}(-\d{4})?$</postal_code_regex>
     <timezones>
@@ -14459,14 +14459,14 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Indiana/Indianapolis</zoneName>
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Indiana/Knox</zoneName>
@@ -14480,14 +14480,14 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Indiana/Petersburg</zoneName>
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Indiana/Tell_City</zoneName>
@@ -14501,21 +14501,21 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Indiana/Vincennes</zoneName>
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Indiana/Winamac</zoneName>
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Juneau</zoneName>
@@ -14529,14 +14529,14 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Kentucky/Monticello</zoneName>
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Los_Angeles</zoneName>
@@ -14564,7 +14564,7 @@
       <gmtOffset>-18000</gmtOffset>
       <gmtOffsetName>UTC-05:00</gmtOffsetName>
       <abbreviation>EST</abbreviation>
-      <tzName>Eastern Standard Time (North America</tzName>
+      <tzName>Eastern Standard Time (North America)</tzName>
     </timezones>
     <timezones>
       <zoneName>America/Nome</zoneName>
@@ -14897,7 +14897,7 @@
     <iso3>VAT</iso3>
     <iso2>VA</iso2>
     <numeric_code>336</numeric_code>
-    <phonecode>379</phonecode>
+    <phonecode>39</phonecode>
     <capital>Vatican City</capital>
     <currency>EUR</currency>
     <currency_name>Euro</currency_name>
@@ -14940,7 +14940,7 @@
       <uk>Держава-місто Ватикан (Святий Престол)</uk>
       <pl>Państwo Watykańskie (Stolica Apostolska)</pl>
       <hi>वेटिकन सिटी</hi>
-      <ar>ولاية مدينة الفاتيكان (الكرسي الرسولي)</ar>
+      <ar>الفاتيكان</ar>
     </translations>
     <latitude>41.90000000</latitude>
     <longitude>12.45000000</longitude>
