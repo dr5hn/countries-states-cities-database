@@ -161814,3 +161814,48 @@ New names by country: Russia 516, Bulgaria 194, South Korea 127, Denmark 96, Per
 **If you match on names.** The ids and the local names stay, so please match on the id. The ledger lists the old and the new text of every row.
 
 **Left alone.** Rows without an English article, rows whose item may stand for the town instead of the district, rows whose new name another row in the state already has, and places in disputed territories.
+
+## Local names in India: 870 rows (in_native_south_v6x)
+
+**Local names of Indian towns now use the language of their own state. The Hindi names stay under translations.** This part covers 863 towns and districts and 7 states and union territories. The other states follow in the next package.
+
+Their local name was in Hindi script, although another language is used there. Chennai's local name, for example, was चेन्नई and is now சென்னை.
+
+| State | Language | Towns and districts |
+|---|---|---|
+| Tamil Nadu | Tamil | 317 |
+| Karnataka | Kannada | 207 |
+| Andhra Pradesh | Telugu | 156 |
+| Kerala | Malayalam | 95 |
+| Telangana | Telugu | 82 |
+| Puducherry | Tamil 2, Malayalam 1, Telugu 1 | 4 |
+| Lakshadweep | Malayalam | 2 |
+
+| Row | Place | Old local name | New local name |
+|---|---|---|---|
+| 57848 | Bengaluru Urban, Karnataka | बेंगलुरु शहरी | ಬೆಂಗಳೂರು ನಗರ |
+| 57933 | Bengaluru, Karnataka | बेंगलुरु | ಬೆಂಗಳೂರು |
+| 132132 | Hyderabad, Telangana | हैदराबाद | హైదరాబాద్ |
+| 131517 | Chennai, Tamil Nadu | चेन्नई | சென்னை |
+| 131670 | Davanagere, Karnataka | दावनगेरे | ದಾವಣಗೆರೆ |
+| 134185 | Tirunelveli, Tamil Nadu | तिरुनेलवेली | திருநெல்வேலி |
+| 134369 | Visakhapatnam, Andhra Pradesh | विशाखापत्तनम | విశాఖపట్నం |
+| 134356 | Vijayawada, Andhra Pradesh | विजयवाड़ा | విజయవాడ |
+| 134189 | Tiruppur, Tamil Nadu | तिरुपूर | திருப்பூர் |
+| 131617 | Kochi, Kerala | कोचीन | കൊച്ചി |
+| 167555 | Kozhikode, Kerala | कोझिकोड | കോഴിക്കോട് |
+| 132558 | Kollam, Kerala | कोल्लम | കൊല്ലം |
+
+**Which language, and why.** I used the official language of the state, also in towns where many people speak another one. Every name is one that a source gives for the place. None was made by turning the Hindi letters into another script.
+
+**The Hindi names.** They stay in `translations.hi`. On 18 rows that field only had the name in English letters, so I put the Hindi name there. On one row (134457 Alappakkam) the old Hindi form was badly spelt, so the Hindi translation keeps the English letters.
+
+**Where the names come from.** Wikidata has 844 of them, GeoNames 274 and the government's Local Government Directory 174. For 367 places two or more of these agree. The directory has a name for 211 of these places and agrees on 174. On the other 37 I kept the spelling from Wikidata or GeoNames, because the directory often has broken letters or another spelling there. The ledger names the source of each name.
+
+**How I checked.** Each name was read next to the main name, the old name and the description of the place, and the doubtful ones a second time. I did not check road signs or local usage.
+
+**Not in this part.** 83 places have no name yet that I trust, so they keep the Hindi form for now.
+
+**Four other values.**
+- North Macedonia's Arabic name was شمال مقدونيا, which means the north of Macedonia. It is now مقدونيا الشمالية, the name in Unicode's list.
+- Peshawar, Bannu and Tando Allahyar in Pakistan no longer have a population. The figures were the counts of the whole district or taluka, not of the town: 4,758,762, 1,357,890 and 421,923. No figure is better than one for a different area.

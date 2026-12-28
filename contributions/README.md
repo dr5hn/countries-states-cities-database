@@ -175,6 +175,9 @@ Simply create a pull request with your JSON changes! You don't need to run any b
   languages apply, say in the PR which one you chose and why, and keep the other attested local forms in their language
   keys. Never pick a script from the country or state alone. If the evidence is missing, stale, about a namesake or
   unresolved, hold the record; never fill the gap with a machine transliteration.
+  One exception: Indian towns that had a Hindi form where their state uses another language get the attested name in
+  their state's or area's language. A row without such a name keeps the Hindi form until a last search is done, and then
+  has no local name. The Hindi form stays in `translations.hi`, unless it was badly spelt.
 - `translations` hold only an attested name of this same place in that language: from a licensed naming source, or a
   checked label on the place's own, verified Wikidata item. Check the record's identity and scope, what the label means
   and the language key; an item match alone is not enough. A language may use the place's name unchanged, if that form
