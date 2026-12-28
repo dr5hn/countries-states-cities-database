@@ -575,6 +575,17 @@ and unclassified entries. For strict settlement queries, the safest signal is
 the presence of valid coordinates (`latitude`/`longitude` not null), and —
 where available — a non-null `population`.
 
+## What a population counts
+
+A `population` covers the unit the row stands for, and `population_year` is the year of the count.
+
+- A municipality row holds the whole municipality, with all its villages.
+- A settlement row (`locality`, or a local class such as `naselje` or `Ortschaft`) holds that settlement alone.
+- In the Netherlands the year tells the two apart. 2021 is the built-up area of the town, 2026 the whole municipality.
+- A row with a population and no year has no known source. Don't rank it against dated rows.
+
+**County files.** The United States, Austria, Poland and Germany have populations in `contributions/counties/`. They count the same people as the towns inside them, so use one file or the other. Vienna, Berlin and Hamburg have no county row. Germany's 19 Regierungsbezirke are empty on purpose, because their districts already hold the same people.
+
 ## Related
 
 - [#1303 — Counties should be returned separately from cities](https://github.com/dr5hn/countries-states-cities-database/issues/1303) (tracking the cleanup)

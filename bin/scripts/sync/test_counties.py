@@ -155,6 +155,25 @@ class CountySyncTests(unittest.TestCase):
         self.assertTrue(self.file.read_text().endswith('\n'))
 
 
+    def test_counties_of_one_name_keep_their_own_fields(self):
+        """A region, a district and a new row without an id may share a name and a state; each comes back as it was written."""
+        region = dict(self.county, type='region')
+        district = dict(self.county, id=2, type='district', population=1000, population_year=2025)
+        new = {k: v for k, v in self.county.items() if k != 'id'} | {'native': None}
+        self.file.write_text(json.dumps([region, district, new]))
+        columns = [*self.county, 'type', 'native', 'population', 'population_year']
+        stored = [{c: r.get(c) for c in columns} for r in (region, district, dict(new, id=3))]
+        syncer = MySQLToJSONSync.__new__(MySQLToJSONSync)
+        syncer.cursor, last = Mock(), {}
+        answers = {'DISTINCT': [{'country_code': 'US', 'country_id': 233}], 'FROM countries': self.countries, 'FROM states': self.states,
+                   'FROM cities': [], 'FROM counties WHERE': stored}
+        syncer.cursor.execute.side_effect = lambda sql, *a: last.update(sql=sql)
+        syncer.cursor.fetchone.side_effect = lambda: None if 'county_states' in last['sql'] else {'table': 'counties'}
+        syncer.cursor.fetchall.side_effect = lambda: next(v for k, v in answers.items() if k in last['sql'])
+        syncer.get_table_columns = Mock(return_value=columns)
+        self.assertEqual(syncer.sync_counties(), 3)
+        self.assertEqual(json.loads(self.file.read_text()), [region, district, dict(new, id=3)])
+
     def test_source_dates_survive_import_and_sync(self):
         """Importer passes source dates; sync serializes MySQL datetime values without losing flag."""
         self.county.update(created_at='2019-01-25T06:12:21', updated_at='2026-10-08T10:17:06', flag=1)
