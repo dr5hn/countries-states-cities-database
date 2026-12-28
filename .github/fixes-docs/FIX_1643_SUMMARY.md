@@ -159385,7 +159385,7 @@ No type, level, name, point or population changes. The cn_linked_v6x ledger hold
 
 Seven of the corrected rows keep their type and an undated population that isn't proved to be the town's own. The ph_towns_v6x ledger holds the proof for each row.
 
-## Official 2024 populations for 31 Philippine cities and towns (ph_census31_v6x)
+## Official 2024 populations for 31 Philippine cities and towns (#2695)
 
 A contributor found these in #2695. All 31 rows now have their count from the 2024 census of the Philippine Statistics Authority (PSA).
 
@@ -159395,7 +159395,7 @@ A contributor found these in #2695. All 31 rows now have their count from the 20
 
 I compared all 31 counts with the PSA's own workbooks, and they match. The contributor reports that Wikidata mixes up the counts of several Maguindanao towns, so don't check these rows against Wikidata.
 
-Seven points move: Paglat (144622), Banguingui (144635), Siasi (144720), Datu Unsay (154697), Mamasapano (154700), Rajah Buayan (154702), Santo Tomas (154765). The old points lay outside the town's border, and the new ones are inside it.
+Seven points move: Paglat (144622), Banguingui (144635), Siasi (144720), Datu Unsay (154697), Mamasapano (154700), Rajah Buayan (154702), Santo Tomas (154765). The old points lay outside the town's border. The new ones are inside it on my copy of the official border file (OCHA COD-AB). Siasi's is only 100 m from the line, and the contributor's copy puts it 250 m outside. OpenStreetMap has it inside.
 
 Legazpi (83061) was spelled "Legaspi". Its name now has the official spelling, and its translations follow it. The Korean, Japanese, Chinese, Russian and Ukrainian ones stay as they were.
 
