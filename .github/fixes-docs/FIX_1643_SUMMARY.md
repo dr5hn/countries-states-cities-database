@@ -161672,7 +161672,7 @@ By language: Turkish 522, Dutch 442, French 409, Portuguese 360, Brazilian Portu
 
 By country: Ethiopia 55, Sri Lanka 52, Cambodia 51, Philippines 48, India 44, Mexico 41, Nepal 38, Iran 27, and 328 in 95 others.
 
-**Where the new local names come from.** 364 are the place's own Wikidata label, 75 are from GeoNames and 87 are our own text or main name, corrected. 50 are empty now, because I found no local spelling I could trust. An empty name is better than a wrong one. The ledger names the source of each value.
+**Where the new local names come from.** 405 are names that Wikidata has for the place, 75 are from GeoNames and 43 are our own text or main name, corrected. 53 are empty now, because I found no local spelling I could trust. An empty name is better than a wrong one. The ledger names the source of each value.
 
 **Where the new main names come from.** 82 of the 92 follow the title of the place's own English Wikipedia article, such as "Mamallapuram" for "Seven Pagodas" and "County Cavan" for "An Cabhán". Egypt's "New Administrative Capital of Egypt" becomes "The New Capital", its title since November 2025. The other 10 are the old name itself, corrected.
 
