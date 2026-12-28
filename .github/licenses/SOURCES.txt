@@ -5517,3 +5517,10 @@ Rows: 227
 
 Fields: population and population_year of cities and counties. The rows are listed in .github/fixes-docs/ledgers/dec_pops_v6x.jsonl.
 Changes by CSC: the counts are stored as published. For districts in Poland and Germany the published municipality counts were added up. Matching them to our rows is our own work. None of the offices endorses this database.
+
+other_place_names_v6x — 787 translations of place names
+Fields: translations. The rows are listed in .github/fixes-docs/ledgers/other_place_names_v6x.jsonl.
+GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), downloaded 11 October 2026: 45 names.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 50 names, from the labels of the row's own item.
+Dataset: Japanese Wikipedia (https://ja.wikipedia.org/), article title only, read 28 December 2026. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Field: translations ja on row 85533.
+Changes by CSC: the word for the kind of place, or for a language or person, taken off some names. The other names are the row's own name.
