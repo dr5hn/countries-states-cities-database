@@ -161906,3 +161906,37 @@ Their local name was in Hindi script, although another language is used there. A
 **How I checked.** Each name was read next to the main name, the old name and the description of the place, and the doubtful ones a second time. I did not check road signs or local usage.
 
 **Not in this part.** 122 places have no name yet that I trust, so they keep the Hindi form for now. One more keeps it until its renaming is clear.
+
+## 640 missing translations filled, and Balochistan's population emptied (refill_names2_v6x)
+
+**This gives 640 missing translations a name again, and empties the population of Balochistan in Pakistan.**
+
+**The translations.** Earlier I removed translations that said something else, mostly because a machine had translated the meaning of a name. 616 of those rows now have a real name in 640 of the gaps.
+
+| Row | Place | Country | Language | What it said before | Name now |
+|---|---|---|---|---|---|
+| cities 57982 | Bhind | India | Russian | Сзади | Бхинд |
+| cities 127759 | Town and Country | United States | Russian | Город и деревня | Таун-анд-Кантри |
+| cities 117578 | Great Neck Plaza | United States | Russian | Площадь Грейт-Нек | Грейт-Нек-Плаза |
+| cities 54904 | Split | Croatia | Chinese | 分裂 | 斯普利特 |
+| cities 20943 | Honda | Colombia | Chinese | 本田 | 翁达 |
+| cities 8893 | Lier | Belgium | Japanese | 嘘つき | リール |
+| cities 64786 | Hola | Kenya | Korean | 안녕하세요 | 홀라 |
+| cities 115291 | Detroit | United States | Persian | میشیگان | دیترویت |
+| cities 17017 | Salmon Arm | Canada | Arabic | ذراع السلمون | سالمون آرم |
+| cities 9316 | Dragoman | Bulgaria | Hindi | दुभाषिया | ड्रागोमान |
+| cities 8893 | Lier | Belgium | Ukrainian | Брехун | Лір |
+
+By language: Russian 407, Chinese 71, Persian 50, Arabic 38, Japanese 30, Hindi 21, Korean 14, Ukrainian 9. 381 of them are in the United States, and the rest are in 79 other countries.
+
+**Where the names come from.** GeoNames has 555 of them and Wikidata 92; 7 are in both. A GeoNames place counts only when it has the row's own name and lies within 10 km. The ledger names the source of each name.
+
+Russian names of several words get hyphens, as most Russian names here already have.
+
+**What I left out.** I had a name for 1,053 gaps and turned down 413. Many Russian names in GeoNames were converted from English letter by letter, such as "Се Бриз" for Sea Breeze. Others belong to another place. Those gaps stay empty, because a missing translation is better than a wrong one. Please fall back to `name` where a language is missing.
+
+**How I checked.** Each name was read one by one against the place, its country and the text I removed. This was done from the two sources alone, so I did not check how local maps or newspapers write the names.
+
+**Balochistan.** State 3174 had a population of 19,000,000 with no year and no source. The 2023 census counted about 4.1 million fewer. The field is empty until I have a count that may be used here.
+
+No row is added or removed, and no main name or existing translation changes. All rows are listed in `.github/fixes-docs/ledgers/refill_names2_v6x.jsonl`.
