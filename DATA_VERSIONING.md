@@ -65,6 +65,7 @@ rules below. The first published export of a new major may include the changes a
 | Correct a type, level or parent under the published rules | yes | yes |
 | Add records (new places, counties, postcodes) | yes | yes |
 | Move a misfiled place to its proved state or country | yes | yes |
+| Add a field, empty where nothing is known | only in the first export of a new minor version, named at the top of its release notes and placed last in the CSV and SQL files | yes |
 | Remove a key, or move it to another table | no | yes |
 | Repair a key that came to denote another entity (the key retires with its first meaning; the other entity gets a fresh, never-used key, or an existing key already proved to denote it) | no | yes |
 | Change a field's meaning or nullability, an id namespace, a table's scope, how countries, codes or letter case are written, or an incompatible schema or documented query rule | no | yes |
