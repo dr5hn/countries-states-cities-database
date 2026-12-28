@@ -161940,3 +161940,34 @@ Russian names of several words get hyphens, as most Russian names here already h
 **Balochistan.** State 3174 had a population of 19,000,000 with no year and no source. The 2023 census counted about 4.1 million fewer. The field is empty until I have a count that may be used here.
 
 No row is added or removed, and no main name or existing translation changes. All rows are listed in `.github/fixes-docs/ledgers/refill_names2_v6x.jsonl`.
+
+## Official 2021 populations for 514 Dutch towns and villages (nl_pops_v6x)
+
+**This gives 514 Dutch towns and villages their official population for 1 January 2021.**
+
+Their old figures had no year, and I don't know where they came from. Some were close to the total for the whole municipality, and others were far too low. 361 go down, 146 go up and 7 keep their figure and gain the year. For 254 of them the change is under 10%.
+
+The ten biggest changes:
+
+| Row | Place | Population before | Population now |
+|---|---|---|---|
+| 78189 | Houten | 1,335 | 46,350 |
+| 77460 | Borssele | 22,285 | 1,060 |
+| 78319 | Loon op Zand | 23,504 | 5,800 |
+| 78996 | Zaltbommel | 29,447 | 12,800 |
+| 78792 | Tubbergen | 21,315 | 4,900 |
+| 78452 | Nijkerk | 43,600 | 27,575 |
+| 78973 | Woerden | 52,694 | 37,470 |
+| 77526 | Cuijk | 3,610 | 18,275 |
+| 77493 | Brummen | 20,884 | 7,260 |
+| 78492 | Oisterwijk | 32,373 | 19,015 |
+
+**The source.** Statistics Netherlands (CBS) counts the people in each built-up area, which it calls a population centre (bevolkingskern). The counts are rounded to 5. They are free to reuse with a credit (CC BY 4.0).
+
+**What the number means.** It covers the built-up area of the town. Farms and houses outside it are not counted, so it is usually lower than the total for the municipality. I found no official count for whole places.
+
+**How I matched them.** A place needs an official centre of the same name in the same province, and its point has to lie in that centre. 18 points lie just outside it, by less than 1 km. A second check compared each centre with the official map of places.
+
+**What stays as it is.** 87 more places have a count, but CBS counts other built-up areas in the same place separately, and those add up to 3% or more of it. In Waalre, for example, 10,395 people live in Aalst, which has its own count. Another 91 have a centre of the same name, but it reaches into another place, leaves a part out, or the row stands for something else, such as a municipality or a neighbourhood. 957 Dutch rows still have a population without a year. Please treat those with care.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/nl_pops_v6x.jsonl`.

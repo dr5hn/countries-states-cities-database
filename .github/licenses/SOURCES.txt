@@ -5441,3 +5441,13 @@ Fields: translations; population emptied on one state. The rows are listed in .g
 GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), downloaded 11 October 2026: 555 names.
 Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 92 names, from labels, other names and the titles of linked Wikipedia articles.
 Changes by CSC: Chinese names written in simplified letters; Russian names of several words written with hyphens; the word for the kind of place taken off some names. The ledger names the source of each name.
+
+nl_pops_v6x — populations of 514 Dutch towns and villages
+Publisher: Statistics Netherlands (CBS)
+Dataset: Bevolkingskernen 2021 (population centres, 1 January 2021)
+Source: https://service.pdok.nl/cbs/bevolkingskernen/2021/wfs/v1_0?request=GetCapabilities&service=WFS (downloaded 19 October 2026)
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Terms: https://www.cbs.nl/en-gb/about-us/website/copyright
+Credit: Source: Statistics Netherlands (CBS), Bevolkingskernen 2021.
+Fields: population and population_year. The rows are listed in .github/fixes-docs/ledgers/nl_pops_v6x.jsonl.
+Changes by CSC: the counts are stored as published, rounded to 5 by CBS; matching them to our rows is our own work. Statistics Netherlands does not endorse this database.
