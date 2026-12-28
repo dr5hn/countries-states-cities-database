@@ -162220,3 +162220,23 @@ If you store city names from this file, the 29 names above change. The ids stay 
 **How I checked.** Every count was read again from the office's own file by a second script, with the unit's code or cell found separately. The totals of the French and Belgian tables fit the national totals, and no French, Belgian or Kazakh district has fewer people than a town in it that has a dated count. I could not check whether an office corrected a figure later.
 
 Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/district_pops2_v6x.jsonl`.
+
+## 279 missing places (new_places_v6x)
+
+**279 places in 79 countries and territories are new.** 148 states and 15 territories get their first city row with this change.
+
+**Capitals.** 18 of the new rows are the capital of a country or territory: Adamstown (Pitcairn Island), Antananarivo (Madagascar), Asunción (Paraguay), Avarua (Cook Islands), Buenos Aires (Argentina), Flying Fish Cove (Christmas Island), Gibraltar, Kingston (Norfolk Island), Kralendijk (Bonaire, Sint Eustatius and Saba), Longyearbyen (Svalbard and Jan Mayen Islands), Pago Pago (American Samoa), Philipsburg (Sint Maarten (Dutch part)), Road Town (Virgin Islands (British)), St Helier (Jersey), The Valley (Anguilla), Vatican City (Vatican City State (Holy See)), West Island (Cocos (Keeling) Islands) and Willemstad (Curaçao).
+
+**New city files.** Anguilla, Christmas Island, Cocos (Keeling) Islands, Cook Islands, Curaçao, Gibraltar, Montserrat, Norfolk Island, Northern Mariana Islands, Pitcairn Island, Saint Helena, Sint Maarten (Dutch part), Svalbard and Jan Mayen Islands, Vatican City State (Holy See) and Virgin Islands (British) had no city file until now.
+
+**Where the most are.** Uganda 36, Germany 18, Anguilla 14, Malaysia 10, Aland Islands 9, Iceland 9, The Bahamas 8, Seychelles 8 and Vietnam 8. Every new row is listed in `.github/fixes-docs/ledgers/new_places_v6x.jsonl`.
+
+**They come without a population.** I leave it empty until I have an official count that I may use.
+
+**What a row holds.** The name, the state, the point, the time zone and the kind of place. 271 rows have a local name, 189 have their own Wikidata item, and together they carry 1,851 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`. 15 places lie in a country or territory without states here, so their state is empty.
+
+**How I found them.** I looked for states and territories without any city, and for bigger towns in GeoNames that match none of our rows. Before adding a place I looked for a row of the same place under another name nearby. The points come from GeoNames, except for 2 places where GeoNames' point lies away from the town and I use Wikidata's. 3 places take the point of another GeoNames record that marks the town better.
+
+**What is still missing.** This list is not complete. Nouakchott, the capital of Mauritania, is left out for now because it lies in three of our regions at once. Bou Saâda in Algeria waits until we have its new province. Glacis and Grand'Anse on Mahé in Seychelles wait until I have a sure point for each. A state that already had one city can still lack others.
+
+**Madagascar.** Ampasimanolotra (67377), Mahanoro (67379), Marolambo (67381) and Vohibinany (67385) move from the state of Antsiranana to Toamasina, where they lie. Nothing else changes on existing rows.
