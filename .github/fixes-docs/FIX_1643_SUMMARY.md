@@ -161679,3 +161679,54 @@ By country: Ethiopia 55, Sri Lanka 52, Cambodia 51, Philippines 48, India 44, Me
 **How I checked.** I listed the names that fitted the place's main name badly, looked cut off or carried stray signs, and each one was read. The local names were read from the names and labels alone. For the main names the place's Wikipedia and Wikidata pages were read too, where they could be opened. I did not check official registers or local usage.
 
 **Left alone.** Places in disputed territories, and names where the reading was unsure.
+
+## Time zone labels, country areas and postcode formats (country_labels_v6x)
+
+**13 time zone labels did not fit the zone.** Only `tzName` and `abbreviation` change. The offsets were already right.
+
+| Country | Zone | Label was | Label now | Why |
+|---|---|---|---|---|
+| Guam | `Pacific/Guam` | Chamorro Standard Time (CHST) | Chamorro Standard Time (ChST) | the time zone database's spelling, as in the Northern Mariana Islands |
+| Iran | `Asia/Tehran` | Iran Daylight Time (IRDT) | Iran Standard Time (IRST) | UTC+3:30 is the standard time, and Iran dropped summer time in 2022 |
+| Kazakhstan | `Asia/Aqtau` | Aqtobe Time (AQTT) | Kazakhstan Time (KZT) | all of Kazakhstan has shared one time zone since March 2024 |
+| Kazakhstan | `Asia/Aqtobe` | Aqtobe Time (AQTT) | Kazakhstan Time (KZT) | all of Kazakhstan has shared one time zone since March 2024 |
+| Kazakhstan | `Asia/Oral` | Oral Time (ORAT) | Kazakhstan Time (KZT) | all of Kazakhstan has shared one time zone since March 2024 |
+| Namibia | `Africa/Windhoek` | West Africa Summer Time (WAST) | Central Africa Time (CAT) | Namibia has kept UTC+2, Central Africa Time, all year since 2017 |
+| Paraguay | `America/Asuncion` | Paraguay Summer Time (PYST) | Paraguay Time (PYT) | Paraguay has kept UTC-3 all year since 2024 |
+| Pitcairn Island | `Pacific/Pitcairn` | Pacific Standard Time (North America) (PST) | Pitcairn Time (PST) | Pitcairn has its own time zone |
+| Russia | `Asia/Tomsk` | Moscow Daylight Time+3 (MSD+3) | Krasnoyarsk Time (KRAT) | as Barnaul and Novokuznetsk, also UTC+7 |
+| Russia | `Europe/Saratov` | Moscow Daylight Time+4 (MSD) | Samara Time (SAMT) | as Astrakhan and Ulyanovsk, also UTC+4 |
+| Russia | `Europe/Volgograd` | Moscow Standard Time (MSK) | Moscow Time (MSK) | the spelling of the other Moscow Time zones |
+| Saint Pierre and Miquelon | `America/Miquelon` | Pierre & Miquelon Daylight Time (PMDT) | Saint Pierre & Miquelon Standard Time (PMST) | UTC-3 is the standard time; the daylight time is UTC-2 |
+| Turkey | `Europe/Istanbul` | Eastern European Time (EET) | Turkey Time (TRT) | Turkey has kept UTC+3 all year since 2016; Eastern European Time is UTC+2 |
+
+**4 country areas were old figures.** They now have the World Bank's surface area for 2023, and Wikidata agrees to within half a percent.
+
+| Country | Area was, km² | Area now, km² |
+|---|---|---|
+| Nepal | 140,800 | 147,181 |
+| New Caledonia | 19,060 | 18,576 |
+| Uganda | 236,040 | 241,551 |
+| United States | 9,629,091 | 9,831,510 |
+
+**16 countries get the postcode format that the Universal Postal Union's guides show.** `postal_code_regex` changes for each, and `postal_code_format` where the code has a new shape. The old patterns refused codes printed in those guides, or there was no pattern at all. Codes in the old format are still accepted.
+
+| Country | Format was | Format now | A code it now accepts |
+|---|---|---|---|
+| Aland Islands | `#####` | `#####` | `AX-22100` |
+| Azerbaijan | `AZ ####` | `AZ####` | `AZ1010` |
+| Croatia | `#####` | `#####` | `HR-10000` |
+| Cyprus | `####` | `####` | `CY-2008` |
+| Democratic Republic of the Congo | none | `#######` | `1003071` |
+| Djibouti | none | `77###` | `77101` |
+| Egypt | `#####` | `#######` or `#####` | `3759914` |
+| Faroe Islands | `###` | `###` | `FO-100` |
+| Ghana | none | `@@-###` or `@#-###` or `@@-####` or `@#-####` or `@@-###-####` or `@#-###-####` or `@@-####-####` or `@#-####-####` | `GA-183` |
+| Kiribati | none | `KI####` | `KI0107` |
+| Mauritius | `#####` | `#####` or `R####` | `R9999` |
+| Montserrat | none | `MSR####` | `MSR1110` |
+| Palau | `96940` | `96939` or `96940` or `96939-####` or `96940-####` | `96939` |
+| Saint Kitts and Nevis | none | `KN####` | `KN0602` |
+| Saint Lucia | none | `LC## ###` | `LC04 101` |
+
+Palestine: postcode format P### or P#######, from the Universal Postal Union's guide.
