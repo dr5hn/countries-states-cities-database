@@ -162190,7 +162190,7 @@ Only `population` and `population_year` change. No row is added or removed. All 
 | 108735 | Merkez | Yozgat |
 | 108966 | Merkez | Şırnak |
 
-**Local names and translations.** These also said "centre", so all of them change. 532 translations now give the city's name and 19 are gone, because I found no form for the city itself that I could trust. Where a language is missing, please use `name`. Hakkâri keeps the accent in its main name, as in English, and has the Turkish spelling Hakkari as its local name.
+**Local names and translations.** These also said "centre", so all of them change. 532 translations now give the city's name and 19 are gone, because I found no form for the city itself that I could trust. Where a language is missing, please use `name`. Hakkâri has its circumflex in the main name, the local name and the Turkish translation, while German, Spanish, French and Portuguese write Hakkari.
 
 **How I checked.** The point and the Wikidata item of every row belong to the city, and no second row has the same city. The translations come from GeoNames and from the row of the province with the same name. I could not check how common each spelling is today.
 
