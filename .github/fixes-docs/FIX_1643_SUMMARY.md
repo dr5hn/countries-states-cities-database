@@ -161730,3 +161730,34 @@ By country: Ethiopia 55, Sri Lanka 52, Cambodia 51, Philippines 48, India 44, Me
 | Saint Lucia | none | `LC## ###` | `LC04 101` |
 
 Palestine: postcode format P### or P#######, from the Universal Postal Union's guide.
+
+## Names of regions and subregions, and the Vatican's phone code (region_names_v6x)
+
+**20 names of regions, subregions and countries were wrong, and 101 were missing.** The Vatican's phone code was one that is reserved and not in use.
+
+| Row | Name | Language | Was | Now | Why |
+|---|---|---|---|---|---|
+| region 3 | Asia | Croatian | Ázsia | Azija | the old text is Hungarian, not Croatian |
+| region 4 | Europe | Croatian | Európa | Europa | the old text is Hungarian, not Croatian |
+| region 5 | Oceania | Croatian | Óceánia és Ausztrália | Oceanija | the old text is Hungarian, not Croatian |
+| region 5 | Oceania | Portuguese | Oceania | Oceânia | Portuguese in Portugal writes the accent |
+| region 6 | Polar | Breton | Antartika | Antarktika | misspelt |
+| region 6 | Polar | Chinese | 南極洲 | 南极洲 | traditional characters |
+| subregion 1 | Northern Africa | Breton | Afrika an North | Afrika an Norzh | North is Norzh in our other Breton names |
+| subregion 18 | Northern Europe | Breton | Europa an North | Europa an Norzh | North is Norzh in our other Breton names |
+| subregion 22 | Polynesia | Breton | Polisezia | Polinezia | misspelt |
+| subregion 5 | Southern Africa | Breton | Suafrika | Afrika ar Su | the old text is the name of the country South Africa |
+| subregion 5 | Southern Africa | German | Südafrika | Südliches Afrika | the old text is the name of the country South Africa |
+| subregion 12 | Eastern Asia | Chinese | 東亞 | 东亚 | traditional characters |
+| subregion 18 | Northern Europe | Chinese | 北歐 | 北欧 | traditional characters |
+| subregion 19 | Australia and New Zealand | Chinese | 澳大拉西亞 | 澳大拉西亚 | traditional characters |
+| subregion 6 | Northern America | Chinese | 北美地區 | 美洲北部 | traditional characters |
+| subregion 22 | Polynesia | Chinese | 玻里尼西亞 | 波利尼西亚 | traditional characters and the Taiwanese spelling; French Polynesia has 法属波利尼西亚 in our data and in CLDR |
+| country 76 | French Guiana | French | Guayane | Guyane française | misspelt: Guayane |
+| country 86 | Greenland | Brazilian Portuguese | Groelândia | Groenlândia | misspelt: Groelândia |
+| country 206 | South Sudan | Italian | Sudan del sud | Sudan del Sud | sud needs a capital, as in the title of the Italian Wikipedia article |
+| country 238 | Vatican City State (Holy See) | Arabic | ولاية مدينة الفاتيكان (الكرسي الرسولي) | الفاتيكان | the old text uses the word for a state inside a country |
+
+**Missing names.** Countries have names in 19 languages, but regions had 17 and subregions 14 or 15. All 28 of them now have the same 19 languages as the countries. Added: Hindi 28, Arabic 28, Brazilian Portuguese 22, Turkish 22, Croatian 1.
+
+**The Vatican's `phonecode` is now `39`, not `379`.** The ITU's list of country codes gives 39 for the Vatican and marks 379 as reserved for future use. The Vatican's own website prints +39 06 6982. If you dial with this field, numbers in the Vatican keep the 0, as in Italy.
