@@ -347,10 +347,10 @@ class ExportJson extends Command
                     $county['longitude'] = $row['longitude'];
                     $county['native'] = $row['native'];
                     $county['population'] = $row['population'] !== null ? (int)$row['population'] : null;
-                    $county['population_year'] = isset($row['population_year']) ? (int)$row['population_year'] : null;
                     $county['timezone'] = $row['timezone'];
                     $county['translations'] = $row['translations'] !== null ? json_decode($row['translations'], true) : null;
                     $county['wikiDataId'] = $row['wikiDataId'];
+                    $county['population_year'] = isset($row['population_year']) ? (int)$row['population_year'] : null;
                     $countiesArray[] = $county;
                 }
             }
