@@ -162153,3 +162153,47 @@ Legazpi (83061) was spelled "Legaspi". Its name now has the official spelling, a
 **What this check could not see.** Wrong populations remain. 34,108 of 178,546 city rows still have a population with no year and no known source, so please treat those as unchecked. I could not check the boundaries of the places, or whether an office corrected a figure later.
 
 Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/five_pops_v6x.jsonl`.
+
+## Turkey: 29 cities named Merkez get their own name (tr_centres_v6x)
+
+**29 Turkish cities were listed only as "Merkez".** That is the Turkish word for "centre" and the official name of the district around a province's capital. Someone looking for Kars or Edirne found no city of that name. Each row now has the name of the city itself.
+
+| Row | Old name | New name |
+|---|---|---|
+| 107179 | Merkez | Ardahan |
+| 107196 | Merkez | Artvin |
+| 107244 | Merkez | Ağrı |
+| 107286 | Merkez | Bartın |
+| 107297 | Merkez | Bayburt |
+| 107356 | Merkez | Bilecik |
+| 107366 | Merkez | Bolu |
+| 107542 | Merkez | Düzce |
+| 107549 | Merkez | Edirne |
+| 107602 | Merkez | Erzincan |
+| 107774 | Merkez | Hakkâri |
+| 107850 | Merkez | Isparta |
+| 107852 | Merkez | Iğdır |
+| 107889 | Merkez | Karabük |
+| 107905 | Merkez | Karaman |
+| 107931 | Merkez | Kars |
+| 107939 | Merkez | Kastamonu |
+| 107997 | Merkez | Kilis |
+| 108092 | Merkez | Kütahya |
+| 108106 | Merkez | Kırklareli |
+| 108109 | Merkez | Kırıkkale |
+| 108110 | Merkez | Kırşehir |
+| 108252 | Merkez | Niğde |
+| 108294 | Merkez | Osmaniye |
+| 108371 | Merkez | Rize |
+| 108457 | Merkez | Siirt |
+| 108580 | Merkez | Tokat |
+| 108735 | Merkez | Yozgat |
+| 108966 | Merkez | Şırnak |
+
+**Local names and translations.** These also said "centre", so all of them change. 532 translations now give the city's name and 19 are gone, because I found no form for the city itself that I could trust. Where a language is missing, please use `name`. Hakkâri has its circumflex in the main name, the local name and the Turkish translation, while German, Spanish, French and Portuguese write Hakkari.
+
+**How I checked.** The point and the Wikidata item of every row belong to the city, and no second row has the same city. The translations come from GeoNames and from the row of the province with the same name. I could not check how common each spelling is today.
+
+**Left alone.** Four more rows are still called Merkez. Çanakkale (108193) and Çorum (108185) already have a row of their own, so those two stand for the district. Bingöl (108182) has the district's point and item. Çankırı (153353) got the district's item in an earlier fix. The 51 districts in the county file keep the name Merkez, because that is their official name.
+
+If you store city names from this file, the 29 names above change. The ids stay the same.
