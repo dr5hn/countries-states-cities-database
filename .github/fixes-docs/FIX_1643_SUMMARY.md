@@ -161971,3 +161971,34 @@ The ten biggest changes:
 **What stays as it is.** 87 more places have a count, but CBS counts other built-up areas in the same place separately, and those add up to 3% or more of it. In Waalre, for example, 10,395 people live in Aalst, which has its own count. Another 91 have a centre of the same name, but it reaches into another place, leaves a part out, or the row stands for something else, such as a municipality or a neighbourhood. 957 Dutch rows still have a population without a year. Please treat those with care.
 
 Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/nl_pops_v6x.jsonl`.
+
+## Official 2026 populations for 564 places in Hungary (hu_pops_v6x)
+
+**This gives 564 places in Hungary their official population for 1 January 2026.**
+
+563 of them had a figure with no year, and I don't know where those figures came from. 376 go down, 180 go up and 7 keep their figure and gain the year. For 439 of them the change is under 10%. Budapest X. kerület had no population and gets one, 72,858.
+
+The ten biggest changes:
+
+| Row | Place | Population before | Population now |
+|---|---|---|---|
+| 55705 | Miskolc | 227,095 | 139,246 |
+| 55850 | Pécs | 172,908 | 137,976 |
+| 55297 | Békéscsaba | 74,594 | 53,433 |
+| 149659 | Tatabánya | 84,985 | 64,546 |
+| 55952 | Szigetszentmiklós | 24,874 | 40,126 |
+| 55413 | Erzsébetváros | 62,000 | 48,516 |
+| 55279 | Budapest XXI. kerület | 82,222 | 68,840 |
+| 55269 | Budapest VIII. kerület | 82,222 | 69,879 |
+| 55375 | Dunakeszi | 30,246 | 42,328 |
+| 55353 | Debrecen | 213,858 | 202,331 |
+
+**State rows.** 8 cities with county rights are also listed as states, and those rows held an undated figure too. They now have the same count as the city: Hódmezővásárhely 41,249, Nagykanizsa 41,497, Eger 47,921, Szolnok 64,681, Dunaújváros 40,818, Zalaegerszeg 53,494, Szekszárd 28,975, Salgótarján 29,824.
+
+**The source.** The counts are the resident population in the 2026 gazetteer of the Hungarian Central Statistical Office (KSH). They are free to reuse with a credit (CC BY 4.0). We already use this source for other Hungarian places.
+
+**How I matched them.** A place needs the same full name and the same county in the gazetteer. Its point also has to lie inside the official boundary or, where I have no boundary, within 5 km of the town in GeoNames. Budapest's districts are matched by their number. State rows take the count of the city they stand for.
+
+**What stays as it is.** 6 city rows still have a population without a year: Forrópuszta, Józsefváros, Sajólád, Szentgálpuszta, Sásd, Tiszanagyfalu. So do 17 of Hungary's counties. Please treat those figures with care.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/hu_pops_v6x.jsonl`.
