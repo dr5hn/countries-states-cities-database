@@ -161552,3 +161552,27 @@ The row called London is only the City of London. Florida is the municipality in
 **What is still open.** 156 other states whose figure has no year are not settled yet and keep it.
 
 The state_populations2_v6x ledger links the official table for each row.
+
+## Translations that didn't name the place on 5,817 rows (word_names_v6x)
+
+**This corrects 9,404 translations on 5,817 rows that said something other than the place's name.** An old machine translation had translated the word instead of the name, or had given the name of another place. The rows are in 160 countries: 5,803 cities and 14 counties.
+
+| Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|
+| 57339 | Muff, Ireland | Hindi | चूक | a miss or mistake | मफ़ |
+| 30406 | Worms, Germany | Hindi | कीड़े | worms, the animals | वॉर्म्स |
+| 1963 | Favoriten, Austria | Korean | 즐겨찾기 | browser favourites | 파보리텐 |
+| 26017 | Heist, Germany | Ukrainian | Пограбування | robbery | Гайст |
+| 30007 | Wanna, Germany | Russian | Хочу | I want | Ванна |
+| 97966 | Bogolyubovo, Russia | Hindi | व्लादिमीर | Vladimir, the regional capital | बोगोल्युबोवो |
+| 52193 | Navrongo, Ghana | Hindi | अक्करा | Accra, the capital of Ghana | नवरोंगो |
+| 121605 | Medina, United States | Arabic | المدينة المنورة | Medina in Saudi Arabia | مدينا |
+
+- **1,272 named another place**, often the capital of the region. 555 of them are the Hindi names of places in Russia.
+- **8,132 were an ordinary word or something unrelated.**
+- **831 have a new value**, the place's own Wikidata label.
+- **8,573 are removed**, because I found no label I could use. A missing translation is better than a wrong one.
+
+By language: Hindi 2,316, Arabic 1,856, Korean 1,715, Persian 1,058, Russian 933, Japanese 863, Ukrainian 663.
+
+**How I checked.** I compared 964,599 translations in these seven languages with the sound of the place's name. The 16,283 that fitted worst, or that fitted another place in the same country better, were then read one by one. 6,539 of those turned out to be fine and stay as they are, and 325 could not be settled, so they stay too. 15 more stay because the place's own name in the data isn't settled. Another 7,188 fitted only a little better. They are not part of this change, so some of them are still wrong until the next one. A wrong value that happens to sound like the name can also still be there. Chinese, and the languages with Latin letters, are not part of this change. Places in disputed territories, India, Morocco and Ukraine are left out too.
