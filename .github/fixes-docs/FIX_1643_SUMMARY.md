@@ -162197,3 +162197,26 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **Left alone.** Four more rows are still called Merkez. Çanakkale (108193) and Çorum (108185) already have a row of their own, so those two stand for the district. Bingöl (108182) has the district's point and item. Çankırı (153353) got the district's item in an earlier fix. The 51 districts in the county file keep the name Merkez, because that is their official name.
 
 If you store city names from this file, the 29 names above change. The ids stay the same.
+
+## Official populations for 1,035 districts in Australia, France, Kazakhstan and Belgium (district_pops2_v6x)
+
+**1,035 districts in four countries now have an official population with its year.** None of them had one before.
+
+| Country | Rows | Kind of district | Date of the count |
+|---|---|---|---|
+| Australia | 540 | council areas | 30 June 2025, preliminary |
+| France | 333 | arrondissements | 2023, municipal population |
+| Kazakhstan | 119 | districts | 1 July 2026 |
+| Belgium | 43 | arrondissements | 1 January 2026 |
+
+**Don't add the county file and the city file together.** A district holds the same people as the towns inside it.
+
+**Australia: a council is not the city.** A council can cover only the centre of the city it is named after. The council of Sydney has 241,797 people, while our city row Sydney holds 4,830,047 for the whole urban area. Areas without a council have no row, so the 540 rows don't add up to the whole country. The office calls its 2025 figures preliminary.
+
+**France and Belgium.** Paris is one arrondissement here, with 2,103,778 people. The overseas arrondissements of Guadeloupe, Martinique, French Guiana and Réunion are included, and Mayotte has no row. The Belgian figures cover the whole country.
+
+**Kazakhstan.** Cities that don't belong to a district are not counted here, and 50 other districts in the office's table have no row in our file, such as Makanchi. So these rows don't add up to the whole country either.
+
+**How I checked.** Every count was read again from the office's own file by a second script, with the unit's code or cell found separately. The totals of the French and Belgian tables fit the national totals, and no French, Belgian or Kazakh district has fewer people than a town in it that has a dated count. I could not check whether an office corrected a figure later.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/district_pops2_v6x.jsonl`.

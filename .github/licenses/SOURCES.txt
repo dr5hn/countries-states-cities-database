@@ -5597,3 +5597,36 @@ tr_centres_v6x — names of 29 Turkish cities
 Fields: name, native and translations of cities. The rows are listed in .github/fixes-docs/ledgers/tr_centres_v6x.jsonl.
 GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), downloaded 11 October 2026: names.
 Changes by CSC: one Russian name had a Latin letter, which was corrected. Chinese names in traditional characters were turned into simplified ones. Some translations come from our own row of the province.
+
+district_pops2_v6x — populations of 1,035 districts
+
+Publisher: Australian Bureau of Statistics (ABS)
+Dataset: Regional population 2024-25, estimated resident population by Local Government Area, 30 June 2025, preliminary
+Source: https://www.abs.gov.au/statistics/people/population/regional-population/2024-25/32180DS0002_2024-25.xlsx (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://www.abs.gov.au/website-privacy-copyright-and-disclaimer
+Credit: Source: Australian Bureau of Statistics, Regional population 2024-25. Based on ABS data.
+Rows: 540
+
+Publisher: Institut national de la statistique et des études économiques (Insee), France
+Dataset: Populations de référence 2023, municipal population of the arrondissements, updated 18 December 2025
+Source: https://www.insee.fr/fr/statistiques/fichier/8680726/ensemble.zip (downloaded 2026-10-11)
+Licence and terms: Licence Ouverte 2.0, https://www.data.gouv.fr/pages/legal/licences/etalab-2-0
+Credit: Source : Insee, Populations de référence 2023 (population municipale), 18 December 2025.
+Rows: 333
+
+Publisher: Bureau of National Statistics, Kazakhstan
+Dataset: Population by gender and type of locality, table 3, 1 July 2026
+Source: https://stat.gov.kz/api/iblock/element/511983/file/en/ (downloaded 2026-10-27)
+Licence and terms: reuse for any purpose with a reference to the source, https://stat.gov.kz/en/description/
+Credit: Source: Bureau of National Statistics, Agency for Strategic Planning and Reforms of the Republic of Kazakhstan.
+Rows: 119
+
+Publisher: Statbel, Belgium
+Dataset: Population per municipality and arrondissement on 1 January 2026
+Source: https://statbel.fgov.be/sites/default/files/files/documents/bevolking/5.1%20Structuur%20van%20de%20bevolking/Bevolking_per_gemeente.xlsx (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://statbel.fgov.be/en/open-data
+Credit: Source: Statbel, population on 1 January 2026.
+Rows: 43
+
+Fields: population and population_year of counties. The rows are listed in .github/fixes-docs/ledgers/district_pops2_v6x.jsonl.
+Changes by CSC: the counts are stored as published. Matching them to our rows is our own work. The offices' own words on reuse stand in their earlier entries in this file. None of the offices endorses this database.

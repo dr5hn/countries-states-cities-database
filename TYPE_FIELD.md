@@ -586,7 +586,9 @@ A `population` covers the unit the row stands for, and `population_year` is the 
 - In Jamaica a population dated 2022 is one census community, and the office calls it preliminary.
 - A row with a population and no year has no known source. Don't rank it against dated rows.
 
-**County files.** The United States, Austria, Poland and Germany have populations in `contributions/counties/`. They count the same people as the towns inside them, so use one file or the other. Vienna, Berlin and Hamburg have no county row. Germany's 19 Regierungsbezirke are empty on purpose, because their districts already hold the same people.
+**County files.** The United States, Austria, Poland, Germany, France, Belgium, Australia and Kazakhstan have populations in `contributions/counties/`. They count the same people as the towns inside them, so use one file or the other. Vienna, Berlin and Hamburg have no county row. Germany's 19 Regierungsbezirke are empty on purpose, because their districts already hold the same people.
+
+In Australia a county row is a council, and a council can cover only the centre of the city it is named after. The council of Sydney has 241,797 people, while the city row Sydney holds 4,830,047 for the whole urban area. The Australian and Kazakh rows don't add up to the whole country, because some areas have no row.
 
 ## Related
 
