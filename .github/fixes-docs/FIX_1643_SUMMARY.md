@@ -162036,7 +162036,7 @@ Only `population` and `population_year` change. No row is added or removed. All 
 
 **District files.** The rows of three county files get their first population: Austria 93, Germany 399, Poland 380. The people in a district are the same people as in its towns, so don't add the two files together. Vienna, Berlin and Hamburg are only in the state and city files. Germany's 19 regions (Regierungsbezirke) stay empty, because they would count the people of their districts twice.
 
-**Figures taken out.** 46 places had a number that belongs to another place or can't be right, and I have no official count to put in its place. Examples: Phra Nakhon (Thailand) 5,104,476; Zhongshan (China) 342,306; Armenia (Colombia) 301,226; Namileh (Iran) 176,573; Alvand (Iran) 74,889; Daerah Batu Pahat (Malaysia) 13,000. Their population is now empty. By country: Turkey 11, Bosnia and Herzegovina 4, Russia 4, Saint Lucia 3, Iran 2, Portugal 2, Romania 2, Ukraine 2, United States 2, Yemen 2, Austria 1, Azerbaijan 1, China 1, Colombia 1, Germany 1, Croatia 1, Indonesia 1, India 1, Malaysia 1, Netherlands 1, Serbia 1, Thailand 1.
+**Figures taken out.** 46 places had a number that belongs to another place or can't be right, and I have no official count that I can safely put in its place. Examples: Phra Nakhon (Thailand) 5,104,476; Zhongshan (China) 342,306; Armenia (Colombia) 301,226; Namileh (Iran) 176,573; Alvand (Iran) 74,889; Daerah Batu Pahat (Malaysia) 13,000. Their population is now empty. By country: Turkey 11, Bosnia and Herzegovina 4, Russia 4, Saint Lucia 3, Iran 2, Portugal 2, Romania 2, Ukraine 2, United States 2, Yemen 2, Austria 1, Azerbaijan 1, China 1, Colombia 1, Germany 1, Croatia 1, Indonesia 1, India 1, Malaysia 1, Netherlands 1, Serbia 1, Thailand 1.
 
 **Russia.** The count for these 227 towns is from 2015, so it is eleven years old. 65 of them had no population before. Where a town's present figure is closer to the 2021 census, I kept it, so Krasnodar still shows 1,154,885 without a year. Don't rank Russian towns without looking at the year.
 
@@ -162050,4 +162050,6 @@ Only `population` and `population_year` change. No row is added or removed. All 
 
 **What to know.** A count belongs to the unit the row stands for, so read `type` and `type_local` before you compare two places. Figures without a year are still there for other rows of these countries. Please treat those with care.
 
-Only `population`, `population_year` and the spellings above change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/dec_pops_v6x.jsonl`.
+**A fix in the sync script.** `sync_mysql_to_json.py` matched county rows by name and state. The region Köln and the city district Köln share both, so the region came back from the database with an empty population field it never had. This hit nine German regions, and the round-trip check stopped it. Rows are now matched by id, and by name and state only when they have no id yet. A new test covers it, and all 15,203 county rows come back unchanged.
+
+Only `population`, `population_year` and the spellings above change in the data. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/dec_pops_v6x.jsonl`.

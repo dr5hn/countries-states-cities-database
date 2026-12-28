@@ -341,18 +341,19 @@ class MySQLToJSONSync:
             rows = self.cursor.fetchall()
 
             output_file = os.path.join(counties_dir, f'{country_code}.json')
-            # Keep existing field order, omitted nullable fields, and trailing newline.
+            # Keep existing field order, omitted nullable fields, and trailing newline. Rows are matched by id: a region
+            # and its city may share a name and a state (Köln). Only a row written without an id is matched by those.
             original_text = ''
             existing = {}
             if os.path.exists(output_file):
                 with open(output_file, encoding='utf-8') as f:
                     original_text = f.read()
                 existing = {
-                    (r['name'], r['state_id']): r for r in json.loads(original_text)
+                    r['id'] if r.get('id') is not None else (r['name'], r['state_id']): r for r in json.loads(original_text)
                 }
             records = []
             for row in rows:
-                old = existing.get((row['name'], row['state_id']))
+                old = existing.get(row['id']) or existing.get((row['name'], row['state_id']))
                 fields = ['id'] + [c for c in (old or row) if c != 'id' and c not in excluded]
                 if old:
                     fields += [c for c in columns if c not in fields and c not in excluded and row[c] is not None]
