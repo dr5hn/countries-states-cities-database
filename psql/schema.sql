@@ -163,7 +163,8 @@ CREATE TABLE public.counties (
     created_at timestamp without time zone DEFAULT '2014-01-01 12:01:01'::timestamp without time zone NOT NULL,
     updated_at timestamp without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
     flag smallint DEFAULT 1 NOT NULL,
-    "wikiDataId" character varying(255)
+    "wikiDataId" character varying(255),
+    population_year integer
 );
 
 
@@ -186,6 +187,13 @@ COMMENT ON COLUMN public.counties.timezone IS 'IANA timezone identifier (e.g., A
 --
 
 COMMENT ON COLUMN public.counties."wikiDataId" IS 'Rapid API GeoDB Cities';
+
+
+--
+-- Name: COLUMN counties.population_year; Type: COMMENT; Schema: public; Owner: -
+--
+
+COMMENT ON COLUMN public.counties.population_year IS 'Reference year of population (census or official estimate)';
 
 
 --
@@ -421,7 +429,8 @@ CREATE TABLE public.states (
     updated_at timestamp without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
     flag smallint DEFAULT 1 NOT NULL,
     "wikiDataId" character varying(255),
-    population character varying(255)
+    population character varying(255),
+    population_year integer
 );
 
 
@@ -437,6 +446,13 @@ COMMENT ON COLUMN public.states.timezone IS 'IANA timezone identifier (e.g., Ame
 --
 
 COMMENT ON COLUMN public.states."wikiDataId" IS 'Rapid API GeoDB Cities';
+
+
+--
+-- Name: COLUMN states.population_year; Type: COMMENT; Schema: public; Owner: -
+--
+
+COMMENT ON COLUMN public.states.population_year IS 'Reference year of population (census or official estimate)';
 
 
 --
