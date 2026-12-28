@@ -162108,3 +162108,48 @@ Seven points move: Paglat (144622), Banguingui (144635), Siasi (144720), Datu Un
 Legazpi (83061) was spelled "Legaspi". Its name now has the official spelling, and its translations follow it. The Korean, Japanese, Chinese, Russian and Ukrainian ones stay as they were.
 
 `type` and `level` stay as they were on all 31 rows.
+
+## Official populations for 792 places in nine countries, and 123 figures taken out (five_pops_v6x)
+
+**792 places now have an official population with its year.** 123 other places lose a figure that isn't theirs.
+
+| Country | Rows | Date of the count | What it counts |
+|---|---|---|---|
+| Jamaica | 602 | 2022 census, preliminary | the census community |
+| Morocco | 84 | September 2024 | the whole commune or province |
+| Kazakhstan | 63 | 1 July 2026 | the city, settlement or village alone, and one district |
+| Georgia | 26 | 1 January 2026 | the city, borough or whole municipality |
+| Moldova | 9 | April 2024 | the town or village |
+| Russia | 4 | 1 January 2015 | the town alone |
+| Portugal | 2 | 2021 census | the whole municipality |
+| Austria | 1 | 1 January 2026 | the whole municipality |
+| Croatia | 1 | 2021 census | the settlement alone |
+
+625 of these rows had no population before. 167 had one with no year: 72 go up, 72 go down and 23 keep their figure and gain the year. The biggest changes:
+
+| Row | Place | Country | Before | Now |
+|---|---|---|---|---|
+| 65737 | Astana | Kazakhstan | 345,604 | 1,682,721 |
+| 62816 | New Kingston | Jamaica | 583,958 | 6,550 |
+| 67046 | Agadir | Morocco | 698,310 | 504,768 |
+| 67093 | Bouskoura | Morocco | 112,501 | 200,359 |
+| 89241 | Leiria | Portugal | 45,112 | 128,603 |
+| 52053 | Batumi | Georgia | 169,095 | 246,267 |
+| 65763 | Sarkand | Kazakhstan | 76,919 | 17,182 |
+| 67218 | Skhirate | Morocco | 65,272 | 122,705 |
+| 1809 | Bruck an der Leitha | Austria | 44,969 | 8,895 |
+| 165184 | Oujda | Morocco | 539,711 | 506,224 |
+| 67066 | Arbaoua | Morocco | 3,330 | 35,077 |
+| 65680 | Georgiyevka | Kazakhstan | 9,821 | 39,108 |
+
+**Jamaica.** The office counted census communities, and it calls these figures preliminary. Bigger towns such as Kingston, Montego Bay and Spanish Town cover several communities, so they have no figure with a year yet. New Kingston is one community, not the whole of Kingston.
+
+**Morocco.** A row dated 2024 holds the whole commune with its countryside, even where its type is plain `city`. Arbaoua, for example, goes from 3,330 to 35,077.
+
+**Figures taken out.** 123 places had a number that belongs to another place, counts another area or matches no official count, and I have no official figure that I may use instead. Their population is now empty. The biggest are Qingjiangpu (158411, China) 2,494,013; Baoshan (19317, China) 2,431,211; Tacheng (20152, China) 1,108,747; Huaiyin (158878, China) 748,791; Jizhou (157144, China) 402,669; Altay (19276, China) 221,454. Yerevan in Armenia loses 132,800, which is the count of one of its districts. By country: Saint Lucia 19, Russia 13, China 11, Portugal 9, Greece 8, United States 8, Philippines 6, Colombia 5, Costa Rica 5, Iran 5, Turkey 5, India 4, Thailand 3, Argentina 2, Brazil 2, Poland 2, Sweden 2, Ukraine 2, Armenia 1, Switzerland 1, Honduras 1, Croatia 1, Jamaica 1, Japan 1, Kiribati 1, Netherlands 1, Paraguay 1, Romania 1, Sierra Leone 1, Yemen 1. The ledger gives the old figure and the reason for each.
+
+**How I matched them.** The name, the region and the kind of place had to fit the office's line. The same rule was tested on 145 rows that already had a year: it found the right figure for 136 and gave no answer for nine. A last script read every new count again from the office's own file.
+
+**What this check could not see.** Wrong populations remain. 34,108 of 178,546 city rows still have a population with no year and no known source, so please treat those as unchecked. I could not check the boundaries of the places, or whether an office corrected a figure later.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/five_pops_v6x.jsonl`.

@@ -5524,3 +5524,71 @@ GeoNames, https://download.geonames.org/export/dump/alternateNamesV2.zip (CC BY 
 Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): 50 names, from the labels of the row's own item.
 Dataset: Japanese Wikipedia (https://ja.wikipedia.org/), article title only, read 28 December 2026. Terms URL: https://creativecommons.org/licenses/by-sa/4.0/. Credit: Wikipedia contributors. Field: translations ja on row 85533.
 Changes by CSC: the word for the kind of place, or for a language or person, taken off some names. The other names are the row's own name.
+
+five_pops_v6x — populations of 792 places
+
+Publisher: Statistical Institute of Jamaica (STATIN)
+Dataset: Census 2022, preliminary population and dwelling counts by community
+Source: https://new.statinja.gov.jm/PopCensus/Census2022/Population%20and%20Dwelling%20counts%20by%20Community.aspx (downloaded 2026-10-24)
+Licence and terms: “The Data User is permitted to produce and distribute derived works from STATIN’s Data subject to proper attribution.”, https://new.statinja.gov.jm/terms-of-use.aspx
+Credit: Source: Statistical Institute of Jamaica (STATIN), Census 2022, preliminary community data. Copyright in the source data is held by STATIN.
+Rows: 602
+
+Publisher: Haut-Commissariat au Plan (HCP), Morocco
+Dataset: Population légale du Royaume du Maroc, census of September 2024
+Source: https://www.hcp.ma/file/242341/ (downloaded 2026-10-27)
+Licence and terms: CC BY 4.0, https://www.hcp.ma/Conditions-generales-d-utilisation-Version-1-0_a2194.html
+Credit: Haut-Commissariat au Plan (HCP), Morocco
+Rows: 84
+
+Publisher: Bureau of National Statistics, Kazakhstan
+Dataset: Population by gender and type of locality, table 3, 1 July 2026
+Source: https://stat.gov.kz/api/iblock/element/511983/file/en/ (downloaded 2026-10-27)
+Licence and terms: reuse for any purpose with a reference to the source, https://stat.gov.kz/en/description/
+Credit: Bureau of National Statistics, Kazakhstan
+Rows: 63
+
+Publisher: National Statistics Office of Georgia (Geostat)
+Dataset: Population as of 1 January 2026 by cities and boroughs
+Source: https://geostat.ge/media/78358/1-3-population-by-cities-and-boroughs.xlsx (downloaded 2026-10-27)
+Licence and terms: use, changes and sharing allowed for any purpose, https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi
+Credit: Source: Geostat
+Rows: 26
+
+Publisher: National Bureau of Statistics of the Republic of Moldova
+Dataset: 2024 Population and Housing Census, final results by locality, annex 8.3
+Source: https://statistica.gov.md/files/files/ComPresa/Recensamant/2024/Ro/Anexa_Localitati_RPL2024.xlsx (downloaded 2026-10-27)
+Licence and terms: CC BY 4.0, https://statistica.gov.md/en/terms-and-conditions-139_4417.html
+Credit: Source: National Bureau of Statistics of the Republic of Moldova
+Rows: 9
+
+Publisher: Federal State Statistics Service (Rosstat)
+Dataset: Open dataset 7708234640-population, 2015 release, towns
+Source: https://rosstat.gov.ru/opendata/7708234640-population/data-20151101-structure-20141013.csv (downloaded 2026-10-20)
+Licence and terms: open data terms, https://rosstat.gov.ru/opendata/
+Credit: Rosstat, open dataset 7708234640-population, 2015
+Rows: 4
+
+Publisher: Instituto Nacional de Estatística (INE), Portugal
+Dataset: Censos 2021, resident population by municipality, sex and age (indicator 0011609)
+Source: https://tabulador.ine.pt/download/IND0011609PT.XLSX (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_cont_inst&INST=3585857
+Credit: Instituto Nacional de Estatística (Statistics Portugal), Censos 2021
+Rows: 2
+
+Publisher: Statistik Austria
+Dataset: Population of municipalities and districts, 1 January 2026
+Source: https://www.statistik.at/fileadmin/pages/405/Bev_Zeitreihe_Jahresbeginn_Gebietseinheiten.ods (downloaded 2026-10-20)
+Licence and terms: CC BY 4.0, https://data.statistik.gv.at/web/?page=terms
+Credit: Datenquelle: Statistik Austria, data.statistik.gv.at
+Rows: 1
+
+Publisher: Croatian Bureau of Statistics (DZS)
+Dataset: Census 2021, final population by settlement
+Source: https://podaci.dzs.hr/media/rqybclnx/popis_2021-stanovnistvo_po_naseljima.xlsx (downloaded 2026-10-20)
+Licence and terms: Croatian Open Licence, https://data.gov.hr/id/licence/otvorena-dozvola-rh
+Credit: Croatian Bureau of Statistics (DZS), Census 2021. Last changed 5 June 2025
+Rows: 1
+
+Fields: population and population_year of cities. The rows are listed in .github/fixes-docs/ledgers/five_pops_v6x.jsonl.
+Changes by CSC: the counts are stored as published. Georgia's are published in thousands with three decimals and were multiplied by 1,000. Matching them to our rows is our own work. The offices' own words on reuse stand in their earlier entries in this file. None of the offices endorses this database.

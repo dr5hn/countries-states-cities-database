@@ -582,6 +582,8 @@ A `population` covers the unit the row stands for, and `population_year` is the 
 - A municipality row holds the whole municipality, with all its villages.
 - A settlement row (`locality`, or a local class such as `naselje` or `Ortschaft`) holds that settlement alone.
 - In the Netherlands the year tells the two apart. 2021 is the built-up area of the town, 2026 the whole municipality.
+- In Morocco a population dated 2024 is the whole commune with its countryside, even on a row whose type is plain `city`.
+- In Jamaica a population dated 2022 is one census community, and the office calls it preliminary.
 - A row with a population and no year has no known source. Don't rank it against dated rows.
 
 **County files.** The United States, Austria, Poland and Germany have populations in `contributions/counties/`. They count the same people as the towns inside them, so use one file or the other. Vienna, Berlin and Hamburg have no county row. Germany's 19 Regierungsbezirke are empty on purpose, because their districts already hold the same people.
