@@ -161859,3 +161859,50 @@ Their local name was in Hindi script, although another language is used there. C
 **Four other values.**
 - North Macedonia's Arabic name was شمال مقدونيا, which means the north of Macedonia. It is now مقدونيا الشمالية, the name in Unicode's list.
 - Peshawar, Bannu and Tando Allahyar in Pakistan no longer have a population. The figures were the counts of the whole district or taluka, not of the town: 4,758,762, 1,357,890 and 421,923. No figure is better than one for a different area.
+
+## Local names in India: 799 rows (in_native_north_v6x)
+
+**Local names of Indian towns now use the language of their own state. The Hindi names stay under translations.** This part covers 789 towns and districts and 10 states. The first part covered the south.
+
+Their local name was in Hindi script, although another language is used there. Ahmedabad's local name, for example, was अहमदाबाद and is now અમદાવાદ.
+
+| State | Language | Towns and districts |
+|---|---|---|
+| Gujarat | Gujarati | 256 |
+| West Bengal | Bengali 219, Nepali 3 | 222 |
+| Punjab | Punjabi | 101 |
+| Odisha | Odia | 93 |
+| Assam | Assamese 59, Bengali 4 | 63 |
+| Tripura | Bengali | 17 |
+| Mizoram | Latin letters | 12 |
+| Meghalaya | Latin letters | 10 |
+| Nagaland | Latin letters | 9 |
+| Manipur | Manipuri | 6 |
+
+| Row | Place | Old local name | New local name |
+|---|---|---|---|
+| 142045 | North 24 Parganas, West Bengal | उत्तर 24 परगना जिला | উত্তর চব্বিশ পরগনা |
+| 142095 | South 24 Parganas, West Bengal | दक्षिण 24 परगना जिला | দক্ষিণ চব্বিশ পরগনা |
+| 57606 | Ahmedabad, Gujarat | अहमदाबाद | અમદાવાદ |
+| 134096 | Surat, Gujarat | सूरत | સુરત |
+| 134044 | Sundargarh, Odisha | सुंदरगढ़ | ସୁନ୍ଦରଗଡ଼ |
+| 133996 | Sonitpur, Assam | सोनितपुर | শোণিতপুৰ |
+| 57884 | Barpeta, Assam | बारपेटा | বৰপেটা |
+| 132785 | Ludhiana, Punjab | लुधियाना | ਲੁਧਿਆਣਾ |
+| 133245 | Nowrangapur, Odisha | नौरंगपुर | ନବରଙ୍ଗପୁର |
+| 166853 | Amritsar, Punjab | अमृतसर | ਅੰਮ੍ਰਿਤਸਰ |
+| 134406 | West Garo Hills, Meghalaya | पश्चिम गारो हिल्स | West Garo Hills |
+| 132953 | Imphal West, Manipur | इम्फाल पश्चिम | ꯅꯣꯡꯆꯨꯞ ꯏꯝꯐꯥꯜ |
+| 132162 | Imphal East, Manipur | इम्फाल पूर्व | ꯅꯣꯡꯄꯣꯛ ꯏꯝꯐꯥꯜ |
+| 57610 | Aizawl, Mizoram | आइजोल | Aizawl |
+| 131771 | Dimapur, Nagaland | दीमापुर | Dimapur |
+
+**Which language, and why.** I used the official language of the state. That is not always the language most people in a town speak. This update uses Nepali for three places in the Darjeeling hills and Bengali for four in Assam's Barak Valley. In Mizoram, Meghalaya and Nagaland names are written in Latin letters, so the local name there is the same as the main name. Every name is one that a source gives for the place. None was made by turning the Hindi letters into another script.
+
+**The Hindi names.** They stay in `translations.hi`. On 6 rows that field only had the name in English letters, so I put the Hindi name there. On 2 rows (141908 Champadanga, 143764 Ishanpur) the old Hindi form was badly spelt, so the Hindi translation keeps the English letters.
+
+**Where the names come from.** Wikidata has 788 of them, GeoNames 118 and the government's Local Government Directory 28. For 126 places two or more of these agree. The directory has a name for 38 of these places and agrees on 28. On the other 10 I kept the spelling from Wikidata or GeoNames, because the directory often has broken letters or another spelling there. The ledger names the source of each name.
+
+**How I checked.** Each name was read next to the main name, the old name and the description of the place, and the doubtful ones a second time. I did not check road signs or local usage.
+
+**Not in this part.** 122 places have no name yet that I trust, so they keep the Hindi form for now. One more keeps it until its renaming is clear.
