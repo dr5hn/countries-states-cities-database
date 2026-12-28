@@ -162056,7 +162056,7 @@ Only `population`, `population_year` and the spellings above change in the data.
 
 ## Translations that named another place (other_place_names_v6x)
 
-**786 translations gave a place the name of another place, a country, a people or a language, or turned it into an ordinary word. 361 get the right name and 425 are removed.**
+**787 translations gave a place the name of another place, a country, a people or a language, or turned it into an ordinary word. 361 get the right name and 426 are removed.**
 
 They sit on 413 rows. Most look like a machine read a name as a better known one with a similar sound.
 
@@ -162079,11 +162079,11 @@ They sit on 413 rows. Most look like a machine read a name as a better known one
 | 142177 | Ameca | Mexico | Italian | America (America) | Ameca |
 | 98398 | Engel’s | Russia | Chinese | 恩格尔的 ("of Engel") | 恩格斯 |
 
-By language: Japanese 154, Chinese 145, Korean 98, Persian 64, Arabic 53, Russian 43, Hindi 39, Ukrainian 32, Brazilian Portuguese 18, Dutch 17, French 17, Portuguese 17, Turkish 15, Italian 15, Croatian 15, Polish 14, Spanish 12, Breton 10, German 8.
+By language: Japanese 155, Chinese 145, Korean 98, Persian 64, Arabic 53, Russian 43, Hindi 39, Ukrainian 32, Brazilian Portuguese 18, Dutch 17, French 17, Portuguese 17, Turkish 15, Italian 15, Croatian 15, Polish 14, Spanish 12, Breton 10, German 8.
 
-**Where the new names come from.** 156 are the row's own name, in languages that use Latin letters. 44 come from GeoNames and 52 from Wikidata, for the same place. In 109 I only cut off what didn't belong: the word for "language" or "people", a class word, or the ending for "of". The ledger gives the source of each.
+**Where the new names come from.** 156 are the row's own name, in languages that use Latin letters. 45 come from GeoNames and 50 from Wikidata, for the same place. One is the title of the place's article in the Japanese Wikipedia. In 109 I only cut off what didn't belong: the word for "language" or "people", a class word, or the ending for "of". The ledger gives the source of each.
 
-**What I removed.** 425 values have no name I can show to be right in that language. A missing translation is better than a wrong one, so please fall back to `name`.
+**What I removed.** 426 values have no name I can show to be right in that language. A missing translation is better than a wrong one, so please fall back to `name`.
 
 **Two local names.** Narutō (64112) in Japan was stored as ナルト, the name of the cartoon character Naruto, and is now 成東. Chŏngju (65191) in North Korea was stored as 청주, the name of Cheongju in South Korea, and is now 정주.
 
