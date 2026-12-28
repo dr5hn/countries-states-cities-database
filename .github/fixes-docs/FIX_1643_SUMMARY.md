@@ -161761,3 +161761,56 @@ Palestine: postcode format P### or P#######, from the Universal Postal Union's g
 **Missing names.** Countries have names in 19 languages, but regions had 17 and subregions 14 or 15. All 28 of them now have the same 19 languages as the countries. Added: Hindi 28, Arabic 28, Brazilian Portuguese 22, Turkish 22, Croatian 1.
 
 **The Vatican's `phonecode` is now `39`, not `379`.** The ITU's list of country codes gives 39 for the Vatican and marks 379 as reserved for future use. The Vatican's own website prints +39 06 6982. If you dial with this field, numbers in the Vatican keep the 0, as in Italy.
+
+## English names of 1,604 districts and municipalities, and 1,868 translations (class_names_v6x)
+
+**This gives 1,604 districts and municipalities their English name and corrects 1,868 translations.** Both had the same cause: the local word for the kind of unit, such as Rayon or Obshtina, was kept in the main name or misread in a translation.
+
+| Row | Country | Old name | New name |
+|---|---|---|---|
+| 97487 | Russia | Abinskiy Rayon | Abinsky District |
+| 9413 | Bulgaria | Obshtina Alfatar | Alfatar Municipality |
+| 65389 | South Korea | Hwacheon-gun | Hwacheon County |
+| 30574 | Denmark | Aabenraa Kommune | Aabenraa Municipality |
+| 80768 | Peru | Provincia de Acobamba | Acobamba Province |
+| 9899 | Bolivia | Provincia Abuná | Abuná Province |
+| 15960 | Belarus | Lidski Rayon | Lida District |
+| 2987 | Austria | Politischer Bezirk Amstetten | Amstetten District |
+| 80083 | Panama | Distrito Arraiján | Arraiján District |
+| 109321 | Ukraine | Andrushivs’kyy Rayon | Andrushivka Raion |
+| 105186 | Thailand | Amphoe Ban Bueng | Ban Bueng District |
+
+New names by country: Russia 516, Bulgaria 194, South Korea 127, Denmark 96, Peru 93, Bolivia 88, Belarus 73, Austria 66, Panama 57, Ukraine 51, and 243 in 25 others.
+
+**Where the names come from.** Each new name is the title of the English Wikipedia article that the row's own Wikidata item links to. A qualifier such as ", Bulgaria" is left off when no other row in the state has the bare name. For some countries Wikipedia writes the last word in lower case, as in "Ashmyany district". I gave those 237 names a capital, as the other names here have.
+
+**The translations.** These said something else entirely:
+- 1,481 said the fabric rayon, where a district was meant
+- 145 said another ordinary word, such as a pier for Marina in Italy or a physician for Doctor in Mexico
+- 106 said a holiday house, in the name of a town called Villa
+- 55 said a distributor, for Panama's word Distrito
+- 37 said a politician, for Austria's Politischer Bezirk
+- 25 said the American city, for another place called San Francisco
+- 14 said a department of an office or a shop, for a department of a country
+- 5 said a branch of an organisation, for a Mexican housing estate
+
+| Row | Place | Language | Old text | What it said | New text |
+|---|---|---|---|---|---|
+| cities 98205 | Chitinskiy Rayon | Chinese | 几丁质人造丝 | chitin rayon, the fabric | 奇廷斯基区 |
+| cities 15960 | Lidski Rayon | Spanish | Rayón de Lidski | rayon, the fabric, or a ray | Raión de Lida |
+| cities 3014 | Politischer Bezirk Kirchdorf an der Krems | Japanese | 政治家ベジルク・キルヒドルフ・アン・デア・クレムス | politician | キルヒドルフ・アン・デア・クレムス郡 |
+| cities 80107 | Distrito de David | Persian | توزیع‌کننده‌ی دیوید | distributor | شهرستان داوید |
+| cities 104710 | Fatick Department | Korean | 패틱 부서 | an office department | 파티크군 |
+| cities 73564 | San Francisco Grande | Chinese | 旧金山格兰德 | San Francisco in California | 圣弗朗西斯科格兰德 |
+| cities 1538 | Villa Ascasubi | Chinese | 阿斯卡苏比别墅 | a holiday villa | 阿斯卡苏比镇 |
+| cities 70412 | Fraccionamiento Carlos Salinas de Gortari | Chinese | 卡洛斯·萨利纳斯·德戈塔里分会 | a branch office | 卡洛斯·萨利纳斯·德戈塔里住宅区 |
+| cities 58247 | Palizzi Marina | Chinese | 帕利齐码头 | a pier | 帕利齐马里纳 |
+| cities 111692 | Avon | Chinese | 雅芳 | the cosmetics brand | 埃文 |
+
+175 now have the place's own Wikidata label. 1,188 keep our own spelling of the name and get the right word for the unit. 504 have another corrected text, and 1 is removed because no good text was found. By language: Korean 696, Hindi 426, Japanese 377, Chinese 250, Persian 71, Spanish 29, Arabic 9, Ukrainian 5, Russian 5.
+
+**How I checked.** Each name and each text was read one by one, from the names, labels and article titles. I did not check today's boundaries, or whether a unit has been merged or renamed since.
+
+**If you match on names.** The ids and the local names stay, so please match on the id. The ledger lists the old and the new text of every row.
+
+**Left alone.** Rows without an English article, rows whose item may stand for the town instead of the district, rows whose new name another row in the state already has, and places in disputed territories.
