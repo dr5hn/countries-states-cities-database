@@ -161576,3 +161576,34 @@ The state_populations2_v6x ledger links the official table for each row.
 By language: Hindi 2,316, Arabic 1,856, Korean 1,715, Persian 1,058, Russian 933, Japanese 863, Ukrainian 663.
 
 **How I checked.** I compared 964,599 translations in these seven languages with the sound of the place's name. The 16,283 that fitted worst, or that fitted another place in the same country better, were then read one by one. 6,539 of those turned out to be fine and stay as they are, and 325 could not be settled, so they stay too. 15 more stay because the place's own name in the data isn't settled. Another 7,188 fitted only a little better. They are not part of this change, so some of them are still wrong until the next one. A wrong value that happens to sound like the name can also still be there. Chinese, and the languages with Latin letters, are not part of this change. Places in disputed territories, India, Morocco and Ukraine are left out too.
+
+## Translations that didn't name the place on 5,672 rows (word_names2_v6x)
+
+**This corrects 7,191 translations on 5,672 rows. Nearly all of them said something other than the place's name.** It is the second part of the work in #2681. This part covers the Chinese names, the names of states and provinces in eight languages, and a second look at the seven languages of the first part. The rows are 5,315 cities, 81 counties and 276 states in 179 countries.
+
+| Table | Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|---|
+| cities | 7494 | The Rock, Australia | Chinese | 巨石强森 | the actor Dwayne Johnson | removed |
+| cities | 6891 | Port Hacking, Australia | Chinese | 端口黑客攻击 | a hacker attack on a port | removed |
+| cities | 54227 | San Francisco, Honduras | Chinese | 旧金山 | San Francisco in California | 圣弗兰西斯科 |
+| cities | 2994 | Politischer Bezirk Deutschlandsberg, Austria | Chinese | 德意志兰茨贝格政治家 | a politician | 德意志兰茨贝格县 |
+| cities | 9442 | Obshtina Burgas, Bulgaria | Arabic | مستشفى بورغاس | Burgas hospital | بلدية برغاس |
+| cities | 129690 | York, United States | Hindi | न्यूयार्क | New York | removed |
+| states | 49 | Western, Ghana | Korean | 서부 사람 | western people | 서부주 |
+| states | 5101 | Málaga, Spain | Hindi | लाल रंग | the colour red | removed |
+| states | 5454 | Shymkent, Kazakhstan | Hindi | अल्माटी | Almaty, another city | शिमकेंट |
+| states | 1982 | Northern, Zambia | Korean | 북부 사투리 | northern dialect | 북부주 |
+| states | 2901 | Santander, Colombia | Chinese | 桑坦德银行 | Santander Bank | 桑坦德 |
+| states | 5737 | Anija, Estonia | Russian | Ания (волость, 2017) | Anija (rural municipality, 2017) | Ания |
+
+- **502 named another place.**
+- **6,584 were an ordinary word or something unrelated.**
+- 105 were right but carried a note such as "(rural municipality, 2017)". Only the note is taken off.
+- **1,318 have a new value**, nearly always the place's own Wikidata label.
+- **5,873 are removed**, because I found no label I could use. A missing translation is better than a wrong one.
+
+By language: Chinese 2,509, Persian 992, Arabic 983, Korean 667, Russian 657, Ukrainian 550, Hindi 501, Japanese 332.
+
+**How I checked.** I compared 128,642 Chinese names of cities and counties and 40,001 names of states with the sound of the place's name. For the seven languages of the first part, I let a script learn from the values already judged and rank the 948,319 that nobody had read. 18,267 values were read one by one: the Chinese names and the states that fitted worst, and the top of that ranking. Of these, 314 could not be settled, and nearly all of them stay as they are. 35 more are corrected because the same text was called wrong on another place with the same name.
+
+**What is still wrong.** I drew 400 at random from the 939,364 values in the seven languages that ranked as probably fine. 2 of 400 were wrong. So somewhere between 1,000 and 17,000 wrong values may still be in there. Places in disputed territories, India, Morocco and Ukraine are left out. So are the Chinese names in countries that write their own names in Chinese signs, or have an official Chinese name, such as Japan and Singapore.
