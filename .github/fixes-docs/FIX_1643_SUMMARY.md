@@ -161607,3 +161607,39 @@ By language: Chinese 2,509, Persian 992, Arabic 983, Korean 667, Russian 657, Uk
 **How I checked.** I compared 128,642 Chinese names of cities and counties and 40,001 names of states with the sound of the place's name. For the seven languages of the first part, I let a script learn from the values already judged and rank the 948,319 that nobody had read. 18,267 values were read one by one: the Chinese names and the states that fitted worst, and the top of that ranking. Of these, 314 could not be settled, and nearly all of them stay as they are. 35 more are corrected because the same text was called wrong on another place with the same name.
 
 **What is still wrong.** I drew 400 at random from the 939,364 values in the seven languages that ranked as probably fine. 2 of 400 were wrong. So somewhere between 1,000 and 17,000 wrong values may still be in there. Places in disputed territories, India, Morocco and Ukraine are left out. So are the Chinese names in countries that write their own names in Chinese signs, or have an official Chinese name, such as Japan and Singapore.
+
+## Translations that didn't name the place on 1,834 rows (word_names3_v6x)
+
+**This corrects 3,739 translations on 1,834 rows. 3,199 of them said something other than the place's name.** It is the third part of the work in #2681. This part covers eleven languages in Latin letters, and all 19 languages for India, Morocco and Ukraine. The rows are 1,104 cities, 217 counties and 513 states in 168 countries.
+
+| Table | Row | Place | Language | Old | What the old text said | New |
+|---|---|---|---|---|---|---|
+| cities | 67688 | Syriam, Myanmar | Turkish | Suriye | Syria | Syriam |
+| cities | 70575 | Guadalupe, Mexico | Polish | Gwadelupa | Guadeloupe | Guadalupe |
+| cities | 64601 | Usa, Japan | Brazilian Portuguese | EUA Shi | USA | Usa |
+| cities | 142177 | Ameca, Mexico | French | Amérique | America | Ameca |
+| states | 2560 | Medenine, Tunisia | Turkish | Medine | Medina | Medenin |
+| counties | 881 | Florence County, United States | Italian | Contea di Firenze | Florence in Italy | contea di Florence |
+| states | 2290 | St Helens, United Kingdom | Brazilian Portuguese | Santa Helena | Saint Helena, the island | St Helens |
+| cities | 28512 | Regen, Germany | Polish | Regeneracja | regeneration | Regen |
+| cities | 66482 | Ja Ela, Sri Lanka | French | Oui Ela | yes | Ja Ela |
+| cities | 146991 | Bad Khvoreh, Iran | Dutch | Slechte Khvoreh | bad | Bad Khvoreh |
+| states | 3158 | Est, Burkina Faso | Croatian | Procjena | estimate | Istočna regija |
+| states | 2239 | Faro, Portugal | Spanish | Faraón | pharaoh | Faro |
+| cities | 153667 | Ojo, Nigeria | Portuguese | Olho | eye | Ojo |
+| states | 4300 | Videm, Slovenia | Spanish | Vídeo | video | Videm |
+| cities | 2917 | Pack, Austria | Brazilian Portuguese | Pacote | parcel | Pack |
+| cities | 134458 | Ambasa, India | Arabic | السفيرة | the ambassador | removed |
+
+- **272 named another place.**
+- **2,927 were an ordinary word or something unrelated.**
+- 540 were right but carried a note such as "(distrito)". Only the note is taken off.
+- **1,291 now have the place's own Wikidata label**, some of them with a word such as district or county added or taken off.
+- **1,730 now have the name we store for the place**, because the language uses Latin letters and I found no label I could use.
+- **178 are removed.** They are in other alphabets and I found no label I could use. A missing translation is better than a wrong one.
+
+By language: Turkish 522, Dutch 442, French 409, Portuguese 360, Brazilian Portuguese 329, Polish 273, Spanish 264, Italian 257, Breton 228, Croatian 221, German 218, Arabic 47, Chinese 40, Persian 36, Ukrainian 23, Hindi 21, Japanese 17, Korean 17, Russian 15.
+
+**How I checked.** Most translations in Latin letters are simply the place's name. I compared the 110,153 that differ from it with the name, leaving out words such as county. For states I also listed the values that differ from the place's own Wikidata label. For cities I listed those where one word of the name had been swapped for another, such as Nuevo for Novo. For India, Morocco and Ukraine I went through 113,543 values in the same way as in the first two parts. 12,729 values were read one by one: the ones that fitted worst, and a random draw. Of these, 712 could not be settled and stay as they are. 79 more are corrected because the same text or the same word was wrong on other places.
+
+**What is still wrong.** I drew 368 at random from the 97,288 unread values in Latin letters that differ from the name but fit it well enough. 13 of 368 were wrong. So somewhere between 2,000 and 5,800 wrong values may still be in there. Places in disputed territories are left out.
