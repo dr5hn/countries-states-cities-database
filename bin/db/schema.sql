@@ -181,13 +181,13 @@ CREATE TABLE `counties` (
   `longitude` decimal(11,8) NOT NULL,
   `native` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `population` bigint unsigned DEFAULT NULL,
-  `population_year` smallint unsigned DEFAULT NULL COMMENT 'Reference year of population (census or official estimate)',
   `timezone` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'IANA timezone identifier (e.g., America/New_York)',
   `translations` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci,
   `created_at` timestamp NOT NULL DEFAULT '2014-01-01 12:01:01',
   `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   `flag` tinyint(1) NOT NULL DEFAULT '1',
   `wikiDataId` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'Rapid API GeoDB Cities',
+  `population_year` smallint unsigned DEFAULT NULL COMMENT 'Reference year of population (census or official estimate)',
   PRIMARY KEY (`id`),
   KEY `idx_counties_parent` (`parent_id`),
   KEY `idx_counties_state` (`state_id`),
@@ -298,6 +298,6 @@ CREATE TABLE `postcodes` (
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-25 11:56:37
+-- Dump completed on 2026-12-28  7:31:45
 
 SET FOREIGN_KEY_CHECKS=1;
