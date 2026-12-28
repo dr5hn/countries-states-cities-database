@@ -162053,3 +162053,42 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **A fix in the sync script.** `sync_mysql_to_json.py` matched county rows by name and state. The region Köln and the city district Köln share both, so the region came back from the database with an empty population field it never had. This hit nine German regions, and the round-trip check stopped it. Rows are now matched by id, and by name and state only when they have no id yet. A new test covers it, and all 15,203 county rows come back unchanged.
 
 Only `population`, `population_year` and the spellings above change in the data. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/dec_pops_v6x.jsonl`.
+
+## Translations that named another place (other_place_names_v6x)
+
+**786 translations gave a place the name of another place, a country, a people or a language, or turned it into an ordinary word. 361 get the right name and 425 are removed.**
+
+They sit on 413 rows. Most look like a machine read a name as a better known one with a similar sound.
+
+| Row | Place | Country | Language | Before | Now |
+|---|---|---|---|---|---|
+| 1838 | Khanty-Mansi | Russia | Japanese | ハンティ・マンシ語 (a language) | ハンティ・マンシ |
+| 85457 | Gujrat | Pakistan | Chinese | 古吉拉特邦 (Gujarat, the Indian state) | 古杰拉特 |
+| 21102 | Montería | Colombia | Turkish | Guayaquil (a city in Ecuador) | Montería |
+| 81925 | Butuan | Philippines | Persian | بوتان (Bhutan) | بوتوان |
+| 157552 | Yunan | China | Korean | 운안 (another county nearby) | 위난 |
+| 64805 | Kikuyu | Kenya | Chinese | 基库尤语 (a language) | 基库尤 |
+| 65296 | Chinju | South Korea | Chinese | 钦州 (Qinzhou in China) | 晋州 |
+| 9675 | Ruse | Bulgaria | Hindi | रूस (Russia) | रूसे |
+| 65233 | P’yŏngsŏng | North Korea | Chinese | 平壤 (Pyongyang) | removed |
+| 49753 | Grimsby | United Kingdom | Chinese | 谢菲尔德 (Sheffield) | 格里姆斯比 |
+| 53448 | Chicacao | Guatemala | Japanese | シカゴ (Chicago) | removed |
+| 148248 | Usa | Japan | Japanese | アメリカ合衆国 (the United States of America) | 宇佐 |
+| 96105 | Roman | Romania | Chinese | 罗马 (Rome) | 罗曼 |
+| 13082 | Mauriti | Brazil | Japanese | モーリシャス (Mauritius) | removed |
+| 142177 | Ameca | Mexico | Italian | America (America) | Ameca |
+| 98398 | Engel’s | Russia | Chinese | 恩格尔的 ("of Engel") | 恩格斯 |
+
+By language: Japanese 154, Chinese 145, Korean 98, Persian 64, Arabic 53, Russian 43, Hindi 39, Ukrainian 32, Brazilian Portuguese 18, Dutch 17, French 17, Portuguese 17, Turkish 15, Italian 15, Croatian 15, Polish 14, Spanish 12, Breton 10, German 8.
+
+**Where the new names come from.** 156 are the row's own name, in languages that use Latin letters. 44 come from GeoNames and 52 from Wikidata, for the same place. In 109 I only cut off what didn't belong: the word for "language" or "people", a class word, or the ending for "of". The ledger gives the source of each.
+
+**What I removed.** 425 values have no name I can show to be right in that language. A missing translation is better than a wrong one, so please fall back to `name`.
+
+**Two local names.** Narutō (64112) in Japan was stored as ナルト, the name of the cartoon character Naruto, and is now 成東. Chŏngju (65191) in North Korea was stored as 청주, the name of Cheongju in South Korea, and is now 정주.
+
+**How I found them.** I looked for three things: a country's name on a place that isn't that country, the name of a different and much better known place, and a Chinese, Japanese or Korean name that ends in the word for "language", "people" or "of". Every find was then read against the whole row, which turned up more.
+
+**What this check could not see.** It only knows countries, states, cities of 300,000 people or more, and the names of peoples, languages and continents. A place that carries the name of a small town elsewhere is not found, and neither is a plain misspelling. In languages with Latin letters I did not search for adjectives, such as "Parsiano" for Parsian, and fixed only the ones I met. Values I was unsure about stay as they were. Places in disputed areas were left out. Wrong translations remain, so please don't treat the translations as fully checked.
+
+Only `translations` and the two local names change. No row is added or removed, and no main name changes. All rows are listed in `.github/fixes-docs/ledgers/other_place_names_v6x.jsonl`.
