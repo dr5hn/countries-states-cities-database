@@ -162394,3 +162394,48 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **How I checked.** Every figure was read twice from the office's file by two separate scripts. In the United States, Germany, France, Poland and Belgium the states also agree with their districts added up, within 1%. Rows whose border differs from the office's stay as they were. Later corrections by the offices were not checked.
 
 Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/state_pops3_v6x.jsonl`.
+
+## 58 missing regional capitals and 5 corrected rows (regional_capitals_v6x)
+
+**58 places in 26 countries and territories are new.** Most are the capital or main town of a state, region or district that had other places here, but not its own seat.
+
+- Madagascar: Ambatondrazaka, Ambositra, Ambovombe, Antsohihy, Farafangana, Fenoarivo Atsinanana, Fort-Dauphin, Ihosy, Maevatanana, Maintirano, Manakara, Miarinarivo, Morondava, Sambava and Tsiroanomandidy
+- Man (Isle of): Ballabeg, Ballasalla, Castletown, Crosby, Douglas, Kirk Michael, Laxey, Peel, Port Erin, Port St Mary and Ramsey
+- Turkey: Aydın, Mardin, Muğla, Ordu and Trabzon
+- Ghana: Dambai and Damongo
+- Marshall Islands: Airuk and Loen
+- New Caledonia: La Foa and Wé
+- Panama: La Palma and Llano Tugrí
+- Algeria: El M'Ghair
+- Benin: Aplahoué
+- Bhutan: Tsimasham
+- Faroe Islands: Miðvágur
+- French Polynesia: Taioha'e
+- Greece: Karyes
+- Guyana: Fort Wellington
+- India: Imphal
+- Jersey: Le Hocq
+- Kenya: Kathwana
+- Kuwait: Mubarak Al-Kabeer
+- Latvia: Ādaži
+- Lebanon: Halba
+- Mali: Ménaka
+- North Korea: Rajin
+- Northern Mariana Islands: San Jose
+- Norway: Arendal
+- Qatar: Umm Salal Ali
+- Saint Helena: Jamestown
+
+**They come without a population.** I leave it empty until I have an official count that I may use.
+
+**What a row holds.** The name, the state, the point, the time zone and the kind of place. 51 rows have a Wikidata item, and together they carry 583 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`. Tsimasham, Airuk and Loen have no local name yet.
+
+**Districts, parishes and communes stay.** Some of the new towns lie in one that already has a row, such as Muğla in Menteşe and Wé in Lifou. Both rows count some of the same people, so please don't add them up.
+
+**Mexico City** now shows 9,209,944 people, from the census of 2020, in place of 12,294,193 with no year. The state gets the same figure, because Mexico City is both a city and a state.
+
+**Tiznit in Morocco** now shows 86,595, the town's own count in the census of 2024, in place of 196,348 with no year, which was close to the count of the whole province. Its point and its Wikidata link now belong to the town as well.
+
+**Two points were wrong.** Dahod in India and Ceiba in Puerto Rico now stand on the town.
+
+**What is still missing.** This list is not complete. I looked for the seats of states, regions and districts, so other towns can still be missing.
