@@ -162233,10 +162233,12 @@ Only `population` and `population_year` change. No row is added or removed. All 
 
 **They come without a population.** I leave it empty until I have an official count that I may use.
 
-**What a row holds.** The name, the state, the point, the time zone and the kind of place. 271 rows have a local name, 189 have their own Wikidata item, and together they carry 1,851 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`. 15 places lie in a country or territory without states here, so their state is empty.
+**What a row holds.** The name, the state, the point, the time zone and the kind of place. 271 rows have a local name, 189 have their own Wikidata item, and together they carry 1,851 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`. 15 places lie in a country or territory without states here, so their state is empty. 7 towns in Nigeria and China are linked through `parent_id` to the area or district they belong to.
 
 **How I found them.** I looked for states and territories without any city, and for bigger towns in GeoNames that match none of our rows. Before adding a place I looked for a row of the same place under another name nearby. The points come from GeoNames, except for 2 places where GeoNames' point lies away from the town and I use Wikidata's. 3 places take the point of another GeoNames record that marks the town better.
 
 **What is still missing.** This list is not complete. Nouakchott, the capital of Mauritania, is left out for now because it lies in three of our regions at once. Bou Saâda in Algeria waits until we have its new province. Glacis and Grand'Anse on Mahé in Seychelles wait until I have a sure point for each. A state that already had one city can still lack others.
 
 **Madagascar.** Ampasimanolotra (67377), Mahanoro (67379), Marolambo (67381) and Vohibinany (67385) move from the state of Antsiranana to Toamasina, where they lie. Nothing else changes on existing rows.
+
+**One test changed.** The export check assumed that only one city in the whole database has no state. It now allows a city without a state only when its country has no states here, so a city that loses its state still fails the check.

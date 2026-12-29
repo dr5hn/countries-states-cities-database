@@ -122,7 +122,11 @@ def _check_other_formats(city_id, country, root):
             need(str(df['state_id'].dtype) == 'Int64', f"parquet: state_id is {df['state_id'].dtype}, not Int64")
             row = df[df['id'] == city_id]
             need(len(row) == 1 and all(row[k].isna().iloc[0] for k in STATE), 'parquet: state fields are not null')
-            need(int(df['state_id'].notna().sum()) == len(df) - 1, 'parquet: another city lost its state')
+            if nested is not None:
+                # only a city in a country without states may have none, so a city that lost its state is still caught
+                stateless = {c['id'] for n in nested if not n['states'] for c in n.get('cities', [])}
+                wrong = sorted(stateless ^ set(df.loc[df['state_id'].isna(), 'id'].tolist()))
+                need(not wrong, f'parquet: cities with a state lost or added: {wrong[:10]}')
     return problems
 
 
