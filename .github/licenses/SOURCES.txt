@@ -5673,3 +5673,36 @@ Cần Thơ city, Vietnam, decision 772/QĐ-UBND of 25 February 2026, copy publis
 
 The rows are listed in .github/fixes-docs/ledgers/new_places_v6x.jsonl.
 Changes by CSC: choosing the places, matching them to our states and districts and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+district_pops3_v6x — populations of 554 districts
+
+Publisher: Hungarian Central Statistical Office (KSH / HCSO)
+Dataset: Detailed Gazetteer 2026, population of every settlement on 1 January 2026
+Source: https://www.ksh.hu/docs/helysegnevtar/dgh_download_2026.xlsx (downloaded 2026-10-24)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://www.ksh.hu/copyright_eng
+Credit: Source: HCSO / https://www.ksh.hu/
+Rows: 195
+
+Publisher: Statistics Canada
+Dataset: Table 98-10-0002, population and dwelling counts, 2021 census, 11 May 2021
+Source: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201 (downloaded 2026-10-11)
+Licence and terms: Statistics Canada Open Licence, https://www.statcan.gc.ca/en/terms-conditions/open-licence
+Credit: Adapted from Statistics Canada, 2021 Census of Population, table 98-10-0002, 11 May 2021. This does not constitute an endorsement by Statistics Canada of this product.
+Rows: 155
+
+Publisher: Swiss Federal Statistical Office (FSO)
+Dataset: STATPOP table px-x-0102010000_101, permanent resident population on 31 December 2025
+Source: https://www.pxweb.bfs.admin.ch/api/v1/en/px-x-0102010000_101/px-x-0102010000_101.px (downloaded 2026-10-11)
+Licence and terms: Open use. Must provide the source.
+Credit: Source: Swiss Federal Statistical Office, STATPOP, 31 December 2025.
+Rows: 125
+
+Publisher: Statistical Office of the Slovak Republic
+Dataset: STATdata table om7101rr, permanent residents on 1 January 2025
+Source: https://statdata.statistics.sk/public/api/dc/opendata/cube/dataset/om7101rr/download?lang=EN&type=JSON (downloaded 2026-10-22)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Statistical Office of the Slovak Republic, STATdata table om7101rr.
+Rows: 79
+
+Fields: population and population_year of counties. The rows are listed in .github/fixes-docs/ledgers/district_pops3_v6x.jsonl.
+Changes by CSC: the Hungarian and Slovak counts and 58 Canadian ones are added up from the offices' counts of towns and villages. The other counts are stored as published. Matching them to our rows is our own work. None of the offices endorses this database.
