@@ -5730,3 +5730,27 @@ Rows: 78
 
 Fields: population and population_year of states and counties. The rows are listed in .github/fixes-docs/ledgers/uk_nz_pops_v6x.jsonl.
 Changes by CSC: the figures are stored as published. Matching them to our rows is our own work. Neither office endorses this database.
+
+hidden_cities_v6x — 22 new cities and towns
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: names, points, time zones and seven translations
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, checked 29 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-29)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, local names and translations
+
+Official lists, used only for the kind of place and its district, not copied:
+Český úřad zeměměřický a katastrální (ČÚZK), RÚIAN, register of municipalities: https://vdp.cuzk.cz/
+Ministry of Panchayati Raj, India, Local Government Directory: https://lgdirectory.gov.in/
+Georef / Datos Argentina, API v2.0, census localities (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): https://apis.datos.gob.ar/georef/api/v2.0/localidades-censales.json
+
+The rows are listed in .github/fixes-docs/ledgers/hidden_cities_v6x.jsonl.
+Changes by CSC: choosing the places, matching them to our states and districts and mapping the kinds of place are our own work. None of the publishers endorses this database.
