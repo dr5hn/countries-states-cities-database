@@ -162300,3 +162300,22 @@ These are the 12 biggest. By language: Gujarati 11, Kannada 9, Bengali 9, Malaya
 **Three places keep their Hindi local name.** Karimganj (132402) keeps it until its renaming is clear. Bakloh (57819) and Loyabad (142012) are stored under Punjab and West Bengal, but the sources I read place the towns in Himachal Pradesh and Jharkhand, where Hindi is used. I have not changed their state here.
 
 **How I checked.** Each name was compared with the main name, the point and the description of the item. I did not check road signs, official spellings or local usage.
+
+## Official populations for 414 areas in England, Wales and New Zealand (uk_nz_pops_v6x)
+
+**414 areas in England, Wales and New Zealand now have the official population with its year.** 347 of them were empty and 65 had a figure without a year. Southend-on-Sea and Thurrock move from their 2021 census count to the 2025 estimate.
+
+| Country | County file | State file | What the figure is |
+|---|---|---|---|
+| England and Wales | 164 | 172 | estimated usual residents at 30 June 2025, on April 2024 local authority boundaries, published unrounded |
+| New Zealand | 61 | 17 | rounded provisional estimated resident population at 30 June 2026, on 1 January 2026 boundaries, corrected workbook of 27 November 2026 |
+
+**Don't add the levels together.** England, its counties, their districts and the towns inside them count the same people. The British state file holds England and Wales next to their own counties and councils.
+
+**A town can have more people than its district.** That is the case for 15 British and 4 New Zealand towns and cities, mostly because the built-up area crosses the border or the town's figure is from another year. Ipswich is one of them.
+
+**Left as they were.** Sheffield and Barnsley stay empty, because their border moved on 1 April 2025 and the file still uses the old one. The City of London already has its 2025 figure. Scotland, Northern Ireland and the former county of Cumbria are not in these two files.
+
+**How I checked.** A second script read every figure again from another table of the English file, by adding up women and men, and from the New Zealand column headed 2026. New Zealand's figures are provisional, so the office may still correct them.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/uk_nz_pops_v6x.jsonl`.
