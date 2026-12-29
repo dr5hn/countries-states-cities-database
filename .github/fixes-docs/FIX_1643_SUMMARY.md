@@ -162319,3 +162319,25 @@ These are the 12 biggest. By language: Gujarati 11, Kannada 9, Bengali 9, Malaya
 **How I checked.** A second script read every figure again from another table of the English file, by adding up women and men, and from the New Zealand column headed 2026. New Zealand's figures are provisional, so the office may still correct them.
 
 Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/uk_nz_pops_v6x.jsonl`.
+
+## 22 cities hidden behind a state or district of the same name (hidden_cities_v6x)
+
+**22 cities and towns in 7 countries are new.** They were easy to miss: most share their name with a state or a district here, so a search by name found something, but the city itself was not in the city list. For the bigger ones, such as Shanghai, Tianjin and Konya, people could only pick a district.
+
+- Turkey: Balıkesir, Bingöl, Denizli, Eskişehir, Gürpınar (İstanbul), Kahramanmaraş, Kestel (Antalya), Konya, Malatya, Manisa, Samsun, Çankırı and Şanlıurfa
+- Argentina: Belén (Catamarca) and Colonia Santa Rosa (Salta)
+- China: Shanghai and Tianjin
+- India: Chittorgarh (Rajasthan) and Shivamogga (Karnataka)
+- Algeria: Ouled Djellal
+- Czech Republic: Ústí nad Labem
+- Pakistan: Washuk (Balochistan)
+
+**The districts stay.** Nothing changes on existing rows. A city and its districts now stand side by side, as with Beijing and Istanbul.
+
+**They come without a population.** I leave it empty until I have an official count that I may use. The city and its districts would count the same people, so please don't add them up.
+
+**What a row holds.** The name, the local name, the state, the point, the time zone and the kind of place. 20 rows have a Wikidata item, and together they carry 300 translations. Shanghai shares its item with its state, as Beijing does. Tianjin has none yet, because its item only carries the GeoNames number of the whole municipality. Gürpınar and Kestel are neighbourhoods (`mahalle`) one level below their district. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+
+**Bingöl and Çankırı** are the province centres. The rows called Merkez (108182 and 153353) stay, because they stand for the central district.
+
+**What is still missing.** Kiphire in Nagaland waits until I have a sure point for the town. This list is not complete either.
