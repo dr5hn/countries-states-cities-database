@@ -5706,3 +5706,8 @@ Rows: 79
 
 Fields: population and population_year of counties. The rows are listed in .github/fixes-docs/ledgers/district_pops3_v6x.jsonl.
 Changes by CSC: the Hungarian and Slovak counts and 58 Canadian ones are added up from the offices' counts of towns and villages. The other counts are stored as published. Matching them to our rows is our own work. None of the offices endorses this database.
+
+in_native_last_v6x — local names of 58 places in India
+Fields: native; translations.hi on 2 rows. 145 more rows lose a Hindi local name. The rows are listed in .github/fixes-docs/ledgers/in_native_last_v6x.jsonl.
+Wikidata, https://www.wikidata.org/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): labels and the titles of linked Wikipedia articles.
+Changes by CSC: only the place name is taken where a label or title names something else too, such as a constituency. The ledger names the source of each name.

@@ -162269,3 +162269,34 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **How I checked.** Every count was read again from the office's own file by a second script. No district has fewer people than a town in it that has a dated count. I could not check whether an office corrected a figure later.
 
 Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/district_pops3_v6x.jsonl`.
+
+## Local names in India, last part: 203 rows (in_native_last_v6x)
+
+**This is the last part of the Indian local names.** 203 towns and districts still had a Hindi local name although their state uses another language. 58 now have their name in the state's language, and 145 have no local name, because I found none that I trust in a language used there. The Hindi names stay under translations.
+
+| Row | Place | Old local name | New local name |
+|---|---|---|---|
+| 134050 | Surendranagar, Gujarat | सुरेंद्रनगर | સુરેન્દ્રનગર |
+| 141969 | Ingraj Bazar, West Bengal | इंग्रज बाजार | ইংরেজ বাজার |
+| 134287 | Uppal Kalan, Telangana | उप्पल कलां | ఉప్పల్ కలాన్ |
+| 133598 | Ramanagara, Karnataka | रामनगर | ರಾಮನಗರ |
+| 131970 | Gokak, Karnataka | गोकक | ಗೋಕಾಕ |
+| 133535 | Paloncha, Telangana | पलोंचा | పాల్వంచ |
+| 57866 | Barbil, Odisha | बारबिल | ବଡ଼ବିଲ |
+| 131887 | Gaddi Annaram, Telangana | गद्दी अन्नाराम | గడ్డి అన్నారం |
+| 132285 | Jodhpur, Gujarat | जोधपुर | જામજોધપુર |
+| 133865 | Shertallai, Kerala | शेरतल्लई | ചേർത്തല |
+| 133253 | Nadapuram, Kerala | नादापुरम | നാദാപുരം |
+| 132223 | Jalalabad, Punjab | जलालाबाद | ਜਲਾਲਾਬਾਦ |
+
+These are the 12 biggest. By language: Gujarati 11, Kannada 9, Bengali 9, Malayalam 7, Tamil 6, Punjabi 5, Odia 5, Telugu 4, Assamese 2.
+
+**Where the names come from.** All 58 come from Wikidata. 57 of them are read from an item this row does not store, mostly another item for the same town, and in some cases a constituency, a council or a school that carries the town's name. The ledger names each item and says what it is. None was made by turning the Hindi letters into another script.
+
+**The places without a local name.** Please use `name` there. For Ponmana (133472) and Rabkavi (133577) the only names I found belong to another village and to a merged town, so both stay empty too.
+
+**The Hindi names.** They stay in `translations.hi`. On two rows (132599 Kothapet, 133140 Nandambakkam) that field only had the name in English letters, so I put the Hindi name there. On 147652 Samakhiali the old Hindi form was badly spelt, so the Hindi translation keeps the English letters.
+
+**Three places keep their Hindi local name.** Karimganj (132402) keeps it until its renaming is clear. Bakloh (57819) and Loyabad (142012) are stored under Punjab and West Bengal, but the sources I read place the towns in Himachal Pradesh and Jharkhand, where Hindi is used. I have not changed their state here.
+
+**How I checked.** Each name was compared with the main name, the point and the description of the item. I did not check road signs, official spellings or local usage.
