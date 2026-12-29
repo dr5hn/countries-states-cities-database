@@ -162341,3 +162341,56 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **Bingöl and Çankırı** are the province centres. The rows called Merkez (108182 and 153353) stay, because they stand for the central district.
 
 **What is still missing.** Kiphire in Nagaland waits until I have a sure point for the town. This list is not complete either.
+
+## Official populations for 750 states and provinces in 28 countries, with Oslo and Rabat (state_pops3_v6x)
+
+**750 states, provinces and regions in 28 countries now have the official population with its year.** 269 were empty, 136 already had the right number and only gain the year, and 344 had another number without a year. Zambales in the Philippines moves from its 2020 count, which included the city of Olongapo, to its own count of 2024.
+
+**Some old numbers were far off.** 42 of the changed states move by 10% or more. 23 provinces in Italy and Portugal held about the number of their largest town only: Vicenza goes from 111,980 to 855,212.
+
+| Country | Rows | What the figure is |
+|---|---|---|
+| Australia | 8 | preliminary estimate, 30 June 2025 |
+| Belgium | 11 | 1 January 2026 |
+| Brazil | 26 | estimate, 1 July 2026, municipalities added up |
+| Canada | 12 | census, 11 May 2021 |
+| Croatia | 20 | census, 31 August 2021 |
+| Czechia | 21 | 1 January 2026 |
+| Denmark | 5 | 1 January 2026 |
+| France | 112 | reference population 2023 |
+| Georgia | 8 | 1 January 2026, published in thousands |
+| Germany | 16 | 31 December 2025, municipalities added up |
+| Guatemala | 22 | census of 2018, places added up |
+| Hungary | 2 | 1 January 2026 |
+| Italy | 63 | provisional, 1 January 2026, municipalities added up |
+| Kazakhstan | 16 | 1 July 2026 |
+| Mexico | 31 | census, 15 March 2020 |
+| Morocco | 31 | census of September 2024 |
+| Netherlands | 12 | 1 January 2026 |
+| Norway | 15 | 1 January 2026 |
+| Philippines | 86 | census, 1 July 2024 |
+| Poland | 14 | 30 June 2026 |
+| Portugal | 19 | census, 19 April 2021, municipalities added up |
+| Romania | 39 | census, 1 December 2021 |
+| Serbia | 24 | census, 30 September 2022 |
+| Slovakia | 4 | 1 January 2025 |
+| Spain | 50 | register, 1 January 2025, municipalities added up |
+| Sweden | 19 | 31 December 2025 |
+| Switzerland | 13 | 31 December 2025 |
+| United States | 51 | estimate, 1 July 2025 |
+
+**Oslo and Rabat change with their state.** Both cities had an old figure without a year that was larger than their own state. They now have the count of the same office: Oslo goes from 1,082,575 to 728,714 (2026) and Rabat goes from 1,655,753 to 509,916 (2024). Oslo covers the same area as its state. The prefecture of Rabat also holds the commune of Touarga.
+
+**Mexico City waits.** Our city row doesn't say yet whether it stands for the whole federal entity, so the city and its state stay as they are for now.
+
+**Not solved here.** 220 other cities still show more people than their state. For most of them neither figure has a year, so each one needs its own look.
+
+**Where the office prints no state total, I added up its own towns.** That is the case for Germany, Spain, Italy, Portugal, Brazil, Guatemala, two Hungarian rows and Saint-Pierre-et-Miquelon. Georgia's office prints thousands, so its last digits are rounded.
+
+**Don't add the levels together.** A region and its provinces count the same people, and so do the districts and towns below them. The years can differ too: a Czech region has its 2026 count while most of its districts still have the one of 2023.
+
+**Independent cities.** In the Philippines a province's count leaves out the highly urbanised cities, so the provinces of a region can add up to less than the region. The row "Autonomous Region in Muslim Mindanao" has the count of the Bangsamoro region that replaced it.
+
+**How I checked.** Every figure was read twice from the office's file by two separate scripts. In the United States, Germany, France, Poland and Belgium the states also agree with their districts added up, within 1%. Rows whose border differs from the office's stay as they were. Later corrections by the offices were not checked.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/state_pops3_v6x.jsonl`.
