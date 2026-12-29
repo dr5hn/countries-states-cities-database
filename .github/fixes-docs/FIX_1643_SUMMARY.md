@@ -162242,3 +162242,30 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **Madagascar.** Ampasimanolotra (67377), Mahanoro (67379), Marolambo (67381) and Vohibinany (67385) move from the state of Antsiranana to Toamasina, where they lie. Nothing else changes on existing rows.
 
 **One test changed.** The export check assumed that only one city in the whole database has no state. It now allows a city without a state only when its country has no states here, so a city that loses its state still fails the check.
+
+## Official populations for 554 districts in Hungary, Canada, Switzerland and Slovakia (district_pops3_v6x)
+
+**554 districts in four countries now have an official population with its year.** None of them had one before.
+
+| Country | Rows | Kind of district | Date of the count |
+|---|---|---|---|
+| Hungary | 195 | járás and districts of Budapest | 1 January 2026 |
+| Canada | 155 | counties, regional districts and regional county municipalities | 11 May 2021, census |
+| Switzerland | 125 | districts | 31 December 2025 |
+| Slovakia | 79 | okres | 1 January 2025 |
+
+**Don't add the county file and the city file together.** A district holds the same people as the towns inside it.
+
+**Canada: a county is often smaller than the census area of the same name.** The census area of Middlesex has 500,563 people, but the County of Middlesex has 78,110, because the city of London doesn't belong to it. In 58 rows I therefore added up only the municipalities that belong to the unit. Separate cities and First Nations reserves are not part of those counts. The regional districts of British Columbia include the reserves that the census counted. In 8 of them the census could not count some reserves in full, so the figure can be too low.
+
+**Four Quebec rows stay empty:** Arthabaska, Les Sources, La Rivière-du-Nord and Argenteuil. Small areas with five or six people changed sides there after the census, and the census table doesn't count them apart.
+
+**Hungary.** The office prints each town and village, and I added them up by district. Budapest V. and IX. kerület have no row here, so the rows don't add up to the whole country.
+
+**Switzerland.** The count is older than the move of Moutier to the canton of Jura on 1 January 2026, so the Jura bernois still includes Moutier's 7,053 people. The old District de Moutier stays empty. Cantons without districts have no row, and neither have the old districts of Schaffhausen and Appenzell Ausserrhoden, so the rows don't add up to the whole country.
+
+**Slovakia.** The 79 districts add up to the office's figure for the whole country.
+
+**How I checked.** Every count was read again from the office's own file by a second script. No district has fewer people than a town in it that has a dated count. I could not check whether an office corrected a figure later.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/district_pops3_v6x.jsonl`.
