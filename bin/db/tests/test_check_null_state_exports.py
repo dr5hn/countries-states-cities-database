@@ -161,6 +161,25 @@ class CheckerTest(unittest.TestCase):
             self.assertProblem('parquet: state fields are not null',
                                change=rewrite(lambda df, col=col, value=value: df.loc.__setitem__((0, col), value)))
 
+    def test_stateless_countries_and_lost_states(self):
+        """Several cities may have no state when their country has none; a city of a country with states may not."""
+        import pandas as pd
+        gi = {**EH, 'id': 7, 'name': 'Rock', 'country_id': 84}
+
+        def add(root, home='GI', state=None):
+            """Add city 7 to country home, with this state in the Parquet table."""
+            Path(root, 'json/cities.json').write_text(json.dumps([EH, US, gi]))
+            countries = [{'iso2': 'EH', 'states': [], 'cities': [{'id': 9}]},
+                         {'iso2': 'US', 'states': [{'cities': [{'id': 1}]}], 'cities': []},
+                         {'iso2': 'GI', 'states': [], 'cities': []}]
+            next(c for c in countries if c['iso2'] == home)['cities'].append({'id': 7})
+            Path(root, 'json/countries+states+cities.json').write_text(json.dumps(countries))
+            row = pd.DataFrame({'id': [7], 'state_id': pd.array([state], dtype='Int64'), 'state_code': [None], 'state_name': [None]})
+            pd.concat([parquet_frame(), row]).to_parquet(Path(root, 'parquet/cities.parquet'))
+        self.assertEqual(self.problems(add), [])
+        self.assertProblem('lost or added: [7]', change=lambda root: add(root, home='US'))
+        self.assertProblem('lost or added: [7]', change=lambda root: add(root, state=5))
+
 
 if __name__ == '__main__':
     unittest.main()
