@@ -162336,7 +162336,7 @@ Only `population` and `population_year` change. No row is added or removed. All 
 
 **They come without a population.** I leave it empty until I have an official count that I may use. The city and its districts would count the same people, so please don't add them up.
 
-**What a row holds.** The name, the local name, the state, the point, the time zone and the kind of place. 20 rows have a Wikidata item, and together they carry 300 translations. Shanghai shares its item with its state, as Beijing does. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+**What a row holds.** The name, the local name, the state, the point, the time zone and the kind of place. 20 rows have a Wikidata item, and together they carry 300 translations. Shanghai shares its item with its state, as Beijing does. Tianjin has none yet, because its item only carries the GeoNames number of the whole municipality. Gürpınar and Kestel are neighbourhoods (`mahalle`) one level below their district. Where I found no name I trust, the field stays empty, so please fall back to `name`.
 
 **Bingöl and Çankırı** are the province centres. The rows called Merkez (108182 and 153353) stay, because they stand for the central district.
 
