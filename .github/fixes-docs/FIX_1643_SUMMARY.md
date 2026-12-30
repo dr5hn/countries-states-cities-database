@@ -162482,6 +162482,8 @@ A contributor corrected these six rows in #2707. The new figures are Belstat's f
 
 **Cumbria (2334) stays for now,** because I only remove rows in a major version. It no longer has towns, apart from the row for the whole county (49207). Please use the two new rows for today's councils.
 
+**Icolo e Bengo starts without a town.** Two rows belong to that area and keep their present province for now: Icolo e Bengo (611) stands for the former municipality, and the saved point of Muxima (153648) needs checking first. I'll settle both separately.
+
 **47 places get their present name.** They had an old, misspelt or foreign name, such as Syriam for Thanlyin. The ids stay the same. If you search by name, look for the new one.
 
 | id | Country | Before | After |
