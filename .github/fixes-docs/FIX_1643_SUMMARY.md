@@ -162589,3 +162589,143 @@ All rows are listed in `.github/fixes-docs/ledgers/new_states_v6x.jsonl`.
 **What is still missing.** This list is not complete. Places that lie close to a town we already have, such as the communes of Brussels, are checked separately. I left out every town I was not sure about.
 
 **Lumban.** The row for Lumban in Laguna, Philippines (83217) is the municipality, so it now has that type. Its population becomes the census count of 1 July 2024, 32,793. It was 30,269 without a year.
+
+## 26 new provinces, and types, names, links and points corrected (more_states_v6x)
+
+**26 provinces are new,** in 6 countries: 9 in Mali, 6 in Burkina Faso, 4 in Guinea, 3 in Congo, 3 in Central African Republic and 1 in Timor-Leste. 26 towns move to them. 10 start without a town.
+
+| id | Province | Country | Type | Belongs to | Code | Towns moved |
+|---|---|---|---|---|---|---|
+| 5863 | Sirba | Burkina Faso | region |  | RSRB | 0 |
+| 5864 | Soum | Burkina Faso | region |  | RSUM | 0 |
+| 5865 | Sourou | Burkina Faso | region |  | RSRU | 0 |
+| 5866 | Tapoa | Burkina Faso | region |  | RTPA | 0 |
+| 5867 | Dyamongou | Burkina Faso | province | Tapoa | PDMG | 0 |
+| 5868 | Karo Peli | Burkina Faso | province | Soum | PKPL | 1 |
+| 5869 | Djoué-Léfini | Congo | department |  | DL | 0 |
+| 5870 | Nkéni-Alima | Congo | department |  | NA | 1 |
+| 5871 | Congo-Oubangui | Congo | department |  | CO | 1 |
+| 5872 | Nioro | Mali | region |  | 11 | 1 |
+| 5873 | Kita | Mali | region |  | 12 | 2 |
+| 5874 | Dioïla | Mali | region |  | 13 | 1 |
+| 5875 | Nara | Mali | region |  | 14 | 0 |
+| 5876 | Bougouni | Mali | region |  | 15 | 3 |
+| 5877 | Koutiala | Mali | region |  | 16 | 4 |
+| 5878 | San | Mali | region |  | 17 | 2 |
+| 5879 | Douentza | Mali | region |  | 18 | 1 |
+| 5880 | Bandiagara | Mali | region |  | 19 | 2 |
+| 5881 | Lim-Pendé | Central African Republic | prefecture |  | LP | 1 |
+| 5882 | Mambéré | Central African Republic | prefecture |  | MR | 1 |
+| 5883 | Ouham-Fafa | Central African Republic | prefecture |  | OF | 3 |
+| 5884 | Kamsar | Guinea | prefecture | Boké | KM | 1 |
+| 5885 | Timbo | Guinea | prefecture | Mamou | TB | 0 |
+| 5886 | Tokounou | Guinea | prefecture | Kankan | TK | 0 |
+| 5887 | Sabadou-Baranama | Guinea | prefecture | Kankan | SB | 0 |
+| 5888 | Ataúro | Timor-Leste | administrative division |  | AT | 1 |
+
+**The codes are not ISO codes.** I found no ISO 3166-2 code for these provinces, so `iso3166_2` is empty. In `iso2`, 15 provinces have the national number or abbreviation from the law. The other 11 have a short code I made from the name: Djoué-Léfini DL, Nkéni-Alima NA, Congo-Oubangui CO, Lim-Pendé LP, Mambéré MR, Ouham-Fafa OF, Kamsar KM, Timbo TB, Tokounou TK, Sabadou-Baranama SB and Ataúro AT. If ISO publishes another code later, that short code may change. Please store the `id`, which stays the same.
+
+**19 provinces have a new name.** Burkina Faso gave 18 of its regions and provinces new names in 2025. The ids and ISO codes stay the same, but a search for "Boucle du Mouhoun" or "Hauts-Bassins" finds nothing any more. Please look for the new name.
+
+| id | Country | Before | After | Code |
+|---|---|---|---|---|
+| 256 | Mali | Taoudénit | Taoudenni | ML-10 |
+| 3114 | Burkina Faso | Sahel | Liptako | BF-12 |
+| 3115 | Burkina Faso | Centre-Ouest | Nando | BF-06 |
+| 3125 | Burkina Faso | Plateau-Central | Oubri | BF-11 |
+| 3126 | Burkina Faso | Sanmatenga | Sandbondtenga | BF-SMT |
+| 3127 | Burkina Faso | Centre-Nord | Koulsé | BF-05 |
+| 3128 | Burkina Faso | Tapoa | Gobnangou | BF-TAP |
+| 3136 | Burkina Faso | Centre | Kadiogo | BF-03 |
+| 3138 | Burkina Faso | Boucle du Mouhoun | Bankui | BF-01 |
+| 3140 | Burkina Faso | Sud-Ouest | Djôrô | BF-13 |
+| 3141 | Burkina Faso | Oubritenga | Bassitenga | BF-OUB |
+| 3146 | Burkina Faso | Kossi | Koosin | BF-KOS |
+| 3149 | Burkina Faso | Centre-Sud | Nazinon | BF-07 |
+| 3153 | Burkina Faso | Cascades | Tannounyan | BF-02 |
+| 3158 | Burkina Faso | Est | Goulmou | BF-08 |
+| 3162 | Burkina Faso | Centre-Est | Nakambé | BF-04 |
+| 3164 | Burkina Faso | Nord | Yaadga | BF-10 |
+| 3165 | Burkina Faso | Hauts-Bassins | Guiriko | BF-09 |
+| 3166 | Burkina Faso | Soum | Djelgodji | BF-SOM |
+
+**7 provinces of Burkina Faso now belong to another region.**
+
+| id | Province | Before | After |
+|---|---|---|---|
+| 3122 | Gnagna | Goulmou | Sirba |
+| 3128 | Gobnangou | Goulmou | Tapoa |
+| 3132 | Komondjari | Goulmou | Sirba |
+| 3137 | Sourou | Bankui | Sourou |
+| 3142 | Nayala | Bankui | Sourou |
+| 3146 | Koosin | Bankui | Sourou |
+| 3166 | Djelgodji | Liptako | Soum |
+
+**36 states get another type.** The ids stay the same. If your app filters states by `type`, it will get another list.
+
+| id | State | Country | Before | After |
+|---|---|---|---|---|
+| 558 | Lankaran | Azerbaijan | district | municipality |
+| 587 | Lankaran | Azerbaijan | municipality | district |
+| 4860 | Devonshire | Bermuda | municipality | parish |
+| 4861 | Hamilton | Bermuda | municipality | parish |
+| 4863 | Paget | Bermuda | municipality | parish |
+| 4864 | Pembroke | Bermuda | municipality | parish |
+| 4866 | Saint George's | Bermuda | municipality | parish |
+| 4867 | Sandys | Bermuda | municipality | parish |
+| 4868 | Smith's | Bermuda | municipality | parish |
+| 4869 | Southampton | Bermuda | municipality | parish |
+| 4870 | Warwick | Bermuda | municipality | parish |
+| 460 | Brčko | Bosnia and Herzegovina | district | district with special status |
+| 4797 | Mayotte | France | overseas region | overseas unique territorial collectivity |
+| 4806 | Corse | France | metropolitan region | metropolitan collectivity with special status |
+| 5389 | Alderney | Guernsey | parish | island jurisdiction |
+| 5392 | Sark | Guernsey | parish | island jurisdiction |
+| 1050 | Zalaegerszeg | Hungary | county | city with county rights |
+| 1830 | Phoenix | Kiribati | island | island group |
+| 1831 | Gilbert | Kiribati | island | island group |
+| 1832 | Line | Kiribati | island | island group |
+| 1580 | Kaunas | Lithuania | district municipality | city municipality |
+| 1588 | Palanga | Lithuania | district municipality | city municipality |
+| 1605 | Alytus | Lithuania | district municipality | city municipality |
+| 1606 | Vilnius | Lithuania | district municipality | city municipality |
+| 1609 | Šiauliai | Lithuania | district municipality | city municipality |
+| 2609 | Malé | Maldives | administrative atoll | city |
+| 3473 | Ciudad de México | Mexico | federal district | federal entity |
+| 5221 | Asunción | Paraguay | department | capital |
+| 1836 | Nenets | Russia | autonomous city | autonomous district |
+| 3733 | Vojvodina | Serbia | province | autonomous province |
+| 3507 | Pattaya | Thailand | metropolitan administration | special administrative city |
+| 3359 | San Fernando | Trinidad and Tobago | region | city |
+| 3364 | Siparia | Trinidad and Tobago | region | borough |
+| 3367 | Diego Martin | Trinidad and Tobago | region | borough |
+| 2345 | Dorset | United Kingdom | two-tier county | unitary authority |
+| 2424 | City of London | United Kingdom | city | city corporation |
+
+**Four types differ from the saved ISO list on purpose.** Mayotte has been one authority for both the department and the region since 1 January 2026, and the list calls it an overseas departmental collectivity. Dorset is a unitary authority, and the list calls it a two-tier county. Siparia and Diego Martin are boroughs, and the list calls them regions. For these four I followed the national source.
+
+**Two Hungarian cities get their own state row:** Baja (5889) and Esztergom (5890). They are cities with county rights, like the other 23. Both towns move there from their county and now have no district. The code is the settlement code of the statistics office.
+
+**Five country rows change.** South Georgia is now called South Georgia and the South Sandwich Islands, and its Wikidata link is now the territory's instead of the main island's. Bouvet Island is filed under South America, Heard Island and McDonald Islands under Australia and New Zealand, and the United States Minor Outlying Islands under Micronesia, as the United Nations lists them. Antarctica no longer has a currency, because AAD is not a real currency code.
+
+**London (2424) is now called City of London,** because the row stands for the City and not for the whole of London.
+
+**3 towns get their right name.**
+
+| id | Country | Before | After |
+|---|---|---|---|
+| 4506 | Australia | Busselton city cenre | Busselton City Centre |
+| 133656 | India | Rusera | Rosera |
+| 150289 | Iran | Hashtgerd New City | Mehestan |
+
+**6 places in the Philippines** stand at a new point, because the old one lay outside the municipality: Bayabas (81652), Santa Rita (84697), Maluso (144584), Meycauayan (145566), Santa Rita (145724) and San Juan (154572).
+
+**20 Wikidata links** belonged to a whole city or to another place. 3 rows get their own link and 17 are now empty.
+
+**Mahé (132852) moves from Kerala to Puducherry,** because it is part of that union territory.
+
+**Translations.** For the renamed rows I replaced 63 translations and removed 360. The removed ones gave the old name, or I found no source for them. Where a language is missing, please fall back to `name`.
+
+**What I did not check.** I used the laws and decrees, saved copies of the ISO list and saved maps. Two sources stand alone: a published list of appointments for the towns in the Central African Republic, and one copy of a ministry order for Sabadou-Baranama and Tokounou in Guinea. The points of Djoué-Léfini, Nkéni-Alima and Congo-Oubangui are rough. The law places Mossaka in Congo-Oubangui, but I could not confirm that on a map. I did not check who runs each area today. No population changes and no row is removed. Some population figures of provinces that lost land still describe the larger area.
+
+All rows are listed in `.github/fixes-docs/ledgers/more_states_v6x.jsonl`.
