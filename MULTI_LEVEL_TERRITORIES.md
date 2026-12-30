@@ -39,7 +39,7 @@ These are the territories covered by this policy under France. All 12 appear as 
 | `TF`       | `FR-TF`            | French Southern and Antarctic Lands  |             78 |        5065 | overseas territory                          |
 | `GP`       | `FR-GP` / `971`    | Guadeloupe                           |             88 |        4829 | overseas region                             |
 | `MQ`       | `FR-MQ` / `972`    | Martinique                           |            138 |        4827 | overseas region                             |
-| `YT`       | `FR-YT` / `976`    | Mayotte                              |            141 |        4797 | overseas region                             |
+| `YT`       | `FR-YT` / `976`    | Mayotte                              |            141 |        4797 | overseas unique territorial collectivity    |
 | `NC`       | `FR-NC`            | New Caledonia                        |            157 |        5538 | overseas collectivity with special status   |
 | `RE`       | `FR-RE` / `974`    | Réunion                              |            180 |        4823 | overseas region                             |
 | `PM`       | `FR-PM`            | Saint Pierre and Miquelon            |            187 |        4821 | overseas collectivity                       |

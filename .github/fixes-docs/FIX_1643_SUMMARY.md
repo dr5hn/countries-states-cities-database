@@ -162702,6 +162702,8 @@ All rows are listed in `.github/fixes-docs/ledgers/new_states_v6x.jsonl`.
 | 2345 | Dorset | United Kingdom | two-tier county | unitary authority |
 | 2424 | City of London | United Kingdom | city | city corporation |
 
+**Four types differ from the saved ISO list on purpose.** Mayotte has been one authority for both the department and the region since 1 January 2026, and the list calls it an overseas departmental collectivity. Dorset is a unitary authority, and the list calls it a two-tier county. Siparia and Diego Martin are boroughs, and the list calls them regions. For these four I followed the national source.
+
 **Two Hungarian cities get their own state row:** Baja (5889) and Esztergom (5890). They are cities with county rights, like the other 23. Both towns move there from their county and now have no district. The code is the settlement code of the statistics office.
 
 **Five country rows change.** South Georgia is now called South Georgia and the South Sandwich Islands, and its Wikidata link is now the territory's instead of the main island's. Bouvet Island is filed under South America, Heard Island and McDonald Islands under Australia and New Zealand, and the United States Minor Outlying Islands under Micronesia, as the United Nations lists them. Antarctica no longer has a currency, because AAD is not a real currency code.
