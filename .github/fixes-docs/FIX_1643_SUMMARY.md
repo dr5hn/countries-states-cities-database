@@ -162767,7 +162767,7 @@ All rows are listed in `.github/fixes-docs/ledgers/more_states_v6x.jsonl`.
 
 **A city and its neighbour are now two rows.** If your app finds the nearest city by its point, it can now return the neighbour instead of the big city.
 
-**They come without a population.** I leave it empty until I have an official count that I may use. 89 have their own Wikidata item, and together they carry 773 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+**They come without a population.** I leave it empty until I have an official count that I may use. 90 have their own Wikidata item, and together they carry 774 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`.
 
 **How I checked them.** I compared each one with the rows around it, by name and by place, and with its official entry. The check used saved copies of the sources from October to December 2026. Some places in Tunisia, Algeria, Egypt, Venezuela, Jordan and Sweden rest on one source. I could not test every point against a border. For Bou Mhel el-Bassatine, Panoor, Reethapuram and Cocorote the sources do not settle it, and for Nioro du Sahel they give two points 7 km apart.
 
