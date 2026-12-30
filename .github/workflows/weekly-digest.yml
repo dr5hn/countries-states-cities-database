@@ -333,7 +333,7 @@ jobs:
                   if (res.statusCode === 200) core.info('Weekly digest sent to Slack.');
                   else core.warning(`Slack responded with ${res.statusCode}`);
                   res.on('close', () => clearTimeout(deadline));
-                  res.resume();   // read and drop the body so the connection closes, as in auto-changelog.yml
+                  res.resume();   // read and drop the body so the connection closes; an unread body kept a job open about 4 minutes
                   resolve();
                 }
               );

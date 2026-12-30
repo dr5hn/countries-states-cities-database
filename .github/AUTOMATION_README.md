@@ -22,7 +22,7 @@ Use a complete checkout with history for migrations, releases, repository-wide v
 ## Releases and maintenance
 
 - [Export](workflows/export.yml) separates candidate builds from publication. Only an explicit production dispatch on current master with the production variable enabled can publish. Never enter credentials in dispatch fields.
-- [Weekly digest](workflows/weekly-digest.yml) opens the root changelog PR. [Merge notifications](workflows/auto-changelog.yml) send Slack updates.
+- [Weekly digest](workflows/weekly-digest.yml) opens the root changelog PR and sends a Slack summary.
 - [Issue assistance](workflows/issue-autoassign.yml), [stale cleanup](workflows/stale-cleanup.yml) and [untrusted content monitoring](workflows/untrusted-content-watch.yml) handle triage. The monitor scans PR descriptions on a schedule.
 - Keep [source evidence](fixes-docs/), [license notices](licenses/) and the [NMIG patch](patches/nmig-constraints-race.patch) available. The export workflow applies the patch during PostgreSQL conversion.
 
