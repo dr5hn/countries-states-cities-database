@@ -162729,3 +162729,48 @@ All rows are listed in `.github/fixes-docs/ledgers/new_states_v6x.jsonl`.
 **What I did not check.** I used the laws and decrees, saved copies of the ISO list and saved maps. Two sources stand alone: a published list of appointments for the towns in the Central African Republic, and one copy of a ministry order for Sabadou-Baranama and Tokounou in Guinea. The points of Djoué-Léfini, Nkéni-Alima and Congo-Oubangui are rough. The law places Mossaka in Congo-Oubangui, but I could not confirm that on a map. I did not check who runs each area today. No population changes and no row is removed. Some population figures of provinces that lost land still describe the larger area.
 
 All rows are listed in `.github/fixes-docs/ledgers/more_states_v6x.jsonl`.
+
+## 98 places next to a bigger city or at the head of a new province (near_towns_v6x)
+
+**98 towns and municipalities in 28 countries are new.** 88 of them lie close to a bigger city and had no row here for that reason. Each has its own council or its own entry in an official list. Ixelles beside Brussels is one of them. The other 10 are the main towns of new provinces: Catete, Cazombo, Dioïla, Kantchari, Nara, Nioro du Sahel, Odziba, Sabadou-Baranama, Timbo, Vila Maumeta.
+
+| Country | New rows |
+|---|---|
+| Algeria | Bordj El Bahri (231256, Algiers), Béni Tamou (231257, Blida), Hassi Bounif (231258, Oran), Miliana (231259, Aïn Defla), Ouled Hedadj (231260, Boumerdès), Sidi Amar (231261, Annaba) |
+| Angola | Catete (231231, Icolo e Bengo), Cazombo (231232, Moxico Leste) |
+| Argentina | Mar del Tuyú (231233, Buenos Aires) |
+| Azerbaijan | Mehdiabad (231234, Absheron) |
+| Belgium | Auderghem (231236, Brussels-Capital), Berchem-Sainte-Agathe (231237, Brussels-Capital), Etterbeek (231238, Brussels-Capital), Forest (231239, Brussels-Capital), Ganshoren (231240, Brussels-Capital), Ixelles (231241, Brussels-Capital), Jette (231242, Brussels-Capital), Koekelberg (231243, Brussels-Capital), Molenbeek-Saint-Jean (231244, Brussels-Capital), Saint-Gilles (231245, Brussels-Capital), Saint-Josse-ten-Noode (231246, Brussels-Capital), Uccle (231247, Brussels-Capital), Woluwe-Saint-Lambert (231248, Brussels-Capital) |
+| Bosnia and Herzegovina | Gračanica, Bosnia and Herzegovina (231235, Federation of Bosnia and Herzegovina) |
+| Burkina Faso | Kantchari (231249, Dyamongou) |
+| Canada | Esquimalt (231250, British Columbia), Niagara-on-the-Lake (231251, Ontario), Quispamsis (231252, New Brunswick) |
+| Chile | Ñuñoa (231255, Región Metropolitana de Santiago) |
+| Congo | Odziba (231253, Djoué-Léfini) |
+| Egypt | Assarw (231262, Damietta), Port Fuad (231263, Port Said), Sidfa (231264, Asyut), Sirs El Layan (231265, Monufia) |
+| Guinea | Sabadou-Baranama (231266, Sabadou-Baranama), Timbo (231267, Timbo) |
+| India | Alampalayam (231268, Tamil Nadu), Aralvaimozhi (231269, Tamil Nadu), Bhilai Charoda (231270, Chhattisgarh), Jalalabad, Shahjahanpur (231271, Uttar Pradesh), Kanjari (231272, Gujarat), Kishangarh Renwal (231273, Rajasthan), Mahadula (231274, Maharashtra), Nayagaon (231275, Punjab), Panoor (231276, Kerala), Reethapuram (231277, Tamil Nadu), Sivagiri, Erode (231278, Tamil Nadu), Sumerpur (231279, Rajasthan), Tarasadi (231280, Gujarat), Thirumazhisai (231281, Tamil Nadu), Wanadongri (231282, Maharashtra), Watrap (231283, Tamil Nadu) |
+| Japan | Fuchū, Hiroshima (town) (231285, Hiroshima), Shōwa (231286, Yamanashi), Yabuki (231287, Fukushima), Ōyamazaki (231288, Kyōto) |
+| Jordan | Fuheis (231284, Balqa) |
+| Malaysia | Balik Pulau (231293, Penang), Bandar Baharu (231294, Kedah), Telok Panglima Garang (231295, Selangor) |
+| Mali | Dioïla (231290, Dioïla), Nara (231291, Nara), Nioro du Sahel (231292, Nioro) |
+| Moldova | Codru (231289, Chișinău) |
+| Peru | Alto Selva Alegre (231296, Arequipa), Belén (231297, Loreto), Breña (231298, Municipalidad Metropolitana de Lima), Carmen de la Legua Reynoso (231299, Callao), Chilca (231300, Junín), Jacobo Hunter (231301, Arequipa), La Banda de Shilcayo (231302, San Martín), Santiago (231303, Cusco) |
+| Russia | Bely Yar (231307, Khanty-Mansi), Drozhzhino (231308, Moscow) |
+| Serbia | Futog (231304, South Bačka), Loznica (231305, Mačva), New Belgrade (231306, Belgrade) |
+| Slovakia | Karlova Ves (231310, Bratislava), Petržalka (231311, Bratislava) |
+| South Africa | Mandeni (231328, KwaZulu-Natal) |
+| Sweden | Täby (231309, Stockholm) |
+| Switzerland | Reinach (231254, Basel-Land) |
+| Timor-Leste | Vila Maumeta (231312, Ataúro) |
+| Tunisia | Bou Mhel el-Bassatine (231313, Ben Arous), Douar Hicher (231314, Manouba), El Ksar (231315, Gafsa), Ezzahra (231316, Ben Arous), Fouchana (231317, Ben Arous), Kalâa Kebira (231318, Sousse), Le Bardo (231319, Tunis), Le Kram (231320, Tunis), Moknine (231321, Monastir), Tebourba (231322, Manouba), Téboulba (231323, Monastir) |
+| Venezuela | Capacho Nuevo (231324, Táchira), Cocorote (231325, Yaracuy), Río Chico (231326, Miranda), Soledad (231327, Anzoátegui) |
+
+**A city and its neighbour are now two rows.** If your app finds the nearest city by its point, it can now return the neighbour instead of the big city.
+
+**They come without a population.** I leave it empty until I have an official count that I may use. 89 have their own Wikidata item, and together they carry 773 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+
+**How I checked them.** I compared each one with the rows around it, by name and by place, and with its official entry. The check used saved copies of the sources from October to December 2026. Some places in Tunisia, Algeria, Egypt, Venezuela, Jordan and Sweden rest on one source. I could not test every point against a border. For Bou Mhel el-Bassatine, Panoor, Reethapuram and Cocorote the sources do not settle it, and for Nioro du Sahel they give two points 7 km apart.
+
+**What is still missing.** This list is not complete. I left out every place I was not sure about.
+
+All rows are listed in `.github/fixes-docs/ledgers/near_towns_v6x.jsonl`.
