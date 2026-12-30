@@ -162571,3 +162571,21 @@ A contributor corrected these six rows in #2707. The new figures are Belstat's f
 **What I did not check.** I compared the rows with saved copies of maps, registers and laws from October to December 2026, so other places can still have an old name or a wrong state. No population changes, and no row is removed.
 
 All rows are listed in `.github/fixes-docs/ledgers/new_states_v6x.jsonl`.
+
+## 771 missing towns (missing_towns_v6x)
+
+**771 towns in 71 countries are new.** They had no row here, although towns around them did.
+
+**Some of the biggest.** Khartoum North (Sudan), Shibganj (Bangladesh), Wanyjok (South Sudan), Paechon (North Korea), Chongdan (North Korea), Sinchon (North Korea), Manjhand (Pakistan), Saanich (Canada), Tungipara (Bangladesh), Abu Gharaq (Iraq), Ullyul (North Korea) and Kangnyong (North Korea). Every new row is listed in `.github/fixes-docs/ledgers/missing_towns_v6x.jsonl`.
+
+**Where the most are.** China 64, Madagascar 54, India 51, Ethiopia 42, Morocco 38, Ivory Coast 36, Malaysia 33, Angola 32, Venezuela 31 and Bangladesh 30. For China I only add towns (镇) that are large in GeoNames' rough figures. Many smaller ones are still missing.
+
+**They come without a population.** I leave it empty until I have an official count that I may use.
+
+**What a row holds.** The name, the state, the point, the time zone and the kind of place. 715 rows have a local name, 557 have their own Wikidata item, and together they carry 3,417 translations. Where I found no name I trust, the field stays empty, so please fall back to `name`.
+
+**How I found them.** I took the towns in GeoNames that match none of our rows, by name in any language or by place, and checked each one for a row of the same town under another name. The points come from GeoNames. The check used saved copies of the sources from October to December 2026, so a town that was renamed or merged since then could still be wrong.
+
+**What is still missing.** This list is not complete. Places that lie close to a town we already have, such as the communes of Brussels, are checked separately. I left out every town I was not sure about.
+
+**Lumban.** The row for Lumban in Laguna, Philippines (83217) is the municipality, so it now has that type. Its population becomes the census count of 1 July 2024, 32,793. It was 30,269 without a year.
