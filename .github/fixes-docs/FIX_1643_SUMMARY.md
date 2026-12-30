@@ -162439,3 +162439,30 @@ Only `population` and `population_year` change. No row is added or removed. All 
 **Two points were wrong.** Dahod in India and Ceiba in Puerto Rico now stand on the town.
 
 **What is still missing.** This list is not complete. I looked for the seats of states, regions and districts, so other towns can still be missing.
+
+## Official counts for states and new places, and wrong state figures emptied (approved_counts_v6x)
+
+**102 states and municipalities get their official count.** They are in Austria, Finland, Åland, Latvia, North Macedonia and Northern Ireland. Vienna was empty and now shows 2,040,914.
+
+**72 states lose a figure that was too low for the whole state.** Lilongwe in Malawi showed 989,318, which is the city's figure. An empty population means unknown, not zero.
+
+**28 recently added places get their official count,** Shymkent (1,310,681) and Maheshtala (448,317) among them. Three small places lose a figure that was too high for them: Camayenne, Tofol and Ytterby.
+
+**Turkey's statistics office is now credited** for the 485 town counts of 2025 that were already here.
+
+Other states can still hold the figure of a town. The search only finds a state whose number matches one of its towns or is lower than one of them.
+
+Only `population` and `population_year` change. No row is added or removed. All rows are listed in `.github/fixes-docs/ledgers/approved_counts_v6x.jsonl`.
+
+### Six regions of Belarus (#2707)
+
+A contributor corrected these six rows in #2707. The new figures are Belstat's for 1 January 2026, read from Wikidata. They leave out the city of Minsk. I have not read Belstat's reuse terms, because its site did not answer.
+
+| id | Region | Before | After | Year |
+|---|---|---|---|---|
+| 2954 | Mogilev | 352,896 | 962,053 | 2026 |
+| 2955 | Gomel | 501,193 | 1,316,666 | 2026 |
+| 2956 | Grodno | 363,718 | 976,218 | 2026 |
+| 2957 | Minsk | 1,996,730 | 1,454,737 | 2026 |
+| 2959 | Brest | empty | 1,290,628 | 2026 |
+| 2960 | Vitebsk | empty | 1,060,687 | 2026 |
