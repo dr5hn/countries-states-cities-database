@@ -162466,3 +162466,108 @@ A contributor corrected these six rows in #2707. The new figures are Belstat's f
 | 2957 | Minsk | 1,996,730 | 1,454,737 | 2026 |
 | 2959 | Brest | empty | 1,290,628 | 2026 |
 | 2960 | Vitebsk | empty | 1,060,687 | 2026 |
+
+## Four new provinces, and names, states and points corrected (new_states_v6x)
+
+**4 provinces are new.** Angola made two in 2024, and Cumbria in England was replaced by two councils in 2023. 45 towns move to them.
+
+| id | Province | Country | Taken from | Law and date | Seat | Code | Towns moved |
+|---|---|---|---|---|---|---|---|
+| 5859 | Icolo e Bengo | Angola | Luanda (222) | Law 14/24 of 5 September 2024, in use from 1 January 2025 | Catete | ICB | 0 |
+| 5860 | Moxico Leste | Angola | Moxico (219) | Law 14/24 of 5 September 2024, in use from 1 January 2025 | Cazombo | MLE | 2 |
+| 5861 | Cumberland | United Kingdom | Cumbria (2334): former Allerdale, Carlisle and Copeland | SI 2022/331, in force 1 April 2023 | Carlisle | E06000063 | 23 |
+| 5862 | Westmorland and Furness | United Kingdom | Cumbria (2334): former Barrow-in-Furness, Eden and South Lakeland | SI 2022/331, in force 1 April 2023 | Kendal | E06000064 | 20 |
+
+**The codes are not ISO codes.** ISO 3166-2 has none for these four that I could find, so `iso3166_2` is empty. The Angolan codes are GeoNames' codes and the English ones are the national statistics codes. They can change once ISO publishes its own.
+
+**Cumbria (2334) stays for now,** because I only remove rows in a major version. It no longer has towns, apart from the row for the whole county (49207). Please use the two new rows for today's councils.
+
+**Icolo e Bengo starts without a town.** Two rows belong to that area and keep their present province for now: Icolo e Bengo (611) stands for the former municipality, and the saved point of Muxima (153648) needs checking first. I'll settle both separately.
+
+**47 places get their present name.** They had an old, misspelt or foreign name, such as Syriam for Thanlyin. The ids stay the same. If you search by name, look for the new one.
+
+| id | Country | Before | After |
+|---|---|---|---|
+| 80 | Afghanistan | Kafir Qala | Islam Qala |
+| 157068 | Angola | Namibe | Moçâmedes |
+| 795 | Argentina | Contraalmirante Cordero | Contralmirante Cordero |
+| 2789 | Austria | Neudorf bei Staatz | Neudorf im Weinviertel |
+| 8181 | Azerbaijan | Tazakend | Babek |
+| 8082 | Azerbaijan | Geoktschai | Goychay |
+| 8125 | Azerbaijan | Novyy Karanlug | Khojavend |
+| 8107 | Azerbaijan | Kyzyl-Burun | Siyazan |
+| 64961 | Cambodia | Krong Kep | Kep |
+| 158743 | China | Baima | Banma |
+| 31833 | Egypt | Madīnat Sittah Uktūbar | 6th of October City |
+| 31831 | Egypt | Kousa | Qus |
+| 38586 | Ethiopia | Addiet Canna | Adet |
+| 25882 | Germany | Hanau am Main | Hanau |
+| 26304 | Germany | Höchstädt bei Thiersheim | Höchstädt im Fichtelgebirge |
+| 26791 | Germany | Kueps Oberfranken | Küps |
+| 55134 | Haiti | Okap | Cap-Haïtien |
+| 131627 | India | Cuddapah | Kadapa |
+| 141969 | India | Ingraj Bazar | Malda |
+| 63174 | Jordan | Petra | Wadi Musa |
+| 65646 | Kazakhstan | Belyye Vody | Aqsukent |
+| 65740 | Kazakhstan | Ordzhonikidze | Denisovka |
+| 65714 | Kazakhstan | Leninskoye | Kazygurt |
+| 65710 | Kazakhstan | Kzyltu | Kishkenekol |
+| 65644 | Kazakhstan | Belogor’ye | Koktobe |
+| 65680 | Kazakhstan | Georgiyevka | Korday |
+| 65829 | Kazakhstan | Yeraliyev | Kuryk |
+| 65711 | Kazakhstan | Kīevka | Nura |
+| 65701 | Kazakhstan | Komsomolets | Qarabalyq |
+| 65826 | Kazakhstan | Volodarskoye | Saumalkol |
+| 65677 | Kazakhstan | Fedorovka | Terekti |
+| 65756 | Kazakhstan | Qashyr | Terengkol |
+| 65623 | Kazakhstan | Atasū | Zhanaarka |
+| 65827 | Kazakhstan | Yanykurgan | Zhanakorgan |
+| 64871 | Kenya | Sotik Post | Bomet |
+| 67016 | Libya | Giado | Jadu |
+| 67017 | Libya | Gialo | Jalu |
+| 67743 | Mauritania | Aioun | Ayoun el Atrous |
+| 67726 | Mongolia | Murun-kuren | Mörön |
+| 67688 | Myanmar | Syriam | Thanlyin |
+| 77208 | Nicaragua | Laguna de Perlas | Pearl Lagoon |
+| 85607 | Pakistan | Mianke Mor | Phool Nagar |
+| 131298 | South Africa | Warmbaths | Bela-Bela |
+| 65314 | South Korea | Eisen | Yeongju |
+| 129646 | United States | Y | Susitna North |
+| 129993 | Uzbekistan | Romiton | Romitan |
+| 130566 | Vietnam | Kwang Binh | Đồng Hới |
+
+**19 towns move to the state they are in.**
+
+| id | Town | Country | Before | After |
+|---|---|---|---|---|
+| 164480 | Uttar Char Fasson | Bangladesh | Khulna | Bhola |
+| 22740 | Teplá | Czech Republic | Karlovarský kraj | Cheb |
+| 57819 | Bakloh | India | Punjab | Himachal Pradesh |
+| 57091 | Baldoyle | Ireland | Leinster | Dublin |
+| 57387 | Rosslare | Ireland | Leinster | Wexford |
+| 57397 | Skerries | Ireland | Leinster | Dublin |
+| 67993 | Ntchisi | Malawi | Central | Ntchisi |
+| 70354 | Estación San Manuel | Mexico | Chiapas | Tabasco |
+| 67097 | Cap Negro II | Morocco | Tanger-Tétouan-Al Hoceïma | M’diq-Fnideq |
+| 67206 | Sidi Bennour | Morocco | Casablanca-Settat | Sidi Bennour |
+| 67264 | Zagora | Morocco | Drâa-Tafilalet | Zagora |
+| 83531 | Manogpi | Philippines | Central Luzon | Oriental Mindoro |
+| 84747 | Sapu Padidu | Philippines | Soccsksargen | Sarangani |
+| 66093 | De Mailly | Saint Lucia | Vieux Fort | Micoud |
+| 66211 | La Croix Chabourgh | Saint Lucia | Gros Islet | Castries |
+| 97385 | Sokolovo Brdo | Serbia | Šumadija | Zlatibor |
+| 66492 | Katunayaka | Sri Lanka | Western | Gampaha |
+| 50287 | Letchworth | United Kingdom | Central Bedfordshire | Hertfordshire |
+| 51054 | Redlynch | United Kingdom | Bath and North East Somerset | Somerset |
+
+**10 places now stand at their own point:** Qianzhou (China), Hanyang (China), Aihui Town (China), Linzhi (China), Flores (Honduras), Mojimán (Honduras), Ntchisi (Malawi), Gingoog (Philippines), Șapartoc (Romania) and Edgewater (United States). Their old point lay elsewhere, often in a neighbouring town.
+
+**9 of the renamed towns get their own Wikidata link:** Moçâmedes (Angola), Malda (India), Zhanaarka (Kazakhstan), Koktobe (Kazakhstan), Nura (Kazakhstan), Saumalkol (Kazakhstan), Jalu (Libya), Thanlyin (Myanmar) and Mörön (Mongolia).
+
+**The names now follow ISO 3166-2** for state 568, which becomes Khojavend, and its town 8125.
+
+**Translations.** For the renamed rows I replaced 399 translations of the old name and removed 445 for which I found no source. Where a language is missing, please fall back to `name`.
+
+**What I did not check.** I compared the rows with saved copies of maps, registers and laws from October to December 2026, so other places can still have an old name or a wrong state. No population changes, and no row is removed.
+
+All rows are listed in `.github/fixes-docs/ledgers/new_states_v6x.jsonl`.
