@@ -163242,3 +163242,113 @@ All rows are listed in `.github/fixes-docs/ledgers/western_towns_v6x.jsonl`.
 **What is still missing.** Hungarian villages with fewer than 1,000 people that have no row are not in this package, and neither is Remeteszőlős near Budapest, because I found no safe map point for it. Some Swedish localities are missing too, because I could not prove their point. Västra Bodarna, Kortebo and Ultuna are left out too, because Wikidata says they have not been localities of their own since the end of 2025.
 
 All rows are listed in `.github/fixes-docs/ledgers/northern_towns_v6x.jsonl`.
+
+## 1,168 towns in Slovakia, Croatia, the Netherlands, Poland and Bulgaria (eastern_towns_v6x)
+
+**1,168 towns and municipalities in Slovakia, Croatia, the Netherlands, Poland and Bulgaria are new**, 882 in Slovakia, 126 in Croatia, 84 in the Netherlands, 47 in Poland and 29 in Bulgaria. None of them had a row.
+
+**Slovakia.** 16 towns and 866 other municipalities. The towns are Hanušovce nad Topľou, Hnúšťa, Jelšava, Krásno nad Kysucou, Kráľovský Chlmec, Modrý Kameň, Nesvady, Rajecké Teplice, Sliač, Spišská Stará Ves, Spišské Vlachy, Tornaľa, Turany, Veľké Kapušany, Veľký Šariš and Šaštín-Stráže.
+
+| Region | New rows | The biggest |
+|---|---|---|
+| Banská Bystrica | 87 | Tornaľa; Hnúšťa; Sliač; Podbrezová; Valaská |
+| Bratislava | 47 | Bernolákovo; Chorvátsky Grob; Rovinka; Miloslavov; Slovenský Grob |
+| Košice | 120 | Smižany; Veľké Kapušany; Kráľovský Chlmec; Čaňa; Rudňany |
+| Nitra | 144 | Tvrdošovce; Nesvady; Dvory nad Žitavou; Cabaj-Čápor; Močenok |
+| Prešov | 129 | Jarovnice; Veľký Šariš; Lendak; Veľká Lomnica; Ľubotice |
+| Trenčín | 97 | Beluša; Trenčianska Teplá; Bošany; Lednické Rovne; Kanianka |
+| Trnava | 122 | Veľké Úľany; Šaštín-Stráže; Cífer; Šoporňa; Borský Mikuláš |
+| Žilina | 136 | Krásno nad Kysucou; Oščadnica; Zákamenné; Raková; Rabča |
+
+**Croatia.** 6 towns and 120 municipalities.
+
+| County | New rows | Names |
+|---|---|---|
+| Bjelovar-Bilogora | 5 | Nova Rača; Veliko Trojstvo; Štefanje; Berek; Velika Trnovitica |
+| Brod-Posavina | 10 | Staro Petrovo Selo; Nova Kapela; Bebrina; Brodski Stupnik; Podcrkavlje; Gornja Vrba; Klakar; Vrbje; Slavonski Šamac; Dragalić |
+| Dubrovnik-Neretva | 2 | Blato, Korčula; Kula Norinska |
+| Istria | 8 | Kršan; Barban; Svetvinčenat; Tinjan; Pićan; Cerovlje; Gračišće; Sveti Petar u Šumi |
+| Karlovac | 18 | Ogulin; Duga Resa; Ozalj; Slunj; Vojnić; Josipdol; Barilović; Draganić; Netretić; Rakovica; Generalski Stol; Žakanje; Plaški; Cetingrad; Krnjak; Lasinja; Bosiljevo; Tounj |
+| Koprivnica-Križevci | 8 | Sveti Ivan Žabno; Sveti Petar Orehovec; Sokolovac; Kloštar Podravski; Novigrad Podravski; Koprivnički Bregi; Podravske Sesvete; Kalnik |
+| Krapina-Zagorje | 10 | Krapinske Toplice; Gornja Stubica; Hum na Sutli; Veliko Trgovišće; Lobor; Desinić; Petrovsko; Tuhelj; Kraljevec na Sutli; Hrašćina |
+| Lika-Senj | 2 | Donji Lapac; Udbina |
+| Međimurje | 8 | Donji Kraljevec; Selnica; Sveti Martin na Muri; Štrigova; Sveta Marija; Gornji Mihaljevec; Donja Dubrava; Donji Vidovec |
+| Osijek-Baranja | 5 | Drenje; Punitovci; Popovac; Donja Motičina; Trnava |
+| Požega-Slavonia | 1 | Čaglin |
+| Primorje-Gorski Kotar | 5 | Jelenje; Kostrena; Dobrinj; Ravna Gora; Mošćenička Draga |
+| Sisak-Moslavina | 5 | Velika Ludina; Topusko; Jasenovac; Hrvatska Dubica; Donji Kukuruzari |
+| Split-Dalmatia | 5 | Marina; Podbablje; Podgora; Cista Provo; Šestanovac |
+| Varaždin | 10 | Trnovec Bartolovečki; Maruševec; Varaždinske Toplice; Bednja; Sveti Ilija; Martijanec; Donja Voća; Mali Bukovec; Visoko; Veliki Bukovec |
+| Virovitica-Podravina | 1 | Lukač |
+| Vukovar-Syrmia | 2 | Stari Mikanovci; Tompojevci |
+| Zadar | 4 | Zemunik Donji; Pašman; Stankovci; Starigrad |
+| Zagreb | 13 | Ivanić-Grad; Rugvica; Kloštar Ivanić; Klinča Sela; Pisarovina; Krašić; Marija Gorica; Pokupsko; Kravarsko; Orle; Bedenica; Dubravica; Rakovec |
+| Šibenik-Knin | 4 | Bilice; Ružić; Unešić; Biskupija |
+
+**Netherlands.** 84 municipalities. Most of them are named after a group of villages, such as Westland, Land van Cuijk, Hoeksche Waard.
+
+| Province | New rows | Names |
+|---|---|---|
+| Drenthe | 6 | Midden-Drenthe; Noordenveld; Borger-Odoorn; Aa en Hunze; De Wolden; Westerveld |
+| Flevoland | 2 | Almere; Noordoostpolder |
+| Friesland | 10 | Noardeast-Fryslân; Tytsjerksteradiel; Opsterland; Achtkarspelen; Weststellingwerf; Ooststellingwerf; Dantumadiel; Terschelling; Ameland; Vlieland |
+| Gelderland | 8 | Overbetuwe; Lingewaard; Montferland; Bronckhorst; Buren; Maasdriel; Neder-Betuwe; West Maas en Waal |
+| Groningen | 2 | Westerkwartier; Het Hogeland |
+| Limburg | 9 | Peel en Maas; Horst aan de Maas; Leudal; Beekdaelen; Echt-Susteren; Maasgouw; Roerdalen; Bergen; Mook en Middelaar |
+| North Brabant | 18 | Land van Cuijk; Maashorst; Altena; Heusden; Etten-Leur; Geldrop-Mierlo; Deurne; Bernheze; Gemert-Bakel; Halderberge; Drimmelen; Gilze en Rijen; Nuenen, Gerwen en Nederwetten; Laarbeek; Son en Breugel; Heeze-Leende; Reusel-De Mierden; Alphen-Chaam |
+| North Holland | 1 | Dijk en Waard |
+| Overijssel | 8 | Steenwijkerland; Rijssen-Holten; Hellendoorn; Hof van Twente; Twenterand; Dinkelland; Zwartewaterland; Olst-Wijhe |
+| South Holland | 13 | Westland; Hoeksche Waard; Voorne aan Zee; Lansingerland; Pijnacker-Nootdorp; Goeree-Overflakkee; Zuidplas; Molenlanden; Teylingen; Kaag en Braassem; Albrandswaard; Midden-Delfland; Hardinxveld-Giessendam |
+| Utrecht | 3 | Utrechtse Heuvelrug; De Ronde Venen; Eemnes |
+| Zeeland | 4 | Reimerswaal; Borsele; Veere; Noord-Beveland |
+
+**Poland.** 46 rural municipalities, and Głowaczów, a town with the villages around it.
+
+| Province | New rows | Names |
+|---|---|---|
+| Greater Poland | 2 | Brzeziny; Ceków-Kolonia |
+| Holy Cross | 1 | Bodzechów |
+| Kuyavia-Pomerania | 5 | Dobrcz; Ryńsk; Dragacz; Dąbrowa Biskupia; Bądkowo |
+| Lesser Poland | 2 | Bolesław, Dąbrowa County; Szczawa |
+| Lower Silesia | 2 | Borów; Dobromierz |
+| Lublin | 3 | Dzierzkowice; Adamów, Zamość County; Białopole |
+| Lubusz | 1 | Brzeźnica |
+| Mazovia | 7 | Czosnów; Liw; Głowaczów; Belsk Duży; Baranów; Andrzejewo; Bielany, Sokołów County |
+| Podlaskie | 6 | Korycin; Bakałarzewo; Dziadkowice; Czyże; Dubicze Cerkiewne; Grabówka |
+| Pomerania | 1 | Redzikowo |
+| Subcarpathia | 3 | Ostrów, Ropczyce-Sędziszów County; Chłopice; Czarna, Bieszczady County |
+| Warmia-Masuria | 3 | Dubeninki; Budry; Biskupiec, Nowe Miasto County |
+| West Pomerania | 10 | Świeszyno; Będzino; Postomino; Biesiekierz; Malechowo; Manowo; Siemyśl; Brzeżno; Kozielice; Dobra, Police County |
+| Łódź | 1 | Biała |
+
+**Bulgaria.** 26 towns and 3 municipalities.
+
+| Province | New rows | Names |
+|---|---|---|
+| Blagoevgrad | 2 | Melnik; Dobrinishte |
+| Burgas | 2 | Balgarovo; Kableshkovo |
+| Gabrovo | 1 | Plachkovtsi |
+| Haskovo | 1 | Merichleri |
+| Pazardzhik | 2 | Vetren; Kostandovo |
+| Pleven | 1 | Trastenik |
+| Plovdiv | 1 | Banya |
+| Ruse | 2 | Marten; Glodzhevo |
+| Shumen | 10 | Novi Pazar; Kaolinovo; Veliki Preslav; Varbitsa; Kaspichan; Pliska; Venets; Hitrino; Nikola Kozlevo; Smyadovo |
+| Sliven | 1 | Shivachevo |
+| Sofia | 1 | Momin Prohod |
+| Sofia City | 2 | Bankya; Novi Iskar |
+| Stara Zagora | 1 | Kran |
+| Varna | 1 | Ignatievo |
+| Veliko Tarnovo | 1 | Dolna Oryahovitsa |
+
+**The new places come without a population for now.** Each new row has its own Wikidata item, and together they carry 12,318 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The municipality and one of its villages can now be two rows.** Almere Stad stays, for example, and Almere, its municipality, is new. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the official title.** A Slovak mesto, a Croatian grad and a Bulgarian град are `city`. A Slovak obec, a Croatian općina, a Dutch gemeente, a Polish gmina and a Bulgarian община are `municipality`. The local word stands in `type_local`. Slovak and Polish rows are linked to their district, and 19 Bulgarian towns to their municipality through `parent_id`.
+
+**How I checked them.** Names and numbers come from the official lists of the five countries. The Wikidata item of every Slovak and Dutch place, of every Bulgarian town and of 45 Polish municipalities carries the same official number. The item of Głowaczów still has the number from before it became a town, and the one of Szczawa, a new municipality, has none yet, so I compared their county and name. Croatia has no such number there, so I compared the class, the county and the name, and for Drenje the GeoNames record instead of the county. Every new point lies inside the official border of its own municipality.
+
+**What is still missing.** Slovak and Croatian municipalities with fewer than 1,000 people that have no row are not in this package. Neither are the city districts of Bratislava and Košice that we do not have, or about 100 Polish rural municipalities around a town of the same name. In the Bulgarian province of Shumen the towns Kaolinovo, Kaspichan, Novi Pazar, Smyadovo, Varbitsa and Veliki Preslav are new, but the municipalities of the same names still have no row. So these towns and Pliska, which lies in Kaspichan, have no `parent_id` yet.
+
+All rows are listed in `.github/fixes-docs/ledgers/eastern_towns_v6x.jsonl`.

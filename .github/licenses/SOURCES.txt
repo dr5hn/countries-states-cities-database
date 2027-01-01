@@ -6566,3 +6566,99 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/northern_towns_v6x.jsonl.
 Changes by CSC: choosing the places, using the English name where there is one and mapping the kinds of place are our own work. The Hungarian counts are stored as published. None of the publishers endorses this database.
+
+eastern_towns_v6x — 1,168 towns in Slovakia, Croatia, the Netherlands, Poland and Bulgaria
+
+Publisher: Statistical Office of the Slovak Republic
+Dataset: STATdata, code list of municipalities
+Source: https://statdata.statistics.sk/public/api/dc/public/657fbf90-fe37-4c94-bfef-c89a42af6761/dimensionCodeItems (downloaded 2026-10-13)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Statistical Office of the Slovak Republic
+Used for: official names, numbers and districts of the new Slovak municipalities
+
+Publisher: Statistical Office of the Slovak Republic
+Dataset: REGPJ spatial-unit register, edition 2020
+Source: https://slovak.statistics.sk/ (downloaded 2026-10-13)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Statistical Office of the Slovak Republic, REGPJ spatial-unit register
+Used for: names of the Slovak districts
+
+Publisher: Geodesy, Cartography and Cadastre Authority of the Slovak Republic (ÚGKK SR)
+Dataset: INSPIRE Administrative units, June 2026
+Source: https://opendata.skgeodesy.sk/static/INSPIRE/Administrative_units/inspire_au_gpkg.zip (downloaded 2026-10-22)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: ÚGKK SR, INSPIRE Administrative units
+Used for: checking that each Slovak point lies in its own municipality; no border is copied
+
+Publisher: Državna geodetska uprava (DGU)
+Dataset: Register of Spatial Units (RPJ), INSPIRE Administrative Units, edition of 4 October 2026
+Source: https://geoportal.dgu.hr/services/atom/INSPIRE_Administrative_Units_(AU).zip (downloaded 2026-10-10)
+Licence and terms: Croatian Open Licence, as named in the dataset's entry in the national catalogue, https://geoportal.nipp.hr/geonetwork/srv/api/records/08b28e14-01d7-4142-ae8e-217bf2a8d21b/formatters/xml
+Credit: Izvor: Državna geodetska uprava, Registar prostornih jedinica, 4 October 2026
+Used for: official names, numbers and counties of the new Croatian towns and municipalities, and checking their points; no border is copied
+
+Publisher: Narodne novine
+Dataset: Act on the territories of counties, towns and municipalities in the Republic of Croatia, annexes and later changes
+Source: https://narodne-novine.nn.hr/clanci/sluzbeni/dodatni/129122.htm (downloaded 2026-10-10)
+Licence and terms: official text of a law
+Credit: Narodne novine, Zakon o područjima županija, gradova i općina u Republici Hrvatskoj
+Used for: which Croatian units are towns and which are municipalities
+
+Publisher: Kadaster, via PDOK
+Dataset: Bestuurlijke gebieden, municipalities of 2026
+Source: https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1 (downloaded 2026-10-09)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/deed.nl
+Credit: Source: Kadaster, Bestuurlijke gebieden, via PDOK
+Used for: official names, numbers and provinces of the new Dutch municipalities, and checking their points; no border is copied
+
+Publisher: Statistics Poland (GUS)
+Dataset: TERYT, TERC list of 1 January 2026
+Source: https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx (downloaded 2026-10-09)
+Licence and terms: free use with credit, https://stat.gov.pl/en/copyright/
+Credit: Source: Statistics Poland (GUS), TERYT
+Used for: official names, numbers, kinds and districts of the new Polish gminas
+
+Publisher: Główny Urząd Geodezji i Kartografii (GUGiK)
+Dataset: Państwowy Rejestr Granic (PRG), gmina borders of 30 July 2026
+Source: https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip (downloaded 2026-10-09)
+Licence and terms: unrestricted use with credit, https://dane.gov.pl/pl/dataset/726
+Credit: Wykorzystano materiały państwowego zasobu geodezyjnego i kartograficznego
+Used for: checking that each Polish point lies in its own gmina; no border is copied
+
+Publisher: National Statistical Institute of Bulgaria (NSI)
+Dataset: EKATTE, register of administrative units and settlements
+Source: https://www.nsi.bg/nrnm/ekatte/zip/download?files_type=json (downloaded 2026-10-10)
+Licence and terms: NSI licence v2.0 of 11 August 2022: use with credit, keeping the original meaning, https://www.nsi.bg/pages/licenz-za-izpolzvaneto-na-statisticheskata-informaciya-proizvejdana-i-razprostranyavana-ot-nacionalniya-statisticheski-institut-485
+Credit: Source: National Statistical Institute of Bulgaria, EKATTE
+Used for: which Bulgarian settlements are towns, their numbers, provinces and municipalities, and checking the names
+
+Publisher: National Statistical Institute of Bulgaria (NSI)
+Dataset: Municipality borders 2024 and settlement points 2025
+Source: https://www.nsi.bg/nrnm/spatial-data-files (downloaded 2026-10-10)
+Licence and terms: NSI licence v2.0 of 11 August 2022: use with credit, keeping the original meaning
+Credit: Source: National Statistical Institute of Bulgaria
+Used for: checking the Bulgarian points; no border and no point is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: item numbers, translations and a few points
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/eastern_towns_v6x.jsonl.
+Changes by CSC: choosing the places, using the English name where there is one and mapping the kinds of place are our own work. None of the publishers endorses this database.
