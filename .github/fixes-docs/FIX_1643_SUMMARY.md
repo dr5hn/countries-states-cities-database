@@ -163818,3 +163818,40 @@ All rows are listed in `.github/fixes-docs/ledgers/mexican_indian_towns_v6x.json
 **What is left out on purpose.** Places stay out where the official list gives no safe point or where it is not clear which town is meant. Four Ethiopian towns stay out because I could not prove their region.
 
 All rows are listed in `.github/fixes-docs/ledgers/thin_countries_towns_v6x.jsonl`.
+
+## 1,815 towns in 14 countries of Central Asia, Africa, Cambodia and Haiti (fourteen_countries_towns_v6x)
+
+**1,815 towns in 14 countries of Central Asia, Africa, Cambodia and Haiti are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Uzbekistan | 426 | town; seat of a district | Sultonobod; G‘oliblar; G‘ozg‘on; Eskiarab; Xazratishox |
+| Mali | 346 | town | Monimpébougou; Bankass; Dioro; Dougabougou; Siribala |
+| Ivory Coast | 308 | town | Ahouanou; Dianra; Gbapleu; Guépahouo; Zou |
+| Niger | 170 | town | Mehana; Youri; Guidan Roumdji; Birni N'Gaouré; Abala |
+| Guinea | 155 | town | Kolaboui; Banko; Albadariah; Kamaby; Samoé |
+| Kyrgyzstan | 123 | town; seat of a district | Üch-Korgon; Bokonbayevo; Gülchö; Semetey; Tayan |
+| Cambodia | 97 | district; part of the capital | Tboung Khmum; Baray; Ponhea Kraek; Angk Snuol; Krouch Chhmar |
+| Democratic Republic of the Congo | 66 | town | Moba; Kabeya-Kamwanga; Ango; Bafwasende; Bagata |
+| Haiti | 36 | town | Tabarre; Desdunes; L'Estère; Belladère; Anse-d'Hainault |
+| Turkmenistan | 31 | town | Saparmyrat Türkmenbaşy; Shabat; Dänew; Garabekewül; Kerkiçi |
+| Benin | 20 | town | Cobly; Klouékamey; Adja-Ouèrè; Athiémé; Tori-Bossito |
+| Madagascar | 18 | town | Mandritsara; Mananjary; Nosy Varika; Mandoto; Ifanadiana |
+| Tajikistan | 17 | town; seat of a district | Levakant; Somoniyon; Zafarobod; Ghonchi; Vashgird |
+| Togo | 2 | town | Danyi-Apéyémé; Kévé |
+
+**They come without a population for now.** 1,121 of them have their own Wikidata item, and together they carry 5,166 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 11 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** In Uzbekistan, Kyrgyzstan and Tajikistan the seat of a district has the type `adm2`, and the other towns have `city`. In Cambodia the new rows are the districts themselves and seven parts of Phnom Penh, as in the rows we have. In the other countries they are towns that are the seat of a commune, a territory, a district or a sub-prefecture.
+
+**How I checked them.** Every place stands on an official list or in an open border file of its communes, and every point comes from GeoNames. For 11 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 10 and from the other GeoNames record of that name for 1. For every country except Haiti I had borders of the districts or communes and compared each point with them. Some border files are older than the latest reforms or coarse at the edge, so for 31 places I compared the point with the newer law or list by hand. In Tajikistan the list names no district, so there I could only compare the region. For Haiti I had no border file, so I compared the points with the official list and the unit GeoNames files them under. In Cambodia the point is the middle of the district.
+
+**Two rows in Mali get a better point.** Dire (67596) and Baroueli (67590) are towns, but their point stood in the middle of the district, about 10 and 28 km away. Their ids stay the same.
+
+**How the Wikidata links are proved.** 754 items have the same kind, name and GeoNames record, and 302 have the same kind and name and a point at the place itself. 65 I compared by hand. 694 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately. In Mali, Niger and Ivory Coast one item often covers a municipality and its main town. I link it only where its name is the town’s and its map record or point fits the town.
+
+**Time zones.** Gulbahor in Uzbekistan and Gueskerou in Niger lie right at a border, and on the time zone map their points fall just across it. They get the time zone of their own country.
+
+**What is left out on purpose.** Places stay out where the list gives no safe point or where it is not clear which town is meant. In Guinea the places in seven new prefectures wait, because two official texts disagree about their region.
+
+All rows are listed in `.github/fixes-docs/ledgers/fourteen_countries_towns_v6x.jsonl`.
