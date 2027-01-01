@@ -163594,3 +163594,30 @@ All rows are listed in `.github/fixes-docs/ledgers/latin_american_towns_v6x.json
 **What is still missing.** About 7,200 smaller incorporated towns also seem to have no row. They are not in this package.
 
 All rows are listed in `.github/fixes-docs/ledgers/american_towns_v6x.jsonl`.
+
+## 1,007 Australian towns and suburbs (australian_towns_v6x)
+
+**1,007 Australian towns and suburbs are new**, and none of them had a row. Every one is on the census list of suburbs and localities and still an official locality in August 2026.
+
+| State or territory | New rows | The biggest |
+|---|---|---|
+| Australian Capital Territory | 8 | Moncrieff; City; Denman Prospect; Lawson |
+| New South Wales | 300 | Guildford; North Kellyville; Waterloo; Marsden Park |
+| Northern Territory | 49 | Darwin City; Bayview; Angurugu; Ramingining |
+| Queensland | 228 | Brisbane City; St Lucia; Carina; Redcliffe |
+| South Australia | 108 | Lightsview; St Clair; Kingswood; Bowden |
+| Tasmania | 60 | Prospect; Acton; Carlton; Primrose Sands |
+| Victoria | 194 | Manor Lakes; Lyndhurst; Kalkallo; Riddells Creek |
+| Western Australia | 60 | Lake Coogee; Kensington; Woodlands; Treeby |
+
+**They come without a population for now.** 1,006 of them have their own Wikidata item. For the last one I found none that proves itself, so the link is left out. Together they carry 3,489 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**They use the kinds we already have.** Each row is a `locality` on level 3, and `type_local` holds the state's own word: gazetted locality, locality or suburb. 994 of them are linked to their council. The other 13 lie in the Australian Capital Territory or on land without a council. 776 also point to our row of that council through `parent_id`. The others don't, because a part of the place lies outside that council or because we have no such row yet.
+
+**How I checked them.** Each point lies inside the official border of the locality with the same name, and inside the council the row is linked to. 993 Wikidata items carry the census number of the place. I compared the other 13 by hand. 790 points come from GeoNames and 160 from the Queensland gazetteer. 41 are the middle of the locality. For 63 towns the first point, often the middle of a very large locality, stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the one from the place’s own Wikidata item or from the GeoNames record of the town. 16 points come from Wikidata.
+
+**1 old link is corrected.** Valla Beach (7623) now has its own Wikidata item. It carried the one of its neighbour Valla, which is new.
+
+**What is still missing.** For 24 more places I have no safe point yet, so they are not in this package.
+
+All rows are listed in `.github/fixes-docs/ledgers/australian_towns_v6x.jsonl`.
