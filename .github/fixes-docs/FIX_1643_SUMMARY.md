@@ -163416,14 +163416,14 @@ All rows are listed in `.github/fixes-docs/ledgers/eastern_towns_v6x.jsonl`.
 | 64289 Tamba-Sasayama | Sasayama-shi (篠山市) | Tamba-Sasayama (丹波篠山市) | The city took this name on 1 May 2019 |
 | 64310 Shibetsu | Shibetsu (士別市) | Shibetsu (標津町) | The row lies in the town of Shibetsu, but carried the Japanese name of the city of Shibetsu |
 
-In these 5 rows 55 translations are replaced and 21 removed, because they repeated the old name. Where a language is missing, please fall back to `name`.
+In these 5 rows 51 translations are replaced and 26 removed, because they repeated the old name or gave another one. Where a language is missing, please fall back to `name`.
 
-**The new places come without a population for now.** Each new row has its own Wikidata item, and together they carry 4,566 translations.
+**The new places come without a population for now.** Each new row has its own Wikidata item, and together they carry 4,555 translations. I left out 16 names from Wikidata, old rows included, because they name another place, miss a letter or hold a word for the kind of place.
 
 **The kind follows the official title.** A 市 is `city`, a 町 is `town` and a 村 is `village`, with the Japanese word in `type_local`. If your app finds the nearest city by its point, it can now return one of the new rows.
 
 **How I checked them.** Names, numbers and kinds come from the official list of 9 October 2026, and every Wikidata item carries the same official number. Every new point lies inside its own municipality on the census map of 2020.
 
-**What is still missing.** The wards of the big cities that we do not have are not in this package. The municipalities we already have were only compared by name.
+**What is still missing.** The wards of the big cities that we do not have are not in this package. The municipalities we already have were only compared by name. Bihoro, Nagayo and the town of Shibetsu keep the kind `city` for now, although they are towns. I change that in a later package, together with the other older rows that still have the general kind. Please don't use the population of the town of Shibetsu (64310) yet. Its 21,744 people are a count of the city of the same name (64311), and the town has about 5,500.
 
 All rows are listed in `.github/fixes-docs/ledgers/japanese_towns_v6x.jsonl`.
