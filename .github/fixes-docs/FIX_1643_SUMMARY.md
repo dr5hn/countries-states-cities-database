@@ -164076,3 +164076,62 @@ All rows are listed in `.github/fixes-docs/ledgers/thirtytwo_countries_towns_v6x
 **What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. The rows only say where a town is, not who controls it.
 
 All rows are listed in `.github/fixes-docs/ledgers/twentyeight_countries_towns_v6x.jsonl`.
+
+## 216 towns in 34 countries, from El Alto to Fez (missing_towns_2027_01_v6x)
+
+**216 towns in 34 countries, from El Alto to Fez are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Nigeria | 81 | settlement; town | Ikom; Malumfashi; Talata Mafara; Ogoja; Gwaram |
+| Costa Rica | 31 | town | Macacona; Birrisito; Buenos Aires; Candelaria; Carrizal |
+| Portugal | 19 | town | Montijo; Vila Franca de Xira; Montemor-o-Novo; Vendas Novas; Silves |
+| Mozambique | 10 | town | Namaacha; Balama; Chemba; Guro; Jangamo |
+| South Africa | 9 | main place | Motherwell; Hammanskraal; Thokoza; Durbanville; Despatch |
+| Bolivia | 7 | town | Arque; El Alto; San Benito; San Buenaventura; San Julián, Ñuflo de Chávez |
+| Morocco | 6 | commune; town | Fez; Lahraouyine; Drarga; Tamesna; Bouknadel |
+| Tanzania | 5 | town | Mafinga, Mufindi; Dumila; Kisesa; Mkuranga; Mombo |
+| Benin | 4 | town | Godomey; Ekpè; Akpro-Missérété; Tanguiéta |
+| Saudi Arabia | 3 | town | Bareq; Al Muzahimiyah; Majmaah |
+| Ivory Coast | 3 | town; seat of a subprefecture; large village | Fengolo; Galébré; Diapé |
+| Argentina | 3 | locality | Rodeo del Medio; Leandro N. Alem; Saavedra |
+| Cambodia | 3 | town | Snuol; Bakan; Svay Leu |
+| Panama | 3 | town | Las Minas; Chepigana; Pinogana |
+| Ethiopia | 3 | town | Bedeno; Qersa; Sokoru |
+| Central African Republic | 2 | town | Bégoua; Ndélé |
+| Egypt | 2 | town | New Beni Suef; Badr |
+| Ghana | 2 | town | Ahwiaa; Anyinam |
+| Liberia | 2 | town | Foya; Saclepea |
+| Madagascar | 2 | town | Ampefy; Ranohira |
+| Democratic Republic of the Congo | 2 | town | Baraka; Kamituga |
+| El Salvador | 2 | town | San Martín; Tecoluca |
+| Indonesia | 1 | town | Sangkapura |
+| Kenya | 1 | town | Masalani |
+| Chile | 1 | town | Labranza |
+| Ecuador | 1 | town | Pomasqui |
+| Iraq | 1 | town | Al-Alam |
+| Russia | 1 | town | Lesnoy, Sverdlovsk Oblast |
+| Senegal | 1 | town | Somone |
+| Yemen | 1 | town | Abs |
+| Uzbekistan | 1 | town | Bo‘ston |
+| Nepal | 1 | town | Mahottari |
+| Venezuela | 1 | town | Píritu |
+| Kyrgyzstan | 1 | town | Talas, Manas District |
+
+**They come without a population for now.** 55 of them have their own Wikidata item, and together they carry 275 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 4 places I found no local name I trust, so `native` is empty there.
+
+**Most of them are the main town of an area that we only had as the row of the whole area.** In Nigeria 81 seats of local government areas come in, each below the row of its area. In Portugal 19 towns stand below the row of their municipality. Both countries already have such pairs, and the older rows stay as they are. The others are towns we had missed, for example El Alto in Bolivia, Godomey in Benin and Hammanskraal in South Africa.
+
+**101 new towns have the same name as another row in the same state, and that is on purpose.** The older row is the whole area, and the new row is the town inside it. 93 of these towns are in Nigeria and Portugal. Their `parent_id` points to the row of the area, and the two rows have another `type`. If you list cities by name, please show the kind or the parent as well, or the name appears twice. In 2 cases, Ndélé in the Central African Republic and Snuol in Cambodia, both rows are a `city`, and only the point tells them apart.
+
+**The kind follows the rows we already have.** Places in countries where we use local kinds, such as Nigeria, Portugal, South Africa, Argentina and Morocco, take the same ones. In the other countries it is `city`. `level` is empty where the older rows of that country have none.
+
+**How I checked them.** All points come from GeoNames. For 2 places, Azare in Nigeria and Bakan in Cambodia, GeoNames has two records of the same name. I took the one that the official sources support, and the ledger gives the reason. I compared each point with the borders of our states or provinces, except in Liberia, Madagascar and El Salvador, where I have no such borders. I also tested each Nigerian seat against the border of its local government area (GRID3, 2022), and each Portuguese town against the map of the municipalities. Some borders are older than the latest reforms. For many places GeoNames is the only source of the exact point. I found no complete official list of the Nigerian seats that may be reused, so an office may have moved since.
+
+**Some places share a name with another one in the same state.** They carry their canton, province or district as well, for example San Isidro in Grecia, San Isidro in Atenas, San Julián in Ñuflo de Chávez, Mafinga in Mufindi and Talas in Manas District. Fez stands under the prefecture Fès, like the other large cities of Morocco.
+
+**How the Wikidata links are proved.** 23 items have the same kind, name and GeoNames record, and 24 have the same kind and name and a point at the place itself. 8 I compared by hand. 161 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where an older row may already be the same town, or where it isn't clear that they are a place of their own. In Angola, Colombia, Costa Rica, the Dominican Republic and Honduras one row usually stands for the municipality and its town. There a town stays out when its municipality already has a row, such as Mompox in Colombia. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/missing_towns_2027_01_v6x.jsonl`.
