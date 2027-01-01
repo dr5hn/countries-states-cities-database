@@ -162955,3 +162955,203 @@ Austria:
 **What is still missing.** 739 Swiss and Austrian municipalities with fewer than 1,000 people have no row.
 
 All rows are listed in `.github/fixes-docs/ledgers/alpine_towns_v6x.jsonl`.
+
+## 1,792 towns in France, Czechia and Belgium and three names (western_towns_v6x)
+
+**1,792 towns and municipalities in France, Czechia and Belgium are new**, 1,386 in France, 325 in Czechia and 81 in Belgium. In France and Czechia they are the ones with 1,000 people or more that had no row here, apart from five I am not sure about. In Belgium they are all the municipalities that were missing, so each of the 565 now has a row. The biggest are Bonsecours, Plouhinec and Le Vigan in France, Brumov-Bylnice, Chýně and Těrlicko in Czechia, and Beveren-Kruibeke-Zwijndrecht, Evere and Tongeren-Borgloon in Belgium.
+
+Belgium:
+
+| Province or region | New rows | The biggest |
+|---|---|---|
+| Antwerp | 3 | Puurs-Sint-Amands; Laakdal; Malle |
+| Brussels-Capital | 2 | Evere; Woluwe-Saint-Pierre |
+| East Flanders | 13 | Beveren-Kruibeke-Zwijndrecht; Merelbeke-Melle; Lievegem; Nazareth-De Pinte; Erpe-Mere; Kruisem |
+| Flemish Brabant | 7 | Pajottegem; Scherpenheuvel-Zichem; Affligem; Roosdaal; Tielt-Winge; Lennik |
+| Hainaut | 16 | Morlanwelz; Comines-Warneton; Fontaine-l'Évêque; Leuze-en-Hainaut; Ham-sur-Heure-Nalinnes; Frasnes-lez-Anvaing |
+| Limburg | 12 | Tongeren-Borgloon; Bilzen-Hoeselt; Heusden-Zolder; Pelt; Houthalen-Helchteren; Tessenderlo-Ham |
+| Liège | 6 | Flémalle; Grâce-Hollogne; Neupré; Saint-Georges-sur-Meuse; Thimister-Clermont; Burg-Reuland |
+| Luxembourg | 2 | Libramont-Chevigny; Habay |
+| Namur | 7 | Sambreville; Jemeppe-sur-Sambre; La Bruyère, Belgium; Fernelmont; Hastière; Viroinval |
+| Walloon Brabant | 7 | Ottignies-Louvain-la-Neuve; Lasne; Rebecq; Orp-Jauche; Chastre; Walhain |
+| West Flanders | 6 | Langemark-Poelkapelle; Heuvelland; Vleteren; Lo-Reninge; Spiere-Helkijn; Mesen |
+
+Czechia:
+
+| District | New rows | The biggest |
+|---|---|---|
+| Benešov | 5 | Chocerady; Olbramovice; Krhanice |
+| Beroun | 9 | Vysoký Újezd; Hlásná Třebaň; Liteň |
+| Blansko | 2 | Drnovice; Olomučany |
+| Brno-venkov | 22 | Újezd u Brna; Mokrá-Horákov; Syrovice |
+| Bruntál | 1 | Světlá Hora |
+| Břeclav | 4 | Ladná; Uherčice; Popice |
+| Cheb | 2 | Tři Sekery; Drmoul |
+| Chomutov | 4 | Spořice; Strupčice; Vysoká Pec |
+| Chrudim | 2 | Zaječice; Trhová Kamenice |
+| Domažlice | 2 | Zahořany; Koloveč |
+| Děčín | 2 | Krásná Lípa; Malšovice |
+| Frýdek-Místek | 9 | Dolní Domaslavice; Třanovice; Horní Domaslavice |
+| Havlíčkův Brod | 3 | Ždírec nad Doubravou; Herálec; Česká Bělá |
+| Hodonín | 3 | Svatobořice-Mistřín; Blatnice pod Svatým Antonínkem; Žarošice |
+| Hradec Králové | 4 | Vysoká nad Labem; Praskačka; Skřivany |
+| Jablonec nad Nisou | 3 | Rychnov u Jablonce nad Nisou; Jenišovice; Rádlo |
+| Jeseník | 2 | Lipová-lázně; Bělá pod Pradědem |
+| Jihlava | 1 | Stonařov |
+| Karlovy Vary | 2 | Jenišov; Otovice |
+| Karviná | 1 | Těrlicko |
+| Kladno | 7 | Hostouň; Stehelčeves; Braškov |
+| Klatovy | 3 | Hrádek; Mochtín; Nalžovské Hory |
+| Kolín | 8 | Doubravčice; Nová Ves I; Radim |
+| Kroměříž | 3 | Morkovice-Slížany; Přílepy; Břest |
+| Kutná Hora | 3 | Miskovice; Malešov; Svatý Mikuláš |
+| Liberec | 3 | Šimonovice; Bílý Kostel nad Nisou; Chotyně |
+| Litoměřice | 3 | Mšené-lázně; Brozany nad Ohří; Straškov-Vodochody |
+| Louny | 3 | Staňkovice; Cítoliby; Blšany |
+| Mladá Boleslav | 6 | Bradlec; Chotětov; Brodce |
+| Mělník | 11 | Postřižín; Kly; Obříství |
+| Nový Jičín | 10 | Suchdol nad Odrou; Šenov u Nového Jičína; Libhošť |
+| Nymburk | 5 | Kostomlaty nad Labem; Kounice; Semice |
+| Náchod | 3 | Studnice; Kramolna; Bohuslavice |
+| Olomouc | 5 | Bělkovice-Lašťany; Křelov-Břuchotín; Dlouhá Loučka |
+| Opava | 4 | Vřesina; Raduň; Branka u Opavy |
+| Pardubice | 9 | Srch; Mikulovice; Choltice |
+| Pelhřimov | 1 | Červená Řečice |
+| Plzeň-jih | 2 | Příchovice; Dolní Lukavice |
+| Plzeň-město | 3 | Losiná; Kyšice; Tymákov |
+| Plzeň-sever | 4 | Zruč-Senec; Vochov; Chotíkov |
+| Praha-východ | 35 | Bašť; Sulice; Přezletice |
+| Praha-západ | 19 | Chýně; Nučice; Jinočany |
+| Prostějov | 4 | Olšany u Prostějova; Držovice; Brodek u Prostějova |
+| Písek | 3 | Čížová; Dobev; Albrechtice nad Vltavou |
+| Příbram | 6 | Sedlec-Prčice; Nová Ves pod Pleší; Malá Hraštice |
+| Rakovník | 6 | Jesenice; Senomaty; Lubná |
+| Rokycany | 1 | Volduchy |
+| Rychnov nad Kněžnou | 2 | Javornice; Čermná nad Orlicí |
+| Semily | 3 | Mírová pod Kozákovem; Roztoky u Jilemnice; Přepeře |
+| Strakonice | 2 | Sedlice; Bělčice |
+| Svitavy | 5 | Čistá; Borová; Janov |
+| Tachov | 2 | Staré Sedliště; Halže |
+| Teplice | 3 | Háj u Duchcova; Modlany; Hrobčice |
+| Trutnov | 6 | Lánov; Vítězná; Hajnice |
+| Tábor | 1 | Želeč |
+| Třebíč | 1 | Kralice nad Oslavou |
+| Uherské Hradiště | 2 | Huštěnovice; Hradčovice |
+| Vsetín | 8 | Krhová; Huslenky; Hutisko-Solanec |
+| Vyškov | 6 | Holubice; Račice-Pístovice; Velešovice |
+| Zlín | 5 | Brumov-Bylnice; Štítná nad Vláří-Popov; Želechovice nad Dřevnicí |
+| Znojmo | 2 | Nový Šaldorf-Sedlešovice; Strachotice |
+| Ústí nad Labem | 1 | Chuderov |
+| Ústí nad Orlicí | 2 | Rudoltice; Libchavy |
+| Česká Lípa | 3 | Ralsko; Skalice u České Lípy; Stružnice |
+| České Budějovice | 10 | Dobrá Voda u Českých Budějovic; Boršov nad Vltavou; Homole |
+| Český Krumlov | 2 | Dolní Třebonín; Holubov |
+| Šumperk | 3 | Libina; Petrov nad Desnou; Jindřichov |
+| Žďár nad Sázavou | 3 | Hamry nad Sázavou; Velká Losenice; Ostrov nad Oslavou |
+
+France:
+
+| Department | New rows | The biggest |
+|---|---|---|
+| Ain | 38 | Versonnex; Saint-Bernard; Bourg-Saint-Christophe |
+| Aisne | 7 | Grugies; Les Septvallons; Viels-Maisons |
+| Allier | 10 | Le Vernet; Creuzier-le-Neuf; Vaux |
+| Alpes-Maritimes | 2 | Saint-Blaise; Péone |
+| Alpes-de-Haute-Provence | 7 | Aiglun; Corbières-en-Provence; Saint-Étienne-les-Orgues |
+| Ardennes | 6 | Signy-l'Abbaye; Juniville; Asfeld |
+| Ardèche | 21 | Saint-Montan; Saint-Alban-d'Ay; Vinezac |
+| Ariège | 5 | Lorp-Sentaraille; Saint-Jean-de-Verges; Rieux-de-Pelleport |
+| Aube | 9 | Barberey-Saint-Sulpice; Clérey; Traînel |
+| Aude | 14 | Saint-André-de-Roquelongue; Montredon-des-Corbières; Alairac |
+| Aveyron | 14 | Montrozier; Le Bas Ségala; Conques-en-Rouergue |
+| Bas-Rhin | 23 | Mothern; Beinheim; Westhouse |
+| Bouches-du-Rhône | 1 | Vauvenargues |
+| Calvados | 24 | Aurseulles; Le Castelet; Castine-en-Plaine |
+| Cantal | 5 | Vézac; Le Rouget-Pers; Saint-Georges |
+| Charente | 10 | Val-des-Vignes; Val-de-Bonnieure; Bellevigne |
+| Charente-Maritime | 29 | Benon; Ferrières; Saint-Augustin |
+| Cher | 4 | Berry-Bouy; Allogny; Allouis |
+| Corrèze | 7 | Les Trois-Saints; Perpezac-le-Noir; Lagraulière |
+| Creuse | 3 | Fursac; Saint-Dizier-Masbaraud; Saint-Fiel |
+| Côte-d'Or | 14 | Tart; Asnières-lès-Dijon; Rouvres-en-Plaine |
+| Côtes-d'Armor | 20 | Ploulec'h; Plumaudan; Vildé-Guingalan |
+| Deux-Sèvres | 14 | Fressines; Sainte-Néomaye; Germond-Rouvre |
+| Dordogne | 18 | Saint-Pierre-d'Eyraud; Eyraud-Crempse-Maurens; Val de Louyre et Caudeau |
+| Doubs | 17 | Pays-de-Montbenoît; Les Premiers-Sapins; Tarcenay-Foucherans |
+| Drôme | 27 | Albon; Charpey; Saillans |
+| Essonne | 9 | Sermaise; Fontenay-le-Vicomte; D'Huison-Longueville |
+| Eure | 37 | Les Trois Lacs; Frenelles-en-Vexin; Les Monts du Roumois |
+| Eure-et-Loir | 19 | Boutigny-Prouais; Goussainville; La Chaussée-d'Ivry |
+| Finistère | 17 | Saint-Divy; Tréméoc; Baye |
+| Gard | 18 | Le Vigan; Sainte-Anastasie; Fons |
+| Gers | 4 | Ségoufielle; Castelnau-d'Auzan-Labarrère; Saint-Clar |
+| Gironde | 38 | Cubnezais; Roaillan; Fargues |
+| Haut-Rhin | 20 | Willer-sur-Thur; Seppois-le-Bas; Spechbach |
+| Haute-Garonne | 28 | Saint-Paul-sur-Save; Saint-Hilaire; Saint-Clar-de-Rivière |
+| Haute-Loire | 13 | Aiguilhe; Les Villettes; Mazeyrat-d'Allier |
+| Haute-Savoie | 46 | Glières-Val-de-Borne; Vulbens; Nangy |
+| Haute-Saône | 1 | Saint-Barthélemy |
+| Haute-Vienne | 11 | Saint-Pardoux-le-Lac; Eyjeaux; Chaillac-sur-Vienne |
+| Hautes-Alpes | 8 | La Saulce; Val Buëch-Méouge; Châteauroux-les-Alpes |
+| Hautes-Pyrénées | 1 | Louey |
+| Hérault | 22 | Canet; Nézignan-l'Évêque; Plaissan |
+| Ille-et-Vilaine | 41 | Parthenay-de-Bretagne; Mézières-sur-Couesnon; Mouazé |
+| Indre | 1 | Le Magny |
+| Indre-et-Loire | 15 | Coteaux-sur-Loire; Pernay; Francueil |
+| Isère | 47 | Arandon-Passins; Chonas-l'Amballan; Assieu |
+| Jura | 11 | Beaufort-Orbagna; Val-Sonnette; Prémanon |
+| Landes | 23 | Saint-Jean-de-Marsacq; Bretagne-de-Marsan; Gamarde-les-Bains |
+| Loir-et-Cher | 10 | Fossé; Fresnes; Sassay |
+| Loire | 25 | Saint-André-d'Apchon; Craintilleux; Écotay-l'Olme |
+| Loire-Atlantique | 10 | La Marne; La Chevallerais; La Roche-Blanche |
+| Loiret | 17 | Les Bordes; Saint-Martin-d'Abbat; Beaulieu-sur-Loire |
+| Lot | 8 | Sousceyrac-en-Quercy; Labastide-Marnhac; Bellefont-La Rauze |
+| Lot-et-Garonne | 14 | Saint-Hilaire-de-Lusignan; Lédat; Moirax |
+| Maine-et-Loire | 11 | Tuffalun; Huillé-Lézigné; Saint-Augustin-des-Bois |
+| Manche | 22 | Thèreval; Canisy; Juvigny les Vallées |
+| Marne | 12 | Champigny; Saint-Martin-d'Ablois; Bétheniville |
+| Mayenne | 16 | Saint-Denis-d'Anjou; Prée-d'Anjou; Parné-sur-Roc |
+| Meurthe-et-Moselle | 12 | Avril; Mont-sur-Meurthe; Thiaucourt-Regniéville |
+| Morbihan | 21 | Plouhinec; Locmaria-Grand-Champ; Arzal |
+| Moselle | 29 | Ogy-Montoy-Flanville; Lorry-lès-Metz; Roussy-le-Village |
+| Métropole de Lyon | 3 | Poleymieux-au-Mont-d'Or; Saint-Romain-au-Mont-d'Or; Curis-au-Mont-d'Or |
+| Nièvre | 1 | Saint-Père |
+| Nord | 29 | Assevent; Glageon; Moncheaux |
+| Oise | 12 | Marseille-en-Beauvaisis; Montchevreuil; Therdonne |
+| Orne | 13 | Perche en Nocé; Les Monts d'Andaine; Belforêt-en-Perche |
+| Pas-de-Calais | 29 | Verquigneul; Hesdin-l'Abbé; Enquin-lez-Guinegatte |
+| Puy-de-Dôme | 14 | Chambaron-sur-Morge; Beauregard-l'Évêque; Loubeyrat |
+| Pyrénées-Atlantiques | 17 | Biriatou; Lée; Jatxou |
+| Pyrénées-Orientales | 11 | Saint-Jean-Lasseille; Brouilla; Néfiach |
+| Rhône | 20 | Deux-Grosnes; Civrieux-d'Azergues; Brussieu |
+| Sarthe | 17 | Saint-Jean-d'Assé; La Chapelle-d'Aligné; Val-de-la-Hune |
+| Savoie | 12 | Saint-Jeoire-Prieuré; Saint-Jean-d'Arvey; Saint-Julien-Mont-Denis |
+| Saône-et-Loire | 21 | Lux; Verdun-Ciel; Saint-Loup-Géanges |
+| Seine-Maritime | 26 | Bonsecours; Saint Martin de l'If; Ferrières-en-Bray |
+| Seine-et-Marne | 20 | Penchard; Villeneuve-Saint-Denis; Germigny-l'Évêque |
+| Somme | 13 | Fouilloy; Trois-Rivières; Saint-Fuscien |
+| Tarn | 14 | Terre-de-Bancalié; Saint-Lieux-lès-Lavaur; Salvagnac |
+| Tarn-et-Garonne | 22 | Saint-Antonin-Noble-Val; Montbartier; Dieupentale |
+| Territoire de Belfort | 8 | Meroux-Moval; Étueffont; Trévenans |
+| Val-d'Oise | 3 | Villeron; Cormeilles-en-Vexin; Bonneuil-en-France |
+| Var | 8 | La Verdière; Pourcieux; La Môle |
+| Vaucluse | 6 | Cabrières-d'Avignon; Mirabeau; La Motte-d'Aigues |
+| Vendée | 40 | Saint-André-Goule-d'Oie; Doix-lès-Fontaines; Saint-Vincent-sur-Jard |
+| Vienne | 15 | Champigny en Rochereau; Availles-en-Châtellerault; Ingrandes |
+| Vosges | 2 | Provenchères-et-Colroy; Dompaire |
+| Yonne | 13 | Chevannes; Valravillon; Lindry |
+| Yvelines | 11 | Saint-Rémy-l'Honoré; Richebourg; Dammartin-en-Serve |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 22,143 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The village and the municipality can now be two rows.** In 33 of the new Belgian municipalities we already had a village or an old municipality. Tongeren and Borgloon stay, for example, and Tongeren-Borgloon is new. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the official title.** A French commune is `municipality`. In Czechia a město is `city`, a městys is `town` and an obec is `municipality`. In Belgium the places with the title stad or ville are `city`. The local word stands in `type_local`.
+
+**Three names are corrected.** Montreuil is now Montreuil-sur-Mer (44307) and Champdeniers-Saint-Denis is now Champdeniers (40731), which are the official names. Strážná is now Šumvald (23130), because the row always described Šumvald: its point, population and Wikidata item are Šumvald's. Its local name and translations are corrected too. The ids stay the same, so match on the id and not on the old name.
+
+**How I checked them.** Names, numbers and kinds come from the official lists of Insee, ČÚZK and Statbel, and every Wikidata item carries the same official number. Every new Belgian and Czech point lies inside the municipality's own official border. Every new French point lies within 6 km of the official centre of its commune.
+
+**What is still missing.** French and Czech municipalities with fewer than 1,000 people that have no row are not in this package.
+
+All rows are listed in `.github/fixes-docs/ledgers/western_towns_v6x.jsonl`.
