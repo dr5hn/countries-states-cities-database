@@ -6416,3 +6416,71 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/alpine_towns_v6x.jsonl.
 Changes by CSC: choosing the towns, using the English name where there is one, taking off additions such as (ZH), adding a place name where two names clash and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+western_towns_v6x — 1,792 towns in France, Czechia and Belgium and three names
+
+Publisher: Institut national de la statistique et des études économiques (Insee)
+Dataset: Code officiel géographique, 1 January 2026
+Source: https://www.insee.fr/fr/information/8740222 (downloaded 2026-10-08)
+Licence and terms: Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Credit: Source : Insee, Code officiel géographique 2026
+Used for: official names, numbers, departments and arrondissements of the new French communes
+
+Publisher: geo.api.gouv.fr (Etalab)
+Dataset: Découpage administratif, commune centres
+Source: https://geo.api.gouv.fr/communes?fields=nom,code,centre,codeDepartement,codeRegion (downloaded 2026-10-08)
+Licence and terms: Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Credit: Source : geo.api.gouv.fr
+Used for: checking that each French point lies in its own commune; no point is copied
+
+Publisher: Institut national de la statistique et des études économiques (Insee)
+Dataset: Populations de référence 2023, in force 1 January 2026
+Source: https://www.insee.fr/fr/statistiques/fichier/8680726/ensemble.zip (downloaded 2026-10-08)
+Licence and terms: Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Credit: Source : Insee, Populations de référence 2023
+Used for: choosing the French communes with 1,000 people or more; no figure is stored
+
+Publisher: Český úřad zeměměřický a katastrální (ČÚZK)
+Dataset: RÚIAN, state shapefile set with the municipalities and their borders
+Source: https://services.cuzk.gov.cz/shp/stat/epsg-5514/1.zip (downloaded 2026-10-09)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: ČÚZK, RÚIAN
+Used for: official names, numbers, kinds and districts of the new Czech municipalities, and checking that each point lies in its own municipality; no border or point is copied
+
+Publisher: Český statistický úřad (ČSÚ)
+Dataset: Population by municipality, 1 January 2026 (OBY02A)
+Source: https://data.csu.gov.cz/opendata/sady/OBY02A/distribuce/csv (downloaded 2026-10-20)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Czech Statistical Office (ČSÚ), OBY02A
+Used for: choosing the Czech municipalities with 1,000 people or more; no figure is stored
+
+Publisher: Statbel
+Dataset: Statistical sectors, 1 January 2026
+Source: https://statbel.fgov.be/sites/default/files/files/opendata/Statistische%20sectoren/sh_statbel_statistical_sectors_31370_20260101.geojson.zip (downloaded 2026-10-10)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Statbel, Statistical sectors 2026
+Used for: official names, numbers, provinces and arrondissements of the new Belgian municipalities, and checking that each point lies in its own municipality; no border or point is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: points of the new towns
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, read on 30 and 31 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, translations and some points
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/western_towns_v6x.jsonl.
+Changes by CSC: choosing the towns, using the English name where there is one, adding a place name where two names clash and mapping the kinds of place are our own work. None of the publishers endorses this database.
