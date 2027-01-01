@@ -163155,3 +163155,90 @@ France:
 **What is still missing.** French and Czech municipalities with fewer than 1,000 people that have no row are not in this package.
 
 All rows are listed in `.github/fixes-docs/ledgers/western_towns_v6x.jsonl`.
+
+## 558 towns in Hungary, Sweden, Norway and Finland (northern_towns_v6x)
+
+**558 towns and municipalities in Hungary, Sweden, Norway and Finland are new**, 444 in Hungary, 71 in Sweden, 22 in Norway and 21 in Finland.
+
+**Hungary.** These are 443 places with 1,000 people or more that had no row here, and Hollókő, a World Heritage village with 290 people. The biggest are Tata, Jászfényszaru and Martfű. Each has its official population of 1 January 2026.
+
+| County | New rows | The biggest |
+|---|---|---|
+| Baranya | 14 | Nagykozár; Szederkény; Görcsöny |
+| Borsod-Abaúj-Zemplén | 42 | Forró; Kistokaj; Szendrőlád |
+| Bács-Kiskun | 25 | Jakabszállás; Bócsa; Kunszállás |
+| Békés | 10 | Csabacsűd; Zsadány; Telekgerendás |
+| Csongrád-Csanád County | 9 | Nagymágocs; Újszentiván; Tiszasziget |
+| Fejér County | 30 | Nagyvenyim; Kulcs; Úrhida |
+| Győr-Moson-Sopron County | 46 | Győrzámoly; Hegyeshalom; Gönyű |
+| Hajdú-Bihar County | 16 | Bocskaikert; Nagyhegyes; Berekböszörmény |
+| Heves County | 27 | Kömlő; Noszvaj; Nagyfüged |
+| Jász-Nagykun-Szolnok County | 15 | Jászfényszaru; Martfű; Jászfelsőszentgyörgy |
+| Komárom-Esztergom | 6 | Tata; Tát; Tokod |
+| Nógrád County | 24 | Nógrád; Szendehely; Kálló |
+| Pest County | 36 | Monorierdő; Szigetmonostor; Pócsmegyer |
+| Somogy County | 30 | Ságvár; Balatonkeresztúr; Balatonszemes |
+| Szabolcs-Szatmár-Bereg County | 38 | Gávavencsellő; Piricse; Nyírtura |
+| Tolna County | 13 | Kaposszekcső; Kakasd; Pálfa |
+| Vas County | 15 | Torony; Rábapaty; Csákánydoroszló |
+| Veszprém County | 28 | Balatonfűzfő; Szentgál; Öskü |
+| Zala County | 20 | Zalakaros; Zalaapáti; Gellénháza |
+
+**Sweden.** 33 municipalities and 38 localities.
+
+| County | New rows | Names |
+|---|---|---|
+| Blekinge | 1 | Listerby |
+| Dalarna | 2 | Malung-Sälen; Söderbärke |
+| Gotland | 2 | Romakloster; Slite |
+| Gävleborg | 3 | Nordanstig; Ovanåker; Åbyggeby |
+| Halland | 6 | Bläshammar och Trönningenäs; Hylte; Kvibille; Lilla Tjärby; Tångaberg; Våxtorp |
+| Jämtland | 7 | Funäsdalen; Hammerdal; Härjedalen; Lit; Ragunda; Åre; Åre Municipality |
+| Kronoberg | 2 | Diö och Liatorp; Uppvidinge |
+| Norrbotten | 3 | Antnäs; Hällbacken och Sinksundet; Koskullskulle |
+| Skåne | 7 | Beddingestrand; Burlöv; Flyinge; Grevie; Svarte; Västra Ingelstad; Östra Göinge |
+| Stockholm | 13 | Arninge; Botkyrka; Danderyd; Järfälla; Salem; Sticklinge udde; Svinninge; Tyresö; Täljö och Näs; Upplands-Bro; Värmdö; Älgö; Österåker |
+| Södermanland | 2 | Skiftinge; Sundbyholm |
+| Uppsala | 3 | Håbo; Skölsta; Vänge |
+| Värmland | 2 | Eda; Hammarö |
+| Västernorrland | 1 | Stöde |
+| Västra Götaland | 12 | Ale; Arvidsvik; Dals-Ed; Essunga; Härryda; Mark; Sjövik; Sotenäs; Svaneholm och Bogryd; Tanum; Tidan; Tjörn |
+| Örebro | 3 | Lekeberg; Ljusnarsberg; Norra Bro |
+| Östergötland | 2 | Kinda; Ydre |
+
+**Norway.** 22 municipalities.
+
+| County | New rows | Names |
+|---|---|---|
+| Agder | 8 | Birkenes; Bygland; Bykle; Evje og Hornnes; Froland; Iveland; Vegårshei; Åmli |
+| Akershus | 1 | Nordre Follo |
+| Møre og Romsdal | 2 | Fjord; Hustadvika |
+| Telemark | 1 | Midt-Telemark |
+| Troms | 1 | Senja |
+| Trøndelag | 3 | Heim; Nærøysund; Orkland |
+| Vestland | 5 | Alver; Bjørnafjorden; Kinn; Stad; Sunnfjord |
+| Østfold | 1 | Indre Østfold |
+
+**Finland.** 21 municipalities, 4 of them towns.
+
+| Region | New rows | Names |
+|---|---|---|
+| Finland Proper | 2 | Kimitoön; Koski Tl |
+| Kymenlaakso | 1 | Virolahti |
+| Northern Ostrobothnia | 1 | Siikalatva |
+| Northern Savonia | 14 | Kaavi; Keitele; Kiuruvesi; Lapinlahti; Leppävirta; Pielavesi; Rautalampi; Rautavaara; Sonkajärvi; Suonenjoki; Tervo; Tuusniemi; Vesanto; Vieremä |
+| Ostrobothnia | 1 | Närpes |
+| Pirkanmaa | 1 | Mänttä-Vilppula |
+| Tavastia Proper | 1 | Hattula |
+
+**The Swedish, Norwegian and Finnish places come without a population for now.** Each new row has its own Wikidata item, and together they carry 5,099 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The municipality and its main town can now be two rows.** Tumba stays, for example, and Botkyrka, its municipality, is new. Åre is there twice, as the village Åre and as Åre Municipality. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the official title.** In Hungary a város is `city`, and a nagyközség or község is `village`. In Finland a kaupunki is `city` and a kunta is `municipality`. In Norway and Sweden a kommune or kommun is `municipality`, and a Swedish tätort is `locality`. The local word stands in `type_local`. Finnish municipalities where most people speak Swedish have their Swedish name.
+
+**How I checked them.** Names and numbers come from the official lists of the four statistics offices, and the Wikidata item of every municipality and every Hungarian place carries the same official number. The items of the Swedish localities have an older kind of number, so I compared their name and class, and the item's own point lies inside the official border. Only the one of Bläshammar och Trönningenäs lies on the shore, 90 metres outside it. Every new Hungarian point lies in its own district, every Finnish and Norwegian point in its own municipality, and every new Swedish locality has its point inside its own official border. For 14 Hungarian villages the GeoNames point stood away from the village on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item.
+
+**What is still missing.** Hungarian villages with fewer than 1,000 people that have no row are not in this package, and neither is Remeteszőlős near Budapest, because I found no safe map point for it. Some Swedish localities are missing too, because I could not prove their point. Västra Bodarna, Kortebo and Ultuna are left out too, because Wikidata says they have not been localities of their own since the end of 2025.
+
+All rows are listed in `.github/fixes-docs/ledgers/northern_towns_v6x.jsonl`.
