@@ -163520,7 +163520,7 @@ All rows are listed in `.github/fixes-docs/ledgers/peruvian_districts_v6x.jsonl`
 | Panama | 5 | distrito | Jirondai; Tierras Altas; Omar Torrijos Herrera; Santa Catalina o Calovébora; Santa Fe |
 | Nicaragua | 4 | municipio | El Coral; Rosita; San Francisco Libre; San Isidro |
 
-**They come without a population for now.** Each has its own Wikidata item, and together they carry 1,307 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 1,312 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
 
 **The kind follows the rows we already have.** In Chile, Guatemala, Cuba and Panama it is `municipality` with the local word. Ecuador, Nicaragua and the Dominican Republic have no such words in their other rows yet, so the new rows are typed like those.
 
