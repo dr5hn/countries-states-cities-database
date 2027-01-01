@@ -163865,7 +163865,7 @@ All rows are listed in `.github/fixes-docs/ledgers/fourteen_countries_towns_v6x.
 | Thailand | 1,455 | subdistrict municipality; town municipality; city municipality; village | Aranyik; Na Saton; Hat Lek; Ang Thong; Ao Khanom |
 | South Korea | 168 | town (eup) | Bongdam; Yecheon; Jangseong; Jeungpyeong; Angang |
 
-**They come without a population for now.** 618 of them have their own Wikidata item, and together they carry 767 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+**They come without a population for now.** 618 of them have their own Wikidata item, and together they carry 766 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
 
 **The kind follows the rows we already have.** In Thailand the kind is that of the municipality, for example `town` with `เทศบาลตำบล`, and each row names its district. In South Korea each town is a `town` with `읍`. 165 of the 168 Korean towns name the city or county they belong to. For the other 3 we have no row for that county yet.
 
@@ -163875,7 +163875,7 @@ All rows are listed in `.github/fixes-docs/ledgers/fourteen_countries_towns_v6x.
 
 **Some names stand twice on purpose.** Fourteen Thai towns have the same name as an older row for their whole district. Where a province has two towns of one name, the name carries an addition, for example `Krasang, Mueang Buri Ram`. The town of Mungyeong is called `Mungyeong-eup`, because the city has the same name.
 
-**How the Wikidata links are proved.** 571 items carry the full municipal name in Thai and lie in the right district. 42 items carry the full name of the town in Korean, are of the same kind, and have a point inside the border of the town. One item has the same kind, name and GeoNames record, one has the same kind and name and a point at the place itself, and three I compared by hand. 1,005 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+**How the Wikidata links are proved.** 571 items carry the full municipal name in Thai and lie in the right district. 43 items carry the full name of the town in Korean, are of the same kind, and have a point inside the border of the town. One item has the same kind, name and GeoNames record, and three I compared by hand. 1,005 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
 
 **What is left out on purpose.** Thai municipalities stay out where I found no safe point. Rural townships in South Korea stay out too. So does the Korean town of Daesan, because row 65516 already is that town under the name of its seat village. The rows only say where a town is, not who controls it.
 
