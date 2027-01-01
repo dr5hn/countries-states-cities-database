@@ -6949,3 +6949,71 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/british_towns_v6x.jsonl.
 Changes by CSC: choosing the places, turning the grid references into degrees, mapping the kind of place and linking the councils are our own work. None of the publishers endorses this database.
+
+hidden_places_v6x — 332 places that were missing or hidden behind another row
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump with alternate names
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new places and of most corrected rows, and some local names
+
+Publisher: INEGI, Mexico
+Dataset: Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades, 1 August 2026
+Source: https://www.inegi.org.mx/app/api/cateml/catuniAPI/EXPLOCAGEML/ (downloaded 2026-10-12)
+Licence and terms: INEGI Términos de Libre Uso de la Información, https://www.inegi.org.mx/inegi/terminos.html
+Credit: Fuente: INEGI, Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades
+Used for: names, numbers and points of the Mexican places, and the 2020 census count of Calzadas
+
+Publisher: U.S. Census Bureau
+Dataset: 2026 Gazetteer Files, Places
+Source: https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html (downloaded 2026-10-08)
+Licence and terms: Public domain work of the United States government, 17 U.S.C. 105
+Credit: U.S. Census Bureau, 2026 Gazetteer Files
+Used for: names, numbers, kinds and points of the five American places
+
+Publisher: U.S. Census Bureau
+Dataset: 2020 Census PL 94-171 Redistricting Data, Connecticut
+Source: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Connecticut/ct2020.pl.zip (downloaded 2026-10-08)
+Licence and terms: Public domain work of the United States government, 17 U.S.C. 105
+Credit: U.S. Census Bureau, 2020 Census PL 94-171
+Used for: the population of the town of East Windsor
+
+Publisher: Ordnance Survey
+Dataset: OS Open Names
+Source: https://api.os.uk/downloads/v1/products/OpenNames/downloads?area=GB&format=CSV&redirect (downloaded 2026-12-15)
+Licence and terms: Open Government Licence v3.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Credit: Contains OS data © Crown copyright and database right 2026. Contains Royal Mail data © Royal Mail copyright and database right 2026. Contains National Statistics data © Crown copyright and database right 2026
+Used for: names and points of Wigston and Hanwood
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: proof that each linked item is the place, item numbers, local names and translations
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+Official lists, used only to check facts, not copied:
+Sindh Local Government Board, https://slgb.lgdsindh.gov.pk/ : town councils in Sindh.
+geoBoundaries, borders of districts and municipalities in Angola, India, Iran, Morocco and Pakistan: whether an old point lies in the right unit.
+BKG VG250 (Germany), IGN commune borders (France), MLIT N03 (Japan) and NAMRIA with OCHA (Philippines): the same check there.
+Statistical Center of Iran, census of 2016, and Philippine Statistics Authority, PSGC: which town a stored population or code belongs to.
+Local Government Directory (India), Department of Local Administration and OCHA (Thailand), Uganda Bureau of Statistics (census of 2024), and the websites of the towns and districts: whether a town is a unit of its own.
+
+The rows are listed in .github/fixes-docs/ledgers/hidden_places_v6x.jsonl.
+Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.
