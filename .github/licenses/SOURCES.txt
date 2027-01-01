@@ -7017,3 +7017,86 @@ Local Government Directory (India), Department of Local Administration and OCHA 
 
 The rows are listed in .github/fixes-docs/ledgers/hidden_places_v6x.jsonl.
 Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.
+
+nine_countries_towns_v6x — 1,360 towns and municipalities in nine countries
+
+Publisher: Central Statistics Office (CSO), Ireland, and Tailte Éireann
+Dataset: Urban areas, national statistical boundaries 2022
+Source: https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/Urban_Areas_National_Statistical_Boundaries_2022_Ungeneralised_View/FeatureServer (downloaded 2026-10-13)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Central Statistics Office (CSO), Ireland, and Tailte Éireann, Census 2022 built-up areas
+Used for: names of the Irish towns and a check of their points
+
+Publisher: Stats NZ
+Dataset: Urban Rural areas 2026
+Source: https://datafinder.stats.govt.nz/ (downloaded 2026-10-13)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: This work is based on/includes Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence
+Used for: names, kinds and districts of the New Zealand places and a check of their points
+
+Publisher: Statistics Denmark
+Dataset: StatBank table BY3, urban areas, 1 January 2026
+Source: https://api.statbank.dk/v1/data (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Statistics Denmark, StatBank BY3, 1 January 2026
+Used for: names of the Danish towns
+
+Publisher: Klimadatastyrelsen, Denmark
+Dataset: DAGI, borders of the municipalities
+Source: https://wfs.datafordeler.dk/DAGI/DAGI_WFS/1.0.0/WFS (downloaded 2026-10-10)
+Licence and terms: Klimadatastyrelsen, vilkår for brug af frie geografiske data (16.05.2024): "Du skal kreditere Klimadatastyrelsen på et passende sted." https://datafordeler.dk/vejledning/brugervilkaar/kds-geografiske-data/
+Credit: © Klimadatastyrelsen, DAGI, CC BY 4.0
+Used for: a check of the Danish points; no border is copied
+
+Publisher: Maa- ja Ruumiamet (Land and Spatial Development Board), Estonia
+Dataset: Administrative and Settlement Division, 2 September 2026
+Source: https://geoportaal.maaamet.ee/est/Ruumiandmed/Haldus-ja-asustusjaotus-p119.html (downloaded 2026-10-13)
+Licence and terms: MTP open public data terms, https://kataster.ee/sites/default/files/documents/2024-03/MTP_andmeteenuste_kasutustingimused.pdf
+Credit: Source: Maa- ja Ruumiamet (Land and Spatial Development Board), Estonia, Administrative and Settlement Division, 2 September 2026
+Used for: names and kinds of the Estonian towns and a check of their points
+
+Publisher: Statistical Office of the Republic of Serbia (RZS)
+Dataset: Register of settlements, current edition
+Source: https://www.stat.gov.rs/media/412351/sifarniknaselja-tekucestanje.xlsx (downloaded 2026-10-11)
+Licence and terms: RZS reproduction and distribution terms, https://www.stat.gov.rs/sr-latn/copyright/
+Credit: Izvor: RZS, register of settlements. Preračunao / Modifikovao: Countries States Cities Database
+Used for: local names of the Serbian places and the municipality they belong to
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump with alternate names
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of all places, some local names, and names in Algeria, Morocco, Kazakhstan and Uganda
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: proof that each linked item is the place, item numbers, local names and translations, and the points of 8 places
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+Official lists, used only to check facts, not copied:
+Uganda Bureau of Statistics, census of 2024, sub-counties: https://statistics.ubos.org/nphc/
+Morocco, Haut-Commissariat au Plan, legal register of the census of 2024: https://www.hcp.ma/file/242341/
+Kazakhstan, Bureau of National Statistics, KATO classifier of 18 September 2026: https://stat.gov.kz/
+Kazakhstan, borders of the districts from geoBoundaries, ODbL 1.0: https://github.com/wmgeolab/geoBoundaries
+Algeria, Office National des Statistiques, geographic code of 2021
+European Commission, Joint Research Centre, built-up land in 2020 (GHS-BUILT-S R2023A), to see where a town stands: https://data.jrc.ec.europa.eu/dataset/9f06f36f-4b11-47ec-abb0-4f8b7b1d72ea
+
+The rows are listed in .github/fixes-docs/ledgers/nine_countries_towns_v6x.jsonl.
+Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.

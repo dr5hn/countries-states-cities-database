@@ -163735,3 +163735,31 @@ All rows are listed in `.github/fixes-docs/ledgers/british_towns_v6x.jsonl`.
 **What stays for version 7.** The rows of the whole districts stay beside the new towns until then, because no row is removed between major versions. For 60 of the 75 towns, both rows have the same name. The kind tells them apart: the older row is mostly a `district`, an `area` or an `adm2`. Three outdated American rows, such as Salem in Wisconsin, stay too.
 
 All rows are listed in `.github/fixes-docs/ledgers/hidden_places_v6x.jsonl`.
+
+## 1,360 towns and municipalities in nine countries (nine_countries_towns_v6x)
+
+**1,360 towns and municipalities in nine countries are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ireland | 379 | built-up area | Abbeyknockmoy; Achill Sound; Adamstown; Allenwood; Annagassan |
+| New Zealand | 224 | Rural settlement; Small urban area; Medium urban area | Ahaura; Akaroa; Alexandra; Algies Bay; Allanton |
+| Uganda | 200 | city | Kasanje; Namungalwe; Kangulumira; Kasaali; Buwama |
+| Serbia | 150 | naselje | Borča; Kaluđerica; Leštane; Ripanj; Laćarak |
+| Denmark | 144 | by | Lund; Egebjerg; Højslev Stationsby; Stevnstrup; Østbirk |
+| Estonia | 109 | alevik; alev; linn | Adavere; Aegviidu; Ahja; Alu; Ambla |
+| Algeria | 97 | commune | Ahmed Rachedi; Ain Melouk; Attatba; Aïn Ben Khelil; Aïn El Arbaa |
+| Morocco | 35 | جماعة | Benguerir; Sidi Taibi; Sidi Bibi; M'diq; Temsia |
+| Kazakhstan | 22 | кент; қала | Akzhal; Alekseyevka; Alga; Arshaly; Dariya |
+
+**They come without a population for now.** 1,094 of them have their own Wikidata item, and together they carry 6,481 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 8 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** The Irish rows are the built-up areas of the census of 2022, and the New Zealand ones are its small and medium urban areas and rural settlements. 190 New Zealand places name their district, and the Danish towns name their municipality. In Serbia 129 places name their municipality or town. The other 21 lie in Belgrade's city municipalities, for which we have no row of our own yet, so they have no parent. 17 of the 22 Kazakh towns name their district or city.
+
+**How I checked them.** Names and kinds come from the lists of the statistics or mapping offices where those may be reused, and from GeoNames elsewhere. The points come from GeoNames. For 8 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. In Ireland, New Zealand, Estonia, Denmark, Serbia and Kazakhstan I tested every point against the border of its town, municipality or district, and each one lies inside. For Uganda, Algeria and Morocco I had no open border map, so I compared the points with the official list and the unit GeoNames files them under.
+
+**How the Wikidata links are proved.** 388 items carry the same official number. 568 have the same kind, name and GeoNames record, and 97 have the same kind and name and a point at the place itself. 41 I compared by hand. 266 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** The Danish towns around Copenhagen are not in this change, because they came in with their new region of 1 January 2027. Rural municipalities in Algeria and Morocco stay out where I found no proof of a town, and so do four towns in the new Algerian provinces: Oued Morra, Seggana, El Outaya and Sidi Djillali.
+
+All rows are listed in `.github/fixes-docs/ledgers/nine_countries_towns_v6x.jsonl`.
