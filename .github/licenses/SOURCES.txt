@@ -6702,3 +6702,43 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/japanese_towns_v6x.jsonl.
 Changes by CSC: choosing the places, using the English name and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+canadian_towns_v6x — 588 Canadian towns, villages and municipalities
+
+Publisher: Statistics Canada
+Dataset: Census subdivision boundary file, reference date 1 January 2025
+Source: https://geo.statcan.gc.ca/geo_wa/rest/services/2025/lcsd000a25s_e/MapServer/0 (downloaded 2026-10-10)
+Licence and terms: Statistics Canada Open Licence, https://www.statcan.gc.ca/en/terms-conditions/open-licence
+Credit: Adapted from Statistics Canada, Statistics Canada census subdivision boundary file, 2025, reference date 1 January 2025. This does not constitute an endorsement by Statistics Canada of this product
+Used for: names, numbers and kinds of the new places, and the check of their points
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: item numbers, translations and a few points
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/canadian_towns_v6x.jsonl.
+Changes by CSC: choosing the places, mapping the kind of place and linking the counties are our own work. The titles were compared with the registers of the provinces. None of the publishers endorses this database.
