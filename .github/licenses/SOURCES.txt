@@ -6895,3 +6895,57 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/australian_towns_v6x.jsonl.
 Changes by CSC: choosing the places, taking the middle of some localities, mapping the kind of place and linking the councils are our own work. None of the publishers endorses this database.
+
+british_towns_v6x — 1,123 British towns and villages
+
+Publisher: Ordnance Survey
+Dataset: OS Open Names
+Source: https://api.os.uk/downloads/v1/products/OpenNames/downloads?area=GB&format=CSV&redirect (downloaded 2026-12-15)
+Licence and terms: Open Government Licence v3.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Credit: Contains OS data © Crown copyright and database right 2026. Contains Royal Mail data © Royal Mail copyright and database right 2026. Contains National Statistics data © Crown copyright and database right 2026
+Used for: names, points and councils of the places in England, Scotland and Wales
+
+Publisher: Office for National Statistics
+Dataset: Towns and cities, characteristics of built-up areas, England and Wales, Census 2021
+Source: https://www.ons.gov.uk/file?uri=%2Fpeoplepopulationandcommunity%2Fhousing%2Fdatasets%2Ftownsandcitiescharacteristicsofbuiltupareasenglandandwalescensus2021%2F2021%2Ftownsandcitiescharacteristicsofbuiltupareasenglandandwalescensus2021.xlsx (downloaded 2026-12-14)
+Licence and terms: Open Government Licence v3.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Credit: Source: Office for National Statistics licensed under the Open Government Licence v3.0
+Used for: choosing the places and their kind
+
+Publisher: Northern Ireland Statistics and Research Agency
+Dataset: Settlement Development Limits 2015
+Source: https://www.nisra.gov.uk/files/nisra/publications/SDL15-ESRI_format.zip (downloaded 2026-10-11)
+Licence and terms: Open Government Licence v3.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Credit: Source: NISRA, www.nisra.gov.uk. Contains public sector information licensed under the Open Government Licence v3.0
+Used for: names and points of the places in Northern Ireland
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: item numbers and translations
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/british_towns_v6x.jsonl.
+Changes by CSC: choosing the places, turning the grid references into degrees, mapping the kind of place and linking the councils are our own work. None of the publishers endorses this database.
