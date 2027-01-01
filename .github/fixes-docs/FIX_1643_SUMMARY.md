@@ -163505,3 +163505,27 @@ All rows are listed in `.github/fixes-docs/ledgers/canadian_towns_v6x.jsonl`.
 **What is still missing.** Districts with fewer than 1,000 people that have no row are not in this package. Alto Trujillo, San Antonio in Mariscal Nieto and Santa Rosa de Loreto are not either, because I am not sure how to list them yet.
 
 All rows are listed in `.github/fixes-docs/ledgers/peruvian_districts_v6x.jsonl`.
+
+## 166 municipalities in seven Latin American countries (latin_american_towns_v6x)
+
+**166 municipalities in seven Latin American countries are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ecuador | 89 | cantón | El Carmen; Salitre; La Joya de los Sachas; Shushufindi; Baba; Mocache |
+| Chile | 32 | comuna | La Florida; Las Condes; Pudahuel; Estación Central; El Bosque; Recoleta |
+| Guatemala | 17 | municipio | La Democracia; La Blanca; Cabañas; El Chal; Fray Bartolomé de las Casas; Huité |
+| Dominican Republic | 14 | municipio | Los Alcarrizos; Villa Hermosa; Pedro Brand; Puñal; Consuelo; Villa La Mata |
+| Cuba | 5 | municipio | Calixto García; Guamá; Imías; Manuel Tames; Niceto Pérez |
+| Panama | 5 | distrito | Jirondai; Tierras Altas; Omar Torrijos Herrera; Santa Catalina o Calovébora; Santa Fe |
+| Nicaragua | 4 | municipio | El Coral; Rosita; San Francisco Libre; San Isidro |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 1,312 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the rows we already have.** In Chile, Guatemala, Cuba and Panama it is `municipality` with the local word. Ecuador, Nicaragua and the Dominican Republic have no such words in their other rows yet, so the new rows are typed like those.
+
+**How I checked them.** I only took a place when its Wikidata item says that it is this municipality today. The points come from GeoNames, and I compared them with the municipality GeoNames files them under and with the point of the item. For 2 places the GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. I had no open border map for these countries.
+
+**What is still missing.** I did not check every small municipality of the seven countries, so some may still have no row.
+
+All rows are listed in `.github/fixes-docs/ledgers/latin_american_towns_v6x.jsonl`.
