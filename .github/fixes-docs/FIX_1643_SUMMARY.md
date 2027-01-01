@@ -163646,3 +163646,92 @@ All rows are listed in `.github/fixes-docs/ledgers/australian_towns_v6x.jsonl`.
 **What is still missing.** Villages with fewer than 1,000 people that have no row are not in this package. Neither are those for which no count exists.
 
 All rows are listed in `.github/fixes-docs/ledgers/british_towns_v6x.jsonl`.
+
+## 332 places that were missing or hidden behind another row (hidden_places_v6x)
+
+**332 places that were missing or hidden behind another row are new**, and 38 older rows are corrected.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Nigeria | 84 | settlement | Abigi; Abua; Abudu; Achalla; Adikpo |
+| Pakistan | 66 | Municipal Committee; Town Committee; Municipal Corporation; city and others | Bahrain; Barikot; Bhiria Road; Chachro; Chaklala Cantonment |
+| South Africa | 47 | main place | Bergville; Bizana; Boshof; Burgersfort; Camperdown |
+| Mexico | 36 | municipio; localidad urbana | Acolman; Cuajinicuilapa; Cuichapa; Dzitbalché; Eldorado |
+| Thailand | 19 | เทศบาลตำบล; เทศบาลเมือง | Ban Phraek; Bang Pahan; Bang Pla Ma; Dan Makham Tia; Khok Pip |
+| India | 14 | municipality; municipal council; municipal corporation; municipal board and others | Arambagh; Barpeta; Betul; Bhiwani; Datia |
+| Turks and Caicos Islands | 9 | settlement | Balfour Town; Blue Hills; Bottle Creek; Cockburn Harbour; Cockburn Town |
+| Iran | 7 | city | Abbasabad; Ashtian; Faryab; Heris; Khalkhal |
+| South Korea | 7 | 읍 | Boseong; Cheongyang; Damyang; Hadong; Jangheung |
+| Yemen | 6 | city | Ash Shihr; Hajjah; Jiblah; Rada'; Tarim |
+| United States | 5 | census designated place; village | Bonadelle Ranchos; Broad Brook; Lexington; Madera Ranchos; Salem Lakes |
+| Angola | 5 | city | Cangamba; Capenda Camulemba; Chitado; Cuito Cuanavale; Mucusso |
+| Cambodia | 4 | city | Chhuk; Srae Ambel; Trapeang Prasat; Varin |
+| Mozambique | 3 | city | Alto Molócuè; Boane; Nhamatanda |
+| Uganda | 3 | city | Bukomansimbi; Kibuku; Oyam |
+| Morocco | 3 | جماعة | Driouch; Guelmim; Oulad Ayad |
+| Central African Republic | 2 | city | Berbérati; Mbaïki |
+| Papua New Guinea | 2 | city | Kundiawa; Wabag |
+| Senegal | 2 | city | Thiès; Tivaouane |
+| Bangladesh | 1 | পৌরসভা | Gopalganj |
+| Guinea | 1 | city | Kindia |
+| Tanzania | 1 | Halmashauri ya Mji | Kondoa |
+| Syria | 1 | city | Maarrat al-Nu'man |
+| Russia | 1 | село | Sobolevo |
+| Vietnam | 1 | phường | Sơn Tây |
+| Spain | 1 | municipio | Villaescusa, Cantabria |
+| Peru | 1 | ciudad | Virú |
+
+**They come without a population for now.** 199 of them have their own Wikidata item, and together they carry 1,073 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 33 places I found no local name I trust, so `native` is empty there.
+
+**Why they were missing.** 53 of them were hidden: a row of ours had the name, the point or the Wikidata item of the place, but stood for another one. In Mexico the row is the seat, and the municipality around it was missing. The nine places in the Turks and Caicos Islands are the first towns we list there. 75 towns were only listed as their whole district, such as Dehradun and Thiès. 138 are the seats of districts that we have, mostly in Nigeria and South Africa, and 66 are towns in Pakistan.
+
+**Where they hang.** All Nigerian places are linked to their local government area, and the seven Korean ones to their county. 43 of the 47 South African and 35 of the 66 Pakistani ones are linked to their district, because we have no row for the other districts yet.
+
+**How I checked them.** A Wikidata item counts when it carries the official number of the place (36), or when it is a settlement of that name with the same GeoNames record (77) or with its own point at the place (49). 133 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately. The Mexican points are the ones of the statistics office, the American ones come from the Census Bureau, and all others from GeoNames.
+
+**38 older rows are corrected, and they keep their ids.** 23 get another point, 6 another state, 8 another name and 12 another Wikidata item. East Windsor in Connecticut now has its own 11,190 people instead of the 4,069 of a village inside it, and Calzadas in Mexico has 713 instead of 3,388. Both counts are from 2020. 18 translations are replaced and 131 removed on the renamed rows, because they repeated the old name.
+
+| Id | Row | What changes | Why |
+|---|---|---|---|
+| 153646 | Bula Atumba, Angola | point | The old point lay in Bembe in Uíge. The population is the one of Bula Atumba in Bengo. |
+| 153648 | Muxima, Angola | point, state | The town is the seat of Quiçama in the new province of Icolo e Bengo. The old point was 48 km away. |
+| 157072 | Camucuio, Angola | point, Wikidata item | The old point lay in the municipality of Virei. The new one is in the middle of Camucuio. The old Wikidata item was a hospital in Germany. |
+| 29055 | Schwalmtal, Germany | point | The row is the municipality in Hesse. The old point lay in its neighbour Romrod. |
+| 154479 | Ziegenrück, Germany | point | The old point lay in the neighbouring municipality of Paska. |
+| 146186 | Balidat Ameur, Algeria | state | The town lies in Touggourt, far from Sidi Bel Abbès. Its point already lies there. |
+| 151407 | Guajares Los → Los Guájares, Spain | name | The name was turned round, as in an index. |
+| 43188 | Le Fleix, France | point | The old point lay in Saint-Avit-Saint-Nazaire, in the neighbouring department. |
+| 161838 | Le Controis-en-Sologne, France | point | The old point lay in the neighbouring commune of Fresnes. |
+| 49720 | Great Hanwood → Hanwood, United Kingdom | point, name | The village is called Hanwood. Great Hanwood is the parish around it. |
+| 51900 | Wigston Magna → Wigston, United Kingdom | point, name | The council and the Ordnance Survey call the town Wigston. Wigston Magna is its old name. |
+| 52368 | Tokonou, Guinea | state | Tokounou became a prefecture of its own in September 2026, and Tokonou is its seat. |
+| 57685 | Amreli, India | point | The row is the town. The old point was the one of the whole district, 11 km away. |
+| 133989 | Someshwar, India | point, Wikidata item | The town council of this name lies on the coast south of Mangaluru. The old point was on a village of the same name in Udupi, and so was the Wikidata item. I found no item for the town council. |
+| 134946 | Lamerd, Iran | point | The old point was 20 km from the town, and no place of this name lies there. |
+| 135029 | Saravan, Iran | point | The old point was 24 km from the town, and no place of this name lies there. |
+| 150880 | Shaft, Iran | point | The old point lay in Fuman county. The population is the one of the town of Shaft. |
+| 63468 | Higashiyamato, Japan | point | The old point lay in the neighbouring city of Higashimurayama. |
+| 63603 | Isumi, Japan | point | The old point lay in the sea. |
+| 165111 | Nishihara, Japan | point | The old point was on a place of the same name in Urasoe. |
+| 67187 | Oukaïmedene, Morocco | state | The commune belongs to Al Haouz province. Its point already lies there. |
+| 160080 | Jabor, Marshall Islands | point, Wikidata item | The row has the name of the town, but its point and its Wikidata item were those of the whole Jaluit Atoll, 12 km away. Its kind `adm1` stays for now, as on 14 other Marshallese rows, because a change of kind needs its own migration event. |
+| 68063 | Acolman de Netzahualcóyotl → Acolman de Nezahualcóyotl, Mexico | name, Wikidata item | The official name is spelt Nezahualcóyotl. The row is the seat and now has its own Wikidata item. |
+| 68755 | Calzadas, Mexico | point, population | The point and the population were those of Estero del Pantano, another place in the same municipality. Calzadas had 713 people in 2020. |
+| 70559 | Grajales, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 70816 | Huixcolotla, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 73919 | San Juan Quiahue → San Juan Quiahije, Mexico | name, Wikidata item | The official name is San Juan Quiahije. The row is the seat and now has its own Wikidata item. |
+| 74866 | Santiago → Ixmatlahuacan, Mexico | name, Wikidata item | The official name of the seat is Ixmatlahuacan. It now has its own Wikidata item. |
+| 75032 | Santo Tomás Tamazulapam → Santo Tomás Tamazulapan, Mexico | name, Wikidata item | The official name ends in n. The row is the seat and now has its own Wikidata item. |
+| 75754 | Totoltepec, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 149805 | Melchor Ocampo, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
+| 144224 | Magsaysay, Philippines | point | The old point lay in the neighbouring municipality of Bansalan. |
+| 145299 | San Pablo, Philippines | state | The municipality belongs to Isabela. Its point already lies there. |
+| 145488 | General Tinio, Philippines | point | The old point lay in the neighbouring city of Gapan. |
+| 85335 | Alipur Chatha, Pakistan | point | The old point was on Alipur in Muzaffargarh. Alipur Chatha lies near Wazirabad. |
+| 143005 | Boquerón Cabo Rojo → Boquerón, Puerto Rico | name | The name repeated the municipality Cabo Rojo, in which the place lies. |
+| 148590 | Halat Ammar, Saudi Arabia | state | The border town belongs to the Tabuk region. Its point already lies there. |
+| 115774 | East Windsor, United States | point, Wikidata item, population | The row is the town, but its point, its population and its Wikidata item were those of Broad Brook, a village inside it. The town had 11,190 people in 2020. |
+
+**What stays for version 7.** The rows of the whole districts stay beside the new towns until then, because no row is removed between major versions. For 60 of the 75 towns, both rows have the same name. The kind tells them apart: the older row is mostly a `district`, an `area` or an `adm2`. Three outdated American rows, such as Salem in Wisconsin, stay too.
+
+All rows are listed in `.github/fixes-docs/ledgers/hidden_places_v6x.jsonl`.
