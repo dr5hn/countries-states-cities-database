@@ -6662,3 +6662,43 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/eastern_towns_v6x.jsonl.
 Changes by CSC: choosing the places, using the English name where there is one and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+japanese_towns_v6x — 308 Japanese cities, towns and villages
+
+Publisher: Statistics Bureau of Japan / e-Stat
+Dataset: Standard area codes, list of 9 October 2026
+Source: https://www.e-stat.go.jp/municipalities/cities/areacode (downloaded 2026-10-09)
+Licence and terms: Government of Japan Standard Terms of Use 2.0, compatible with CC BY 4.0, https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Statistics Bureau of Japan / e-Stat
+Used for: official names, numbers, kinds and prefectures of the new municipalities and the corrected Japanese names
+
+Publisher: Statistics Bureau of Japan / e-Stat
+Dataset: Census of 2020, borders of the census areas
+Source: https://www.e-stat.go.jp/gis/statmap-search (downloaded 2026-10-09)
+Licence and terms: Government of Japan Standard Terms of Use 2.0, compatible with CC BY 4.0, https://www.e-stat.go.jp/terms-of-use
+Credit: Source: Statistics Bureau of Japan / e-Stat
+Used for: checking that each point lies in its own municipality; no border is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: item numbers and translations
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/japanese_towns_v6x.jsonl.
+Changes by CSC: choosing the places, using the English name and mapping the kinds of place are our own work. None of the publishers endorses this database.

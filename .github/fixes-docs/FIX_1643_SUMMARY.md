@@ -163352,3 +163352,78 @@ All rows are listed in `.github/fixes-docs/ledgers/northern_towns_v6x.jsonl`.
 **What is still missing.** Slovak and Croatian municipalities with fewer than 1,000 people that have no row are not in this package. Neither are the city districts of Bratislava and Košice that we do not have, or about 100 Polish rural municipalities around a town of the same name. In the Bulgarian province of Shumen the towns Kaolinovo, Kaspichan, Novi Pazar, Smyadovo, Varbitsa and Veliki Preslav are new, but the municipalities of the same names still have no row. So these towns and Pliska, which lies in Kaspichan, have no `parent_id` yet.
 
 All rows are listed in `.github/fixes-docs/ledgers/eastern_towns_v6x.jsonl`.
+
+## 308 Japanese cities, towns and villages (japanese_towns_v6x)
+
+**308 Japanese municipalities are new**, 2 cities, 232 towns and 74 villages. None of them had a row. 27 of them have fewer than 1,000 people. **5 rows have their right name**, with the same ids as before.
+
+| Prefecture | New rows | Names |
+|---|---|---|
+| Hokkaidō | 41 | Betsukai; Mori; Higashikagura; Tōyako; Higashikawa; Yūbetsu; Esashi, Hokkaido (Sōya); Esashi, Hokkaido (Hiyama); Nanporo; Takasu; Ashoro; Haboro; Shintotsukawa; Hiroo; Ikeda; Matsumae; Biratori; Rausu; Tsubetsu; Ōmu; Shiriuchi; Samani; Toyoura; Okoppe; Assabu; Hamatonbetsu; Shimokawa; Shinshinotsu; Aibetsu; Takinoue; Minamifurano; Horonobe; Chippubetsu; Rikubetsu; Kimobetsu; Shakotan; Urausu; Hokuryū; Shimamaki; Kamoenai; Otoineppu |
+| Aomori | 14 | Nanbu; Tōhoku; Gonohe; Shichinohe; Hashikami; Rokunohe; Rokkasho; Sannohe; Ajigasawa; Higashidōri; Sotogahama; Yokohama; Shingō; Kazamaura |
+| Iwate | 10 | Shiwa; Iwate; Iwaizumi; Kuzumaki; Kunohe; Nishiwaga; Sumita; Noda; Tanohata; Fudai |
+| Miyagi | 8 | Shibata; Taiwa; Kami; Shichigahama; Yamamoto; Zaō; Ōsato; Shikama |
+| Akita | 3 | Happō; Hachirōgata; Ōgata |
+| Yamagata | 8 | Kawanishi; Nakayama; Mogami; Ōe; Mikawa; Mamurogawa; Tozawa; Ōkura |
+| Fukushima | 28 | Aizubange; Minamiaizu; Tanagura; Kawamata; Kōri; Ono; Ōtama; Asakawa; Hirata; Hirono; Yamatsuri; Shimogō; Nakajima; Furudono; Naraha; Yanaizu; Yugawa; Samegawa; Kitashiobara; Kawauchi; Kaneyama; Mishima; Iitate; Shōwa; Ōkuma; Hinoemata; Katsurao; Futaba |
+| Ibaraki | 2 | Tone; Miho |
+| Tochigi | 3 | Nogi; Ichikai; Shioya |
+| Gunma | 6 | Ōra; Yoshioka; Higashiagatsuma; Shōwa; Naganohara; Katashina |
+| Saitama | 10 | Ina; Miyashiro; Kamisato; Yoshimi; Hatoyama; Kamikawa; Misato, Saitama (town); Tokigawa; Nagatoro; Higashichichibu |
+| Chiba | 2 | Yokoshibahikari; Tōnoshō |
+| Tokyo | 8 | Mizuho; Hinode; Ogasawara; Miyake; Hinohara; To-shima; Mikurajima; Aogashima |
+| Kanagawa | 4 | Samukawa; Aikawa; Ōi; Kiyokawa |
+| Niigata | 3 | Seirō; Tsunan; Awashimaura |
+| Toyama | 1 | Tateyama |
+| Ishikawa | 4 | Uchinada; Noto; Hōdatsushimizu; Kawakita |
+| Fukui | 2 | Takahama; Ikeda |
+| Yamanashi | 6 | Fujikawa; Oshino; Nishikatsura; Dōshi; Kosuge; Tabayama |
+| Nagano | 1 | Koumi |
+| Gifu | 8 | Ikeda; Ibigawa; Anpachi; Yaotsu; Kawabe; Wanouchi; Shirakawa, Gifu (town); Shirakawa, Gifu (village) |
+| Aichi | 6 | Higashiura; Tōgō; Agui; Shitara; Tōei; Toyone |
+| Mie | 9 | Meiwa; Kawagoe; Tamaki; Kihoku; Taki; Asahi; Ōdai; Watarai; Kisosaki |
+| Shiga | 4 | Aishō; Ryūō; Toyosato; Kōra |
+| Kyōto | 5 | Seika; Kumiyama; Ujitawara; Wazuka; Minamiyamashiro |
+| Ōsaka | 4 | Kumatori; Shimamoto; Tadaoka; Kanan |
+| Hyōgo | 4 | Harima; Inagawa; Kami; Kamikawa |
+| Nara | 9 | Ōji; Kawai; Totsukawa; Mitsue; Tenkawa; Shimokitayama; Kurotaki; Kamikitayama; Nosegawa |
+| Wakayama | 4 | Nachikatsuura; Hidaka; Mihama; Kitayama |
+| Tottori | 9 | Kotoura; Yurihama; Iwami; Hōki; Nanbu; Chizu; Misasa; Hiezu; Kōfu |
+| Shimane | 6 | Ōnan; Tsuwano; Yoshika; Misato; Nishinoshima; Chibu |
+| Okayama | 7 | Hayashima; Kagamino; Satoshō; Shōō; Nagi; Nishiawakura; Shinjō |
+| Hiroshima | 4 | Kaita; Kitahiroshima; Sera; Ōsakikamijima |
+| Yamaguchi | 3 | Suō-Ōshima; Hirao; Abu |
+| Tokushima | 8 | Kitajima; Matsushige; Itano; Kamiita; Tsurugi; Naka; Kamiyama; Mugi |
+| Kagawa | 3 | Mannō; Kotohira; Naoshima |
+| Ehime | 2 | Kamijima; Matsuno |
+| Kōchi | 1 | Kami |
+| Fukuoka | 7 | Nakagawa; Kasuya; Shime; Okagaki; Itoda; Kōge; Kotake |
+| Saga | 2 | Kiyama; Genkai |
+| Nagasaki | 2 | Shin-Kamigotō; Saza |
+| Kumamoto | 11 | Kikuyō; Ashikita; Nishiki; Kōsa; Minamiaso; Nagomi; Minamioguni; Yunomae; Yamae; Kuma; Itsuki |
+| Ōita | 1 | Himeshima |
+| Miyazaki | 6 | Takachiho; Misato; Gokase; Shiiba; Morotsuka; Nishimera |
+| Kagoshima | 10 | Satsuma; Nagashima; Yūsui; Kinkō; Kikai; Amagi; Minamitane; Yamato; Toshima; Mishima |
+| Okinawa | 9 | Motobu; Kumejima; Taketomi; Higashi; Zamami; Tokashiki; Aguni; Kitadaitō; Tonaki |
+
+**The corrected names.**
+
+| Row | Was | Is now | Why |
+|---|---|---|---|
+| 63724 Akō | Kariya (刈谷) | Akō (赤穂市) | Kariya is a quarter of the city; the row's people and Wikidata item are those of Akō |
+| 64038 Bihoro | Motomachi (元町) | Bihoro (美幌町) | Motomachi is a quarter of the town; the row's people and Wikidata item are those of Bihoro |
+| 64182 Nagayo | Obita (帯田) | Nagayo (長与町) | Obita is a quarter of the town; the row's people and Wikidata item are those of Nagayo |
+| 64289 Tamba-Sasayama | Sasayama-shi (篠山市) | Tamba-Sasayama (丹波篠山市) | The city took this name on 1 May 2019 |
+| 64310 Shibetsu | Shibetsu (士別市) | Shibetsu (標津町) | The row lies in the town of Shibetsu, but carried the Japanese name of the city of Shibetsu |
+
+In these 5 rows 55 translations are replaced and 21 removed, because they repeated the old name. Where a language is missing, please fall back to `name`.
+
+**The new places come without a population for now.** Each new row has its own Wikidata item, and together they carry 4,566 translations.
+
+**The kind follows the official title.** A 市 is `city`, a 町 is `town` and a 村 is `village`, with the Japanese word in `type_local`. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**How I checked them.** Names, numbers and kinds come from the official list of 9 October 2026, and every Wikidata item carries the same official number. Every new point lies inside its own municipality on the census map of 2020.
+
+**What is still missing.** The wards of the big cities that we do not have are not in this package. The municipalities we already have were only compared by name.
+
+All rows are listed in `.github/fixes-docs/ledgers/japanese_towns_v6x.jsonl`.
