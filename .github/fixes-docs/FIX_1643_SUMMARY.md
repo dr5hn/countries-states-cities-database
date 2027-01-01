@@ -163585,7 +163585,7 @@ All rows are listed in `.github/fixes-docs/ledgers/latin_american_towns_v6x.json
 
 **They come without a population for now.** 490 of them have their own Wikidata item, and together they carry 3,256 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
 
-**The kind is the legal one.** `type_local` holds the word of the Census Bureau: city, town, village, borough or census designated place. A place inside a town or township that has its own row is one level lower and names that row in `parent_id`, which is so for 117 places.
+**The kind is the legal one.** `type_local` holds the word of the Census Bureau: city, town, village, borough or census designated place. A village or census designated place that lies wholly inside one town or township with its own row is one level lower and names that row in `parent_id`, which is so for 118 places. One that crosses such a border, such as Seabrook Beach or Sardinia, has no parent. Most older rows follow the same rule.
 
 **67 names carry an addition, mostly their county.** Where the state already has a place of the same name, the new row says which one it is, as in Live Oak, Sutter County. `native` always holds the plain name.
 
