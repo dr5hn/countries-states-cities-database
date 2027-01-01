@@ -6742,3 +6742,29 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/canadian_towns_v6x.jsonl.
 Changes by CSC: choosing the places, mapping the kind of place and linking the counties are our own work. The titles were compared with the registers of the provinces. None of the publishers endorses this database.
+
+peruvian_districts_v6x — 1,240 Peruvian districts
+
+Publisher: Instituto Nacional de Estadística e Informática (INEI), Peru
+Dataset: Códigos de Ubicación Geográfica (UBIGEO), 1,891 districts, 2022
+Source: https://www.datosabiertos.gob.pe/sites/default/files/UBIGEO%202022_1891%20distritos.xlsx (downloaded 2026-10-10)
+Licence and terms: Open Data Commons Open Database License (ODbL), named on the dataset page of the Peruvian open data portal, http://opendefinition.org/licenses/odc-odbl/
+Credit: Fuente: INEI, UBIGEO 2022, Plataforma Nacional de Datos Abiertos
+Used for: names, numbers, provinces and regions of the new districts
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: item numbers and translations, and the points of 41 places
+
+The rows are listed in .github/fixes-docs/ledgers/peruvian_districts_v6x.jsonl.
+INEI's district map was only used to check the points; nothing of it is copied. Changes by CSC: choosing the districts, writing the names with their accents and mapping the kind of place are our own work. None of the publishers endorses this database.

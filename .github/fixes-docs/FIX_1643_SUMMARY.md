@@ -163460,3 +163460,48 @@ All rows are listed in `.github/fixes-docs/ledgers/japanese_towns_v6x.jsonl`.
 **What is still missing.** Rural municipalities, townships and counties that have no row are not in this package, and neither are places with 1,000 people or fewer.
 
 All rows are listed in `.github/fixes-docs/ledgers/canadian_towns_v6x.jsonl`.
+
+## 1,240 Peruvian districts (peruvian_districts_v6x)
+
+**1,240 Peruvian districts are new**, and none of them had a row. 27 of them are districts of the city of Lima, such as San Juan de Lurigancho, San Martín de Porres, Ate, Comas and Carabayllo.
+
+| Region | New rows | The biggest |
+|---|---|---|
+| Amazonas | 48 | Imaza; Bagua; Río Santiago; Nieva |
+| Apurímac | 59 | San Jerónimo; Challhuahuacho; Curahuasi; Tamburco |
+| Arequipa | 61 | Cerro Colorado; Paucarpata; Cayma; Socabaya |
+| Ayacucho | 82 | San Juan Bautista; Carmen Alto; Andrés Avelino Cáceres Dorregaray; Jesús Nazareno |
+| Cajamarca | 110 | Los Baños del Inca; Cutervo; Cachachi; Pedro Gálvez |
+| Callao | 5 | Ventanilla; Bellavista; La Perla; Mi Perú |
+| Cusco | 86 | San Sebastián; San Jerónimo; Wanchaq; Pichari |
+| Huancavelica | 63 | Lircay; Ascensión; Yauli; Acoria |
+| Huánuco | 66 | Amarilis; Pillco Marca; José Crespo y Castillo; Santa María del Valle |
+| Ica | 29 | Pueblo Nuevo, Chincha; Parcona; La Tinguiña; Sunampe |
+| Junín | 79 | El Tambo; Pichanaqui; Río Negro; Huancán |
+| La Libertad | 58 | La Esperanza; El Porvenir; Huanchaco; Victor Larco Herrera |
+| Lambayeque | 17 | José Leonardo Ortiz; La Victoria; Tumán; Pomalca |
+| Lima | 38 | Aucallama; Santa Eulalia; Asia; Cerro Azul |
+| Loreto | 32 | San Juan Bautista; Napo; Balsapuerto; Sarayacu |
+| Madre de Dios | 8 | Las Piedras; Inambari; Huepetuhe; Laberinto |
+| Moquegua | 8 | El Algarrobal; Samegua; Omate; Ichuña |
+| Municipalidad Metropolitana de Lima | 27 | San Juan de Lurigancho; San Martín de Porres; Ate; Comas |
+| Pasco | 23 | Yanacancha; Santa Ana de Tusi; Puerto Bermúdez; Constitución |
+| Piura | 42 | Veintiséis de Octubre; Castilla; La Arena; Bellavista |
+| Puno | 92 | San Miguel; Acora; Zepita; Asillo |
+| San Martín | 58 | Morales; Nueva Cajamarca; Elías Soplín Vargas; Campanilla |
+| Tacna | 12 | Coronel Gregorio Albarracín Lanchipa; Alto de la Alianza; Ciudad Nueva; Pocollay |
+| Tumbes | 8 | Corrales; La Cruz; Canoas de Punta Sal; San Jacinto |
+| Ucayali | 14 | Yarinacocha; Manantay; Irazola; Iparia |
+| Áncash | 115 | Nuevo Chimbote; Independencia; Casma; Santa |
+
+**They come without a population for now.** Each has its own Wikidata item. Together they carry 5,797 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the official title.** Each row is a distrito, so its type is `municipality` and it is linked to its province. The districts of Lima and Callao stand directly under their region, as the ones we already had.
+
+**A district and a province can share a name.** Some older rows describe a whole province, such as Casma Province, and they stay. Casma, its main district, is new. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**How I checked them.** Names and numbers come from the official list of INEI. Hardly any Wikidata item of a Peruvian district carries that number. So I took an item only when it is a district of Peru today, has the same name, and either its GeoNames unit has the official number or its own point lies inside the district. Every new point lies inside its own district on the official map. For 24 places the GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. For 17 more places it lay outside the district or farther from the official seat, so those points come from Wikidata too. Three items carry a slightly different name, San Pedro de Saño, Mariscal Gamarra and Unión Asháninca, and I checked those by hand. For Marcapata and Tigre the open sources put the capital 9 and 12 km away from where the statistics office has it, and I kept the open ones.
+
+**What is still missing.** Districts with fewer than 1,000 people that have no row are not in this package. Alto Trujillo, San Antonio in Mariscal Nieto and Santa Rosa de Loreto are not either, because I am not sure how to list them yet.
+
+All rows are listed in `.github/fixes-docs/ledgers/peruvian_districts_v6x.jsonl`.
