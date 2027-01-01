@@ -163681,7 +163681,7 @@ All rows are listed in `.github/fixes-docs/ledgers/british_towns_v6x.jsonl`.
 | Spain | 1 | municipio | Villaescusa, Cantabria |
 | Peru | 1 | ciudad | Virú |
 
-**They come without a population for now.** 199 of them have their own Wikidata item, and together they carry 1,074 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 33 places I found no local name I trust, so `native` is empty there.
+**They come without a population for now.** 199 of them have their own Wikidata item, and together they carry 1,073 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 33 places I found no local name I trust, so `native` is empty there.
 
 **Why they were missing.** 53 of them were hidden: a row of ours had the name, the point or the Wikidata item of the place, but stood for another one. In Mexico the row is the seat, and the municipality around it was missing. The nine places in the Turks and Caicos Islands are the first towns we list there. 75 towns were only listed as their whole district, such as Dehradun and Thiès. 138 are the seats of districts that we have, mostly in Nigeria and South Africa, and 66 are towns in Pakistan.
 
@@ -163689,7 +163689,7 @@ All rows are listed in `.github/fixes-docs/ledgers/british_towns_v6x.jsonl`.
 
 **How I checked them.** A Wikidata item counts when it carries the official number of the place (36), or when it is a settlement of that name with the same GeoNames record (77) or with its own point at the place (49). 133 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately. The Mexican points are the ones of the statistics office, the American ones come from the Census Bureau, and all others from GeoNames.
 
-**38 older rows are corrected, and they keep their ids.** 23 get another point, 6 another state, 8 another name and 11 another Wikidata item. East Windsor in Connecticut now has its own 11,190 people instead of the 4,069 of a village inside it, and Calzadas in Mexico has 713 instead of 3,388. Both counts are from 2020. 18 translations are replaced and 131 removed on the renamed rows, because they repeated the old name.
+**38 older rows are corrected, and they keep their ids.** 23 get another point, 6 another state, 8 another name and 12 another Wikidata item. East Windsor in Connecticut now has its own 11,190 people instead of the 4,069 of a village inside it, and Calzadas in Mexico has 713 instead of 3,388. Both counts are from 2020. 18 translations are replaced and 131 removed on the renamed rows, because they repeated the old name.
 
 | Id | Row | What changes | Why |
 |---|---|---|---|
@@ -163714,7 +163714,7 @@ All rows are listed in `.github/fixes-docs/ledgers/british_towns_v6x.jsonl`.
 | 63603 | Isumi, Japan | point | The old point lay in the sea. |
 | 165111 | Nishihara, Japan | point | The old point was on a place of the same name in Urasoe. |
 | 67187 | Oukaïmedene, Morocco | state | The commune belongs to Al Haouz province. Its point already lies there. |
-| 160080 | Jabor, Marshall Islands | point | The row is the town. The old point was the one of the whole Jaluit Atoll, 12 km away. |
+| 160080 | Jabor, Marshall Islands | point, Wikidata item | The row has the name of the town, but its point and its Wikidata item were those of the whole Jaluit Atoll, 12 km away. Its kind `adm1` stays for now, as on 14 other Marshallese rows, because a change of kind needs its own migration event. |
 | 68063 | Acolman de Netzahualcóyotl → Acolman de Nezahualcóyotl, Mexico | name, Wikidata item | The official name is spelt Nezahualcóyotl. The row is the seat and now has its own Wikidata item. |
 | 68755 | Calzadas, Mexico | point, population | The point and the population were those of Estero del Pantano, another place in the same municipality. Calzadas had 713 people in 2020. |
 | 70559 | Grajales, Mexico | Wikidata item | The row is the municipal seat, but it carried the Wikidata item of the whole municipality. It now has its own item. |
