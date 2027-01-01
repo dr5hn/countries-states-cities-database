@@ -162940,7 +162940,7 @@ Austria:
 | Upper Austria | 122 | Wilhering; Lengau; Mauthausen; Helpfau-Uttendorf; Sankt Pantaleon; Aigen-Schlägl |
 | Vorarlberg | 1 | Zwischenwasser |
 
-**They come without a population for now.** Each has its own Wikidata item, and together they carry 9,764 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 9,733 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
 
 **The village and the municipality can now be two rows.** In 166 of the new municipalities we already had a village or an old part. Rapperswil is a part of Rapperswil-Jona, for example, and both are here. If your app finds the nearest city by its point, it can now return one of the new rows.
 
