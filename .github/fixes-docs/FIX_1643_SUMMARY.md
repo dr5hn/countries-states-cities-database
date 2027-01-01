@@ -163345,10 +163345,10 @@ All rows are listed in `.github/fixes-docs/ledgers/northern_towns_v6x.jsonl`.
 
 **The municipality and one of its villages can now be two rows.** Almere Stad stays, for example, and Almere, its municipality, is new. If your app finds the nearest city by its point, it can now return one of the new rows.
 
-**The kind follows the official title.** A Slovak mesto, a Croatian grad and a Bulgarian град are `city`. A Slovak obec, a Croatian općina, a Dutch gemeente, a Polish gmina and a Bulgarian община are `municipality`. The local word stands in `type_local`. Slovak and Polish rows are linked to their district.
+**The kind follows the official title.** A Slovak mesto, a Croatian grad and a Bulgarian град are `city`. A Slovak obec, a Croatian općina, a Dutch gemeente, a Polish gmina and a Bulgarian община are `municipality`. The local word stands in `type_local`. Slovak and Polish rows are linked to their district, and 19 Bulgarian towns to their municipality through `parent_id`.
 
 **How I checked them.** Names and numbers come from the official lists of the five countries. The Wikidata item of every Slovak and Dutch place, of every Bulgarian town and of 45 Polish municipalities carries the same official number. The item of Głowaczów still has the number from before it became a town, and the one of Szczawa, a new municipality, has none yet, so I compared their county and name. Croatia has no such number there, so I compared the class, the county and the name, and for Drenje the GeoNames record instead of the county. Every new point lies inside the official border of its own municipality.
 
-**What is still missing.** Slovak and Croatian municipalities with fewer than 1,000 people that have no row are not in this package. Neither are the city districts of Bratislava and Košice that we do not have, or about 100 Polish rural municipalities around a town of the same name.
+**What is still missing.** Slovak and Croatian municipalities with fewer than 1,000 people that have no row are not in this package. Neither are the city districts of Bratislava and Košice that we do not have, or about 100 Polish rural municipalities around a town of the same name. In the Bulgarian province of Shumen the towns Kaolinovo, Kaspichan, Novi Pazar, Smyadovo, Varbitsa and Veliki Preslav are new, but the municipalities of the same names still have no row. So these towns and Pliska, which lies in Kaspichan, have no `parent_id` yet.
 
 All rows are listed in `.github/fixes-docs/ledgers/eastern_towns_v6x.jsonl`.
