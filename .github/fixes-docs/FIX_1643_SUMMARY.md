@@ -162856,3 +162856,41 @@ The rows of the old municipalities stay until version 7, so Reconvilier and Clai
 **What I checked.** Every moved Danish place lies inside one of the two old regions, and every new Danish town inside its municipality. Each merged municipality has its point inside one of the municipalities it was made from. I couldn't open the French decree and order themselves, so those names come from press reports. The small island of Christiansø belongs to no Danish municipality. Statistics Denmark counts it in the new region, so I moved it too.
 
 All rows are listed in `.github/fixes-docs/ledgers/new_year_2027_v6x.jsonl`.
+
+## 738 German towns with their population, 347 links and 12 names (german_towns_v6x)
+
+**738 German towns and municipalities are new.** They are the ones with 1,000 people or more in the official register that had no row here, apart from 20 I am not sure about. Weyhe, Isernhagen and Bad Krozingen are the biggest.
+
+| State | New rows | The biggest |
+|---|---|---|
+| Baden-Württemberg | 98 | Bad Krozingen, Pfinztal, Blaustein, Karlsbad, Kernen, Remshalden |
+| Bavaria | 186 | Eckental, Elchingen, Kösching, Adelsdorf (Erlangen-Höchstadt), Karlstein am Main, Großmehring |
+| Brandenburg | 54 | Panketal, Mühlenbecker Land, Fredersdorf-Vogelsdorf, Oberkrämer, Schwielowsee, Schorfheide |
+| Hessen | 90 | Hainburg, Freigericht, Mühltal, Wettenberg, Schöneck, Dautphetal |
+| Lower Saxony | 61 | Weyhe, Isernhagen, Westoverledingen, Rhauderfehn, Saterland, Rosengarten |
+| Mecklenburg-Vorpommern | 39 | Sanitz, Satow, Stavenhagen, Feldberger Seenlandschaft, Schönberg, Loitz (Vorpommern-Greifswald) |
+| North Rhine-Westphalia | 16 | Neunkirchen-Seelscheid, Windeck, Swisttal, Reichshof, Herzebrock-Clarholz, Borchen |
+| Rhineland-Palatinate | 44 | Herxheim bei Landau/Pfalz, Grafschaft, Römerberg, Saulheim, Neustadt (Wied), Buchholz (Westerwald) |
+| Saarland | 2 | Rehlingen-Siersburg, Mandelbachtal |
+| Saxony | 47 | Lauta, Lichtenau, Sehmatal, Bobritzsch-Hilbersdorf, Bad Gottleuba-Berggießhübel, Arnsdorf |
+| Saxony-Anhalt | 30 | Sülzetal, Elsteraue, Elbe-Parey, Falkenstein, Diesdorf (Altmarkkreis Salzwedel), Am Großen Bruch |
+| Schleswig-Holstein | 38 | Ammersbek, Schönberg (Holstein), Marne, Aumühle, Schwedeneck, Steinburg |
+| Thuringia | 33 | Geratal, Föritztal, Grammetal, Unstrut-Hainich, Wutha-Farnroda, Ilmtal-Weinstraße |
+
+**Each has its official count of 31 December 2025.** It comes from the same register and covers the whole municipality, so `population_year` is 2025. Each town has its own Wikidata item, and together they carry 10,427 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. 72 names carry an addition in brackets, mostly the district, because another place in the same state has the same name or because the official name has it.
+
+**The village and the municipality can now be two rows.** Klingenstein is a part of Blaustein, for example, and both are here. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**34 German villages lose a number that was not theirs.** They share their name and state with one of the new towns, which stands somewhere else. In 33 of them the number fits the town and not the village. The number of Pöhl is higher than that of the whole municipality around it, and I could not find out whose it was. The biggest numbers were Adelsdorf (23481, 7,245), Pöhl (28414, 7,095), Reichertshausen (28548, 5,200), Eckersdorf (24850, 5,064), Loitz (27140, 4,254) and Lichtenau (27077, 3,741). The field is empty now, because an empty field is better than the number of another place. The village itself stays, with its id and its point. 6 more villages with such a name keep their number, because I could not tell whose it is, and Leiferde (27018) keeps its own.
+
+**347 German rows have the right Wikidata link.** 80 of them had none. The others mostly pointed to a copy made in bulk, without an article or a register number. The new link is the entry that carries the municipality's own register number.
+
+**Ten German names are corrected.** Alterhofen is now Aiterhofen (23618). Boll is now Bad Boll (24223). Chostlarn is now Kößlarn (24536). Fraueneuharting is now Frauenneuharting (25228). Goel is now Göhl (25527). Haldensleben I is now Haldensleben (25846). Heinböckel is now Heinbockel (26012). Luftkurort Arendsee is now Arendsee (27168). Ostseebad Zinnowitz is now Zinnowitz (28175). Röhrsen is now Rohrsen (28783). The ids stay the same, so match on the id and not on the old name.
+
+**Two towns added on 30 December now have their present name.** Jalalabad in Shahjahanpur district, India (231271), is now Parashurampuri, as the state notified on 6 July 2026. Soledad in Anzoátegui, Venezuela (231327), is now Ciudad Orinoco, the name in the state law of 2022. India's official directory still had the old name on 24 December 2026.
+
+**How I checked them.** The names, kinds and districts come from the register of 30 September 2026. Every new point lies inside the town's own official border of 1 January 2026. 44 rows we already had lie inside those borders. I looked at each one, and none is the same municipality.
+
+**What is still missing.** Germany has about 3,600 more municipalities with fewer than 1,000 people that have no row. The 20 bigger ones I left out may already be here under another name or at a wrong point.
+
+All rows are listed in `.github/fixes-docs/ledgers/german_towns_v6x.jsonl`.

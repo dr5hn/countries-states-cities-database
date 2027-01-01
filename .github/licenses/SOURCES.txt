@@ -6325,3 +6325,47 @@ Algeria, Law 26-06 of 4 April 2026 (municipalities of the new provinces): https:
 
 The rows are listed in .github/fixes-docs/ledgers/new_year_2027_v6x.jsonl.
 Changes by CSC: matching the changes to our rows, choosing the points and linking districts and municipalities are our own work. None of the publishers endorses this database.
+
+german_towns_v6x — 738 German towns, 347 links and 12 names
+
+Publisher: Statistisches Bundesamt (Destatis)
+Dataset: Gemeindeverzeichnis GV-ISys, GV100AD, territorial edition 30 September 2026
+Source: https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html (downloaded 2026-10-08)
+Licence and terms: dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0
+Credit: Source: Statistisches Bundesamt (Destatis), Gemeindeverzeichnis GV-ISys, GV100AD, territorial edition 30 September 2026; population at 31 December 2025, on the census 2022 basis; dl-de/by-2-0; data changed
+Used for: number, name, kind and district of each new town, and its population, copied unchanged and matched by the register number. population_year is 2025.
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: points of the new towns
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, read on 30 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-30)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, translations and a few points
+
+Publisher: Bundesamt für Kartographie und Geodäsie (BKG)
+Dataset: Verwaltungsgebiete 1:250 000 (VG250), 1 January 2026
+Source: https://daten.gdz.bkg.bund.de/produkte/vg/vg250_ebenen_0101/aktuell/vg250_01-01.utm32s.gpkg.ebenen.zip (downloaded 2026-10-09)
+Licence and terms: dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0
+Credit: © GeoBasis-DE / BKG (2026), dl-de/by-2-0
+Used for: checking that each point lies in its own municipality; no border or point is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+Official acts, used only for the present name of two towns, not copied:
+Government of Uttar Pradesh, notification 1316/IX-2-2026-E-1922059 of 6 July 2026: https://egazette.servantsofknowledge.in/details/in.gazette.uttarpradesh_extraordinary.2026-07-06.c_202607281609132312/
+State of Anzoátegui, amended law on territorial division, 2022: https://consultoria.anzoategui.gob.ve/wp-content/uploads/2024/03/ReformaParcialLeydeDivisionPoliticoTerritorialdelEstadoAnzoategui.pdf
+
+The rows are listed in .github/fixes-docs/ledgers/german_towns_v6x.jsonl.
+Changes by CSC: choosing the towns, writing out short forms in the official names, adding a district where two names clash and mapping the kinds of place are our own work. None of the publishers endorses this database.
