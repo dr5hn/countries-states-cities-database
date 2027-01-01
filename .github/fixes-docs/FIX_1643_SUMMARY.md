@@ -163880,3 +163880,57 @@ All rows are listed in `.github/fixes-docs/ledgers/fourteen_countries_towns_v6x.
 **What is left out on purpose.** Thai municipalities stay out where I found no safe point. Rural townships in South Korea stay out too. So does the Korean town of Daesan, because row 65516 already is that town under the name of its seat village. The rows only say where a town is, not who controls it.
 
 All rows are listed in `.github/fixes-docs/ledgers/thai_korean_towns_v6x.jsonl`.
+
+## 1,896 towns in 31 countries of Africa, Asia, Latin America and the Pacific (thirtyone_countries_towns_v6x)
+
+**1,896 towns in 31 countries of Africa, Asia, Latin America and the Pacific are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Angola | 321 | town | Calumbo; Humbe; Gombe; Mabubas; Cage Mazumbo |
+| Mongolia | 279 | seat of a district; town | Nalaikh; Tosontsengel; Bor-Öndör; Sharyngol; Khongor |
+| Afghanistan | 181 | seat of a district; town | Yangi Qala; Farkhar; Anar Dara; Tagab; 'Aliabad |
+| Bolivia | 173 | town | Mecapaca; Puerto Suárez; San Ignacio de Moxos; Uncía; Desaguadero |
+| Myanmar | 139 | town | Mong Yang; Thanbyuzayat; Tedim; Namtu; Indaw |
+| El Salvador | 105 | town | San Francisco Morazán; Agua Caliente; Apaneca; Arambala; Arcatao |
+| Paraguay | 88 | town | Ñumi; Paso de Patria; Primero de Marzo; Cambyretá; Nueva Londres |
+| North Korea | 74 | town | Kyonghung; Songwon; Samjiyon; Sindo; Changjin |
+| Togo | 66 | town | Blitta-Gare; Guérin-Kouka; Afagnan; Adeta; Tohoun |
+| Venezuela | 48 | seat of a district | Pampán; Libertad; San Antonio; Zea; Abejales |
+| Papua New Guinea | 48 | town | Ambunti; Namatanai; Olsobip; Ihu; Wakunai |
+| Laos | 42 | town | Lak Sao; Muang Nan; Hongsa; Boun Neua; Nambak |
+| Tunisia | 38 | town | Meknassy; El Guetar; Souk Lahad; Mdhila; Enfidha |
+| Sudan | 32 | town | Buram; Kas; Shia'ria; Tulus; Abu Hamad |
+| Somalia | 30 | town | Balanbale; Buuhoodle; Afmadow; Awdheegle; Badhaadhe |
+| Eritrea | 23 | town | Afabet; Debarwa; Areza; Adi Quala; Adi Tekelezan |
+| Ghana | 22 | town | Achiase; Asokore Mampong; Binduri; Bongo; Ejisu |
+| Turkmenistan | 21 | town | Köýtendag; Hazar; Sakar; Etrek; Bagtyýarlyk |
+| Oman | 20 | town | Al Amarat; Al Hamra; Al Mazyunah; Al Mudaybi; Al Sunainah |
+| Mauritania | 18 | town | Maghama; Bassikounou; Oualata; Bababé; Djigueni |
+| South Sudan | 18 | town | Raja; Akobo; Ayod; Baliet; Bunj |
+| Iraq | 18 | seat of a district | Al Hamza; Al Hashimiyah; Al Kahla; Al Khidr; Al Manathera |
+| Zambia | 17 | town | Chirundu; Kazungula; Chilubi; Chembe; Chikankata |
+| Guinea-Bissau | 17 | town | Madina do Boé; Bula; Bambadinca; São Domingos; Mansaba |
+| Central African Republic | 16 | town | Bossemtélé; Mbrès; Bayanga; Bakala; Bakouma |
+| Tanzania | 11 | town | Muleba; Bahi; Chunya; Kayanga; Kharumwa |
+| Jordan | 11 | seat of a sub-district; seat of a district | Al Hasa; Al Husayniyah; Al Muwaqqar; Ar Risha; Ar Ruwayshid |
+| Liberia | 10 | town | Zorzor; Careysburg; Glaro; Juazohn; Klay |
+| Chad | 5 | town | Abou-Deïa; Abdi; Guéréda; Baga Sola; Ngouri |
+| Rwanda | 4 | town | Gacurabwenge; Gikuyu; Kabarore; Ndora |
+| Cameroon | 1 | town | Monatélé |
+
+**They come without a population for now.** 864 of them have their own Wikidata item, and together they carry 4,165 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 132 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** In Venezuela, Iraq and Jordan, and for the seats of districts in Mongolia and Afghanistan, that is `adm2` or `adm3`. In the other countries it is `city`. The new rows name no district, because we have no row for it yet.
+
+**How I checked them.** Every point comes from GeoNames, where it is a town or village. For 51 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 49 and from the other GeoNames record of that name for 2. I compared each point with the borders of the districts, municipalities or communes. Some of these borders are older than the latest reforms or coarse at the edge, so for 18 places I compared the point with the newer law, a map or the neighbouring district by hand. For many places the border file and GeoNames show where the town is, but not whether the district office still stands there.
+
+**One row in Bolivia gets its own point.** Concepción (9856) is the town in Ñuflo de Chávez Province, but its point stood on a village of the same name 125 km away. Its id stays the same.
+
+**Some names stand twice on purpose.** In Mongolia three districts have the same name as a provincial capital, so they carry the name of their province: Altai, Tsetserleg and Choibalsan. Namatanai and Talasea in Papua New Guinea, and five towns in Laos, stand next to an older row for the whole district.
+
+**How the Wikidata links are proved.** 614 items have the same kind, name and GeoNames record, and 228 have the same kind and name and a point at the place itself. 22 I compared by hand. 1,032 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. Three towns in South Sudan stay out because we have no state for their area. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/thirtyone_countries_towns_v6x.jsonl`.
