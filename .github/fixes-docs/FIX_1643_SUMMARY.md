@@ -163621,3 +163621,28 @@ All rows are listed in `.github/fixes-docs/ledgers/american_towns_v6x.jsonl`.
 **What is still missing.** For 24 more places I have no safe point yet, so they are not in this package.
 
 All rows are listed in `.github/fixes-docs/ledgers/australian_towns_v6x.jsonl`.
+
+## 1,123 British towns and villages (british_towns_v6x)
+
+**1,123 British towns and villages are new**, and none of them had a row.
+
+| Nation | New rows | Councils | Some of them |
+|---|---|---|---|
+| England | 959 | 93 | Beeston; Bamber Bridge; Locks Heath; Horndean; Loughton; Sedgley |
+| Northern Ireland | 29 | 9 | Richhill; Bessbrook; Maghaberry; Strathfoyle; Dollingstown; Hilltown |
+| Scotland | 33 | 14 | Wallyford; Liff; Coalsnaughton; North Kessock; Broadford; Innellan |
+| Wales | 102 | 22 | Connah's Quay; Church Village; Porth; Baglan; Pontllanfraith; Rogerstone |
+
+**They come without a population for now.** 1,042 of them have their own Wikidata item. For the other 81 I found none that proves itself, so the link is left out. Together they carry 7,845 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**Each row sits under today's council.** Where a county council has districts, the county is the state and the district is linked in `county_id`, as with the rows we already had. 536 places have such a district. The points agree with the council the Ordnance Survey gives for every place it lists.
+
+**Local names.** 42 places have a Welsh, Gaelic or second local name in `native`, such as Y Blaenau for Blaina.
+
+**Close neighbours stay apart.** Some new places lie right beside one we already had, such as Aiskew beside Bedale and Church Warsop beside Warsop. Both are places of their own.
+
+**How I checked them.** Names, points and councils come from OS Open Names. A Wikidata item counts when it belongs to the same GeoNames record (1004) or has the same name, describes a settlement and lies within 2 km (31). I compared 7 by hand. The 16 places in Northern Ireland have the middle of their settlement area as point, and 13 others take theirs from GeoNames.
+
+**What is still missing.** Villages with fewer than 1,000 people that have no row are not in this package. Neither are those for which no count exists.
+
+All rows are listed in `.github/fixes-docs/ledgers/british_towns_v6x.jsonl`.
