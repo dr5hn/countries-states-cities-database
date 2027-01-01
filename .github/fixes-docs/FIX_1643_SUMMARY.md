@@ -162774,3 +162774,33 @@ All rows are listed in `.github/fixes-docs/ledgers/more_states_v6x.jsonl`.
 **What is still missing.** This list is not complete. I left out every place I was not sure about.
 
 All rows are listed in `.github/fixes-docs/ledgers/near_towns_v6x.jsonl`.
+
+## Algeria's 11 new provinces (algeria_provinces_v6x)
+
+**Algeria has 11 new provinces from 1 January 2027.** That makes 69. Law 26-06 of 4 April 2026 made them from parts of 10 older provinces, which stay.
+
+| id | Province | Number | Taken from | Towns here |
+|---|---|---|---|---|
+| 5891 | Aflou | 59 | Laghouat (1138) | Aflou |
+| 5892 | Barika | 60 | Batna (1142) | Barika |
+| 5893 | El Kantara | 61 | Biskra (1114) | El Kantara |
+| 5894 | Bir El Ater | 62 | Tébessa (1117) | Bir el Ater |
+| 5895 | El Aricha | 63 | Tlemcen (1107) | El Aricha |
+| 5896 | Ksar Chellala | 64 | Tiaret (1106) | Ksar Chellala |
+| 5897 | Aïn Oussera | 65 | Djelfa (1098) | Aïn Oussera, Birine |
+| 5898 | Messaad | 66 | Djelfa (1098) | Messaad |
+| 5899 | Ksar El Boukhari | 67 | Médéa (1109) | Challalat El Adhaoura, Ksar el Boukhari, ’Aïn Boucif |
+| 5900 | Bou Saâda | 68 | M'Sila (1134) | Bou Saâda, ’Aïn el Melh |
+| 5901 | El Abiodh Sidi Cheikh | 69 | El Bayadh (1129) | El Abiodh Sidi Cheikh |
+
+**11 towns move to a new province.** Their ids stay the same. Only the province changes, so a filter by the old province no longer finds them.
+
+**4 towns are new:** Bou Saâda, Challalat El Adhaoura, El Kantara and El Aricha. They have no population yet, because I only store an official count that I may use.
+
+**The codes are Algeria's own numbers, not ISO codes.** I found no ISO 3166-2 code for these provinces, so `iso3166_2` is empty.
+
+**One spelling differs.** The decree writes Aïn Ouessara. I use Aïn Oussera, the usual English spelling and the one our town already has. The French translation keeps the decree's form.
+
+**What I checked.** The law and the decree name every commune of each new province. I compared all our Algerian towns with those lists. The points of the provinces come from Wikidata and mark the place on the map, not the middle of the area.
+
+All rows are listed in `.github/fixes-docs/ledgers/algeria_provinces_v6x.jsonl`.
