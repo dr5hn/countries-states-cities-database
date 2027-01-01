@@ -6484,3 +6484,85 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/western_towns_v6x.jsonl.
 Changes by CSC: choosing the towns, using the English name where there is one, adding a place name where two names clash and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+northern_towns_v6x — 558 towns in Hungary, Sweden, Norway and Finland
+
+Publisher: Hungarian Central Statistical Office (KSH / HCSO)
+Dataset: Detailed Gazetteer of Hungary 2026, sheet Localities 01.01.2026
+Source: https://www.ksh.hu/docs/helysegnevtar/dgh_download_2026.xlsx (downloaded 2026-10-24)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://www.ksh.hu/copyright_eng
+Credit: Source: HCSO / https://www.ksh.hu/
+Used for: official names, numbers, kinds, counties, districts and the resident population of 1 January 2026 of the new Hungarian places
+
+Publisher: Hungarian Central Statistical Office (KSH / HCSO)
+Dataset: TIMEA district boundaries 2026
+Source: https://www.ksh.hu/ (downloaded 2026-10-24)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://www.ksh.hu/copyright_eng
+Credit: Source: HCSO / https://www.ksh.hu/
+Used for: checking that each Hungarian point lies in its own district; no border is copied
+
+Publisher: Statistics Finland
+Dataset: Municipalities and regional divisions based on municipalities 2026
+Source: https://media.stat.fi/A7H6ohk0S8qafyCM4bfDaz/cmn7k0vimr9sh07w3qqzb10ow (downloaded 2026-10-10)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Statistics Finland, Municipalities and regional divisions 2026
+Used for: official names, numbers, regions and languages of the new Finnish municipalities
+
+Publisher: National Land Survey of Finland
+Dataset: Administrative units (INSPIRE), municipalities
+Source: https://inspire-wfs.maanmittauslaitos.fi/inspire-wfs/au/ows (downloaded 2026-10-10)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Contains data from the National Land Survey of Finland
+Used for: checking that each Finnish point lies in its own municipality; no border is copied
+
+Publisher: Statistics Norway (SSB)
+Dataset: Classification of municipalities, valid on 10 October 2026
+Source: https://data.ssb.no/api/klass/v1/classifications/131/codesAt?date=2026-10-10 (downloaded 2026-10-10)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: Statistics Norway (SSB), Klass 131
+Used for: official names and numbers of the new Norwegian municipalities
+
+Publisher: Kartverket
+Dataset: Administrative units, municipalities
+Source: https://wfs.geonorge.no/skwms1/wfs.administrative_enheter (downloaded 2026-10-10)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ and https://www.kartverket.no/api-og-data/vilkar-for-bruk
+Credit: © Kartverket
+Used for: checking that each Norwegian point lies in its own municipality; no border is copied
+
+Publisher: Statistics Sweden (SCB)
+Dataset: Counties and municipalities, 1 January 2026
+Source: https://www.scb.se/contentassets/6a74a52b28994e2bbe23dcdd6754987c/knkopplingar_2026.xlsx (downloaded 2026-10-10)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Statistics Sweden (SCB)
+Used for: official names, numbers and counties of the new Swedish municipalities
+
+Publisher: Statistics Sweden (SCB)
+Dataset: Localities (tätorter) 2023
+Source: https://geodata.scb.se/geoserver/stat/wfs (downloaded 2026-10-10)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Statistics Sweden (SCB)
+Used for: official names and codes of the new Swedish localities, and checking that each point lies in its own locality; no border is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: points of the new places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, read on 31 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, translations and some points
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/northern_towns_v6x.jsonl.
+Changes by CSC: choosing the places, using the English name where there is one and mapping the kinds of place are our own work. The Hungarian counts are stored as published. None of the publishers endorses this database.
