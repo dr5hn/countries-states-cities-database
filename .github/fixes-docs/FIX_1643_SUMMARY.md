@@ -163529,3 +163529,68 @@ All rows are listed in `.github/fixes-docs/ledgers/peruvian_districts_v6x.jsonl`
 **What is still missing.** I did not check every small municipality of the seven countries, so some may still have no row.
 
 All rows are listed in `.github/fixes-docs/ledgers/latin_american_towns_v6x.jsonl`.
+
+## 507 American towns and communities (american_towns_v6x)
+
+**507 American towns and communities are new**, and none of them had a row. 156 have their own town government: 63 cities, 58 towns, 32 villages and 3 boroughs. The other 351 are communities without one that people use as the name of their town.
+
+| State or territory | New rows | Some of them |
+|---|---|---|
+| Alabama | 15 | McCalla; Cottondale; Triana; Remlap; Stapleton |
+| Alaska | 2 | Salamatof; Talkeetna |
+| Arizona | 11 | Fort Mohave; Doney Park; Red Rock; Red Lake; Bellemont |
+| Arkansas | 7 | Highfill; Salem, Fulton County; Avilla; Oak Grove Heights; Wooster |
+| California | 31 | French Valley; El Sobrante, Riverside County; Live Oak, Sutter County; Happy Valley; Burbank, Santa Clara County |
+| Colorado | 8 | Timnath; Wiggins; Ridgway; Dotsero; Pierce |
+| Connecticut | 14 | Sandy Hook; Long Hill, Trumbull; Northford; Noroton; Stepney |
+| Delaware | 3 | St. Georges; Millville; Frederica |
+| Florida | 23 | Lakewood Ranch; Nocatee, St. Johns County; Bradfordville; Lake Butler, Orange County; Jupiter Farms |
+| Georgia | 9 | Buckhead; Pendergrass; Cataula; Fairplay; Resaca |
+| Hawaii | 2 | Waimea, Kauai County; Laupahoehoe |
+| Idaho | 2 | Genesee; Franklin |
+| Illinois | 6 | Thomson; Willowbrook, Will County; North Utica; Milledgeville; Cahokia Heights |
+| Indiana | 6 | Highland, Vanderburgh County; Georgetown (town); Ladoga; Memphis; Ashley |
+| Iowa | 8 | Calmar; Sloan; Clarence; Dunlap; Janesville |
+| Kansas | 1 | Lake Quivira |
+| Kentucky | 5 | Rineyville; Thruston; Sorgho; Muldraugh; Elkhorn City |
+| Louisiana | 8 | Bayou Blue; Lafourche Crossing; Bayou L'Ourse; Perry; Buras |
+| Maryland | 8 | Woodlawn, Prince George's County; Delmar; Monrovia; Romancoke; Callaway |
+| Michigan | 5 | Kincheloe; Lamont; Chums Corner; Hesperia; Lake Linden |
+| Minnesota | 5 | Rice Lake; Baldwin; Credit River; Empire; Minnetonka Beach |
+| Mississippi | 3 | Gluckstadt; Oak Grove; Victoria |
+| Missouri | 3 | Reeds Spring; Fremont Hills; Auxvasse |
+| Montana | 5 | Corvallis; Marion; Wheatland; Churchill; Park City |
+| Nebraska | 3 | Fort Calhoun; Bennet; Henderson |
+| Nevada | 4 | Washoe Valley; Genoa; Amargosa Valley; Owyhee |
+| New Hampshire | 1 | Seabrook Beach |
+| New Jersey | 55 | Preakness; Westmont; Pompton Plains; Oak Ridge; Flanders |
+| New Mexico | 10 | Lee Acres, San Juan County; La Plata; Angustura; Gamerco; Barton |
+| New York | 20 | Loudonville; Woodbury, Nassau County; Akwesasne; Highland-on-the-Lake; Fairview, Westchester County |
+| North Carolina | 15 | Anderson Creek; Spout Springs; Porters Neck; Fairview, Union County; Grandy |
+| Ohio | 22 | Northridge, Clark County; Reedurban; Oakwood, Cuyahoga County; Lisbon, Columbiana County; Middlebranch |
+| Oklahoma | 10 | Norwood; Latta; Keys; Briggs; Wickliffe |
+| Oregon | 13 | Santa Clara; River Road; Marlene Village; Crooked River Ranch; Keno |
+| Pennsylvania | 34 | Roslyn; Villanova; Middletown, Northampton County; Elkins Park; Chestnut Hill, Northampton County |
+| Puerto Rico | 17 | San Antonio, Dorado; Palmas del Mar; Piedra Aguza; Alianza; Palomas, Comerío |
+| Rhode Island | 1 | Harmony |
+| South Carolina | 19 | Carolina Forest; Litchfield Beach; Whitney; Springdale, Lancaster County; Ben Avon |
+| Tennessee | 12 | Powell; Halls, Knox County; Karns; Strawberry Plains; Berry Hill |
+| Texas | 37 | Sandy Oaks; Medina, Zapata County; Cedar Creek; Reno, Parker County; Liberty City |
+| Utah | 4 | Emigration Canyon; Mantua; West Wood; Lake Point |
+| Virginia | 6 | Woodlawn, Fairfax County; Manchester; Wakefield; Arcola; Benns Church |
+| Washington | 16 | Fairwood, Spokane County; Lake Goodwin; Moxee; Beacon Hill; Summitview, Yakima County |
+| West Virginia | 4 | Falling Waters; Sprague; Cassville; Arthurdale |
+| Wisconsin | 12 | Fox Crossing; Summit, Waukesha County; Bloomfield (village); Raymond; Yorkville |
+| Wyoming | 2 | Alpine; Ranchester |
+
+**They come without a population for now.** 490 of them have their own Wikidata item, and together they carry 3,256 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind is the legal one.** `type_local` holds the word of the Census Bureau: city, town, village, borough or census designated place. A place inside a town or township that has its own row is one level lower and names that row in `parent_id`, which is so for 117 places.
+
+**67 names carry an addition, mostly their county.** Where the state already has a place of the same name, the new row says which one it is, as in Live Oak, Sutter County. `native` always holds the plain name.
+
+**How I checked them.** Names, numbers and kinds come from the Census Bureau's Gazetteer of 2026. 460 Wikidata items carry the same Census number, 21 the same number of the U.S. Geological Survey, and 9 I compared by hand. For 17 places I found no item that proves itself, so they come without one: Aceitunas; Akwesasne; Alianza; Buena Vista, Humacao; Duque; Frontón; Hato Viejo; Jaguas; Lamont; Lone Chimney; Palmarejo, Corozal; Palomas, Comerío; Piedra Aguza; Playita, Yabucoa; Quebrada Prieta; San Antonio, Aguadilla; Yeguada. 438 points are the settlement's own point from the Geographic Names Information System, and 69 are the inner point of the Census Bureau. Every point lies in the right county, and where I had the Census border of a place, its point lies inside it.
+
+**What is still missing.** About 7,200 smaller incorporated towns also seem to have no row. They are not in this package.
+
+All rows are listed in `.github/fixes-docs/ledgers/american_towns_v6x.jsonl`.
