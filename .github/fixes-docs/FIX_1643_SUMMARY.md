@@ -163765,3 +163765,28 @@ All rows are listed in `.github/fixes-docs/ledgers/hidden_places_v6x.jsonl`.
 **What is left out on purpose.** The Danish towns around Copenhagen are not in this change, because they came in with their new region of 1 January 2027. Rural municipalities in Algeria and Morocco stay out where I found no proof of a town, and so do four towns in the new Algerian provinces: Oued Morra, Seggana, El Outaya and Sidi Djillali.
 
 All rows are listed in `.github/fixes-docs/ledgers/nine_countries_towns_v6x.jsonl`.
+
+## 767 towns in Mexico and India (mexican_indian_towns_v6x)
+
+**767 towns in Mexico and India are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| India | 472 | town panchayat; nagar panchayat; municipality; municipal council and others | Birgaon; Arani; Veerapandi; Sundargarh, Odisha; Nelliyalam |
+| Mexico | 295 | localidad urbana; localidad rural | San Cristóbal Huichochitlán; San Lorenzo Tepaltitlán; Santa Ana Tlapaltitlán; San Luis Mextepec; San Jacinto |
+
+**They come without a population for now.** 261 of them have their own Wikidata item, and together they carry 1,038 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 126 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** The Mexican places are localities, urban or rural as in INEGI's catalogue. All 295 name their municipality in `parent_id`. 20 de Noviembre and Coapinola stand on the same point as their municipality, because a municipality’s row marks its main town. The Indian towns carry the word their state uses for the town government, such as town panchayat or nagar panchayat, and all of them name their district.
+
+**Some Mexican towns share a name.** Our Mexican rows never carry an addition, so two towns called San Antonio are told apart by their municipality.
+
+**Local names in India use the language of the state.** The Hindi name stays under `translations`.
+
+**How I checked them.** Names, numbers and points in Mexico come from INEGI's catalogue. In India names and kinds come from the Local Government Directory and the points from GeoNames, and I compared the district with the area the directory gives for each town.
+
+**How the Wikidata links are proved.** 17 items carry the same official number. 69 have the same kind, name and GeoNames record, and 123 have the same kind and name and a point at the place itself. 52 I compared by hand. 506 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Housing estates around the big Mexican cities are not in this package, and neither are Mexican villages under 2,500 people that are not the seat of a municipality. A few Indian towns stay out until their status is clear.
+
+All rows are listed in `.github/fixes-docs/ledgers/mexican_indian_towns_v6x.jsonl`.
