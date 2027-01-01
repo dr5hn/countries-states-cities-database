@@ -85,7 +85,6 @@ Downstream projects (csc-export-tool, countrystatecity npm/pypi packages) downlo
 |----------|---------|---------|
 | `export.yml` | Manual / changes to `bin/Commands/Export**` | Candidate builds only unless explicitly dispatched in production mode on current master with publishing enabled |
 | `pr-validator.yml` | Non-draft PR touching data, validator scripts or its workflow | Schema validation, cross-refs, coordinates, duplicates, auto-labels |
-| `auto-changelog.yml` | PR merged to master | Slack message for each merged PR |
 | `stale-cleanup.yml` | Weekly (Sunday) | Warn PRs inactive 21+ days, close at 30+ |
 | `weekly-digest.yml` | Weekly (Monday 9am IST) | Slack summary of repo status; opens the weekly `CHANGELOG.md` PR |
 | `issue-autoassign.yml` | Issue labelled `data-correction` | Comment a checklist on a sparse report, add `help-wanted` |
