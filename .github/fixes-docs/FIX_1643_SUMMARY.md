@@ -163790,3 +163790,31 @@ All rows are listed in `.github/fixes-docs/ledgers/nine_countries_towns_v6x.json
 **What is left out on purpose.** Housing estates around the big Mexican cities are not in this package, and neither are Mexican villages under 2,500 people that are not the seat of a municipality. A few Indian towns stay out until their status is clear.
 
 All rows are listed in `.github/fixes-docs/ledgers/mexican_indian_towns_v6x.jsonl`.
+
+## 671 towns in seven countries of Africa and Asia (thin_countries_towns_v6x)
+
+**671 towns in seven countries of Africa and Asia are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ethiopia | 288 | town (ከተማ) | Kobo; Dolo Odo; Abiy Addi; Bako; Robe |
+| Bangladesh | 159 | municipality (পৌরসভা) | Sreepur; Kaliakair; Taraba; Ghorashal; Choumuhani |
+| Burkina Faso | 139 | city | Absouya; Andemtenga; Bakata; Bama; Bani |
+| Ivory Coast | 46 | city; commune of Abidjan | Yopougon; Cocody; Port-Bouët; Koumassi; Attécoubé |
+| Senegal | 15 | city | Bembou; Birkelane; Bounkiling; Diagane Barka; Diambati |
+| Burundi | 14 | city | Busoni; Butaganzwa; Gishubi; Kabezi; Kayove |
+| Mozambique | 10 | city | Homoíne; Insaca; Mandlakazi; Marrupa; Metangula |
+
+**They come without a population for now.** 163 of them have their own Wikidata item, and together they carry 625 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 314 places I found no local name I trust, so `native` is empty there.
+
+**The kind follows the rows we already have.** The Ethiopian rows are the towns of the statistics service's list of July 2023, and the Bangladeshi ones are municipalities. In Burkina Faso and Burundi they are the seats of the communes. 4 Ethiopian towns name their zone. The other rows name no district, because we have no row for it yet.
+
+**How I checked them.** Every place stands on an official list, and every point comes from GeoNames. For 2 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. In Ethiopia and Bangladesh each point lies inside the right region or district, and in Ivory Coast and Mozambique inside the right commune or post. In Burkina Faso each new commune stands alone inside one commune border. For Senegal and Burundi I had no open border map of the communes, so there I compared the points with the official list and the unit GeoNames files them under.
+
+**How the Wikidata links are proved.** 96 items have the same kind, name and GeoNames record, and 52 have the same kind and name and a point at the place itself. 15 I compared by hand. 508 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**Time zones.** Ferfer in Ethiopia lies right at the border with Somalia, and on the time zone map its point falls just across it. It gets the time zone of its own country.
+
+**What is left out on purpose.** Places stay out where the official list gives no safe point or where it is not clear which town is meant. Four Ethiopian towns stay out because I could not prove their region.
+
+All rows are listed in `.github/fixes-docs/ledgers/thin_countries_towns_v6x.jsonl`.
