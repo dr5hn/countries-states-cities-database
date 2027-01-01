@@ -163427,3 +163427,36 @@ In these 5 rows 51 translations are replaced and 26 removed, because they repeat
 **What is still missing.** The wards of the big cities that we do not have are not in this package. The municipalities we already have were only compared by name. Bihoro, Nagayo and the town of Shibetsu keep the kind `city` for now, although they are towns. I change that in a later package, together with the other older rows that still have the general kind. Please don't use the population of the town of Shibetsu (64310) yet. Its 21,744 people are a count of the city of the same name (64311), and the town has about 5,500.
 
 All rows are listed in `.github/fixes-docs/ledgers/japanese_towns_v6x.jsonl`.
+
+## 588 Canadian towns, villages and municipalities (canadian_towns_v6x)
+
+**588 Canadian places are new**, and none of them had a row: 388 municipalities, 116 towns, 60 villages and 24 cities.
+
+| Province or territory | New rows | Some of them |
+|---|---|---|
+| Alberta | 19 | Strathcona County; Regional Municipality of Wood Buffalo; Mackenzie County; Innisfail; Drumheller |
+| British Columbia | 25 | Comox; Sidney; View Royal; Coldstream; Qualicum Beach |
+| Manitoba | 8 | Ste. Anne; Winnipeg Beach; St-Pierre-Jolys; Arborg; Powerview-Pine Falls |
+| New Brunswick | 58 | Alnwick; Arcadia; Beaurivage; Beausoleil; Belle-Baie |
+| Newfoundland and Labrador | 31 | Gander; Portugal Cove–St. Philip's; Placentia; Bishop's Falls; Harbour Grace |
+| Northwest Territories | 1 | Fort Simpson |
+| Nova Scotia | 7 | West Hants Regional Municipality; Region of Queens Municipality; Stellarton; Westville; Trenton |
+| Nunavut | 10 | Arviat; Baker Lake; Igloolik; Cambridge Bay; Pond Inlet |
+| Ontario | 69 | Clarington; Whitchurch-Stouffville; Georgina; New Tecumseth; Bradford West Gwillimbury |
+| Prince Edward Island | 2 | Stratford; Three Rivers |
+| Quebec | 337 | Saint-Lambert; Saint-Colomban; Saint-Charles-Borromée; Les Îles-de-la-Madeleine; Stoneham-et-Tewkesbury |
+| Saskatchewan | 21 | Battleford; La Loche; Fort Qu'Appelle; Balgonie; Île-à-la-Crosse |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 4,766 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the official title.** The words in `type_local` are those of the province, such as district municipality, hamlet, paroisse or canton. 412 of them are linked to their county, regional district or MRC. The others stand directly under their province.
+
+**A place with an English and a French name has both.** `name` holds the English form and `native` the French one, as in Grand Falls and Grand-Sault.
+
+**A municipality and its main community can both have a row.** Clarington is new, and Bowmanville, its biggest community, stays. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**How I checked them.** Names and numbers come from Statistics Canada's list of 1 January 2025, and the Wikidata item of every municipality outside New Brunswick carries the same official number. New Brunswick redrew its municipalities in 2023 and most items still have the old number or none, so there I compared the kind, the name and the place. 443 points lie inside the official border of their municipality. For the other 145 I had no border. There I compared the point with the one of the Wikidata item, or took the main village that became part of the new municipality (9 places in New Brunswick).
+
+**What is still missing.** Rural municipalities, townships and counties that have no row are not in this package, and neither are places with 1,000 people or fewer.
+
+All rows are listed in `.github/fixes-docs/ledgers/canadian_towns_v6x.jsonl`.
