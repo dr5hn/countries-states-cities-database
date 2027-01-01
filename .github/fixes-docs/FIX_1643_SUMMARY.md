@@ -163934,3 +163934,72 @@ All rows are listed in `.github/fixes-docs/ledgers/thai_korean_towns_v6x.jsonl`.
 **What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. Three towns in South Sudan stay out because we have no state for their area. The rows only say where a town is, not who controls it.
 
 All rows are listed in `.github/fixes-docs/ledgers/thirtyone_countries_towns_v6x.jsonl`.
+
+## 948 places in 32 countries from Albania to Zimbabwe (thirtytwo_countries_towns_v6x)
+
+**948 places in 32 countries from Albania to Zimbabwe are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Albania | 178 | seat of a municipality or former municipality; town | Rrashbull; Cërrik; Librazhd Qendër; Kutalli; Nikël |
+| Costa Rica | 178 | town; part of a town | Uvita; Florencia; Cahuita; Copey; Venado |
+| Panama | 122 | corregimiento | Las Lajas; Juan Díaz; San Martín; Santa Clara; El Rincón |
+| Sri Lanka | 120 | town | Agalawatta; Akkaraipattu; Akuressa; Alawwa; Anamaduwa |
+| Russia | 55 | village; town | Askarovo; Oktyabrsky; Belorechensky; Bolshaya Murta; Dmitriyevka |
+| Kenya | 35 | town | Khwisero; Banissa; Mogotio; Eldas; Ijara |
+| Argentina | 34 | locality | Tupungato; Villa Tulumaya; Villa Santa Rosa; Villa El Salvador; Lezama |
+| Kazakhstan | 33 | village; settlement; town | Oyyl; Zhangakala; Ulba; Beskaragay; Kokpekty |
+| Saudi Arabia | 31 | town with a municipality; town | Ranyah; Riyadh al-Khabra; Uqlat as-Suqur; Ash Shamli; Al Aridah |
+| Indonesia | 24 | seat of a regency | Aimas; Batang; Bobong; Kolonodale; Langara |
+| Bosnia and Herzegovina | 23 | seat of a municipality | Kiseljak; Prnjavor; Posušje; Bratunac; Han Pijesak |
+| Yemen | 22 | seat of a district | Al Awabil; Al Hazm; Al Husayn; Al Jarrahi; Al Khawkhah |
+| Malaysia | 18 | town | Selama; Matu; Kuala Rompin; Song; Lubok Antu |
+| South Africa | 9 | locality | Dewetsdorp; Tarkastad; Jansenville; Himeville; Creighton |
+| Kyrgyzstan | 9 | town | Kulundu; Samarkandek; Andarak; Katrang; Ak-Suu |
+| Portugal | 7 | locality; town | Zibreira; Alagoa; Alegrete; Castro Laboreiro; Fortios |
+| Angola | 7 | town | Caculo Cabaça; Chiange; Cuangar; Egito Praia; Lucira |
+| Greece | 6 | locality | Lefkada; Myrina; Nikaia; Agios Kirykos; Lipsi |
+| Bhutan | 5 | town | Ura; Laya; Deothang; Kanglung; Sakteng |
+| Iran | 4 | town | Hajiabad; Qir; Yan Cheshmeh; Tazehabad |
+| Morocco | 4 | town | Boumia; Bab Taza; Skoura; Sidi Abdellah Ghiat |
+| India | 4 | locality; town council | Kiphire; Garamur; Mawkyrwat; Reckong Peo |
+| Colombia | 4 | municipality | Buenavista, Córdoba; La Esperanza, Norte de Santander; Olaya Herrera, Nariño; Santacruz, Nariño |
+| Georgia | 3 | town | Tianeti; Chkhorotsqu; Keda |
+| Lebanon | 3 | town | Jdeideh; Joub Jannine; Rashaya |
+| Bangladesh | 2 | municipality | Hazrabari; Tarash |
+| Dominican Republic | 2 | town | Las Lagunas de Nisibón; San Antonio de Guerra |
+| Zimbabwe | 2 | town | Tsholotsho; Wedza |
+| Syria | 1 | town | Maharda |
+| Cambodia | 1 | town | Batheay |
+| Pakistan | 1 | town | Dasu |
+| Uzbekistan | 1 | seat of a district | Langar, Qo‘shtepa |
+
+**They come without a population for now.** 619 of them have their own Wikidata item, and together they carry 2,846 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 79 places I found no local name I trust, so `native` is empty there.
+
+**11 older rows are corrected.** Ten of them mixed two places of one name. Where the row was the real town on the wrong point, the point moves. Where the row is a small village that carried the count of a bigger namesake, the count goes and the bigger place gets its own row. The eleventh stood under the wrong state. Ids stay the same, and nothing is removed.
+
+| Id | Row | What changes | Why |
+|---|---|---|---|
+| 21345 | San Carlos, Colombia | point, Wikidata item | The point and the Wikidata item belonged to a village of the same name in the north of Antioquia. The municipality lies in the east of the department, and its count stands in this row. |
+| 21393 | San Pablo, Colombia | point, Wikidata item | The point and the Wikidata item belonged to a village of the same name in the north of Bolívar. The municipality lies in the south of the department. |
+| 21607 | Villanueva, Colombia | point, Wikidata item | The point and the Wikidata item belonged to a hamlet of the same name. The municipality lies in the south of Casanare. |
+| 56209 | Batang, Indonesia | population | The row is a village in Jepara. The count belonged to the town of the same name farther west, which now has its own row. |
+| 135084 | Aran va Bidgol, Iran | point, Wikidata item | The point stood 39 km east of the city. The row had no Wikidata item. |
+| 67675 | Nyaungshwe, Myanmar | state | The town lies beside Inle Lake in Shan State. Its point already lies there. |
+| 97575 | Aleksandrovskoye, Russia | population | The row is a small village in the south of Tomsk Oblast. The count belonged to the district seat of the same name in the north, which now has its own row. |
+| 99816 | Matveyevka, Russia | point | The Wikidata item and the count belong to the district seat, but the point stood on a village of the same name 238 km away. |
+| 99928 | Mishkino, Russia | population | The row is a small village in Uchalinsky District. The count belonged to the district seat of the same name, which now has its own row. |
+| 101008 | Rostovka, Russia | population | The row is a small village in the west of Omsk Oblast. The count belonged to the place of the same name beside the city of Omsk, which now has its own row. |
+| 102520 | Yazykovo, Russia | population | The row is a small village in Blagoveshchensky District. The count belonged to the district seat of the same name, which now has its own row. |
+
+**The kind follows the rows we already have in each country.** For example, a corregimiento in Panama is a `section`, the seat of a regency in Indonesia is a `town`, and a seat of a municipality in Albania is `adm3`. In Argentina, Indonesia, Russia, Kazakhstan, Greece, South Africa, India and Pakistan a row names its district where I could prove it. 99 of the 122 places in Panama name the district they belong to.
+
+**How I checked them.** Every point comes from GeoNames, where it is a town or village. For 4 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 1 and from the other GeoNames record of that name for 3. I compared each point with the borders of the districts, municipalities or communes and with our state. Some of these borders are older than the latest reforms or coarse at the coast, so for 10 places I compared the point with the neighbouring district by hand. For many places the border file and GeoNames show where the town is, but not whether the district office still stands there.
+
+**Some names stand twice on purpose.** Eleven places in Costa Rica and Panama have a namesake in the same province, so they carry the name of their canton or district, for example `San José, Calobre`. Langar in Uzbekistan carries its district, because another Langar stands in the same region. Four municipalities in Colombia carry the name of their department, because we already have a smaller place of the same name there. Eleven other places share their name with an older row that is a different village or the whole district.
+
+**How the Wikidata links are proved.** 308 items have the same kind, name and GeoNames record, and 213 have the same kind and name and a point at the place itself. In Albania, Costa Rica and Panama, 78 more have the same kind and name and a point inside the border of the same district or commune. 20 I compared by hand. 329 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/thirtytwo_countries_towns_v6x.jsonl`.
