@@ -162894,3 +162894,64 @@ All rows are listed in `.github/fixes-docs/ledgers/new_year_2027_v6x.jsonl`.
 **What is still missing.** Germany has about 3,600 more municipalities with fewer than 1,000 people that have no row. The 20 bigger ones I left out may already be here under another name or at a wrong point.
 
 All rows are listed in `.github/fixes-docs/ledgers/german_towns_v6x.jsonl`.
+
+## 816 Swiss and Austrian towns and two names (alpine_towns_v6x)
+
+**816 Swiss and Austrian towns and municipalities are new**, 517 in Switzerland and 299 in Austria. They are the ones with 1,000 people or more that had no row here, apart from three Austrian ones I am not sure about and two Swiss ones that end on 1 January 2027. Rapperswil-Jona, Martigny and Glarus Nord are the biggest in Switzerland, Wals-Siezenheim, Gratwein-Straßengel and Seiersberg-Pirka in Austria.
+
+Switzerland:
+
+| State | New rows | The biggest |
+|---|---|---|
+| Aargau | 67 | Zurzach; Fislisbach; Möriken-Wildegg; Zufikon; Rudolfstetten-Friedlisberg; Döttingen |
+| Appenzell Ausserrhoden | 3 | Wolfhalden; Stein; Lutzenberg |
+| Appenzell Innerrhoden | 2 | Schwende-Rüte; Schlatt-Haslen |
+| Basel-Land | 8 | Biel-Benken; Niederdorf; Ziefen; Duggingen; Lupsingen; Thürnen |
+| Bern | 54 | Ostermundigen; Ittigen; Schwarzenburg; Urtenen-Schönbühl; Neuenegg; Bremgarten bei Bern |
+| Fribourg | 55 | Estavayer; Gibloux; Belmont-Broye; Wünnewil-Flamatt; Courtepin; Gurmels |
+| Geneva | 12 | Collonge-Bellerive; Cologny; Pregny-Chambésy; Perly-Certoux; Genthod; Bardonnex |
+| Glarus | 2 | Glarus Nord; Glarus Süd |
+| Graubünden | 15 | Klosters; Vaz/Obervaz; Roveredo; Surses; Domleschg; Lumnezia |
+| Jura | 8 | Haute-Sorne; Val Terbi; Develier; Clos du Doubs; Basse-Allaine; La Baroche |
+| Lucerne | 14 | Rothenburg; Escholzmatt-Marbach; Rickenbach; Eschenbach; Rain; Hergiswil bei Willisau |
+| Neuchâtel | 7 | Laténa; Milvignes; La Grande Béroche; Cressier; Rochefort; La Sagne |
+| Nidwalden | 2 | Oberdorf; Ennetmoos |
+| Schaffhausen | 2 | Dörflingen; Gächlingen |
+| Schwyz | 4 | Wangen; Galgenen; Morschach; Lauerz |
+| Solothurn | 35 | Bellach; Dulliken; Kappel; Hofstetten-Flüh; Däniken; Buchegg |
+| St. Gallen | 19 | Rapperswil-Jona; Widnau; Mels; Gaiserwald; Rorschacherberg; Neckertal |
+| Thurgau | 27 | Bischofszell; Kradolf-Schönenberg; Felben-Wellhausen; Bichelsee-Balterswil; Märstetten; Kemmental |
+| Ticino | 38 | Capriasca; Arbedo-Castione; Gambarogno; Collina d'Oro; Paradiso; Monteceneri |
+| Valais | 23 | Martigny; Brig-Glis; Val de Bagnes; Crans-Montana; Nendaz; Noble-Contrée |
+| Vaud | 74 | Blonay – Saint-Légier; Chavannes-près-Renens; Oron; Bourg-en-Lavaux; Saint-Sulpice; Cheseaux-sur-Lausanne |
+| Zug | 3 | Risch-Rotkreuz; Oberägeri; Neuheim |
+| Zürich | 43 | Illnau-Effretikon; Maur; Wangen-Brüttisellen; Zell; Buchs; Lindau |
+
+Austria:
+
+| State | New rows | The biggest |
+|---|---|---|
+| Burgenland | 10 | Großwarasdorf; Draßmarkt; Loipersdorf-Kitzladen; Burgauberg-Neudauberg; Zemendorf-Stöttera; Steinberg-Dörfl |
+| Carinthia | 1 | Afritz am See |
+| Lower Austria | 89 | Zwettl; St. Andrä-Wördern; Fischamend; Wöllersdorf-Steinabrückl; Enzesfeld-Lindabrunn; Ardagger |
+| Salzburg | 7 | Wals-Siezenheim; St. Georgen bei Salzburg; Saalbach-Hinterglemm; Goldegg; Annaberg-Lungötz; Bad Vigaun |
+| Styria | 61 | Gratwein-Straßengel; Seiersberg-Pirka; Premstätten; Sankt Barbara im Mürztal; Raaba-Grambach; Fernitz-Mellach |
+| Tyrol | 8 | Langkampfen; Nußdorf-Debant; Thiersee; Navis; Assling; Sankt Leonhard im Pitztal |
+| Upper Austria | 122 | Wilhering; Lengau; Mauthausen; Helpfau-Uttendorf; Sankt Pantaleon; Aigen-Schlägl |
+| Vorarlberg | 1 | Zwischenwasser |
+
+**They come without a population for now.** Each has its own Wikidata item, and together they carry 9,733 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The village and the municipality can now be two rows.** In 166 of the new municipalities we already had a village or an old part. Rapperswil is a part of Rapperswil-Jona, for example, and both are here. If your app finds the nearest city by its point, it can now return one of the new rows.
+
+**The kind follows the place itself.** 9 rows are `city`: the Austrian ones with the title Stadtgemeinde, and the Swiss ones that call themselves Stadt, ville or città. The others are `municipality`, with the local word in `type_local`. The local name is in the language of the municipality.
+
+**Two names are corrected.** Sitten is now Sion (18527), because the capital of Valais speaks French. Sitten stays as its German translation. Puchlkirchen am Trattberg is now Puchkirchen am Trattberg (3094), which was a misspelling. The ids stay the same, so match on the id and not on the old name.
+
+**Three Wikidata items move.** Großlobming (2158), Mitterndorf im Steirischen Salzkammergut (2717) and Schwanberg (3393) are villages. The items they had describe the municipalities around them, Lobmingtal, Bad Mitterndorf and Bad Schwanberg. Those are new rows and have the items now, and the three villages have none.
+
+**How I checked them.** The official names, numbers and districts come from swisstopo and Statistik Austria, and every Wikidata item carries the same official number. Every new point lies inside the municipality's own official border of 1 January 2026.
+
+**What is still missing.** 739 Swiss and Austrian municipalities with fewer than 1,000 people have no row.
+
+All rows are listed in `.github/fixes-docs/ledgers/alpine_towns_v6x.jsonl`.

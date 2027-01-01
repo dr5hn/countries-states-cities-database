@@ -6369,3 +6369,50 @@ State of Anzoátegui, amended law on territorial division, 2022: https://consult
 
 The rows are listed in .github/fixes-docs/ledgers/german_towns_v6x.jsonl.
 Changes by CSC: choosing the towns, writing out short forms in the official names, adding a district where two names clash and mapping the kinds of place are our own work. None of the publishers endorses this database.
+
+alpine_towns_v6x — 816 Swiss and Austrian towns and two names
+
+Publisher: Federal Office of Topography swisstopo
+Dataset: swissBOUNDARIES3D, edition January 2026
+Source: https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip (downloaded 2026-10-09)
+Licence and terms: "The free geodata and geoservices of swisstopo may be used, distributed and made accessible. Furthermore, they may be enriched and processed and also used commercially. A reference to the source is mandatory." https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices (read on 30 December 2026)
+Credit: ©swisstopo
+Used for: official names, numbers, cantons and districts of the new Swiss municipalities, and checking that each point lies in its own municipality; no border or point is copied
+
+Publisher: Statistik Austria
+Dataset: Gemeindeverzeichnis, 1 January 2026
+Source: https://www.statistik.at/fileadmin/pages/453/RegGemVz2026.ods (downloaded 2026-10-09)
+Licence and terms: "Unter Angabe der Quelle „STATISTIK AUSTRIA“ ist es bei korrekter Wiedergabe gestattet, Inhalte für kommerzielle und nicht-kommerzielle Zwecke zu vervielfältigen, verbreiten und öffentlich zugänglich zu machen." https://www.statistik.at/ueber-uns/aufgaben-und-grundsaetze/rechtsgrundlagen/impressum
+Credit: Source: STATISTIK AUSTRIA; content edited
+Used for: official names, numbers, kinds and districts of the new Austrian municipalities
+
+Publisher: Statistik Austria
+Dataset: Boundaries of the Austrian municipalities, 1 January 2026
+Source: https://www.statistik.gv.at/gs-open/GEODATA/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GEODATA%3ASTATISTIK_AUSTRIA_GEM_20260101&outputFormat=application%2Fjson&srsName=EPSG%3A4326 (downloaded 2026-10-09)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: STATISTIK AUSTRIA, data.statistik.gv.at
+Used for: checking that each point lies in its own municipality; no border or point is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily country dumps, 11 October 2026
+Source: https://download.geonames.org/export/dump/ (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Source: GeoNames, https://www.geonames.org/
+Used for: points of the new towns
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data, read on 30 and 31 December 2026
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Source: Wikidata contributors
+Used for: item links, translations, local names and the points of 336 places
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/alpine_towns_v6x.jsonl.
+Changes by CSC: choosing the towns, using the English name where there is one, taking off additions such as (ZH), adding a place name where two names clash and mapping the kinds of place are our own work. None of the publishers endorses this database.
