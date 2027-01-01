@@ -162804,3 +162804,55 @@ All rows are listed in `.github/fixes-docs/ledgers/near_towns_v6x.jsonl`.
 **What I checked.** The law and the decree name every commune of each new province. I compared all our Algerian towns with those lists. The points of the provinces come from Wikidata and mark the place on the map, not the middle of the area.
 
 All rows are listed in `.github/fixes-docs/ledgers/algeria_provinces_v6x.jsonl`.
+
+## Changes of 1 January 2027 in six countries (new_year_2027_v6x)
+
+These places changed on 1 January 2027, and our rows now follow.
+
+**Denmark has one new region in the east.** The Capital Region and Region Zealand became one region. I added it as Eastern Denmark (5902), and its 170 towns and municipalities now belong to it. Their ids stay the same.
+
+**A search by one of the two old regions no longer finds a town.** Please use 5902 instead of 1530 or 1528, or the code 86 instead of 84 or 85. The two old rows stay until version 7, because I don't remove rows between major versions.
+
+**86 is Denmark's own number, not an ISO code.** I found no ISO 3166-2 code for the region, so `iso3166_2` is empty.
+
+**706 Danish postcodes move with them.** Their ids stay the same too.
+
+**55 Danish towns in the new region had no row.** The biggest are Dalby, Kirke Hyllinge, Glumsø, Mogenstrup and Gadstrup.
+
+**6 municipalities have a new name.** Their ids stay the same.
+
+| Id | Country | Until 31 December 2026 | Now |
+|---|---|---|---|
+| 39597 | France | Audierne | Audierne-Esquibien |
+| 40643 | France | Cerdon | Cerdon-du-Loiret |
+| 41821 | France | Fillé | Fillé-sur-Sarthe |
+| 42978 | France | Lamagistère | La Magistère |
+| 44805 | France | Ouistreham | Ouistreham-Riva-Bella |
+| 206128 | Poland | Chełm (rural municipality) | Pokrówka |
+
+The city of Chełm (86027) keeps its name. I keep a translation only where I know the new name in that language. That takes 97 old translations out and replaces 6. Please fall back to `name` where a language is missing.
+
+**6 municipalities are new here.**
+
+| Id | New row | Where | What it is |
+|---|---|---|---|
+| 231333 | Clairval | Bern, Switzerland | made from Reconvilier and Saules |
+| 231334 | La Vallée de Joux | Vaud, Switzerland | made from L'Abbaye, Le Chenit and Le Lieu |
+| 231335 | Mathod-Suscévaz | Vaud, Switzerland | made from Mathod and Suscévaz |
+| 231336 | Unnergoms | Valais, Switzerland | made from Bellwald, Fiesch and Lax |
+| 231396 | Premierfait | Aube, France | had no row; called Prémierfait until 31 December 2026 |
+| 231397 | Saint-Sylvain-en-Delles | Calvados, France | made from Saint-Sylvain and Le Bû-sur-Rouvres |
+
+The rows of the old municipalities stay until version 7, so Reconvilier and Clairval, for example, stand side by side until then.
+
+**11 Polish villages became towns:** Choceń, Czudec, Kazimierz Biskupi, Milejów, Rzekuń, Wielopole Skrzyńskie, Żołynia, Gorzyce, Mielnik, Filipów and Kobyla Góra. The 11 municipalities around them are now urban-rural ones (gmina miejsko-wiejska). A twelfth new town, Bakałarzewo, has no row yet.
+
+**7 Dutch places now belong to Hilversum:** Kortenhoef, Nieuw-Loosdrecht, 's-Graveland, Ankeveen, Breukeleveen, Loosdrecht and Nederhorst den Berg. Their old municipality Wijdemeren became part of it.
+
+**4 Algerian towns had no row:** Aïn Fekka, Boughezoul, El Hamel and Had Sahary. They lie in the new provinces Aïn Oussera, Bou Saâda and Ksar El Boukhari.
+
+**None of the new rows has a population yet.** This change is only about the list of places.
+
+**What I checked.** Every moved Danish place lies inside one of the two old regions, and every new Danish town inside its municipality. Each merged municipality has its point inside one of the municipalities it was made from. I couldn't open the French decree and order themselves, so those names come from press reports. The small island of Christiansø belongs to no Danish municipality. Statistics Denmark counts it in the new region, so I moved it too.
+
+All rows are listed in `.github/fixes-docs/ledgers/new_year_2027_v6x.jsonl`.

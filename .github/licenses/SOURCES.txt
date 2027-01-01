@@ -6254,3 +6254,74 @@ The spelling Aïn Oussera follows the title of the English Wikipedia article: ht
 
 The rows are listed in .github/fixes-docs/ledgers/algeria_provinces_v6x.jsonl.
 Changes by CSC: matching the sources to our rows is our own work. None of the publishers endorses this database.
+
+new_year_2027_v6x — Changes of 1 January 2027 in six countries
+
+Publisher: Statistics Denmark
+Dataset: StatBank table BY3, urban areas, 1 January 2026
+Source: https://api.statbank.dk/v1/data (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Statistics Denmark, StatBank BY3, 1 January 2026
+Used for: names of the 55 new Danish towns, and the number 86 of the new region
+
+Publisher: Klimadatastyrelsen, Denmark
+Dataset: DAGI, borders of the municipalities
+Source: https://wfs.datafordeler.dk/DAGI/DAGI_WFS/1.0.0/WFS (downloaded 2026-10-10)
+Licence and terms: Klimadatastyrelsen, vilkår for brug af frie geografiske data (16.05.2024): "Du skal kreditere Klimadatastyrelsen på et passende sted." https://datafordeler.dk/vejledning/brugervilkaar/kds-geografiske-data/
+Credit: © Klimadatastyrelsen, DAGI, CC BY 4.0
+Used for: a check that every moved place lies in one of the two old regions and every new town in its municipality; no border is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump with alternate names
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new towns and municipalities
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2027-01-01)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: the point and the translations of the new region, proof that each linked item is the place, item numbers, the Arabic names in Algeria and translations
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone of the new Danish towns; no border is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2027-01-01)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+Publisher: Federal Office of Topography swisstopo
+Dataset: swissBOUNDARIES3D, edition January 2026
+Source: https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip (downloaded 2026-10-09)
+Licence and terms: "The free geodata and geoservices of swisstopo may be used, distributed and made accessible. Furthermore, they may be enriched and processed and also used commercially. A reference to the source is mandatory." https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices (read on 30 December 2026)
+Credit: ©swisstopo
+Used for: a check that each new Swiss municipality has its point inside one of the municipalities it was made from, and its district; no border is copied
+
+Publisher: Institut national de la statistique et des études économiques (Insee)
+Dataset: Code officiel géographique, 1 January 2026
+Source: https://www.insee.fr/fr/information/8740222 (downloaded 2026-10-08)
+Licence and terms: Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Credit: Source : Insee, Code officiel géographique 2026
+Used for: the number, department and arrondissement of the two new French rows, for checking
+
+Laws and official notices, used for the facts, not copied:
+Denmark, Act 56 of 15 January 2026 (new region): https://www.retsinformation.dk/eli/lta/2026/56
+France, decree 2026-1147 of 8 December 2026 (new names), as reported here: https://www.ouelen.com/2026/12/12/ouistreham-audierne-fille-six-communes-changent-de-nom-au-1er-janvier-2027/
+France, order of 3 December 2026 (Saint-Sylvain-en-Delles), as reported here: https://www.politiquematin.fr/saint-sylvain-en-delles-commune-nouvelle-calvados-janvier-2027
+Poland, regulation of 29 July 2026, Dz.U. 2026 item 1023: https://eli.gov.pl/eli/DU/2026/1023/ogl
+Netherlands, Staatsblad 2026, 208 (Hilversum and Wijdemeren): https://zoek.officielebekendmakingen.nl/stb-2026-208.html
+Switzerland, notices of the Federal Statistical Office: https://www.agvchapp.bfs.admin.ch/de/mutations/4004, https://www.agvchapp.bfs.admin.ch/de/mutations/4007, https://www.agvchapp.bfs.admin.ch/de/mutations/4009 and https://www.agvchapp.bfs.admin.ch/de/mutations/4010
+Switzerland, Canton of Vaud, mergers on 1 January 2027: https://www.vd.ch/territoire-et-construction/cadastre-et-geoinformation/geodonnees/fusions-de-communes/fusions-au-1er-janvier-2027
+Algeria, Law 26-06 of 4 April 2026 (municipalities of the new provinces): https://www.joradp.dz/FTP/JO-francais/2026/F2026025.pdf
+
+The rows are listed in .github/fixes-docs/ledgers/new_year_2027_v6x.jsonl.
+Changes by CSC: matching the changes to our rows, choosing the points and linking districts and municipalities are our own work. None of the publishers endorses this database.
