@@ -163148,7 +163148,7 @@ France:
 
 **The kind follows the official title.** A French commune is `municipality`. In Czechia a město is `city`, a městys is `town` and an obec is `municipality`. In Belgium the places with the title stad or ville are `city`. The local word stands in `type_local`.
 
-**Three names are corrected.** Montreuil is now Montreuil-sur-Mer (44307) and Champdeniers-Saint-Denis is now Champdeniers (40731), which are the official names. Strážná is now Šumvald (23130), because the row always described Šumvald: its point, population and Wikidata item are Šumvald's. Its local name and translations are corrected too. The ids stay the same, so match on the id and not on the old name.
+**Three names are corrected.** Montreuil is now Montreuil-sur-Mer (44307) and Champdeniers-Saint-Denis is now Champdeniers (40731), which are the official names. Strážná is now Šumvald (23130), because the row always described Šumvald: its point, population and Wikidata item are Šumvald's. The local names and the translations of all three are corrected too, and a language without a translation I trust is left out. The ids stay the same, so match on the id and not on the old name.
 
 **How I checked them.** Names, numbers and kinds come from the official lists of Insee, ČÚZK and Statbel, and every Wikidata item carries the same official number. Every new Belgian and Czech point lies inside the municipality's own official border. Every new French point lies within 6 km of the official centre of its commune.
 
