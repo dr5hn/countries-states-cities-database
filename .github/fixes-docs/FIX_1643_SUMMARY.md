@@ -164024,7 +164024,7 @@ All rows are listed in `.github/fixes-docs/ledgers/thirtytwo_countries_towns_v6x
 | Suriname | 10 | town or village | Meerzorg; Tamanredjo; Alkmaar; Calcutta; Bigi Poika |
 | Kuwait | 10 | town; part of a town | Mirgab; Abu Halifa; Al Adan; Al Qurain; Jaber Al Ali |
 | North Macedonia | 8 | town or village | Negotino; Gradec; Bansko; Monospitovo; Ognjanci |
-| Burundi | 7 | seat of a commune; town | Gatumba; Mabanda; Bukinanyana; Gasorwe; Giteranyi |
+| Burundi | 7 | town or village | Gatumba; Mabanda; Bukinanyana; Gasorwe; Giteranyi |
 | Djibouti | 7 | town or village | As Eyla; Damerjog; Ali Adde; Khôr ʽAngar; Yoboki |
 | Eswatini | 6 | town or village | Ezulwini; Gege; Lubuli; Madlangempisi; Siphofaneni |
 | The Gambia | 5 | town or village | Old Yundum; Garowol; Baja Kunda; Kartung; Bwiam |
@@ -164065,7 +164065,7 @@ All rows are listed in `.github/fixes-docs/ledgers/thirtytwo_countries_towns_v6x
 | 102593 | Yurga, Russia | district, kind | Yurga is a living city. The row was marked as historical by mistake. |
 | 106235 | Sikhiu, Thailand | name, district, kind, local name, population | The row is the town. The district has its own row. The count fitted neither of them. Its old translations named the district. |
 
-**The kind follows the rows we already have in each country.** For example, a village in Armenia is a `village`, and a town in Nigeria names its local government area as `parent_id`. 74 of the 124 places in Armenia name the municipality they belong to. In the smaller countries `city` stands for towns and villages alike, as in our older rows.
+**The kind follows the rows we already have in each country.** For example, a village in Armenia is a `village`, and a town in Nigeria names its local government area as `parent_id`. 74 of the 124 places in Armenia name the municipality they belong to. In the smaller countries `city` stands for towns and villages alike, as in our older rows. In Burundi all new places are `city`, like the 14 places added in #2733.
 
 **How I checked them.** Every point comes from GeoNames, where it is a town or village. One exception is Zovuni in Armenia: GeoNames puts it just inside Yerevan, so its point comes from its own Wikidata item. For one place the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. I compared each point with the borders of the districts or communes, and with our state where a border file exists. Many of these borders are older than the latest reforms, and some are coarse at the coast. 6 places in Armenia lie inside the right district but on the other side of a coarse province border, and I measured each of them.
 
