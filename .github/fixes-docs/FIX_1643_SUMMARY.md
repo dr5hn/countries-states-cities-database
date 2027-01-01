@@ -164003,3 +164003,76 @@ All rows are listed in `.github/fixes-docs/ledgers/thirtyone_countries_towns_v6x
 **What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. The rows only say where a town is, not who controls it.
 
 All rows are listed in `.github/fixes-docs/ledgers/thirtytwo_countries_towns_v6x.jsonl`.
+
+## 619 places in 28 countries from Armenia to Vanuatu (twentyeight_countries_towns_v6x)
+
+**619 places in 28 countries from Armenia to Vanuatu are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Armenia | 124 | village; town | Ayntap; Nor Kharberd; Zovuni; Parakar; Jrvezh |
+| Nigeria | 121 | settlement; town | Katsina-Ala; Katagum; Igbesa; Abat; Abejukolo |
+| Lithuania | 107 | town or village | Domeikava; Raudondvaris; Rudamina; Nemėžis; Viečiūnai |
+| Belize | 53 | town or village | Ladyville; Bella Vista; Trial Farm; Lord's Bank; Bullet Tree Falls |
+| Botswana | 30 | town or village | Mmadinare; Tati Siding; Gumare; Oodi; Borolong |
+| Namibia | 27 | town or village | Rosh Pinah; Aussenkehr; Oniipa; Tsintsabis; Gibeon |
+| Brunei | 23 | town or village | Kampong Telamba; Kampong Telisai; Kampong Tanah Jambu; Kampong Keriam; Kampong Lambak A |
+| Bosnia and Herzegovina | 16 | locality | Patkovača; Medjugorje; Devetak; Dobrnja; Suho Polje |
+| Latvia | 16 | town or village | Kalnciems; Mērsrags; Ugāle; Vilce; Liezēre |
+| Tonga | 14 | town or village | Ha'ateiho; Nukunuku; Fangaleʻounga; Pea; Lapaha |
+| Cape Verde | 12 | town or village | Achada Fazenda; Palmeira; Ribeira da Barca; Cancelo; Rabil |
+| Suriname | 10 | town or village | Meerzorg; Tamanredjo; Alkmaar; Calcutta; Bigi Poika |
+| Kuwait | 10 | town; part of a town | Mirgab; Abu Halifa; Al Adan; Al Qurain; Jaber Al Ali |
+| North Macedonia | 8 | town or village | Negotino; Gradec; Bansko; Monospitovo; Ognjanci |
+| Burundi | 7 | seat of a commune; town | Gatumba; Mabanda; Bukinanyana; Gasorwe; Giteranyi |
+| Djibouti | 7 | town or village | As Eyla; Damerjog; Ali Adde; Khôr ʽAngar; Yoboki |
+| Eswatini | 6 | town or village | Ezulwini; Gege; Lubuli; Madlangempisi; Siphofaneni |
+| The Gambia | 5 | town or village | Old Yundum; Garowol; Baja Kunda; Kartung; Bwiam |
+| Maldives | 5 | island town or village; seat of an atoll | Vilufushi; Thulusdhoo; Guraidhoo; Vaadhoo; Madifushi |
+| Equatorial Guinea | 4 | town or village | Aual; Riaba; Niefang; Nkimi |
+| Comoros | 3 | town or village | Iconi; Koimbani; Bazimini |
+| Solomon Islands | 2 | town or village | Noro; Munda |
+| Micronesia | 2 | municipality | Eauripik; Kapingamarangi |
+| Timor-Leste | 2 | seat of an administrative post | Balibo; Maubisse |
+| Vanuatu | 2 | town or village | Eratap; Eton |
+| Guyana | 1 | town or village | Rose Hall |
+| Haiti | 1 | town or village | Sources Chaudes |
+| Palau | 1 | capital | Ngerulmud |
+
+**They come without a population for now.** 436 of them have their own Wikidata item, and together they carry 2,667 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 3 places I found no local name I trust, so `native` is empty there.
+
+**19 older rows are corrected.** Some stood on an abandoned or much smaller village of the same name, some carried the count of another place, and some had the wrong kind or an old local name. In Equatorial Guinea, `capital` moves from Malabo to Ciudad de la Paz. Ids stay the same, and nothing is removed. 13 rows get another kind, and each of them has its entry in `migrations/events.jsonl`.
+
+| Id | Row | What changes | Why |
+|---|---|---|---|
+| 284 | Agarak, Armenia | kind, population | The count of 4,300 belongs to the mining town Agarak near Meghri, which now has its own row. This row is a village. |
+| 290 | Akht’ala, Armenia | kind | The row is the upper village. The town of Akhtala comes in as a new place. |
+| 430 | Kasakh, Armenia | point, state, kind, Wikidata item | The point stood on an abandoned village of the same name in Aragatsotn. The living village lies in Kotayk. |
+| 580 | Yerazgavors, Armenia | point, Wikidata item, population | The point stood on the destroyed old site of the village. The count of 592 does not fit the living village, which had 1,489 people in 2001. |
+| 588 | Zovuni, Armenia | population | The count of 5,479 belongs to the living Zovuni in Kotayk, which now has its own row. |
+| 8155 | Qırmızı Bazar, Azerbaijan | kind | The official kind of this place is a settlement, not a city. |
+| 52387 | Malabo, Equatorial Guinea | kind | The capital moved by decree on 2 January 2026. Malabo stays the seat of its province. |
+| 160040 | Ciudad de la Paz, Equatorial Guinea | kind | The capital since the decree of 2 January 2026. |
+| 57942 | Betul, India | local name | The local name now has the spelling that the district itself uses. |
+| 147014 | Bozchalu, Iran | kind | The place is a small settlement, not the seat of a county. |
+| 147186 | Kord Bolagh, Iran | kind | The place is a small settlement, not a city. |
+| 147216 | Milab, Iran | kind | The place is a village, not a city. |
+| 147307 | Ravand-e Vosta, Iran | kind | The place is a village, not a city. |
+| 63179 | Rehab, Jordan | kind | Rehab is a living village. The row was marked as historical by mistake. |
+| 66646 | Obeliai, Lithuania | point, Wikidata item | The point stood on a much smaller village of the same name. The row describes the town. |
+| 85536 | Khalabat, Pakistan | point, Wikidata item | The point and the Wikidata item belonged to the village that the Tarbela reservoir flooded. The row is the township that replaced it. |
+| 101611 | Staryye Ozinki, Russia | population | The count of 9,733 belongs to the town of Ozinki 4 km away. This row is a small village. |
+| 102593 | Yurga, Russia | district, kind | Yurga is a living city. The row was marked as historical by mistake. |
+| 106235 | Sikhiu, Thailand | name, district, kind, local name, population | The row is the town. The district has its own row. The count fitted neither of them. Its old translations named the district. |
+
+**The kind follows the rows we already have in each country.** For example, a village in Armenia is a `village`, and a town in Nigeria names its local government area as `parent_id`. 74 of the 124 places in Armenia name the municipality they belong to. In the smaller countries `city` stands for towns and villages alike, as in our older rows.
+
+**How I checked them.** Every point comes from GeoNames, where it is a town or village. One exception is Zovuni in Armenia: GeoNames puts it just inside Yerevan, so its point comes from its own Wikidata item. For one place the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. I compared each point with the borders of the districts or communes, and with our state where a border file exists. Many of these borders are older than the latest reforms, and some are coarse at the coast. 6 places in Armenia lie inside the right district but on the other side of a coarse province border, and I measured each of them.
+
+**Some names stand twice on purpose.** Nine towns in Nigeria share their name with the row of their local government area. Akhtala in Armenia is the town, and our older row is the village above it. Three places carry an addition because the state already has another place of the same name: `Agarak, Meghri`, `Baghramyan (Baghramyan Municipality)` and `Živinice, Derventa`.
+
+**How the Wikidata links are proved.** 307 items have the same kind, name and GeoNames record, and 102 have the same kind and name and a point at the place itself. 27 I compared by hand. 183 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Places stay out where I found no safe point or where it is not clear which town is meant. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/twentyeight_countries_towns_v6x.jsonl`.
