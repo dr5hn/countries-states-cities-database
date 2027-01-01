@@ -163760,6 +163760,8 @@ All rows are listed in `.github/fixes-docs/ledgers/hidden_places_v6x.jsonl`.
 
 **How the Wikidata links are proved.** 388 items carry the same official number. 568 have the same kind, name and GeoNames record, and 97 have the same kind and name and a point at the place itself. 41 I compared by hand. 266 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
 
+**Time zones.** Suam in Uganda lies right at the border with Kenya, and on the map its point falls just across it. It gets the time zone of its own country.
+
 **What is left out on purpose.** The Danish towns around Copenhagen are not in this change, because they came in with their new region of 1 January 2027. Rural municipalities in Algeria and Morocco stay out where I found no proof of a town, and so do four towns in the new Algerian provinces: Oued Morra, Seggana, El Outaya and Sidi Djillali.
 
 All rows are listed in `.github/fixes-docs/ledgers/nine_countries_towns_v6x.jsonl`.
