@@ -6841,3 +6841,57 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/american_towns_v6x.jsonl.
 Changes by CSC: choosing the places, mapping the kind of place and linking the counties are our own work. None of the publishers endorses this database.
+
+australian_towns_v6x — 1,007 Australian towns and suburbs
+
+Publisher: Australian Bureau of Statistics
+Dataset: Suburbs and Localities (SAL) 2021, ASGS Edition 3
+Source: https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files (downloaded 2026-10-09)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Based on Australian Bureau of Statistics data, ASGS Edition 3, Suburbs and Localities 2021
+Used for: the list of places, their numbers and names, and the middle of some localities
+
+Publisher: Geoscape Australia
+Dataset: Administrative Boundaries, localities and local government areas, August 2026
+Source: https://data.gov.au/data/dataset/geoscape-administrative-boundaries (downloaded 2026-10-09)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence (CC BY 4.0)
+Used for: the council of each place, the middle of some localities, and a check of every point
+
+Publisher: State of Queensland (Department of Resources)
+Dataset: Place Names Gazetteer
+Source: https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Basemaps/FoundationData/FeatureServer/4 (downloaded 2026-10-09)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: © State of Queensland (Department of Resources), Place Names Gazetteer
+Used for: points and the word suburb or locality in Queensland
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the new places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: item numbers and translations, and the points of 16 places
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/australian_towns_v6x.jsonl.
+Changes by CSC: choosing the places, taking the middle of some localities, mapping the kind of place and linking the councils are our own work. None of the publishers endorses this database.
