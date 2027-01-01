@@ -7300,3 +7300,58 @@ European Commission, Joint Research Centre, built-up land in 2020 (GHS-BUILT-S R
 
 The rows are listed in .github/fixes-docs/ledgers/fourteen_countries_towns_v6x.jsonl.
 Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.
+
+thai_korean_towns_v6x — 1,623 towns and municipalities in Thailand and South Korea
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump with alternate names
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of all Korean and most Thai places, their names, and local names of the Thai places
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2026-12-31)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: points and local names of some Thai municipalities, proof that each linked item is the place, item numbers and translations
+
+Publisher: Ministry of the Interior and Safety, Republic of Korea
+Dataset: 행정안전부_지역별(행정동) 성별 주민등록 인구증감, 30 November 2026 (names of the towns and of the city or county above them; no figure is used)
+Source: https://www.data.go.kr/data/3033254/fileData.do (downloaded 2026-12-26)
+Licence and terms: 이용허락범위 제한 없음 (no restriction on the scope of reuse), https://www.data.go.kr/data/3033254/fileData.do
+Credit: 행정안전부 (Ministry of the Interior and Safety), Public Data Portal
+Used for: local names of the Korean towns, their kind, and the city or county each belongs to
+
+Publisher: geoBoundaries
+Dataset: South Korea, borders of the towns and townships, 2018
+Source: https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KOR/ADM3/geoBoundaries-KOR-ADM3.geojson (downloaded 2026-12-26)
+Licence and terms: Korea Open Government License Type 1 (Source Indication): "Attribution to geoBoundaries is required." https://www.geoboundaries.org/
+Credit: geoBoundaries; Justin Meyers, KoStat
+Used for: Latin spelling of the Korean towns; no border is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Official lists, used only to check facts, not copied:
+Thailand, Department of Local Administration, register of local bodies, 10 June 2026 (kind of each municipality, its district and province): https://opendata.dla.go.th/dataset/dlads_05_01
+Thailand, Department of Local Administration, table of English names, 10 March 2020: https://opendata.dla.go.th/dataset/vereng
+Borders in Thailand, 2017, geoBoundaries; OpenStreetMap, Wambacher (Open Data Commons Open Database License 1.0): https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/THA/ADM1/geoBoundaries-THA-ADM1.geojson
+Borders in Thailand, 2019, geoBoundaries; Royal Thai Survey Department, OCHA ROAP (Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)): https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/THA/ADM2/geoBoundaries-THA-ADM2.geojson
+Borders of the Thai subdistricts, 1 January 2022, Royal Thai Survey Department via OCHA ROAP (CC BY 3.0 IGO): https://data.humdata.org/dataset/cod-ab-tha
+European Commission, Joint Research Centre, built-up land in 2020 (GHS-BUILT-S R2023A), to see where a town stands: https://data.jrc.ec.europa.eu/dataset/9f06f36f-4b11-47ec-abb0-4f8b7b1d72ea
+
+The rows are listed in .github/fixes-docs/ledgers/thai_korean_towns_v6x.jsonl.
+Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.

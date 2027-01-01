@@ -163855,3 +163855,28 @@ All rows are listed in `.github/fixes-docs/ledgers/thin_countries_towns_v6x.json
 **What is left out on purpose.** Places stay out where the list gives no safe point or where it is not clear which town is meant. In Guinea the places in seven new prefectures wait, because two official texts disagree about their region.
 
 All rows are listed in `.github/fixes-docs/ledgers/fourteen_countries_towns_v6x.jsonl`.
+
+## 1,623 towns and municipalities in Thailand and South Korea (thai_korean_towns_v6x)
+
+**1,623 towns and municipalities in Thailand and South Korea are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Thailand | 1,455 | subdistrict municipality; town municipality; city municipality; village | Aranyik; Na Saton; Hat Lek; Ang Thong; Ao Khanom |
+| South Korea | 168 | town (eup) | Bongdam; Yecheon; Jangseong; Jeungpyeong; Angang |
+
+**They come without a population for now.** 618 of them have their own Wikidata item, and together they carry 767 translations. Where I found no name I trust, the language is left out, so please fall back to `name`.
+
+**The kind follows the rows we already have.** In Thailand the kind is that of the municipality, for example `town` with `เทศบาลตำบล`, and each row names its district. In South Korea each town is a `town` with `읍`. 165 of the 168 Korean towns name the city or county they belong to. For the other 3 we have no row for that county yet.
+
+**How I checked them.** I compared every Thai municipality with the register of 10 June 2026 for its name, kind, district and province, and every Korean town with the register of 30 November 2026 for its name, kind and city or county. Every point is a place in GeoNames or the point of the municipality's own Wikidata item, and it lies in the right district or town area. For 3 places the first point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item. In South Korea 75 of the 168 points are the map label of the town area, so they can stand a little away from the centre. A point inside a district does not prove how far a municipality reaches.
+
+**Pai is now in the right province.** The town of Pai (106608) stood under Chiang Mai. It lies in Mae Hong Son. Its id stays the same.
+
+**Some names stand twice on purpose.** Fourteen Thai towns have the same name as an older row for their whole district. Where a province has two towns of one name, the name carries an addition, for example `Krasang, Mueang Buri Ram`. The town of Mungyeong is called `Mungyeong-eup`, because the city has the same name.
+
+**How the Wikidata links are proved.** 571 items carry the full municipal name in Thai and lie in the right district. 42 items carry the full name of the town in Korean, are of the same kind, and have a point inside the border of the town. One item has the same kind, name and GeoNames record, one has the same kind and name and a point at the place itself, and three I compared by hand. 1,005 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**What is left out on purpose.** Thai municipalities stay out where I found no safe point. Rural townships in South Korea stay out too. So does the Korean town of Daesan, because row 65516 already is that town under the name of its seat village. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/thai_korean_towns_v6x.jsonl`.
