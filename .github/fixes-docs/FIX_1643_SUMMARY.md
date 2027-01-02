@@ -165156,3 +165156,272 @@ Each town or village points to its municipality through `parent_id`. Ahtopol (92
 No row enters or leaves the settlement filter of our type guide through a new kind. Every existing id stays the same, and no place is removed.
 
 All rows are listed in `.github/fixes-docs/ledgers/bulgarian_municipalities_2027_01_v6x.jsonl`.
+
+## 2,799 rows in 48 countries get their proper kind, 85 small corrections and 323 census counts (kinds_returned_2027_01_v6x)
+
+**2,799 rows in 48 countries had no proper kind.** Most of them lost it on 15 October, when I put many kinds back to what version 4.0 had, because nobody had proved that the new kind and the old row meant the same place. 275 never had this kind. Until now 1,273 of these rows carried a technical word such as `adm2`, and 1,450 said `city` with no local word and no level. Each row has now been looked at again. Where the row stands for the same place as in version 4.0, it gets its kind, its local word and its level.
+
+**What changes for you.** 1,427 rows are no longer `city`; 1,283 of them are `municipality` now. 216 rows become `city`. If you only take rows with the type `city`, you will miss the 1,427 rows. The settlement filter of our type guide keeps every one of them: no row enters or leaves it here. 1,304 rows also get their district, and 54 get the row they belong to. No name changes. Every id stays the same, and no place is removed.
+
+**How each row was proved**
+
+| Proof | Rows |
+|---|---|
+| The Wikidata entry of this row in version 4.0 already was this unit. | 1,274 |
+| The country has one row for a municipality and its main town, and no other row stands for either. | 664 |
+| The kind describes the town or village itself. | 320 |
+| Only the record of this unit stands at the map point of the row. | 302 |
+| Our version 4.0 already named this row as this unit. | 239 |
+
+The kinds come from the official register of each country. The column "First set in" names the pull requests that had set the kinds in October. "New" counts the rows that never had this kind.
+
+| Country | Rows | Kinds | Register | First set in |
+|---|---|---|---|---|
+| Argentina | 477 | `municipality` / Municipio 465; `municipality` / Comuna 6; `locality` / Localidad simple 6 | Servicio de Normalización de Datos Geográficos de Argentina, local governments | #1842, #1959; 6 new |
+| Turkey | 296 | `municipality` / ilçe 264; `municipality` / il merkezi 32 | District codes, and the directories of provincial, metropolitan and district municipalities | #1845, #1865, #1988 |
+| Chile | 282 | `municipality` / comuna 281; `town` / pueblo 1 | Códigos Únicos Territoriales, 2018 | #2008; 1 new |
+| India | 257 | `municipality` / municipality 113; `municipality` / town panchayat 44; `municipality` / municipal corporation 33; `municipality` / municipal council 17; `municipality` / nagar panchayat 14; `municipality` / municipality(nagar palika) 7 and others | Local Government Directory, urban local bodies and districts, 12 October 2026 | #1972, #1981, #1983 |
+| Guatemala | 223 | `municipality` / municipio 223 | Municipal codes and names in the municipal projections 2015 to 2035 | #1909 |
+| Honduras | 123 | `municipality` / municipio 123 | Roster of municipios, 2024 | #1884, #1957 |
+| Jamaica | 100 | `locality` / community 99; `town` / town 1 | Census communities and urban areas | #1888; 99 new |
+| Denmark | 97 | `municipality` / kommune 96; `town` / by 1 | Municipality list and byopgørelsen | #1894 |
+| Finland | 90 | `municipality` / kunta 78; `city` / kaupunki 11; `locality` / taajama 1 | Municipalities 2026 and urban settlements | #1899 |
+| Slovakia | 85 | `city` / mesto 61; `municipality` / obec 24 | Register of spatial units (REGPJ) | #2004 |
+| Netherlands | 79 | `municipality` / gemeente 77; `city` / woonplaats 1; `section` / buurt 1 | Gemeenten alfabetisch 2026 | #1809, #1947; 2 new |
+| Switzerland | 73 | `municipality` / Gemeinde 41; `municipality` / commune 27; `municipality` / comune 2; `locality` / Ortschaft 1; `locality` / localité 1; `city` / Stadt 1 | Official list of municipalities | #1829; 2 new |
+| Thailand | 63 | `town` / เทศบาลตำบล 39; `city` / เทศบาลเมือง 21; `city` / เทศบาลนคร 3 | Register of local governments, 10 June 2026 | #1840, #1926 |
+| South Korea | 56 | `county` / 군 40; `municipality` / 군 11; `municipality` / 구 5 | Administrative standard codes, 1 October 2026 | #2008; 51 new |
+| Panama | 52 | `municipality` / distrito 49; `locality` / lugar poblado 2; `city` / ciudad 1 | División político-administrativa | #1881; 3 new |
+| Germany | 44 | `section` / Ortsteil 17; `section` / Ortschaft 15; `municipality` / Gemeinde 10; `municipality` / Flecken 1; `section` / Stadtteil 1 | Gemeindeverzeichnis, 30 September 2026 | #1883, #1952 |
+| Armenia | 43 | `city` / քաղաք 28; `village` / գյուղ 15 | Law on the administrative-territorial division as of 19 September 2026, and the statistical classifier | #2013; 39 new |
+| Serbia | 42 | `municipality` / opština 41; `locality` / naselje 1 | Registers of municipalities, cities and settlements, 1 January 2026 | #1908; 1 new |
+| Vietnam | 39 | `city` / đô thị loại II 37; `city` / thành phố trực thuộc trung ương 1; `town` / đô thị loại III 1 | Laws on administrative units and decisions on the class of urban places | #1939, #1977, #1989 |
+| Austria | 38 | `locality` / Ortschaft 24; `municipality` / Gemeinde 7; `municipality` / Marktgemeinde 6; `section` / Gemeindebezirk 1 | Registers of Gemeinden and Ortschaften | #1944; 15 new |
+| Croatia | 37 | `city` / grad 17; `municipality` / općina 15; `locality` / naselje 5 | Registar prostornih jedinica, 4 October 2026 | #1873, #1877, #1886, #1893; 1 new |
+| Nigeria | 27 | `city` / city 17; `town` / town 6; `locality` / settlement 3; `municipality` / local government area 1 | Roster of local government areas, and the Constitution of Nigeria, First Schedule | #1890; 6 new |
+| Norway | 24 | `city` / by 20; `town` / by 3; `municipality` / kommune 1 | Municipality numbers, and tettsteder 2026 | #1861, #1872; 1 new |
+| Luxembourg | 23 | `municipality` / commune 15; `locality` / localité 5; `city` / ville 3 | CACLR national register of localities and streets, 12 October 2026 | #2006 |
+| Philippines | 14 | `municipality` / municipality 12; `section` / barangay 1; `city` / city 1 | Philippine Standard Geographic Code, second quarter of 2026 | #1912, #1928, #1961 |
+| Georgia | 11 | `municipality` / მუნიციპალიტეტი 11 | List of municipalities | 11 new |
+| United States | 11 | `borough` / borough 11 | 2026 Gazetteer Files, Places | 11 new |
+| Portugal | 10 | `section` / freguesia 9; `municipality` / município 1 | Carta Administrativa Oficial de Portugal, and the lists of cidades and vilas | #1824, #1943, #1951 |
+| Russia | 10 | `town` / посёлок городского типа 3; `section` / муниципальный округ 2; `town` / посёлок 1; `village` / посёлок 1; `town` / рабочий посёлок 1; `village` / село 1 and others | OKTMO, October 2026 edition | #1915, #1940, #1942 |
+| Slovenia | 9 | `section` / četrtna skupnost 7; `city` / mesto 2 | Register of spatial units (RPE), 13 October 2026 | #2004 |
+| South Africa | 9 | `locality` / main place 8; `municipality` / local municipality 1 | Census 2011 main places | #2013 |
+| Uruguay | 8 | `city` / ciudad 8 | Census localities 2023, and the laws on the status of each place | #1879, #1916 |
+| Belarus | 7 | `section` / раён 7 | Districts of the city of Minsk | 7 new |
+| Mexico | 7 | `locality` / localidad urbana 7 | Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades, 1 August 2026 | 7 new |
+| Greece | 5 | `locality` / οικισμός 5 | Register of Municipalities, Communities and Settlements, 2026 | 5 new |
+| Spain | 5 | `municipality` / municipio 4; `locality` / núcleo de población 1 | Municipios 2026 and Nomenclátor 2025 | 5 new |
+| Sweden | 5 | `municipality` / kommun 5 | Municipality codes, and tätorter 2023 | #1859 |
+| Australia | 3 | `municipality` / Council 2; `municipality` / Aboriginal Council 1 | ASGS Edition 3, local government areas 2025 | #1811, #1965 |
+| Canada | 3 | `municipality` / municipalité 2; `municipality` / district municipality 1 | Standard Geographical Classification 2021, and census subdivisions of 1 January 2025 | #1848 |
+| Bulgaria | 2 | `village` / село 2 | EKATTE, register of administrative units and settlements | 2 new |
+| Estonia | 2 | `city` / linn 2 | Administrative and Settlement Division, 2 September 2026 | #2004 |
+| Ireland | 2 | `town` / town 2 | Census 2022 built-up areas | #2006 |
+| Indonesia | 1 | `section` / kelurahan 1 | Kepmendagri 300.2.2-2138/2025 on administrative codes | #1914 |
+| New Zealand | 1 | `city` / Major urban area 1 | Urban Rural areas 2026 | #2006 |
+| Pakistan | 1 | `city` / Metropolitan Corporation 1 | Notifications on the class of urban local governments | #1936 |
+| Peru | 1 | `village` / pueblo 1 | Directory of centros poblados, census of 2017 | #1901 |
+| Saudi Arabia | 1 | `city` / مدينة 1 | Appendix of municipalities, 2022 | #1937 |
+| United Kingdom | 1 | `city` / city 1 | Settlements 2015, and the list of cities | #1919 |
+
+**Jamaica.** 99 communities, such as Greater Portmore, Braeton and Gregory Park, were listed as `city`. They are `locality` / `community` with level 2, like our other Jamaican communities. I could not establish the date of the community list they were checked with.
+
+**One row for a municipality and its main town.** 236 of the rows, 153 of them in Guatemala, stood for a town but carried the details of its municipality. 198 of them are now the municipality, because no other row stands for it. The rest are the town itself, because the area around it has its own row or district. In 26 of the municipality rows the population still counts only the main town.
+
+**85 small corrections.** Eight American villages carried the Wikidata entry of the town around them. The town has it now. Four of these villages get their own entry, and the other four have none. 21 map points move: 14 municipalities in Chile had a point outside their own border, six towns had the point of their whole district, and the village of Vetrino in Bulgaria had a point almost five kilometres away. 35 towns and villages in Bulgaria are linked to their municipality, and Balgarevo moves to Dobrich, where the official register lists it. Three Nigerian towns carried the entry of the local government area around them. It is now only on the area.
+
+10 populations were wrong. Krems, Dantewada and Davanagere had the count of a larger area and get their own. Tirunelveli, Bilimora, Kushinagar and Gyanpur had a number that was far too high and get their count from the census of 2011. The number comes off Wells Beach Station, Shivaji Nagar and Paradip Garh, because nothing shows that it belongs to them.
+
+| Id | Name | Country | What changes |
+|---|---|---|---|
+| 457 | Martuni | Armenia | map point 40.08333, 45.25000 to 40.14028, 45.30232 |
+| 143812 | Krems | Austria | population 25,272 to 1,581 (2026) |
+| 8470 | Brahmanbaria | Bangladesh | map point 23.98333, 91.16667 to 23.97464, 91.11228 |
+| 9253 | Alfatar | Bulgaria | belongs to Alfatar Municipality |
+| 9263 | Balgarevo | Bulgaria | moves from Varna to Dobrich; belongs to Kavarna Municipality |
+| 9267 | Batak | Bulgaria | belongs to Batak Municipality |
+| 9272 | Beloslav | Bulgaria | belongs to Beloslav Municipality |
+| 9275 | Blagoevgrad | Bulgaria | belongs to Blagoevgrad Municipality |
+| 9277 | Bobov Dol | Bulgaria | belongs to Bobov Dol Municipality |
+| 9279 | Borino | Bulgaria | belongs to Borino Municipality |
+| 9281 | Borovo | Bulgaria | belongs to Borovo Municipality |
+| 9283 | Boychinovtsi | Bulgaria | belongs to Boychinovtsi Municipality |
+| 9284 | Boynitsa | Bulgaria | belongs to Boynitsa Municipality |
+| 9300 | Cherven Bryag | Bulgaria | belongs to Cherven Bryag Municipality |
+| 9310 | Dobrich | Bulgaria | belongs to Obshtina Dobrich |
+| 9326 | Elin Pelin | Bulgaria | belongs to Elin Pelin Municipality |
+| 9328 | Gabrovo | Bulgaria | belongs to Gabrovo Municipality |
+| 9354 | Kardzhali | Bulgaria | belongs to Kardzhali Municipality |
+| 9373 | Kozloduy | Bulgaria | belongs to Kozloduy Municipality |
+| 9380 | Kula | Bulgaria | belongs to Kula Municipality |
+| 9382 | Lakatnik | Bulgaria | belongs to Svoge Municipality |
+| 9387 | Lom | Bulgaria | belongs to Lom Municipality |
+| 9388 | Lovech | Bulgaria | belongs to Lovech Municipality |
+| 9399 | Medovene | Bulgaria | belongs to Kubrat Municipality |
+| 9404 | Montana | Bulgaria | belongs to Montana Municipality |
+| 9407 | Nevestino | Bulgaria | belongs to Nevestino Municipality |
+| 9643 | Oryahovo | Bulgaria | belongs to Obshtina Oryahovo |
+| 9649 | Pazardzhik | Bulgaria | belongs to Pazardzhik Municipality |
+| 9650 | Pernik | Bulgaria | belongs to Pernik Municipality |
+| 9655 | Pleven | Bulgaria | belongs to Pleven Municipality |
+| 9669 | Razgrad | Bulgaria | belongs to Razgrad Municipality |
+| 9688 | Septemvri | Bulgaria | belongs to Septemvri Municipality |
+| 9697 | Sliven | Bulgaria | belongs to Sliven Municipality |
+| 9706 | Stara Zagora | Bulgaria | belongs to Obshtina Stara Zagora |
+| 9735 | Varna | Bulgaria | belongs to Varna Municipality |
+| 9740 | Vetrino | Bulgaria | belongs to Vetrino Municipality; map point 43.34101, 27.38611 to 43.31667, 27.43333 |
+| 9742 | Vratsa | Bulgaria | belongs to Obshtina Vratsa |
+| 9746 | Yambol | Bulgaria | belongs to Obshtina Yambol |
+| 148412 | Alto Hospicio | Chile | map point -20.25000, -70.11667 to -20.26871, -70.10490 |
+| 148477 | Cochamó | Chile | map point -41.50000, -72.31667 to -41.66318, -72.29672 |
+| 148457 | Concón | Chile | map point -32.91667, -71.51667 to -32.92203, -71.51619 |
+| 148332 | Guaitecas | Chile | map point -43.88333, -73.73333 to -43.89696, -73.74559 |
+| 148482 | Hualaihué | Chile | map point -42.01667, -72.68333 to -41.96913, -72.47554 |
+| 148340 | Hualpén | Chile | map point -36.78333, -73.08333 to -36.78908, -73.10165 |
+| 19053 | Huasco | Chile | map point -28.45000, -71.21667 to -28.46599, -71.22276 |
+| 148405 | Laguna Blanca | Chile | map point -52.25000, -71.91667 to -52.42725, -71.41443 |
+| 148439 | Licantén | Chile | map point -34.98333, -72.00000 to -34.98461, -71.98549 |
+| 148356 | Los Vilos | Chile | map point -31.90000, -71.51667 to -31.91292, -71.50045 |
+| 148406 | Natales | Chile | map point -51.73333, -72.51667 to -51.72987, -72.50603 |
+| 148394 | Paredones | Chile | map point -34.78333, -71.16667 to -34.64808, -71.89922 |
+| 148442 | Pelluhue | Chile | map point -35.83333, -72.63333 to -35.81471, -72.57572 |
+| 148350 | Tirúa | Chile | map point -38.33333, -73.50000 to -38.34179, -73.49149 |
+| 52328 | Coyah | Guinea | map point 9.75000, -13.41667 to 9.70643, -13.38465 |
+| 58045 | Bilimora | India | population 510,879 to 53,187 (2011) |
+| 153519 | Dantewada | India | population 533,638 to 13,633 (2011) |
+| 131670 | Davanagere | India | population 1,945,497 to 434,971 (2011) |
+| 131797 | Dumka | India | map point 24.30000, 87.25000 to 24.26778, 87.24855 |
+| 132042 | Gyanpur | India | population 200,000 to 12,808 (2011) |
+| 132665 | Kushinagar | India | population 274,403 to 22,214 (2011) |
+| 133370 | Paradip Garh | India | population 85,868 to empty |
+| 133879 | Shivaji Nagar | India | population 1,000,000 to empty |
+| 134185 | Tirunelveli | India | population 1,435,844 to 473,637 (2011) |
+| 76864 | Epe | Nigeria | Wikidata entry Q1023707 to empty |
+| 174438 | Ijero | Nigeria | Wikidata entry empty to Q5995177 |
+| 76930 | Ijero-Ekiti | Nigeria | Wikidata entry Q5995177 to empty |
+| 174445 | Ikere | Nigeria | Wikidata entry empty to Q946097 |
+| 76934 | Ikere-Ekiti | Nigeria | Wikidata entry Q946097 to empty |
+| 106965 | Jendouba | Tunisia | map point 36.48519, 8.82325 to 36.50114, 8.78024 |
+| 36 | Khor Fakkan | United Arab Emirates | map point 25.33966, 56.30280 to 25.33132, 56.34199 |
+| 113254 | Cambridge | United States | Wikidata entry Q11151861 to Q984573 |
+| 253141 | Cambridge, Washington County | United States | Wikidata entry empty to Q11151861 |
+| 113313 | Canaan | United States | Wikidata entry Q753937 to Q5029170 |
+| 253286 | Mansfield | United States | Wikidata entry empty to Q937718 |
+| 121149 | Mansfield City | United States | Wikidata entry Q937718 to empty |
+| 121773 | Middlebury (village) | United States | Wikidata entry Q1012392 to Q6841750 |
+| 253297 | Middlebury, Addison County | United States | Wikidata entry empty to Q1012392 |
+| 253304 | Montville | United States | Wikidata entry empty to Q1898531 |
+| 122189 | Montville Center | United States | Wikidata entry Q1898531 to empty |
+| 253396 | Town of Canaan | United States | Wikidata entry empty to Q753937 |
+| 253412 | Wells | United States | Wikidata entry empty to Q2446241 |
+| 128784 | Wells Beach Station | United States | Wikidata entry Q2446241 to empty; population 10,162 to empty |
+| 129023 | Westerly | United States | Wikidata entry Q1028023 to Q4247108 |
+| 253421 | Westerly, Washington County | United States | Wikidata entry empty to Q1028023 |
+| 253427 | Winchester | United States | Wikidata entry empty to Q1759451 |
+| 129362 | Winchester Center | United States | Wikidata entry Q1759451 to empty |
+
+**323 American townships get their census count of 2020.** They are the townships added in #2747. The biggest are Rockford (170,478), Lisle (119,040) and Capital (112,219). A township's count includes the people of the cities inside it, as in our other townships, so do not add the two together. Schrunk-Steiber is the sum of the two townships that merged into it. New Germantown/Schiller stays empty, because its count covers a larger area.
+
+**The 95 places with 100,000 or more people that are no longer `city`.** The size is the one we store today.
+
+| Id | Name | Country | Kind now |
+|---|---|---|---|
+| 57606 | Ahmedabad | India | `municipality` / municipal corporation |
+| 132231 | Jamshedpur | India | `municipality` / notified area |
+| 131785 | Dombivli | India | `municipality` / municipal corporation |
+| 80125 | Panamá District | Panama | `municipality` / distrito |
+| 132039 | Guwahati | India | `municipality` / municipal corporation |
+| 107605 | Esenyurt | Turkey | `municipality` / ilçe |
+| 133986 | Solapur | India | `municipality` / municipal corporation |
+| 108779 | Çankaya | Turkey | `municipality` / ilçe |
+| 108946 | Şehitkamil | Turkey | `municipality` / ilçe |
+| 107981 | Kepez | Turkey | `municipality` / ilçe |
+| 103246 | Göteborgs stad | Sweden | `municipality` / kommun |
+| 108470 | Sincan | Turkey | `municipality` / ilçe |
+| 107261 | Bahçelievler | Turkey | `municipality` / ilçe |
+| 107647 | Gaziosmanpaşa | Turkey | `municipality` / ilçe |
+| 107933 | Kartal | Turkey | `municipality` / ilçe |
+| 133065 | Malegaon | India | `municipality` / municipal corporation |
+| 132214 | Jalgaon | India | `municipality` / municipal corporation |
+| 107213 | Avcılar | Turkey | `municipality` / ilçe |
+| 107622 | Eyüpsultan | Turkey | `municipality` / ilçe |
+| 108010 | Kocasinan | Turkey | `municipality` / ilçe |
+| 107604 | Esenler | Turkey | `municipality` / ilçe |
+| 107207 | Ataşehir | Turkey | `municipality` / ilçe |
+| 133384 | Patiala | India | `municipality` / municipal corporation |
+| 108566 | Tepebaşı | Turkey | `municipality` / ilçe |
+| 108848 | Çukurova | Turkey | `municipality` / ilçe |
+| 108492 | Sultanbeyli | Turkey | `municipality` / ilçe |
+| 30994 | Aarhus Municipality | Denmark | `municipality` / kommune |
+| 107188 | Arnavutköy | Turkey | `municipality` / ilçe |
+| 107632 | Fatih | Turkey | `municipality` / ilçe |
+| 19130 | Viña del Mar | Chile | `municipality` / comuna |
+| 58031 | Vijayapura | India | `municipality` / city corporation |
+| 108588 | Toroslar | Turkey | `municipality` / ilçe |
+| 132317 | Junagadh | India | `municipality` / municipal corporation |
+| 108609 | Tuzla | Turkey | `municipality` / ilçe |
+| 153661 | Alimosho | Nigeria | `municipality` / local government area |
+| 133705 | Rampur | India | `municipality` / municipality |
+| 133230 | Noida | India | `municipality` / notified area council |
+| 108750 | Zeytinburnu | Turkey | `municipality` / ilçe |
+| 107292 | Battalgazi | Turkey | `municipality` / ilçe |
+| 107079 | Akdeniz | Turkey | `municipality` / ilçe |
+| 107206 | Atakum | Turkey | `municipality` / ilçe |
+| 107850 | Isparta | Turkey | `municipality` / il merkezi |
+| 107451 | Darıca | Turkey | `municipality` / ilçe |
+| 133976 | Sivakasi | India | `municipality` / municipal corporation |
+| 132410 | Karur | India | `municipality` / municipal corporation |
+| 133301 | Ooty | India | `municipality` / municipality |
+| 108204 | Mezitli | Turkey | `municipality` / ilçe |
+| 53900 | Choloma | Honduras | `municipality` / municipio |
+| 108522 | Süleymanpaşa | Turkey | `municipality` / ilçe |
+| 30991 | Aalborg Municipality | Denmark | `municipality` / kommune |
+| 107529 | Dulkadiroğlu | Turkey | `municipality` / ilçe |
+| 132370 | Kanchipuram | India | `municipality` / municipal corporation |
+| 107267 | Bakırköy | Turkey | `municipality` / ilçe |
+| 164841 | Kumarapalayam | India | `municipality` / municipality |
+| 108663 | Yakutiye | Turkey | `municipality` / ilçe |
+| 107138 | Altıeylül | Turkey | `municipality` / ilçe |
+| 134092 | Sujangarh | India | `municipality` / municipal council |
+| 132714 | Karaikkudi | India | `municipality` / municipal corporation |
+| 134050 | Surendranagar | India | `municipality` / municipal corporation |
+| 131885 | Gadag-Betageri | India | `municipality` / city municipal council |
+| 149905 | Haarlemmermeer | Netherlands | `municipality` / gemeente |
+| 134452 | Adoni | India | `municipality` / municipality |
+| 107349 | Beşiktaş | Turkey | `municipality` / ilçe |
+| 78995 | Zaanstad | Netherlands | `municipality` / gemeente |
+| 108243 | Nazilli | Turkey | `municipality` / ilçe |
+| 153361 | Tuşba | Turkey | `municipality` / ilçe |
+| 1421 | San Fernando del Valle de Catamarca | Argentina | `municipality` / Municipio |
+| 132091 | Hazaribagh | India | `municipality` / municipal corporation |
+| 58124 | Banda | India | `municipality` / municipality |
+| 108110 | Kırşehir | Turkey | `municipality` / il merkezi |
+| 54362 | Villanueva | Honduras | `municipality` / municipio |
+| 19114 | Talcahuano | Chile | `municipality` / comuna |
+| 131845 | Etah | India | `municipality` / municipality |
+| 57823 | Balasore | India | `municipality` / municipality |
+| 108033 | Kozan | Turkey | `municipality` / ilçe |
+| 107939 | Kastamonu | Turkey | `municipality` / il merkezi |
+| 148346 | San Pedro de la Paz | Chile | `municipality` / comuna |
+| 57695 | Anand | India | `municipality` / municipal corporation |
+| 78285 | Leiden | Netherlands | `municipality` / gemeente |
+| 133337 | Palwal | India | `municipality` / municipal council |
+| 134427 | Yavatmal | India | `municipality` / municipality |
+| 132144 | Hathras | India | `municipality` / municipality |
+| 108174 | Menteşe | Turkey | `municipality` / ilçe |
+| 30966 | Vejle Municipality | Denmark | `municipality` / kommune |
+| 107976 | Kemalpaşa | Turkey | `municipality` / ilçe |
+| 107997 | Kilis | Turkey | `municipality` / il merkezi |
+| 18974 | Coronel | Chile | `municipality` / comuna |
+| 1391 | Río Gallegos | Argentina | `municipality` / Municipio |
+| 77325 | Alkmaar | Netherlands | `municipality` / gemeente |
+| 107130 | Aliağa | Turkey | `municipality` / ilçe |
+| 107331 | Bergama | Turkey | `municipality` / ilçe |
+| 132975 | Miryalaguda | India | `municipality` / municipality |
+| 131279 | Uitenhage | South Africa | `locality` / main place |
+| 30839 | Randers Municipality | Denmark | `municipality` / kommune |
+| 144720 | Siasi | Philippines | `municipality` / municipality |
+
+All rows are listed in `.github/fixes-docs/ledgers/kinds_returned_2027_01_v6x.jsonl`.
