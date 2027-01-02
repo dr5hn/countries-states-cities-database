@@ -164285,3 +164285,72 @@ All rows are listed in `.github/fixes-docs/ledgers/more_towns_2027_01_v6x.jsonl`
 **What is left out on purpose.** Pakistan has no signed national list, so districts I couldn't prove stay out. So do districts in disputed areas and districts without a safe point.
 
 All rows are listed in `.github/fixes-docs/ledgers/new_districts_2027_01_v6x.jsonl`.
+
+## 50 places at their right point, January 2027 (map_points_2027_01_v6x)
+
+**50 places in 20 countries had their point in the wrong place.** The biggest are Bologna (Italy), Pabna (Bangladesh), Isiala-Ngwa South (Nigeria) and Rigan (Iran). The furthest is Manyana in Botswana, 422 km away. 27 stood more than 10 km from their place.
+
+| Id | Place | Country | Km |
+|---|---|---|---|
+| 157067 | Jaghatu | Afghanistan | 28.3 |
+| 157071 | Virei | Angola | 144.2 |
+| 153893 | Pabna | Bangladesh | 21.9 |
+| 10020 | San Ramón | Bolivia | 6.6 |
+| 15735 | Gaborone | Botswana | 16.3 |
+| 15759 | Manyana | Botswana | 422.1 |
+| 21754 | San Josecito | Costa Rica | 1.4 |
+| 54009 | Goascorán | Honduras | 9.0 |
+| 54113 | Macuelizo | Honduras | 13.4 |
+| 54265 | San Luis | Honduras | 9.3 |
+| 131514 | Chemmumiahpet | India | 168.7 |
+| 132388 | Kanuru | India | 64.6 |
+| 147848 | Niphad | India | 32.3 |
+| 134283 | Uniara | India | 85.2 |
+| 134797 | Ashkezar | Iran | 35.9 |
+| 150348 | Banak | Iran | 2.8 |
+| 150255 | Barzok | Iran | 2.9 |
+| 150582 | Dandi | Iran | 2.6 |
+| 134858 | Eshtehard | Iran | 4.3 |
+| 134875 | Firuzkuh | Iran | 4.1 |
+| 150610 | Gosht | Iran | 2.8 |
+| 150118 | Hadishahr | Iran | 4.1 |
+| 150218 | Harand | Iran | 3.6 |
+| 134927 | Khusf | Iran | 67.5 |
+| 134976 | Namin | Iran | 5.6 |
+| 150642 | Qotbabad | Iran | 2.8 |
+| 134760 | Rigan | Iran | 27.5 |
+| 150812 | Rijab | Iran | 1.7 |
+| 150668 | Sheshdeh | Iran | 3.9 |
+| 150501 | Titkanlu | Iran | 5.8 |
+| 136107 | Bologna | Italy | 7.9 |
+| 142885 | Santa María de los Ángeles | Mexico | 20.0 |
+| 76027 | Villa Luvianos | Mexico | 10.7 |
+| 218174 | Bhimdatta | Nepal | 19.2 |
+| 218145 | Lekbeshi | Nepal | 16.8 |
+| 218063 | Madhav Narayan | Nepal | 16.4 |
+| 174475 | Isiala-Ngwa South | Nigeria | 11.6 |
+| 89767 | Fram | Paraguay | 18.2 |
+| 97797 | Barsovo | Russia | 9.6 |
+| 98205 | Chitinsky District | Russia | 6.2 |
+| 99633 | Lipetsky District | Russia | 12.8 |
+| 100258 | Novokuznetsky District | Russia | 40.2 |
+| 100303 | Novosibirsky District | Russia | 19.7 |
+| 100860 | Prokopyevsky District | Russia | 6.0 |
+| 101044 | Ryazansky District | Russia | 7.2 |
+| 103596 | Nykvarn | Sweden | 84.1 |
+| 160125 | Passabe | Timor-Leste | 11.1 |
+| 130015 | Uychi | Uzbekistan | 8.4 |
+| 130115 | Libertador Municipality | Venezuela | 17.3 |
+| 130998 | Wald Rabi' | Yemen | 17.5 |
+
+**2 of them also get the right district.** Gaborone (15735) moves from South-East to Gaborone. Manyana (15759) moves from Kgalagadi to Southern. Gaborone is now `capital` instead of `locality`.
+
+**4 rows also get their own Wikidata item.** Pabna (153893) gets Q1004048, because the old one described Pabna District. Macuelizo (54113) gets Q2395223, because the old one described the old, wrong point. Villa Luvianos (76027) gets Q20292696, because the old one described the old, wrong point. Nykvarn (103596) gets Q610146, because the old one described a small place of the same name near Norrtälje.
+
+**A row that stands for a town gets the point of the town, and a row that stands for a whole area stays in the middle of it.** That is 28 towns and villages and 22 municipalities, counties or districts.
+
+**Every id stays the same, and no place is added or removed.** No name and no population changes.
+
+**What I checked.** The points are GeoNames' own records, except for Isiala-Ngwa South in Nigeria, where I took a point well inside its official border. I tested each point against the state borders I have and against the time zone of the row, and looked for another row of the same place nearby. Some of those borders are a few years old, and for Botswana, Paraguay and Timor-Leste I have none. For Jaghatu in Afghanistan one coarse province map draws the border differently, but GeoNames and a district map both have the new point in Wardak. For many places GeoNames is the only source of the exact point. I read the 4 new Wikidata items: each has the name of its row and either the GeoNames number of the new point or a point less than 1 km from it. No other row uses them.
+
+All rows are listed in `.github/fixes-docs/ledgers/map_points_2027_01_v6x.jsonl`.
