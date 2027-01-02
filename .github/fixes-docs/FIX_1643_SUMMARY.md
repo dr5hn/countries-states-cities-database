@@ -164809,3 +164809,350 @@ All rows are listed in `.github/fixes-docs/ledgers/mixed_rows_2027_01_v6x.jsonl`
 Every existing id stays the same, and no old row changes.
 
 All rows are listed in `.github/fixes-docs/ledgers/american_townships_v6x.jsonl`.
+
+## Bulgarian municipalities with the right kind, 42 new Bulgarian rows and 62 American links (bulgarian_municipalities_2027_01_v6x)
+
+**205 municipalities in Bulgaria were listed as a town or with a technical word.** 196 had the kind `city`, 8 had `adm2` and 1 had `adm1`. They are `municipality` now, with the local word община and level 2, like our other Bulgarian municipalities. They had this kind in October. We took it back then, because nobody had proved it. The proof is our own version 4.0, which already called each of them a municipality. Each point also lies in the municipality of that name in the official register.
+
+**42 Bulgarian towns and villages shared one row with their municipality.** Each now has a row of its own.
+
+- 26 of these rows are the town or village itself, such as Shumen, Troyan and Ihtiman. In version 4.0 their name and Wikidata entry were the town's. They get the kind of a town or village back, and the municipality gets a new row.
+- The other 16 rows are the municipality. Their 5 towns and 11 villages, such as Kostenets, Sopot and Momchilgrad, get a new row.
+
+This replaces our choice of October for the 26 towns and villages. Since then their rows had counted as the municipality. With the new rows, all 265 municipalities of the official register have exactly one row. The new rows come without a population, and no population changes.
+
+| Id | Name | Province | What the row is | New row beside it |
+|---|---|---|---|---|
+| 9256 | Apriltsi | Lovech | the town | Apriltsi Municipality (253432), municipality |
+| 9418 | Avren Municipality | Varna | the municipality | Avren (253458), village |
+| 9274 | Berkovitsa | Montana | the town | Berkovitsa Municipality (253433), municipality |
+| 9287 | Bregovo | Vidin | the town | Bregovo Municipality (253434), municipality |
+| 9288 | Breznik | Pernik | the town | Breznik Municipality (253435), municipality |
+| 9289 | Brezovo | Plovdiv | the town | Brezovo Municipality (253436), municipality |
+| 9290 | Brusartsi | Montana | the town | Brusartsi Municipality (253437), municipality |
+| 9295 | Byala Slatina | Vratsa | the town | Byala Slatina Municipality (253438), municipality |
+| 9448 | Chernoochene Municipality | Kardzhali | the municipality | Chernoochene (253461), village |
+| 9303 | Chuprene | Vidin | the village | Chuprene Municipality (253439), municipality |
+| 9478 | Georgi Damyanovo Municipality | Montana | the municipality | Georgi Damyanovo (253462), village |
+| 9332 | Godech | Sofia | the town | Godech Municipality (253440), municipality |
+| 9341 | Hadzhidimovo | Blagoevgrad | the town | Hadzhidimovo Municipality (253441), municipality |
+| 235308 | Hitrino Municipality | Shumen | the municipality | Hitrino (253463), village |
+| 9346 | Ihtiman | Sofia | the town | Ihtiman Municipality (253442), municipality |
+| 9506 | Kostenets Municipality | Sofia | the municipality | Kostenets (253464), town |
+| 9377 | Krumovgrad | Kardzhali | the town | Krumovgrad Municipality (253443), municipality |
+| 9516 | Kuklen Municipality | Plovdiv | the municipality | Kuklen (253466), town |
+| 9385 | Letnitsa | Lovech | the town | Letnitsa Municipality (253444), municipality |
+| 9390 | Lukovit | Lovech | the town | Lukovit Municipality (253445), municipality |
+| 9392 | Lyubimets | Haskovo | the town | Lyubimets Municipality (253446), municipality |
+| 9396 | Makresh | Vidin | the village | Makresh Municipality (253447), municipality |
+| 9398 | Medkovets | Montana | the village | Medkovets Municipality (253448), municipality |
+| 9535 | Momchilgrad Municipality | Kardzhali | the municipality | Momchilgrad (253467), town |
+| 235319 | Nikola Kozlevo Municipality | Shumen | the municipality | Nikola Kozlevo (253468), village |
+| 9411 | Novo Selo | Vidin | the village | Novo Selo Municipality (253449), municipality |
+| 9441 | Obshtina Bratya Daskalovi | Stara Zagora | the municipality | Bratya Daskalovi (253459), village |
+| 9443 | Obshtina Byala | Ruse | the municipality | Byala (253460), town |
+| 9509 | Obshtina Kovachevtsi | Pernik | the municipality | Kovachevtsi (253465), village |
+| 9614 | Obshtina Treklyano | Kyustendil | the municipality | Treklyano (253472), village |
+| 9545 | Opan Municipality | Stara Zagora | the municipality | Opan (253469), village |
+| 9674 | Ruen | Burgas | the village | Ruen Municipality (253450), municipality |
+| 146184 | Shumen | Shumen | the town | Shumen Municipality (253451), municipality |
+| 9693 | Simeonovgrad | Haskovo | the town | Simeonovgrad Municipality (253452), municipality |
+| 9595 | Sopot Municipality | Plovdiv | the municipality | Sopot (253470), town |
+| 9703 | Sredets | Burgas | the town | Sredets Municipality (253453), municipality |
+| 9598 | Stambolovo Municipality | Haskovo | the municipality | Stambolovo (253471), village |
+| 9724 | Tran | Pernik | the town | Tran Municipality (253454), municipality |
+| 9725 | Troyan | Lovech | the town | Troyan Municipality (253455), municipality |
+| 9728 | Tsarevo | Burgas | the town | Tsarevo Municipality (253456), municipality |
+| 235329 | Venets Municipality | Shumen | the municipality | Venets (253473), village |
+| 9743 | Yablanitsa | Lovech | the town | Yablanitsa Municipality (253457), municipality |
+
+Each town or village points to its municipality through `parent_id`. Ahtopol (9251) pointed to the row that is now the town of Tsarevo, so it points to the new Tsarevo Municipality. 3 municipalities get the word "Municipality" in their name, because their village has the bare name now: Hitrino Municipality, Nikola Kozlevo Municipality, Venets Municipality. 8 rows get another Wikidata entry, because the old one described the other place of the pair.
+
+**62 communities in the United States now point to the township around them.** Each lies inside one township that has a row. They get that row as `parent_id` and level 4, like the other communities with such a link.
+
+| Id | Community | State | Township |
+|---|---|---|---|
+| 204364 | Atlantic Mine | Michigan | Adams (181920) |
+| 111748 | Bala Cynwyd | Pennsylvania | Lower Merion (181055) |
+| 111779 | Balmville | New York | Newburgh (193894) |
+| 204284 | Barryville | New York | Highland (194090) |
+| 112356 | Birchwood Lakes | Pennsylvania | Delaware (181153) |
+| 112898 | Broomall | Pennsylvania | Marple (180591) |
+| 113650 | Centerport | New York | Huntington (118802) |
+| 204289 | Cheltenham Village | Pennsylvania | Cheltenham (181047) |
+| 114014 | Churchville | Pennsylvania | Northampton (180241) |
+| 141244 | Covedale | Ohio | Green (183153) |
+| 114834 | Crompond | New York | Yorktown (194167) |
+| 114866 | Crown Heights | New York | Poughkeepsie (193637) |
+| 115696 | East Ithaca | New York | Ithaca (194110) |
+| 115757 | East Setauket | New York | Brookhaven (112860) |
+| 116033 | Ellisburg | New Jersey | Cherry Hill (113860) |
+| 116098 | Emigsville | Pennsylvania | Manchester (181482) |
+| 116437 | Faxon | Pennsylvania | Loyalsock (180952) |
+| 116462 | Feasterville | Pennsylvania | Lower Southampton (180235) |
+| 141315 | Finneytown | Ohio | Springfield (183156) |
+| 141321 | Fort McKinley | Ohio | Harrison (183534) |
+| 141328 | Franklin Furnace | Ohio | Green (183771) |
+| 116869 | Franklin Park | New Jersey | Franklin (193381) |
+| 153782 | Friedensburg | Pennsylvania | Wayne (181218) |
+| 204285 | Inwood | New York | Hempstead (193824) |
+| 119035 | Islip Terrace | New York | Islip (119034) |
+| 119204 | Jefferson Valley-Yorktown | New York | Yorktown (194167) |
+| 204282 | Lake Hopatcong | New Jersey | Jefferson (193345) |
+| 120039 | Lakeview | New York | Hempstead (193824) |
+| 120199 | Laurel Lake | New Jersey | Commercial (193278) |
+| 120246 | Lawrenceville | New Jersey | Lawrence (193318) |
+| 121543 | McMurray | Pennsylvania | Peters (181395) |
+| 122975 | North Bay Shore | New York | Islip (119034) |
+| 123032 | North Great River | New York | Islip (119034) |
+| 141591 | North Madison | Ohio | Madison (183329) |
+| 123076 | North Patchogue | New York | Brookhaven (112860) |
+| 123124 | North Wantagh | New York | Hempstead (193824) |
+| 123280 | Oakhurst | New Jersey | Ocean (193336) |
+| 123416 | Old Bridge | New Jersey | Old Bridge (193323) |
+| 123445 | Olivet | New Jersey | Pittsgrove (193376) |
+| 124327 | Plainsboro Center | New Jersey | Plainsboro (193324) |
+| 125207 | Riverside | New York | Southampton (194083) |
+| 125388 | Ronkonkoma | New York | Islip (119034) |
+| 125442 | Rosewood Heights | Illinois | Wood River (187802) |
+| 125761 | Salix | Pennsylvania | Adams (180284) |
+| 126387 | Shrub Oak | New York | Yorktown (194167) |
+| 126433 | Silver Ridge | New Jersey | Berkeley (193358) |
+| 126653 | South Fallsburg | New York | Fallsburg (116384) |
+| 126672 | South Hill | New York | Ithaca (194110) |
+| 126734 | South Temple | Pennsylvania | Muhlenberg (180153) |
+| 126802 | Sparkill | New York | Orangetown (193970) |
+| 204286 | Sparrow Bush | New York | Deerpark (193887) |
+| 126885 | Springdale | New Jersey | Cherry Hill (113860) |
+| 141734 | Stony Prairie | Ohio | Sandusky (183762) |
+| 141743 | Summerside | Ohio | Union (182901) |
+| 204291 | Swedeland | Pennsylvania | Upper Merion (181073) |
+| 127814 | Trevose | Pennsylvania | Lower Southampton (180235) |
+| 127906 | Turnersville | New Jersey | Washington (193298) |
+| 204287 | Washington Heights | New York | Wallkill (193897) |
+| 128669 | Waverly | Michigan | Delta (181808) |
+| 129062 | Weston | New Jersey | Franklin (193381) |
+| 129074 | Westvale | New York | Geddes (193861) |
+| 129555 | Woodside | Pennsylvania | Lower Makefield (180234) |
+
+**Three townships in New Jersey get a map point inside their own border.** Clark, Piscataway and Winfield now use the Census Bureau's own point.
+
+| Id | Township | Moves (km) |
+|---|---|---|
+| 114119 | Clark | 2.54 |
+| 124282 | Piscataway | 7.33 |
+| 129399 | Winfield | 0.94 |
+
+**The 205 municipalities with a corrected kind**
+
+| Id | Municipality | Province | Kind until now |
+|---|---|---|---|
+| 9413 | Alfatar Municipality | Silistra | `city` |
+| 9414 | Anton Municipality | Sofia | `city` |
+| 9415 | Antonovo Municipality | Targovishte | `city` |
+| 9416 | Ardino Municipality | Kardzhali | `city` |
+| 9418 | Avren Municipality | Varna | `adm2` |
+| 9419 | Aytos Municipality | Burgas | `city` |
+| 9420 | Balchik Municipality | Dobrich | `city` |
+| 9421 | Banite Municipality | Smolyan | `city` |
+| 9422 | Bansko Municipality | Blagoevgrad | `city` |
+| 9423 | Batak Municipality | Pazardzhik | `city` |
+| 9424 | Belene Municipality | Pleven | `city` |
+| 9425 | Belitsa Municipality | Blagoevgrad | `city` |
+| 9426 | Belogradchik Municipality | Vidin | `city` |
+| 9429 | Blagoevgrad Municipality | Blagoevgrad | `city` |
+| 9430 | Boboshevo Municipality | Kyustendil | `city` |
+| 9431 | Bobov Dol Municipality | Kyustendil | `city` |
+| 9433 | Borino Municipality | Smolyan | `adm2` |
+| 9435 | Borovo Municipality | Ruse | `city` |
+| 9436 | Botevgrad Municipality | Sofia | `city` |
+| 9437 | Boychinovtsi Municipality | Montana | `city` |
+| 9438 | Boynitsa Municipality | Vidin | `city` |
+| 9439 | Bozhurishte Municipality | Sofia | `city` |
+| 9440 | Bratsigovo Municipality | Pazardzhik | `city` |
+| 9444 | Byala Municipality | Varna | `city` |
+| 9445 | Chavdar Municipality | Sofia | `city` |
+| 9446 | Chelopech Municipality | Sofia | `city` |
+| 9448 | Chernoochene Municipality | Kardzhali | `city` |
+| 9449 | Cherven Bryag Municipality | Pleven | `city` |
+| 9450 | Chiprovtsi Municipality | Montana | `city` |
+| 9452 | Dalgopol Municipality | Varna | `city` |
+| 9454 | Devnya Municipality | Varna | `city` |
+| 9455 | Dimitrovgrad Municipality | Haskovo | `city` |
+| 9456 | Dimovo Municipality | Vidin | `adm2` |
+| 9458 | Dobrichka Municipality | Dobrich | `city` |
+| 9459 | Dolna Banya Municipality | Sofia | `city` |
+| 9460 | Dolna Mitropoliya Municipality | Pleven | `city` |
+| 9461 | Dolni Chiflik Municipality | Varna | `adm2` |
+| 9462 | Dolni Dabnik Municipality | Pleven | `city` |
+| 9463 | Dospat Municipality | Smolyan | `city` |
+| 9464 | Dragoman Municipality | Sofia | `city` |
+| 9466 | Dulovo Municipality | Silistra | `city` |
+| 9467 | Dupnitsa Municipality | Kyustendil | `city` |
+| 9468 | Dve Mogili Municipality | Ruse | `adm1` |
+| 9469 | Dzhebel Municipality | Kardzhali | `city` |
+| 9470 | Elena Municipality | Veliko Tarnovo | `city` |
+| 9472 | Elin Pelin Municipality | Sofia | `city` |
+| 9473 | Etropole Municipality | Sofia | `city` |
+| 9474 | Gabrovo Municipality | Gabrovo | `city` |
+| 9476 | Garmen Municipality | Blagoevgrad | `city` |
+| 9477 | General Toshevo Municipality | Dobrich | `city` |
+| 9478 | Georgi Damyanovo Municipality | Montana | `city` |
+| 9479 | Glavinitsa Municipality | Silistra | `city` |
+| 9480 | Gorna Malina Municipality | Sofia | `city` |
+| 9481 | Gorna Oryahovitsa Municipality | Veliko Tarnovo | `city` |
+| 9482 | Gotse Delchev Municipality | Blagoevgrad | `city` |
+| 9483 | Gramada Municipality | Vidin | `adm2` |
+| 9484 | Gulyantsi Municipality | Pleven | `city` |
+| 9486 | Harmanli Municipality | Haskovo | `city` |
+| 9487 | Haskovo Municipality | Haskovo | `city` |
+| 9489 | Hisarya Municipality | Plovdiv | `city` |
+| 9490 | Iskar Municipality | Pleven | `city` |
+| 9491 | Isperih Municipality | Razgrad | `city` |
+| 9492 | Ivanovo Municipality | Ruse | `city` |
+| 9493 | Ivaylovgrad Municipality | Haskovo | `city` |
+| 9494 | Kaloyanovo Municipality | Plovdiv | `city` |
+| 9495 | Kameno Municipality | Burgas | `city` |
+| 9496 | Kardzhali Municipality | Kardzhali | `city` |
+| 9497 | Karlovo Municipality | Plovdiv | `city` |
+| 9498 | Karnobat Municipality | Burgas | `city` |
+| 9499 | Kavarna Municipality | Dobrich | `city` |
+| 9500 | Kaynardzha Municipality | Silistra | `city` |
+| 9501 | Kazanlak Municipality | Stara Zagora | `city` |
+| 9502 | Kirkovo Municipality | Kardzhali | `city` |
+| 9503 | Knezha Municipality | Pleven | `city` |
+| 9504 | Kocherinovo Municipality | Kyustendil | `city` |
+| 9505 | Koprivshtitsa Municipality | Sofia | `city` |
+| 9506 | Kostenets Municipality | Sofia | `city` |
+| 9507 | Kostinbrod Municipality | Sofia | `city` |
+| 9510 | Kozloduy Municipality | Vratsa | `city` |
+| 9511 | Kresna Municipality | Blagoevgrad | `city` |
+| 9514 | Krushari Municipality | Dobrich | `city` |
+| 9516 | Kuklen Municipality | Plovdiv | `city` |
+| 9517 | Kula Municipality | Vidin | `city` |
+| 9519 | Laki Municipality | Plovdiv | `city` |
+| 9520 | Lesichovo Municipality | Pazardzhik | `city` |
+| 9521 | Levski Municipality | Pleven | `city` |
+| 9522 | Lom Municipality | Montana | `city` |
+| 9523 | Lovech Municipality | Lovech | `city` |
+| 9524 | Loznitsa Municipality | Razgrad | `city` |
+| 9525 | Lyaskovets Municipality | Veliko Tarnovo | `city` |
+| 9527 | Madzharovo Municipality | Haskovo | `city` |
+| 9529 | Malko Tarnovo Municipality | Burgas | `city` |
+| 9530 | Maritsa Municipality | Plovdiv | `city` |
+| 9532 | Mineralni Bani Municipality | Haskovo | `city` |
+| 9533 | Mirkovo Municipality | Sofia | `city` |
+| 9535 | Momchilgrad Municipality | Kardzhali | `city` |
+| 9536 | Montana Municipality | Montana | `city` |
+| 9538 | Nesebar Municipality | Burgas | `city` |
+| 9539 | Nevestino Municipality | Kyustendil | `city` |
+| 9541 | Nikopol Municipality | Pleven | `city` |
+| 9542 | Nova Zagora Municipality | Sliven | `city` |
+| 9432 | Obshtina Bolyarovo | Yambol | `city` |
+| 9451 | Obshtina Chirpan | Stara Zagora | `city` |
+| 9453 | Obshtina Devin | Smolyan | `city` |
+| 9457 | Obshtina Dobrich | Dobrich | `city` |
+| 9471 | Obshtina Elhovo | Yambol | `city` |
+| 9475 | Obshtina Galabovo | Stara Zagora | `city` |
+| 9488 | Obshtina Hayredin | Vratsa | `city` |
+| 9509 | Obshtina Kovachevtsi | Pernik | `city` |
+| 9513 | Obshtina Krivodol | Vratsa | `city` |
+| 9526 | Obshtina Madan | Smolyan | `city` |
+| 9528 | Obshtina Maglizh | Stara Zagora | `city` |
+| 9531 | Obshtina Mezdra | Vratsa | `city` |
+| 9534 | Obshtina Mizia | Vratsa | `city` |
+| 9537 | Obshtina Nedelino | Smolyan | `city` |
+| 9540 | Obshtina Nikolaevo | Stara Zagora | `city` |
+| 9546 | Obshtina Oryahovo | Vratsa | `city` |
+| 9549 | Obshtina Pavel Banya | Stara Zagora | `city` |
+| 9566 | Obshtina Radnevo | Stara Zagora | `city` |
+| 9569 | Obshtina Rakovski | Plovdiv | `city` |
+| 9575 | Obshtina Rudozem | Smolyan | `city` |
+| 9583 | Obshtina Sapareva Banya | Kyustendil | `city` |
+| 9599 | Obshtina Stara Zagora | Stara Zagora | `city` |
+| 9600 | Obshtina Straldzha | Yambol | `city` |
+| 9636 | Obshtina Zemen | Pernik | `city` |
+| 9639 | Obshtina Zlatograd | Smolyan | `city` |
+| 9543 | Omurtag Municipality | Targovishte | `city` |
+| 9544 | Opaka Municipality | Targovishte | `city` |
+| 9545 | Opan Municipality | Stara Zagora | `city` |
+| 9548 | Parvomay Municipality | Plovdiv | `city` |
+| 9550 | Pavlikeni Municipality | Veliko Tarnovo | `city` |
+| 9551 | Pazardzhik Municipality | Pazardzhik | `city` |
+| 9552 | Pernik Municipality | Pernik | `city` |
+| 9553 | Perushtitsa Municipality | Plovdiv | `city` |
+| 9554 | Peshtera Municipality | Pazardzhik | `city` |
+| 9555 | Petrich Municipality | Blagoevgrad | `city` |
+| 9556 | Pirdop Municipality | Sofia | `city` |
+| 9559 | Polski Trambesh Municipality | Veliko Tarnovo | `city` |
+| 9560 | Pomorie Municipality | Burgas | `city` |
+| 9561 | Popovo Municipality | Targovishte | `city` |
+| 9562 | Pordim Municipality | Pleven | `city` |
+| 9563 | Pravets Municipality | Sofia | `city` |
+| 9564 | Primorsko Municipality | Burgas | `city` |
+| 9565 | Provadia Municipality | Varna | `city` |
+| 9567 | Radomir Municipality | Pernik | `city` |
+| 9568 | Rakitovo Municipality | Pazardzhik | `adm2` |
+| 9570 | Razgrad Municipality | Razgrad | `city` |
+| 9571 | Razlog Municipality | Blagoevgrad | `city` |
+| 9572 | Rila Municipality | Kyustendil | `city` |
+| 9573 | Rodopi Municipality | Plovdiv | `city` |
+| 9574 | Roman Municipality | Vratsa | `city` |
+| 9576 | Ruse Municipality | Ruse | `city` |
+| 9577 | Ruzhintsi Municipality | Vidin | `city` |
+| 9578 | Sadovo Municipality | Plovdiv | `city` |
+| 9579 | Saedinenie Municipality | Plovdiv | `city` |
+| 9580 | Samokov Municipality | Sofia | `city` |
+| 9582 | Sandanski Municipality | Blagoevgrad | `city` |
+| 9584 | Satovcha Municipality | Blagoevgrad | `adm2` |
+| 9585 | Septemvri Municipality | Pazardzhik | `city` |
+| 9587 | Shabla Municipality | Dobrich | `city` |
+| 9588 | Silistra Municipality | Silistra | `city` |
+| 9589 | Simitli Municipality | Blagoevgrad | `city` |
+| 9590 | Sitovo Municipality | Silistra | `city` |
+| 9591 | Sliven Municipality | Sliven | `city` |
+| 9592 | Slivnitsa Municipality | Sofia | `city` |
+| 9593 | Slivo Pole Municipality | Ruse | `city` |
+| 9594 | Smolyan Municipality | Smolyan | `city` |
+| 9595 | Sopot Municipality | Plovdiv | `city` |
+| 9596 | Sozopol Municipality | Burgas | `city` |
+| 9597 | Stamboliyski Municipality | Plovdiv | `city` |
+| 9598 | Stambolovo Municipality | Haskovo | `city` |
+| 9601 | Strazhitsa Municipality | Veliko Tarnovo | `city` |
+| 9602 | Strelcha Municipality | Pazardzhik | `city` |
+| 9603 | Strumyani Municipality | Blagoevgrad | `city` |
+| 9604 | Suhindol Municipality | Veliko Tarnovo | `city` |
+| 9605 | Sungurlare Municipality | Burgas | `city` |
+| 9606 | Suvorovo Municipality | Varna | `city` |
+| 9607 | Svilengrad Municipality | Haskovo | `city` |
+| 9608 | Svishtov Municipality | Veliko Tarnovo | `city` |
+| 9609 | Svoge Municipality | Sofia | `city` |
+| 9610 | Targovishte Municipality | Targovishte | `city` |
+| 9611 | Tervel Municipality | Dobrich | `city` |
+| 9612 | Teteven Municipality | Lovech | `city` |
+| 9613 | Topolovgrad Municipality | Haskovo | `city` |
+| 9615 | Tryavna Municipality | Gabrovo | `city` |
+| 9616 | Tsar Kaloyan Municipality | Razgrad | `city` |
+| 9617 | Tsenovo Municipality | Ruse | `city` |
+| 9618 | Tundzha Municipality | Yambol | `city` |
+| 9619 | Tutrakan Municipality | Silistra | `city` |
+| 9620 | Tvarditsa Municipality | Sliven | `city` |
+| 9621 | Ugarchin Municipality | Lovech | `city` |
+| 9622 | Valchedram Municipality | Montana | `city` |
+| 9623 | Valchi Dol Municipality | Varna | `city` |
+| 9624 | Varna Municipality | Varna | `city` |
+| 9625 | Varshets Municipality | Montana | `city` |
+| 9626 | Veliko Tarnovo Municipality | Veliko Tarnovo | `city` |
+| 9627 | Velingrad Municipality | Pazardzhik | `city` |
+| 9628 | Vetovo Municipality | Ruse | `city` |
+| 9629 | Vetrino Municipality | Varna | `city` |
+| 9630 | Vidin Municipality | Vidin | `city` |
+| 9632 | Yakimovo Municipality | Montana | `adm2` |
+| 9633 | Yakoruda Municipality | Blagoevgrad | `city` |
+| 9635 | Zavet Municipality | Razgrad | `city` |
+| 9637 | Zlataritsa Municipality | Veliko Tarnovo | `city` |
+| 9638 | Zlatitsa Municipality | Sofia | `city` |
+
+No row enters or leaves the settlement filter of our type guide through a new kind. Every existing id stays the same, and no place is removed.
+
+All rows are listed in `.github/fixes-docs/ledgers/bulgarian_municipalities_2027_01_v6x.jsonl`.

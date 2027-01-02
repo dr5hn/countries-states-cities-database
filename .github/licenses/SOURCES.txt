@@ -8158,3 +8158,50 @@ Used for: the time zone at each point; no border is copied
 
 The rows are listed in .github/fixes-docs/ledgers/american_townships_v6x.jsonl.
 Changes by CSC: finding the missing townships, mapping their kind and linking them to our counties are our own work. None of the publishers endorses this database.
+
+bulgarian_municipalities_2027_01_v6x — Bulgarian municipalities with the right kind, 42 new Bulgarian rows and 62 American links
+
+Publisher: National Statistical Institute of Bulgaria (NSI)
+Dataset: EKATTE, register of administrative units and settlements
+Source: https://www.nsi.bg/nrnm/ekatte/zip/download?files_type=json (downloaded 2026-10-10)
+Licence and terms: NSI licence v2.0 of 11 August 2022: use with credit, keeping the original meaning, https://www.nsi.bg/pages/licenz-za-izpolzvaneto-na-statisticheskata-informaciya-proizvejdana-i-razprostranyavana-ot-nacionalniya-statisticheski-institut-485
+Credit: Source: National Statistical Institute of Bulgaria, EKATTE
+Used for: names, numbers and kinds of the Bulgarian municipalities, towns and villages, and the municipality of each town and village
+
+Publisher: National Statistical Institute of Bulgaria (NSI)
+Dataset: Municipality borders 2024
+Source: https://www.nsi.bg/nrnm/spatial-data-files (downloaded 2026-10-10)
+Licence and terms: NSI licence v2.0 of 11 August 2022: use with credit, keeping the original meaning
+Credit: Source: National Statistical Institute of Bulgaria
+Used for: checking that each Bulgarian point lies in its own municipality; no border and no point is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: the points of the 42 new Bulgarian rows
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2027-01-02)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: links to an entry for the 42 new Bulgarian rows and 8 older ones, and the names of the new rows in other languages
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2027-01-02)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: the spelling of 41 of the 42 new Bulgarian names, from article titles only; no article text is copied
+
+Publisher: U.S. Census Bureau
+Dataset: TIGER/Line, places and county subdivisions, 2025
+Source: https://www2.census.gov/geo/tiger/ (downloaded 2026-10-12)
+Licence and terms: Public domain work of the United States government, 17 U.S.C. 105
+Credit: U.S. Census Bureau, TIGER/Line
+Used for: the township around each of the 62 communities, and the points of Clark, Piscataway and Winfield
+
+The rows are listed in .github/fixes-docs/ledgers/bulgarian_municipalities_2027_01_v6x.jsonl.
+Changes by CSC: finding the faults, choosing the right record and the links between our rows are our own work. None of the publishers endorses this database.
