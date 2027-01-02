@@ -164802,7 +164802,7 @@ All rows are listed in `.github/fixes-docs/ledgers/mixed_rows_2027_01_v6x.jsonl`
 
 **243 names carry an addition, nearly always their county,** because the state has another place of the same name. `native` holds the plain name.
 
-**They come without a population for now.** 315 have their own Wikidata entry, and together they carry 1,177 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. 9 come without one. 8 of these do have an entry, but an older row of a village or settlement holds it by mistake: Cambridge, Washington County; Mansfield; Middlebury, Addison County; Montville; Town of Canaan; Wells; Westerly, Washington County; Winchester. I will move those links in a separate change. For New Germantown/Schiller I found no entry.
+**They come without a population for now.** 315 have their own Wikidata entry, and together they carry 1,176 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. 9 come without one. 8 of these do have an entry, but an older row of a village or settlement holds it by mistake: Cambridge, Washington County; Mansfield; Middlebury, Addison County; Montville; Town of Canaan; Wells; Westerly, Washington County; Winchester. I will move those links in a separate change. For New Germantown/Schiller I found no entry.
 
 **How I checked them.** All are active governments in the Census Bureau's list of January 2026. Number, kind, county and point come from its border files of 2025, and every point lies inside its own township. Each Wikidata entry carries the same official number. I did not check the officers or meetings of each board.
 
