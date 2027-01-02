@@ -164244,3 +164244,44 @@ All rows are listed in `.github/fixes-docs/ledgers/missing_towns_2027_01_v6x.jso
 **What is left out on purpose.** Places stay out where it isn't clear that they are a place of their own, where an older row may already be the same place, or where I found no safe point. The rows only say where a town is, not who controls it.
 
 All rows are listed in `.github/fixes-docs/ledgers/more_towns_2027_01_v6x.jsonl`.
+
+## 100 districts that were missing (new_districts_2027_01_v6x)
+
+**100 districts that we didn't have are new**: 50 in Kazakhstan, 44 in Pakistan, 5 in Indonesia, 1 in South Africa. Among them are Lahore District, Gujranwala District and Hyderabad District in Pakistan.
+
+| Country | State or province | New districts |
+|---|---|---|
+| Kazakhstan | Abai | Abai District; Aksuat District; Makanshi District |
+| Kazakhstan | Akmola | Astrakhan District; Birzhan sal District; Burabay District; Esil District; Yereymentau District |
+| Kazakhstan | Almaty | Kegen District; Zhambyl District |
+| Kazakhstan | East Kazakhstan | Altai District; Marqakol District; Samar District; Ulken Naryn District |
+| Kazakhstan | Jambyl | Jambyl District; Jualy District; Turar Ryskulov District |
+| Kazakhstan | Jetisu | Aksu District; Eskeldi District; Sarkand District |
+| Kazakhstan | Karaganda | Abay District; Aktogay District |
+| Kazakhstan | Kostanay | Beimbet Mailin District; Fyodorov District; Kostanay District; Zhangeldi District |
+| Kazakhstan | Kyzylorda | Karmakshy District; Syrdariya District |
+| Kazakhstan | Mangystau | Mangystau District; Munaily District |
+| Kazakhstan | North Kazakhstan | Akkayin District; Esil District; Gabit Musirepov District; Magzhan Zhumabayev District; Shal akyn District; Zhambyl District |
+| Kazakhstan | Pavlodar | Akkuly District; Aqtogai District; Sharbakty District; Terengkol District |
+| Kazakhstan | Turkistan | Baydibek District; Keles District; Sauran District; Shardara District; Tulkibas District; Zhetysay District |
+| Kazakhstan | West Kazakhstan | Bayterek District; Bokey Orda District; Zhanakala District; Zhanybek District |
+| Pakistan | Balochistan | Awaran District; Barkhan District; Harnai District; Jafarabad District; Jhal Magsi District; Kachhi District; Kalat District; Kharan District; Killa Saifullah District; Kohlu District; Lasbela District; Loralai District; Mastung District; Musakhel District; Nasirabad District; Nushki District; Panjgur District; Sohbatpur District; Zhob District |
+| Pakistan | Khyber Pakhtunkhwa | Battagram District; Buner District; Hangu District; Lower Dir District; Lower Kohistan District; Malakand District; Shangla District; Torghar District; Upper Dir District |
+| Pakistan | Punjab | Bahawalpur District; Chakwal District; Dera Ghazi Khan District; Gujranwala District; Gujrat District; Jhang District; Lahore District; Muzaffargarh District; Rajanpur District; Vehari District |
+| Pakistan | Sindh | Hyderabad District; Karachi Central District; Karachi East District; Karachi South District; Korangi District; Malir District |
+| Indonesia | DKI Jakarta | Kabupaten Kepulauan Seribu |
+| Indonesia | Maluku | Kota Tual |
+| Indonesia | Nusa Tenggara Timur | Kabupaten Timor Tengah Selatan |
+| Indonesia | Sulawesi Tenggara | Kabupaten Konawe Selatan |
+| Indonesia | Sulawesi Utara | Kabupaten Minahasa Selatan |
+| South Africa | Limpopo | Sekhukhune District Municipality |
+
+**What they carry.** Each district has its local name, kind, level, point and time zone. 89 of them have their own Wikidata item. The items of the other 11 stand on an older city row of ours, so I left the link out. They have no population for now.
+
+**No town is filed under them yet.** A search for the towns of one of these districts stays empty until I link them, which is a separate step.
+
+**How I checked them.** Every name stands in an official list: the statistics classification of Kazakhstan, the interior ministry's codes in Indonesia, the government's list of municipalities in South Africa, and provincial lists and the official boundary set in Pakistan. Each point is the one GeoNames gives for the district. I compared it with the borders I have. For 31 districts in Kazakhstan the border map is older than the last reform or the present name, so there I could only check the region. 5 districts in Pakistan are too new for one of the two border maps and lie inside their own border in the other.
+
+**What is left out on purpose.** Pakistan has no signed national list, so districts I couldn't prove stay out. So do districts in disputed areas and districts without a safe point.
+
+All rows are listed in `.github/fixes-docs/ledgers/new_districts_2027_01_v6x.jsonl`.

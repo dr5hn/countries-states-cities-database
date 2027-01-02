@@ -7848,3 +7848,44 @@ Borders of the states and provinces of 56 countries (AF, AL, AO, AR, AZ, BJ, BO,
 
 The rows are listed in .github/fixes-docs/ledgers/more_towns_2027_01_v6x.jsonl.
 Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.
+
+new_districts_2027_01_v6x — 100 districts that were missing
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump with alternate names
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points of the districts
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2027-01-01)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: proof that each linked item is the district, and item numbers
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some names of districts, from article titles only; no article text is copied
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Official lists, used only to check facts, not copied:
+https://api-pelita.kemendagri.go.id/uploads/foto/1784946104482.pdf
+https://data.humdata.org/dataset/cod-ab-pak
+https://pnd.punjab.gov.pk/system/files/Final%20Punjab%20WASH%20Sector%20Plan%202025-35.pdf#page=18
+https://stat.gov.kz/ru/classifiers/statistical/21/
+https://www.gov.za/links/local-government
+https://www.shrc.org.pk/info-districts.php
+
+The rows are listed in .github/fixes-docs/ledgers/new_districts_2027_01_v6x.jsonl.
+Changes by CSC: choosing the districts and mapping their kind are our own work. None of the publishers endorses this database.
