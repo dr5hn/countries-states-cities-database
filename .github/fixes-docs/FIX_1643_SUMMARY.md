@@ -164135,3 +164135,112 @@ All rows are listed in `.github/fixes-docs/ledgers/twentyeight_countries_towns_v
 **What is left out on purpose.** Places stay out where an older row may already be the same town, or where it isn't clear that they are a place of their own. In Angola, Colombia, Costa Rica, the Dominican Republic and Honduras one row usually stands for the municipality and its town. There a town stays out when its municipality already has a row, such as Mompox in Colombia. The rows only say where a town is, not who controls it.
 
 All rows are listed in `.github/fixes-docs/ledgers/missing_towns_2027_01_v6x.jsonl`.
+
+## 1,075 places in 80 countries from Afghanistan to Zambia (more_towns_2027_01_v6x)
+
+**1,075 places in 80 countries from Afghanistan to Zambia are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| Ivory Coast | 234 | large village; town | Marahui; Dokpodon; Walébo; Zégban 1; Adjaméné |
+| South Africa | 178 | main place | Amersfoort; Namakgale; Wolseley; Lenyenye; Hankey |
+| Syria | 80 | seat of a subdistrict; town | Kanaker; Jindires; Kafr Shams; Kafr Buhum; Al-Musayfirah |
+| Morocco | 62 | town; seat of a commune | Sid L'mokhtar; Zemamra; Bouizazarene Ihaddadene; Boufakrane; Sid Zouine |
+| Argentina | 51 | locality | Máximo Paz; Comandante Andresito; San José del Rincón; Lima; San Carlos |
+| Kenya | 40 | town | Msambweni; Mbita Point; Isinya; Kagio; Bura |
+| Iran | 35 | town | Bandar Mahshahr; Marvdasht; Andimeshk; Jiroft; Eslamabad-e Gharb |
+| Russia | 34 | urban-type settlement; village; settlement | Bobrovo; Kamskiye Polyany; Lopatino; Alekseyevka, Kinel; Ust-Kinelsky |
+| Jordan | 27 | town | Al Qatrana; Ain al-Basha; Al Faisaliyah; Al Hashimiyah; Al Khalidiyah |
+| Venezuela | 19 | seat of a municipality; seat of a parish; town | Lobatera; Boca de Uchire; Tocuyo de la Costa; Agua Blanca; Altamira |
+| French Polynesia | 19 | town | Afaʻahiti; Vaitape; Pao Pao; Haapiti; Vairao |
+| South Korea | 17 | city district; county | Buk District; Busanjin District; Daedeok District; Dong District; Ganghwa County |
+| Libya | 16 | town | Abu Zayyan; Sokna; Umm al Aranib; Zella; Martuba |
+| Turkmenistan | 13 | town | Murgap; Bereket; Babaarap; Hurmantgökje; Gökdepe |
+| New Caledonia | 13 | town | Tadine; Canala; Koumac; Ponérihouen; Hienghène |
+| Kazakhstan | 11 | village | Abay; Töretam; Jibek Joly; Aksuat; Qabylanbek |
+| Congo | 11 | town | Ngo; Dongou; Komono; Kellé; Enyellé |
+| Algeria | 11 | seat of a commune; town | Abadla; Ouzera; Ziama Mansouriah; Aziz; Timgad |
+| Azerbaijan | 11 | town | Hindarx; Kür; Aşağı Güzdək; Qalaqayın; Bəhrəmtəpə |
+| Greece | 10 | locality | Giannouli; Karlovasi; Pythagoreio; Ampelonas; Neapoli Voion |
+| Lebanon | 10 | town | Sarafand; Ajaltoun; Qana; Bodai; Hrajel |
+| Philippines | 10 | barangay | Subic Ibaba; Bauan West; Dajay; Polonuling; San Jose |
+| American Samoa | 9 | town | Tafuna; Leone; Faleniu; ʻIliʻili; Aua |
+| Nigeria | 9 | locality | Koguna; Kwal; Maikunkele; Nto Edino; Ode-Ekiti |
+| Saudi Arabia | 8 | town | Al Hayathim; Al Zabyah; King Abdullah Economic City; Al Uyaynah; Al Wadiah |
+| Portugal | 8 | locality; town | Silva Escura; Darque; Mozelos; Cacia; Eirol |
+| Malaysia | 7 | town | Seri Iskandar; Lenggong; Sungai Sumun; Tanjung Kling; Bandar Penawar |
+| Lesotho | 7 | town | Roma; Phamong; Mount Moorosi; Pitseng; Mantsonyane |
+| Tunisia | 7 | town | Messaadine; Sidi Ali Ben Aoun; Kalaat es Senam; Sidi Amor Bou Hajla; Kerker |
+| Yemen | 7 | town | Al-Qatn; Ar Raydah ash Sharqiyah; At Tuhayta; Bani Bakr; Hababah |
+| Mauritania | 5 | town | Bouly; Dar El Barka; Bagodine; Ganki; Bouanze |
+| Colombia | 5 | town | Chicoral; Junín; Coello Cocora; La Chamba; Talaigua Viejo |
+| Cayman Islands | 5 | town | Breakers; Old Man Bay; Savannah; Watering Place; Creek |
+| Senegal | 4 | town | Bakel; Podor; Ngaparou; Goudiry |
+| Kyrgyzstan | 4 | town | Kyzyl-Bel; Boz-Beshik; Kyzyl-Bulak; Ak-Say |
+| Georgia | 4 | town | Martkopi; Sadakhlo; Sartichala; Kazreti |
+| Northern Mariana Islands | 4 | town | Chalan Laulau; Chalan Piao; Fananganan; Garapan |
+| Iraq | 3 | town | Baharka; Haqlaniyah; Qayyarah |
+| Tanzania | 3 | town | Ndungu; Ulenje; Bububu |
+| Zambia | 3 | town | Ibenga; Chalimbana; Mununga |
+| Mozambique | 3 | town | Inhaminga; Chicualacuala; Xinavane |
+| Somalia | 3 | town | Garadag; Agabar; Dhobley |
+| Cambodia | 3 | town | O Smach; Oudong; Ph'av |
+| Albania | 3 | town | Perondi; Velabisht; Kozare |
+| Andorra | 3 | town | Santa Coloma; Vila; Anyós |
+| India | 2 | town | Rajnandgaon; Kullu |
+| Serbia | 2 | settlement | Sremska Kamenica; Kać |
+| Indonesia | 2 | village; part of a town | Nainggolan; Sukasada |
+| Myanmar | 2 | town | Ngapali; Putao |
+| Chile | 2 | town | Huépil; Puerto Cisnes |
+| Fiji Islands | 2 | town | Tavua; Vatukoula |
+| South Sudan | 2 | town | Kodok; Kapoeta |
+| Cuba | 2 | locality | Australia; Guanabo |
+| Sao Tome and Principe | 2 | town | Ribeira Afonso; Santo Amaro |
+| Spain | 2 | locality | Fontscaldes; La Poblachuela |
+| Afghanistan | 2 | town | Khulbisat; Nadir Shah Kot |
+| Guatemala | 1 | town | San Cristóbal Verapaz |
+| Ghana | 1 | town | Sawla |
+| Papua New Guinea | 1 | town | Tabubil |
+| Egypt | 1 | town | Ras el-Barr |
+| Niger | 1 | town | Gothèye |
+| Pakistan | 1 | town | Khar |
+| Chad | 1 | town | Ounianga Kébir |
+| Cameroon | 1 | town | Olamze |
+| Sierra Leone | 1 | town | Mattru Jong |
+| Gabon | 1 | town | Mékambo |
+| Sri Lanka | 1 | town | Wattegama |
+| Madagascar | 1 | town | Sadjoavato |
+| San Marino | 1 | town | Dogana |
+| Belarus | 1 | town | Beshankovichy |
+| Luxembourg | 1 | locality | Howald |
+| Benin | 1 | town | Agoué |
+| Liechtenstein | 1 | town | Nendeln |
+| Antigua and Barbuda | 1 | town | Willikies |
+| Bolivia | 1 | town | Comanche |
+| Maldives | 1 | town | Gadhdhoo |
+| Brazil | 1 | locality | Itingá do Pará |
+| Angola | 1 | town | Jamba Mineira |
+| Virgin Islands (British) | 1 | town | Spanish Town |
+| Faroe Islands | 1 | town | Viðareiði |
+
+**They come without a population for now.** 595 of them have their own Wikidata item, and together they carry 3,043 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 26 places I found no local name I trust, so `native` is empty there.
+
+**Four groups of places come in here.** Most are towns with about 5,000 to 15,000 people that we had missed, and smaller ones in small countries and on islands. The second group are seats of districts, above all in Syria and Jordan. The third are four counties and 13 city districts in South Korea, such as Yeongwol, Hamyang and the new districts of Incheon. The fourth are 36 towns that we only had as the row of the whole district or municipality, such as Bandar Mahshahr, Marvdasht and Andimeshk in Iran, Rajnandgaon in India and San Cristóbal Verapaz in Guatemala. Those older rows stay as they are, so two rows, mostly of one name, stand side by side there on purpose. I did this only where the country lists both. In Angola, Colombia, Costa Rica, the Dominican Republic and Honduras one row stands for the municipality and its town, so 23 such towns stay out.
+
+**26 new towns have the same name as another row in the same state.** The older row stands for the whole area, mostly a county in Iran, and the new row is the town inside it. In 23 cases both rows are a `city` and no field links them, so only the point tells them apart. If you list cities by name, the name appears twice there. The older rows keep their kind for now.
+
+**The kind follows the rows we already have.** Places in countries where we use local kinds, such as South Africa, Argentina, Russia, Morocco and Venezuela, take the same ones. In the other countries it is `city`. `level` is empty where the older rows of that country have none. In Argentina it is 3 in Buenos Aires and San Juan and 4 in the other provinces, like most of the older rows there. Four Argentine places carry the word `Entidad`, because the official register lists them that way. In Russia the official place code says whether a place lies directly under its district (3) or in a smaller unit (4).
+
+**Two cases look uneven on purpose.** The four South Korean counties are `county` with `군` and level 2. The 40 older `county` rows there have neither field yet, but both are right, so I keep them on the new rows. Khar in Pakistan has level 5 like the other towns of Khyber Pakhtunkhwa. I found no official list that names its kind of council, so it has no `type_local`. It has no district either, because we have no row for Bajaur yet.
+
+**How I checked them.** The points come from GeoNames, and for Comanche in Bolivia from Wikidata. For 6 places the first GeoNames point stood away from the town on the European Commission’s map of built-up land (GHS-BUILT-S R2023A), so I took the point from the place’s own Wikidata item for 4 and from the other GeoNames record of that name for 2. For 7 more places, GeoNames has more than one record of the name as well. The ledger says which one I took and why. The South Korean names come from the register of the Ministry of the Interior and Safety. Geomdan and Yeongjong are so new that their points are neighbourhoods inside them. I compared each point with the borders of our states or provinces, and looked for an older row under another name or spelling nearby. Some of these borders are older than the latest reforms. For many places GeoNames is the only source of the exact point.
+
+**Six places share a name with another one in the same state.** They carry their district as well: Galugah in Babol, Camacha on Porto Santo, Pervomayskoye in Kayakentsky District, Alekseyevka in Kinel, Moronou in Toumodi and Ananguié in Adzopé.
+
+**How the Wikidata links are proved.** 396 items have the same kind, name and GeoNames record, and 165 have the same kind and name and a point at the place itself. 34 I compared by hand. 480 places come without a link. I searched through GeoNames and Wikipedia titles, which does not find every item, so some of these places may still have one. I plan to look for those separately.
+
+**Time zones.** Ak-Say in Kyrgyzstan lies right at the border with Tajikistan, and on the time zone map its point falls just across it. It gets the time zone of its own country.
+
+**What is left out on purpose.** Places stay out where it isn't clear that they are a place of their own, where an older row may already be the same place, or where I found no safe point. The rows only say where a town is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/more_towns_2027_01_v6x.jsonl`.
