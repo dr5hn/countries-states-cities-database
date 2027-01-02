@@ -164574,3 +164574,53 @@ For 12 more places only the local name was old: Aitmatov District (Айтмат�
 **What I checked.** Each state comes from an official source or a second witness that doesn't use our point, and I looked for a second row of the same place in the new state. The communes come from Insee's list of 1 January 2026. Some local names rest on GeoNames or Wikidata alone, because I found no official list in that language. The new names come from the laws and notices listed in the ledger. I couldn't open every law itself, so some rest on a printed or reposted copy. Each new town point is GeoNames' own record of that town. I tested it against the state borders I have, and looked for another row nearby. For most of them GeoNames is the only source of the point. Each district is the one GeoNames gives, and a border map agrees. I kept only the places where the country's own register of places or districts names it too. The Korean names follow the register of the Ministry of the Interior and Safety.
 
 All rows are listed in `.github/fixes-docs/ledgers/corrections_2027_01_v6x.jsonl`.
+
+## 33 old rows corrected, January 2027 (old_rows_2027_01_v6x)
+
+**33 rows in 11 countries had a wrong name, point, kind or number.** 8 get their right name, 12 their right point and 7 their right kind.
+
+| Id | Place | Country | What changes | Why |
+|---|---|---|---|---|
+| 2499 | Krummnußbaum (until now Krumnussbaum) | Austria | name, Wikidata item | The name had lost an m; the government of Lower Austria writes Krummnußbaum. |
+| 20523 | Anolaima | Colombia | point | The old point lay in the next municipality, Guayabal de Síquima. |
+| 20582 | Belén | Colombia | point | The old point lay 4 km from the town. |
+| 21225 | Pueblo Nuevo | Colombia | kind | This Pueblo Nuevo is a village in the municipality of Ayapel, not the municipality of that name. |
+| 21230 | Puerres | Colombia | kind | This Puerres is a village in the municipality of Pasto, not the municipality of that name. |
+| 21350 | San Cristóbal | Colombia | kind | This San Cristóbal is a village in the municipality of San Jacinto, not the municipality of that name. |
+| 21355 | San Fernando | Colombia | point | The old point lay 25 km from the town. |
+| 21597 | Villa Rica | Colombia | point | The old point lay 85 km from the town, in another part of Cauca. |
+| 21787 | Tejar | Costa Rica | kind, number emptied | This Tejar is a village in the canton of Acosta. The number belonged to El Tejar in the province of Cartago. |
+| 24380 | Buch am Ahorn | Germany | number emptied | The number fits the municipality of Ahorn as a whole, not this village. |
+| 25574 | Gramkow | Germany | number emptied | The number fits the former municipality of Gramkow as a whole, not this village. |
+| 26414 | Isernhagen Farster Bauerschaft | Germany | number emptied | The number fits the town of Isernhagen as a whole, not this village. |
+| 26665 | Klein Schwülper | Germany | number emptied | The number fits the municipality of Schwülper as a whole, not this village. |
+| 26688 | Klingenstein | Germany | number emptied | The number fits the town of Blaustein as a whole, not this village. |
+| 27961 | Ober-Saulheim | Germany | number emptied | The number fits the municipality of Saulheim as a whole, not this village. |
+| 28875 | Sankt Leonhard am Wonneberg | Germany | number emptied | The number fits the municipality of Wonneberg as a whole, not this village. |
+| 29791 | Urbach-Überdorf | Germany | number emptied | The number fits the municipality of Urbach as a whole, not this village. |
+| 55090 | Delmas (until now Delmas 73) | Haiti | name, Wikidata item | The number is the one of the city of Delmas. Delmas 73 is only a street in it. |
+| 151015 | Abarkuh (until now Abarkooh) | Iran | name, point | The row stands for the town of Abarkuh. Its old point lay 6 km west of it. |
+| 147078 | Firuzan | Iran | point | The old point lay in another village, 15 km from the town of Firuzan. |
+| 135020 | Rudan | Iran | number emptied | The row stands for the county. The number was the one of its seat town. |
+| 150353 | Salehiyeh (until now salehie) | Iran | name, kind, point, Wikidata item | Salehiyeh is a town south-west of Tehran. The row had its name in another form, a local name that is not its own, the kind of a city section and a point 14 km away. |
+| 135024 | Sarbisheh | Iran | number emptied | The row stands for the county. The number was the one of the town, which has its own row (150426). |
+| 150426 | Sarbisheh (until now Sarbishe) | Iran | name, point | The row stands for the town of Sarbisheh. Its old point lay 31 km away. |
+| 135068 | Varzaqan | Iran | number emptied | The row stands for the county. The number was the one of the town, which has its own row (150148). |
+| 150774 | Yazdan Shahr | Iran | point | The old point lay 3 km from the town. |
+| 74515 | Santa Lucía (until now Sanata Lucía) | Mexico | name | The name was misspelt; Mexico's ministry of culture writes Santa Lucía. The other Santa Lucía, 5 km north-west of it (243829), is another place with its own number in the register of the national statistics office. |
+| 79865 | Pukekohe East | New Zealand | kind, number emptied | Pukekohe East is a small locality. The number belonged to the town of Pukekohe, 4 km west of it. |
+| 99596 | Lesnoy | Russia | number emptied | The number belonged to the city of Lesnoy, 226 km away in the same region. |
+| 97995 | Ozyorny (until now Bologoye-4) | Russia | name, kind, point | Ozyorny is the town's own name; Bologoye-4 is its former name. The old point was rounded and lay 4 km north of the town. |
+| 102797 | Muhanga (until now Gitarama) | Rwanda | name | The town is called Muhanga today; Gitarama is its former name. |
+| 106940 | Nefza | Tunisia | point, Wikidata item | The old point lay 42 km from the town. |
+| 107035 | Testour | Tunisia | point | The old point lay 21 km from the town. |
+
+**14 numbers are emptied, and no new number goes in.** Each of them belongs to a larger place with the same or a similar name. 8 of them are German villages that carried the number of their whole municipality.
+
+**Every id stays the same, and no place is added or removed.**
+
+**The 8 renamed rows had the old name in other languages too.** I replaced 44 translations with the name from the place's own Wikidata entry and took 72 out where I found no name I trust. Please fall back to `name` there. I only looked at the translations of these 8 rows.
+
+**What I checked.** I tested each new point against the state borders I have and against the time zone of the row, and looked for another row of the same place nearby. Some of those borders are a few years old. For the German villages the number fits the whole municipality, but I found no document that says where the old number came from. For the three Colombian villages I could not prove what their number counts, so it stays as it was.
+
+All rows are listed in `.github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl`.
