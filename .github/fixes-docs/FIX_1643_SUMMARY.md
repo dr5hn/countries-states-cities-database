@@ -165228,7 +165228,7 @@ The kinds come from the official register of each country. The column "First set
 
 **Jamaica.** 99 communities, such as Greater Portmore, Braeton and Gregory Park, were listed as `city`. They are `locality` / `community` with level 2, like our other Jamaican communities. I could not establish the date of the community list they were checked with.
 
-**One row for a municipality and its main town.** 236 of the rows, 153 of them in Guatemala, stood for a town but carried the details of its municipality. 198 of them are now the municipality, because no other row stands for it. The rest are the town itself, because the area around it has its own row or district. In 26 of the municipality rows the population still counts only the main town. I did not change it here. These are the rows, and the ledger marks each of them with `population_counts`.
+**One row for a municipality and its main town.** 236 of the rows, 153 of them in Guatemala, stood for a town but carried the details of its municipality. 198 of them are now the unit of local government, because no other row stands for it: 196 `municipality` rows and 2 `city` rows, such as a Croatian `grad`. The rest are the town itself, because the area around it has its own row or district. In 26 of these rows the population still counts only the main town: 24 are `municipality` and 2 are `city` / `grad`. I did not change it here. These are the rows, and the ledger marks each of them with `population_counts`.
 
 | Id | Name | Country | Population of the main town |
 |---|---|---|---|
