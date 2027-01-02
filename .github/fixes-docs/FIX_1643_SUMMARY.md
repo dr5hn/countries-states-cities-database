@@ -164643,7 +164643,7 @@ All rows are listed in `.github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl`.
 | Sri Lanka | 11 | town or village | Hambantota; Bamunakotuwa; Biyagama; Eheliyagoda; Kandawalai |
 | Colombia | 10 | municipality | Cachipay, Cundinamarca; Concordia, Magdalena; Granada, Cundinamarca; La Cumbre, Valle del Cauca; Nuevo Belén de Bajirá |
 | Argentina | 9 | locality | Iglesia; Choya; Conhelo; Cushamen Centro; Mar Chiquita |
-| Angola | 7 | town or village | Hoji ya Henda; Rangel; Ingombota; Barra do Dande; Alfândega |
+| Angola | 7 | town or village | Hoji Ya Henda; Rangel; Ingombota; Barra do Dande; Alfândega |
 | Curaçao | 6 | town or village | Tera Korá; Barber; Soto; Westpunt; Sint Willibrordus |
 | Greece | 6 | locality | Elafónisos; Zitsa; Emmanouil Pappas; Oichalía; Plataniás |
 | Virgin Islands (British) | 6 | town or village | The Settlement; Cane Garden Bay; Carrot Bay; East End; North Sound |
@@ -164668,7 +164668,7 @@ All rows are listed in `.github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl`.
 | Indonesia | 1 | village | Pangandaran |
 | Chile | 1 | town or village | San Fernando |
 
-**They come without a population for now.** 198 of them have their own Wikidata item, and together they carry 1,095 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 10 places I found no local name I trust, so `native` is empty there.
+**They come without a population for now.** 270 of them have their own Wikidata item, and together they carry 1,286 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 10 places I found no local name I trust, so `native` is empty there.
 
 **Most of them are small, but each has an official standing.** I compared the official units of these countries with our rows and looked for the ones without a row of their own. In El Salvador and Panama these are districts and corregimientos, in Albania administrative units and in Costa Rica districts. In Mozambique they are mostly the seats of districts, and in the small territories the villages. A row stands for the place at its map point, not for the whole unit.
 
@@ -164684,7 +164684,7 @@ All rows are listed in `.github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl`.
 
 **How I checked them.** 64 points come from the place's own Wikidata item and the others from GeoNames. For 15 places the number in my list belongs to another GeoNames record, mostly the one named after the district. The ledger says which record I took and why. I compared the points with the borders of our states where I have such borders. For many places GeoNames is the only source of the exact point, some borders are older than the latest reforms, and I could not open every official site. For 16 of the 36 I have no such borders, among them El Salvador, Suriname, North Korea, South Sudan and the small territories.
 
-**How the Wikidata links are proved.** 141 items have the same kind, name and GeoNames record, and 57 have the same kind and name and a point at the place itself. 173 places come without a link. For Macau and twelve villages of Niue the row of the state already carries the item, and for the others I found none that proves itself.
+**How the Wikidata links are proved.** 161 items have the same kind, name and GeoNames record, and 86 have the same kind and name and a point at the place itself. 23 I compared by hand. 101 places come without a link. For Macau, twelve villages of Niue and four of Saint Helena the row of the state already carries the item. For the others I found none that proves itself. Where an item of that name describes only the district around the place, I left it out.
 
 **What is left out on purpose.** Places stay out where an older row may already be the same place, or where I found no safe map point. Nuevo Belén de Bajirá in Colombia stands under Chocó, as the statistics office and a national decree of June 2026 have it. The rows only say where a place is, not who controls it.
 
