@@ -165228,7 +165228,36 @@ The kinds come from the official register of each country. The column "First set
 
 **Jamaica.** 99 communities, such as Greater Portmore, Braeton and Gregory Park, were listed as `city`. They are `locality` / `community` with level 2, like our other Jamaican communities. I could not establish the date of the community list they were checked with.
 
-**One row for a municipality and its main town.** 236 of the rows, 153 of them in Guatemala, stood for a town but carried the details of its municipality. 198 of them are now the municipality, because no other row stands for it. The rest are the town itself, because the area around it has its own row or district. In 26 of the municipality rows the population still counts only the main town.
+**One row for a municipality and its main town.** 236 of the rows, 153 of them in Guatemala, stood for a town but carried the details of its municipality. 198 of them are now the municipality, because no other row stands for it. The rest are the town itself, because the area around it has its own row or district. In 26 of the municipality rows the population still counts only the main town. I did not change it here. These are the rows, and the ledger marks each of them with `population_counts`.
+
+| Id | Name | Country | Population of the main town |
+|---|---|---|---|
+| 53465 | Comalapa | Guatemala | 32,312 |
+| 53650 | San Andrés Itzapa | Guatemala | 24,992 |
+| 97223 | Inđija | Serbia | 24,450 |
+| 53492 | Esquipulas | Guatemala | 20,674 |
+| 53526 | Lívingston | Guatemala | 17,923 |
+| 97301 | Negotin | Serbia | 17,612 |
+| 53514 | Jocotán | Guatemala | 8,387 |
+| 53754 | Santa Cruz Balanyá | Guatemala | 7,825 |
+| 53740 | San Vicente Pacaya | Guatemala | 7,162 |
+| 54981 | Vodice | Croatia | 6,592 |
+| 97177 | Bogatić | Serbia | 6,488 |
+| 155053 | Ub | Serbia | 6,191 |
+| 53689 | San José Poaquil | Guatemala | 5,987 |
+| 97224 | Irig | Serbia | 4,848 |
+| 1885 | Ebensee | Austria | 4,125 |
+| 97323 | Osečina | Serbia | 3,422 |
+| 54744 | Mursko Središće | Croatia | 3,321 |
+| 54390 | Bedekovčina | Croatia | 3,119 |
+| 53611 | Olopa | Guatemala | 1,690 |
+| 3423 | Schörfling | Austria | 1,680 |
+| 97210 | Golubac | Serbia | 1,655 |
+| 53695 | San Juan Ermita | Guatemala | 1,623 |
+| 54839 | Primošten | Croatia | 1,555 |
+| 53471 | Concepción Las Minas | Guatemala | 1,295 |
+| 54856 | Ražanac | Croatia | 883 |
+| 54802 | Perušić | Croatia | 752 |
 
 **85 small corrections.** Eight American villages carried the Wikidata entry of the town around them. The town has it now. Four of these villages get their own entry, and the other four have none. 21 map points move: 14 municipalities in Chile had a point outside their own border, six towns had the point of their whole district, and the village of Vetrino in Bulgaria had a point almost five kilometres away. 35 towns and villages in Bulgaria are linked to their municipality, and Balgarevo moves to Dobrich, where the official register lists it. Three Nigerian towns carried the entry of the local government area around them. It is now only on the area.
 
