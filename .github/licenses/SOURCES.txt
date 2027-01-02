@@ -8023,3 +8023,44 @@ Used for: spelling of some place names, from article titles only; no article tex
 
 The rows are listed in .github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl.
 Changes by CSC: finding the faults and choosing the right record are our own work. None of the publishers endorses this database.
+
+official_places_2027_01_v6x — 371 official places in 36 countries and territories, from Nouakchott to Macau
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2026-12-31)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: spelling of some place names, from article titles only; no article text is copied
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump with alternate names
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: points and names of the places, and local names
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2027-01-01)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: proof that each linked item is the place, item numbers, local names and translations, and the points of 64 places
+
+Publisher: timezone-boundary-builder contributors and OpenStreetMap contributors
+Dataset: Time zone boundaries, release 2026e
+Source: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip (downloaded 2026-10-26)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the time zone at each point; no border is copied
+
+Official lists, used only to check facts, not copied:
+Borders of the states and provinces of 20 countries (AL, AO, AR, BO, CD, CL, CO, CR, GM, GR, ID, KE, LK, MR, MZ, NG, PA, PG, TN, ZA), geoBoundaries: https://www.geoboundaries.org/
+Borders of the districts of Panama (2012), Chile and South Africa, as geoBoundaries publishes them: https://www.geoboundaries.org/
+Borders of the municipalities of Colombia, 2025, Departamento Administrativo Nacional de Estadística, CC BY 4.0: www.dane.gov.co
+Codes of the corregimientos of Panama, Instituto Geográfico Nacional Tommy Guardia: https://ignpanama.anati.gob.pa/division-politica-administrativa/
+Codes of the localities of Argentina, Instituto Nacional de Estadística y Censos
+Laws and registers that name the units: Law 115/2014 of Albania, Laws 14/24 and 8/25 of Angola, Decree 762 of El Salvador, the División Territorial Administrativa of Costa Rica, and the census lists of Bolivia, Montserrat and Niue
+
+The rows are listed in .github/fixes-docs/ledgers/official_places_2027_01_v6x.jsonl.
+Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.

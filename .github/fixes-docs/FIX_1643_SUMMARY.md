@@ -164624,3 +164624,68 @@ All rows are listed in `.github/fixes-docs/ledgers/corrections_2027_01_v6x.jsonl
 **What I checked.** I tested each new point against the state borders I have and against the time zone of the row, and looked for another row of the same place nearby. Some of those borders are a few years old. For the German villages the number fits the whole municipality, but I found no document that says where the old number came from. For the three Colombian villages I could not prove what their number counts, so it stays as it was.
 
 All rows are listed in `.github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl`.
+
+## 371 official places in 36 countries and territories, from Nouakchott to Macau (official_places_2027_01_v6x)
+
+**371 official places in 36 countries and territories, from Nouakchott to Macau are new**, and none of them had a row.
+
+| Country | New rows | What they are | Some of them |
+|---|---|---|---|
+| El Salvador | 57 | town or village | Turín; Alegría; Azacualpa; Bolívar; Caluco |
+| Panama | 50 | corregimiento, a part of a district | Las Margaritas; Santo Domingo; Guarumal; La Colorada; La Palma, Las Tablas |
+| Costa Rica | 37 | town or village | Capellades; Jiménez; Laguna; Biolley; Cangrejal |
+| Mozambique | 35 | town or village | Chimbonila; Chitima; Chitobe; Chongoene; Derre |
+| Cook Islands | 32 | town or village | Matavera; Amuri; Omoka; Areora, Mauke; Arutanga |
+| Albania | 28 | seat of an administrative unit | Xhafzotaj; Thumanë; Hoçisht; Zerqan; Lumas |
+| Montserrat | 14 | town or village | Brades; Lookout; Davy Hill; St John's; Salem |
+| Niue | 13 | town or village; capital | Alofi; Hakupu; Tamakautoga; Avatele; Tuapa |
+| Bolivia | 13 | town or village | Carangas; Charazani; Cocapata; Ingavi; Las Carreras |
+| Sri Lanka | 11 | town or village | Hambantota; Bamunakotuwa; Biyagama; Eheliyagoda; Kandawalai |
+| Colombia | 10 | municipality | Cachipay, Cundinamarca; Concordia, Magdalena; Granada, Cundinamarca; La Cumbre, Valle del Cauca; Nuevo Belén de Bajirá |
+| Argentina | 9 | locality | Iglesia; Choya; Conhelo; Cushamen Centro; Mar Chiquita |
+| Angola | 7 | town or village | Hoji ya Henda; Rangel; Ingombota; Barra do Dande; Alfândega |
+| Curaçao | 6 | town or village | Tera Korá; Barber; Soto; Westpunt; Sint Willibrordus |
+| Greece | 6 | locality | Elafónisos; Zitsa; Emmanouil Pappas; Oichalía; Plataniás |
+| Virgin Islands (British) | 6 | town or village | The Settlement; Cane Garden Bay; Carrot Bay; East End; North Sound |
+| Saint-Martin (French part) | 5 | town or village | Grand Case; Sandy Ground; Quartier d'Orléans; Colombier; Cul-de-Sac |
+| Saint Helena | 5 | town or village | Half Tree Hollow; Longwood; Levelwood; Sandy Bay; Two Boats |
+| Tunisia | 4 | town or village | Mégrine; Bou Salem; Sidi Boubaker; Zannouch |
+| Tokelau | 4 | town or village | Nukunonu; Atafu; Fale; Fenuafala |
+| Macau S.A.R. | 2 | capital; town or village | Macau; Coloane |
+| Svalbard and Jan Mayen Islands | 2 | town or village | Barentsburg; Ny-Ålesund |
+| Democratic Republic of the Congo | 2 | town or village | Dingila; Tshimbulu |
+| Mauritania | 1 | capital | Nouakchott |
+| North Korea | 1 | town or village | Ŏrang |
+| Nigeria | 1 | town | Akwanga |
+| South Africa | 1 | main place | Ngcobo |
+| Falkland Islands | 1 | capital | Stanley |
+| Norfolk Island | 1 | town or village | Burnt Pine |
+| Suriname | 1 | town or village | Domburg |
+| Kenya | 1 | town or village | Kacheliba |
+| The Gambia | 1 | town or village | Lamin |
+| Papua New Guinea | 1 | town or village | Maprik |
+| South Sudan | 1 | town or village | Old Fangak |
+| Indonesia | 1 | village | Pangandaran |
+| Chile | 1 | town or village | San Fernando |
+
+**They come without a population for now.** 198 of them have their own Wikidata item, and together they carry 1,095 translations. Where I found no name I trust, the language is left out, so please fall back to `name`. For 10 places I found no local name I trust, so `native` is empty there.
+
+**Most of them are small, but each has an official standing.** I compared the official units of these countries with our rows and looked for the ones without a row of their own. In El Salvador and Panama these are districts and corregimientos, in Albania administrative units and in Costa Rica districts. In Mozambique they are mostly the seats of districts, and in the small territories the villages. A row stands for the place at its map point, not for the whole unit.
+
+**Four capitals had no row: Nouakchott, Macau, Stanley and Alofi.** Nouakchott spans three regions. It stands under Nouakchott-Ouest, because each row in a country with states needs exactly one.
+
+**5 new towns have the same name as another row in the same state.** The older row is the whole area, and the new row is the town inside it: Akwanga in Nigeria, San Fernando in Chile, Tiraque in Bolivia, Hambantota in Sri Lanka and Finiq in Albania. Their `type` differs from the older row, and Akwanga also points to it through `parent_id`.
+
+**Places that share a name with another place carry an addition.** Nine municipalities in Colombia carry their department, for example `Puerres, Nariño`, because we already have a smaller place of that name there. Five places in Panama carry their district, for example `La Arena, Los Pozos`. Areora and Ngatiarua each exist twice in the Cook Islands, so they carry the name of their island. Eleven places in Costa Rica carry their canton or province, for example `San Pedro, Turrubares`.
+
+**Districts and parents.** 49 of the 50 places in Panama stand below the row of their district. At least two of three sources name the same one: the official code, the district borders of 2012 and GeoNames. Where they don't, `parent_id` stays empty. 18 places in Argentina, Greece, Chile, Indonesia and South Africa have their district in `county_id`.
+
+**54 places have no state**, because we have no states for the Cook Islands, Curaçao, the Falkland Islands, Macau, Norfolk Island, Svalbard and Jan Mayen, Tokelau and the British Virgin Islands.
+
+**How I checked them.** 64 points come from the place's own Wikidata item and the others from GeoNames. For 15 places the number in my list belongs to another GeoNames record, mostly the one named after the district. The ledger says which record I took and why. I compared the points with the borders of our states where I have such borders. For many places GeoNames is the only source of the exact point, some borders are older than the latest reforms, and I could not open every official site. For 16 of the 36 I have no such borders, among them El Salvador, Suriname, North Korea, South Sudan and the small territories.
+
+**How the Wikidata links are proved.** 141 items have the same kind, name and GeoNames record, and 57 have the same kind and name and a point at the place itself. 173 places come without a link. For Macau and twelve villages of Niue the row of the state already carries the item, and for the others I found none that proves itself.
+
+**What is left out on purpose.** Places stay out where an older row may already be the same place, or where I found no safe map point. Nuevo Belén de Bajirá in Colombia stands under Chocó, as the statistics office and a national decree of June 2026 have it. The rows only say where a place is, not who controls it.
+
+All rows are listed in `.github/fixes-docs/ledgers/official_places_2027_01_v6x.jsonl`.
