@@ -164354,3 +164354,223 @@ All rows are listed in `.github/fixes-docs/ledgers/new_districts_2027_01_v6x.jso
 **What I checked.** The points are GeoNames' own records, except for Isiala-Ngwa South in Nigeria, where I took a point well inside its official border. I tested each point against the state borders I have and against the time zone of the row, and looked for another row of the same place nearby. Some of those borders are a few years old, and for Botswana, Paraguay and Timor-Leste I have none. For Jaghatu in Afghanistan one coarse province map draws the border differently, but GeoNames and a district map both have the new point in Wardak. For many places GeoNames is the only source of the exact point. I read the 4 new Wikidata items: each has the name of its row and either the GeoNames number of the new point or a point less than 1 km from it. No other row uses them.
 
 All rows are listed in `.github/fixes-docs/ledgers/map_points_2027_01_v6x.jsonl`.
+
+## Rows with a wrong state, point or name, January 2027 (corrections_2027_01_v6x)
+
+Some of our rows named a real place but had its state, its point or its name wrong, or left its district out. This puts them right.
+
+**37 places in 20 countries stood in the wrong state or at the wrong point.** 29 change their state, and 9 get a new point. In 3 rows the Wikidata link changes too: Ubalá; Amaigbo and Chernaya Rechka. The biggest are Sinfra (Sassandra-Marahoué); Amaigbo (Imo); Svetlanovskiy (Saint Petersburg); Finlyandskiy (Saint Petersburg) and Chernaya Rechka (Saint Petersburg).
+
+| Id | Place | Country | State until now | Right state | New point |
+|---|---|---|---|---|---|
+| 21565 | Ubalá | Colombia | Cundinamarca | stays | yes |
+| 53629 | Playa Grande | Guatemala | Quiché | stays | yes |
+| 54109 | Los Naranjos | Honduras | Cortés | stays | yes |
+| 147497 | Kausani | India | Uttar Pradesh | Uttarakhand |  |
+| 132596 | Kotaparh | India | Chhattisgarh | Odisha |  |
+| 147818 | Mastiholi | India | Maharashtra | Karnataka |  |
+| 150417 | Mohammad Shahr | Iran | South Khorasan | stays | yes |
+| 150498 | Ziarat | Iran | North Khorasan | stays | yes |
+| 18930 | Sinfra | Ivory Coast | Zanzan | Sassandra-Marahoué |  |
+| 65749 | Priisk Boko | Kazakhstan | East Kazakhstan | Abai |  |
+| 65753 | Qaraūyl | Kazakhstan | East Kazakhstan | Abai |  |
+| 72129 | Miguel Hidalgo | Mexico | Puebla | Veracruz de Ignacio de la Llave |  |
+| 142806 | Puente de Camotlán | Mexico | Jalisco | Nayarit |  |
+| 76184 | Xocotepéc | Mexico | Puebla | Veracruz de Ignacio de la Llave |  |
+| 76766 | Alapa | Nigeria | Oyo | Kwara |  |
+| 76769 | Amaigbo | Nigeria | Abia | Imo | yes |
+| 76794 | Bara | Nigeria | Gombe | Bauchi |  |
+| 76819 | Burumburum | Nigeria | Kaduna | Kano |  |
+| 144492 | Sawata | Philippines | Bulacan | Davao del Norte |  |
+| 98165 | Chernaya Rechka | Russia | Leningrad | Saint Petersburg |  |
+| 98428 | Finlyandskiy | Russia | Leningrad | Saint Petersburg |  |
+| 99390 | Krestovskiy ostrov | Russia | Leningrad | Saint Petersburg |  |
+| 101091 | Sampsonievskiy | Russia | Leningrad | Saint Petersburg |  |
+| 101699 | Svetlanovskiy | Russia | Leningrad | Saint Petersburg |  |
+| 102020 | Udel’naya | Russia | Leningrad | Saint Petersburg |  |
+| 157027 | Habona | Saudi Arabia | Najran | stays | yes |
+| 157029 | Yadamah | Saudi Arabia | Najran | stays | yes |
+| 104750 | Polel Diaoubé | Senegal | Saint-Louis | Matam |  |
+| 131276 | Thulamahashi | South Africa | Limpopo | Mpumalanga |  |
+| 146141 | Menikdiwela | Sri Lanka | Kandy | stays | yes |
+| 109053 | Bukonyo | Tanzania | Mara | Mwanza |  |
+| 109236 | Nakatunguru | Tanzania | Mara | Mwanza |  |
+| 106384 | Ban Bang Kadi Pathum Thani | Thailand | Phra Nakhon Si Ayutthaya | Pathum Thani |  |
+| 149465 | Nyvky | Ukraine | Poltavska | Zhytomyrska |  |
+| 49653 | Glazebury | United Kingdom | Trafford | Warrington |  |
+| 50682 | Netherton | United Kingdom | Sandwell | Dudley |  |
+| 131502 | Shangani | Zimbabwe | Midlands | Matabeleland South |  |
+
+**36 communes around Lyon now belong to the Métropole de Lyon.** They stood under the department of Rhône, but the Métropole has been a unit of its own since 2015. The biggest are Oullins-Pierre-Bénite; Sainte-Foy-lès-Lyon; Craponne; Pierre-Bénite and Feyzin. The 12 postcodes tied to them move along.
+
+**A search for Rhône (`69`) no longer finds them.** Please use the Métropole de Lyon (5038, `69M`) for these communes.
+
+**192 places in 27 countries get their right local name.** Until now `native` was misspelt or held the name of another place. The biggest are Nashik Division (नाशिक विभाग); Thane (ठाणे); Bhayandar (भाईंदर); Kegalle District (කෑගල්ල දිස්ත්‍රික්කය) and Nuwara Eliya District (නුවරඑළිය දිස්ත්‍රික්කය). In 12 more Iranian rows only the Persian translation was misspelt.
+
+**41 places carry their present name now.** They were renamed officially, and our rows still had the old name. The ids stay the same.
+
+| Id | Country | Until now | Now |
+|---|---|---|---|
+| 6382 | Australia | Moreland | Merri-bek |
+| 6516 | Australia | Nambucca Shire | Nambucca Valley |
+| 3369 | Austria | Schiefling am See | Schiefling am Wörthersee |
+| 8156 | Azerbaijan | Qırmızı Samux | Qaraağaclı |
+| 26848 | Germany | Kötzting | Bad Kötzting |
+| 132303 | India | Jyotiba Phule Nagar | Amroha District |
+| 82270 | Philippines | Compostela Valley | Davao de Oro |
+| 144492 | Philippines | San Isidro | Sawata |
+| 98901 | Russia | Kaspiyskiy | Lagan |
+| 131055 | South Africa | Cacadu | Sarah Baartman District Municipality |
+| 131258 | South Africa | Siyanda | ZF Mgcawu District Municipality |
+| 109329 | Ukraine | Artemivs’k | Kypuche |
+| 109504 | Ukraine | Chervonyy Oskil | Oskil |
+| 109515 | Ukraine | Chornukhyne | Chornushyne |
+| 109749 | Ukraine | Kirove | Kuchakiv |
+| 109895 | Ukraine | Kuybysheve | Kamianka |
+| 110114 | Ukraine | Novhorodka | Kamianets |
+| 110132 | Ukraine | Novomoskovs’k | Samar |
+| 110226 | Ukraine | Partyzans’ke | Orilske |
+| 110239 | Ukraine | Pereiaslav-Khmelnytskyi | Pereiaslav |
+| 110242 | Ukraine | Peresichna | Peresichne |
+| 110252 | Ukraine | Pervomays’kyy | Zlatopil |
+| 110391 | Ukraine | Rudne | Rudno |
+| 110460 | Ukraine | Simeykyne | Simeichyne |
+| 110634 | Ukraine | Tsyurupyns’k | Oleshky |
+| 110734 | Ukraine | Volodymyr-Volynskyi | Volodymyr |
+| 110793 | Ukraine | Yelyzavethradka | Haidamatske |
+| 110865 | Ukraine | Zorya | Kamchyk |
+| 128147 | United States | Vandenberg Air Force Base | Vandenberg Space Force Base |
+
+For 12 more places only the local name was old: Aitmatov District (Айтматов району); Bessarabske (Бессарабське); Budzhak (Буджак); Buston (Бӯстон); Bäherden (Bäherden); Istiqlol (Истиқлол); Mukachevo (Мукачево); Popova Balka (Попова Балка); Portselianove (Порцелянове); Shakhtarske (Шахтарське); Sloboda (Слобода) and Soborne (Соборне).
+
+**26 rows in South Korea are put right.** 22 get the spelling South Korea uses today or the name of the place that is really there, and 11 get the right kind.
+
+| Id | Until now | Now | Kind |
+|---|---|---|---|
+| 65317 | Gaigeturi | Aewol-ri | 리 |
+| 65267 | Beolgyo | Beolgyo | 읍 |
+| 65471 | Puan | Buan | 읍 |
+| 65472 | Pubal | Bubal | 읍 |
+| 65516 | Taesal-li | Daesan | 읍 |
+| 65517 | Tangjin | Dangjin | 시 |
+| 65427 | Kinzan | Geumsan | 읍 |
+| 65428 | Koch'ang | Gochang | 읍 |
+| 65429 | Koesan | Goesan | 읍 |
+| 65431 | Kunwi | Gunwi | 읍 |
+| 65432 | Kurye | Gurye | 읍 |
+| 65434 | Kwangyang | Gwangyang | 읍 |
+| 65382 | Heunghae | Heunghae | 읍 |
+| 65385 | Hongch’ŏn | Hongcheon | 읍 |
+| 65394 | Hwawŏn | Hwawon | 읍 |
+| 65283 | Changsu | Jangsu | 읍 |
+| 65295 | Chinch'ŏn | Jincheon | 읍 |
+| 65449 | Naesŏ | Naeseo | 읍 |
+| 65493 | Seonghwan | Seonghwan | 읍 |
+| 65408 | Jenzan | Seonsan | 읍 |
+| 65503 | Sintansin | Sintanjin-dong | 동 |
+| 65506 | Songgangdong | Songgang-dong | 동 |
+| 65540 | Yangp'yŏng | Yangpyeong | 읍 |
+| 65459 | Neietsu | Yeongwol | 읍 |
+| 65559 | Yeonil | Yeonil | 읍 |
+| 65568 | Yŏnmu | Yeonmu | 읍 |
+
+**48 towns stood far from their real point.** The old points were 5 to 711 km away. The biggest are Maragheh (Iran); Bam (Iran); Meybod (Iran); Bandar Imam Khomeini (Iran) and Kahnuj (Iran). Their names and states stay the same. Mohammadabad (150771) also gets the Wikidata item of the town, because the old one described a village about 7 km away. Near Mohammadabad (150771) another row stays. Row 134760 Rigan, about 1 km away, stands for Rigan County. This row is its seat town, so both stay.
+
+| Id | Place | Country | Km |
+|---|---|---|---|
+| 157070 | Bibala | Angola | 40 |
+| 15772 | Moijabana | Botswana | 22 |
+| 19155 | Belo | Cameroon | 12 |
+| 134791 | Anar | Iran | 8 |
+| 135089 | Azarshahr | Iran | 13 |
+| 150250 | Baharan Shahr | Iran | 23 |
+| 134801 | Bajestan | Iran | 9 |
+| 134575 | Bam | Iran | 13 |
+| 150528 | Bandar Imam Khomeini | Iran | 9 |
+| 134808 | Behbahan | Iran | 5 |
+| 150656 | Beyza | Iran | 5 |
+| 150494 | Chenaran Shahr | Iran | 12 |
+| 150270 | Fooladshahr | Iran | 10 |
+| 150912 | Garab | Iran | 116 |
+| 134882 | Germi | Iran | 12 |
+| 150669 | Ghare Bolagh | Iran | 8 |
+| 134890 | Gilan Gharb | Iran | 7 |
+| 134893 | Hendijan | Iran | 15 |
+| 150256 | Josheqaneqali | Iran | 8 |
+| 134903 | Kahnuj | Iran | 9 |
+| 150489 | Kharv | Iran | 6 |
+| 134938 | Kuhbanan | Iran | 6 |
+| 150598 | Mahdi Shahr | Iran | 9 |
+| 134953 | Manujan | Iran | 13 |
+| 134954 | Maragheh | Iran | 14 |
+| 134969 | Masal | Iran | 13 |
+| 150414 | Menj | Iran | 24 |
+| 134964 | Meshgin Shahr | Iran | 7 |
+| 134701 | Meybod | Iran | 9 |
+| 150771 | Mohammadabad | Iran | 6 |
+| 134980 | Nehbandan | Iran | 21 |
+| 134995 | Parsian | Iran | 23 |
+| 150612 | Pishin | Iran | 7 |
+| 135012 | Rabor | Iran | 8 |
+| 135016 | Ramian | Iran | 10 |
+| 150773 | Reyhan | Iran | 23 |
+| 150227 | Rezvanshahr | Iran | 9 |
+| 135017 | Rudbar | Iran | 16 |
+| 135018 | Rudbar | Iran | 48 |
+| 135023 | Sarbaz | Iran | 31 |
+| 135027 | Sarvabad | Iran | 8 |
+| 150440 | Shahrabad | Iran | 711 |
+| 134783 | Shahrekord | Iran | 6 |
+| 135054 | Sirik | Iran | 8 |
+| 161568 | Broga | Malaysia | 11 |
+| 160069 | Ponari | Montenegro | 12 |
+| 160099 | San San Drui | Panama | 15 |
+| 119669 | Klahanie | United States | 36 |
+
+**18 rows that have a second row or another place of the same name nearby are put right.** 7 towns stood in the neighbouring state: Colônia Leopoldina (Alagoas); Port Erroll (Aberdeenshire); Parlakimidi (Odisha); Castronuovo di Sicilia (Palermo); San Martín Peras (Oaxaca); Tupambae (Cerro Largo) and Jose Batlle y Ordoñez (Lavalleja). In 11 rows the Wikidata link goes to the row it describes, or comes off the other one.
+
+**8 names in other languages are taken out.** They named another place or carried a word too many.
+
+| Id | Place | Why |
+|---|---|---|
+| 231445 | Bad Schönborn | The Japanese name was that of Mingolsheim, a part of the municipality. |
+| 233453 | Baye | The Persian name had the department of Finistère added. |
+| 231550 | Ehra-Lessien | The Japanese name was that of the car test track beside it. |
+| 231744 | Kuhfelde | The Japanese name was that of Neuhof. |
+| 231751 | Königshain-Wiederau | The Japanese name was that of Wiederau alone. |
+| 231900 | Pfinztal | The Japanese name was that of Söllingen, a part of the municipality. |
+| 232374 | St. Andrä-Wördern | The Japanese name was that of Altenberg. |
+| 232402 | Thannhausen | The Persian name had the state of Styria added. |
+
+**Sơn Tây (241687) in Vietnam gets the time zone of its own country**, `Asia/Ho_Chi_Minh` instead of `Asia/Bangkok`.
+
+**605 places in 18 countries name their district now.** `county_id` was empty for them, although the district is in our data. The biggest are Rawalpindi; Faisalabad; Multan; Jamshedpur and Córdoba.
+
+| Country | Places |
+|---|---|
+| Argentina | 253 |
+| Chile | 133 |
+| India | 83 |
+| United States | 44 |
+| Indonesia | 18 |
+| Belgium | 10 |
+| Germany | 10 |
+| Pakistan | 10 |
+| Slovakia | 8 |
+| Switzerland | 8 |
+| Canada | 5 |
+| Poland | 5 |
+| France | 4 |
+| Russia | 4 |
+| Australia | 3 |
+| Austria | 3 |
+| South Africa | 3 |
+| Thailand | 1 |
+
+**Translations.** I keep a translation only where it still fits the name. That takes 929 old ones out and replaces 248. Please fall back to `name` where a language is missing.
+
+**Every id stays the same, and no place is added or removed.** No population changes.
+
+**What I checked.** Each state comes from an official source or a second witness that doesn't use our point, and I looked for a second row of the same place in the new state. The communes come from Insee's list of 1 January 2026. Some local names rest on GeoNames or Wikidata alone, because I found no official list in that language. The new names come from the laws and notices listed in the ledger. I couldn't open every law itself, so some rest on a printed or reposted copy. Each new town point is GeoNames' own record of that town. I tested it against the state borders I have, and looked for another row nearby. For most of them GeoNames is the only source of the point. Each district is the one GeoNames gives, and a border map agrees. I kept only the places where the country's own register of places or districts names it too. The Korean names follow the register of the Ministry of the Interior and Safety.
+
+All rows are listed in `.github/fixes-docs/ledgers/corrections_2027_01_v6x.jsonl`.
