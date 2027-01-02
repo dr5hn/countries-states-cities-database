@@ -8064,3 +8064,71 @@ Laws and registers that name the units: Law 115/2014 of Albania, Laws 14/24 and 
 
 The rows are listed in .github/fixes-docs/ledgers/official_places_2027_01_v6x.jsonl.
 Changes by CSC: choosing the places, mapping the kinds of place and linking the districts and municipalities are our own work. None of the publishers endorses this database.
+
+mixed_rows_2027_01_v6x — Nine American townships, 41 German points, six Bulgarian municipalities and 777 Australian links
+
+Publisher: U.S. Census Bureau
+Dataset: 2025 TIGER/Line, county subdivisions of Michigan, New Jersey and Pennsylvania
+Source: https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/ (downloaded 2026-10-12)
+Licence and terms: Public domain work of the United States government, 17 U.S.C. 105
+Credit: U.S. Census Bureau, 2025 TIGER/Line
+Used for: names, kinds and counties of the nine townships
+
+Publisher: Wikidata contributors
+Dataset: Structured entity data
+Source: https://www.wikidata.org/wiki/Wikidata:Data_access (downloaded 2027-01-02)
+Licence and terms: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Credit: Wikidata
+Used for: the new point of 23 German towns, 9 links to an entry, and names in other languages of 2 townships and 6 Bulgarian municipalities
+
+Publisher: GeoNames
+Dataset: Geographical database, daily dump
+Source: https://download.geonames.org/export/dump/allCountries.zip (downloaded 2026-10-11)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: GeoNames, https://www.geonames.org/
+Used for: the new point of 17 German towns and the points of 6 Bulgarian municipalities
+
+Publisher: OpenStreetMap contributors
+Dataset: OpenStreetMap, way 642596936
+Source: https://www.openstreetmap.org/way/642596936 (downloaded 2027-01-01)
+Licence and terms: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Credit: © OpenStreetMap contributors
+Used for: the new point of Ellerau in Germany
+
+Publisher: Bundesamt für Kartographie und Geodäsie (BKG)
+Dataset: Verwaltungsgebiete 1:250 000 (VG250), 1 January 2026
+Source: https://daten.gdz.bkg.bund.de/produkte/vg/vg250_ebenen_0101/aktuell/vg250_01-01.utm32s.gpkg.ebenen.zip (downloaded 2026-10-09)
+Licence and terms: dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0
+Credit: © GeoBasis-DE / BKG (2026), dl-de/by-2-0
+Used for: checking that each German point lies in its own municipality; no border or point is copied
+
+Publisher: Geoscape Australia
+Dataset: Administrative Boundaries, localities and local government areas, August 2026
+Source: https://data.gov.au/data/dataset/geoscape-administrative-boundaries (downloaded 2026-10-09)
+Licence and terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Credit: Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence (CC BY 4.0)
+Used for: the council of each Australian place; no border is copied
+
+Publisher: National Statistical Institute of Bulgaria (NSI)
+Dataset: EKATTE, register of administrative units and settlements
+Source: https://www.nsi.bg/nrnm/ekatte/zip/download?files_type=json (downloaded 2026-10-10)
+Licence and terms: NSI licence v2.0 of 11 August 2022: use with credit, keeping the original meaning, https://www.nsi.bg/pages/licenz-za-izpolzvaneto-na-statisticheskata-informaciya-proizvejdana-i-razprostranyavana-ot-nacionalniya-statisticheski-institut-485
+Credit: Source: National Statistical Institute of Bulgaria, EKATTE
+Used for: names, numbers and towns of the six Bulgarian municipalities
+
+Publisher: National Statistical Institute of Bulgaria (NSI)
+Dataset: Municipality borders 2024 and settlement points 2025
+Source: https://www.nsi.bg/nrnm/spatial-data-files (downloaded 2026-10-10)
+Licence and terms: NSI licence v2.0 of 11 August 2022: use with credit, keeping the original meaning
+Credit: Source: National Statistical Institute of Bulgaria
+Used for: checking the Bulgarian points; no border and no point is copied
+
+Publisher: Wikipedia contributors
+Dataset: English Wikipedia, titles of the articles linked to the items
+Source: https://en.wikipedia.org/ (downloaded 2027-01-02)
+Licence and terms: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Credit: Wikipedia contributors
+Used for: the spelling of the six Bulgarian municipalities' names, from article titles only; no article text is copied
+
+The rows are listed in .github/fixes-docs/ledgers/mixed_rows_2027_01_v6x.jsonl.
+Changes by CSC: finding the faults, choosing the right record and the links between our rows are our own work. None of the publishers endorses this database.

@@ -266,6 +266,12 @@ starting filter, not a verified complete list of US settlements. Never exclude e
 incorporated place towns use that pair too; use reviewed entity identities for any
 stricter application-specific selection.
 
+**Nine more released townships keep their type until v7.** Annville (111357), Belleville (112106), Clark (114119), Lawrence Park (120239), Montgomery (153289), Parsippany-Troy Hills (123890), Piscataway (124282), West Bloomfield (128828), Winfield (129399)
+carry their legal word in `type_local` and level 3, but keep the published type `city` or `locality`.
+None of them has a separate row for its town, so retyping them now would drop places such as Piscataway
+and Belleville from the settlement filter, and a filter change waits for a major release. The
+[ledger](.github/fixes-docs/ledgers/mixed_rows_2027_01_v6x.jsonl) lists them.
+
 A village or CDP inside a same-named town is a separate entity. Each binding must
 agree with its row's own Wikidata GNIS (P590), FIPS (P774), or explicit instance
 class (P31), without a conflicting identifier. Rows without an item cannot bind

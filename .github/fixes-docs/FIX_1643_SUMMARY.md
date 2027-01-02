@@ -164689,3 +164689,86 @@ All rows are listed in `.github/fixes-docs/ledgers/old_rows_2027_01_v6x.jsonl`.
 **What is left out on purpose.** Places stay out where an older row may already be the same place, or where I found no safe map point. Nuevo Belén de Bajirá in Colombia stands under Chocó, as the statistics office and a national decree of June 2026 have it. The rows only say where a place is, not who controls it.
 
 All rows are listed in `.github/fixes-docs/ledgers/official_places_2027_01_v6x.jsonl`.
+
+## Nine American townships, 41 German points, six Bulgarian municipalities and 777 Australian links (mixed_rows_2027_01_v6x)
+
+**Nine places in the United States are townships, but we called them a city or a community.** They get the right local type and level, 8 get the county they lacked, and 3 get the Wikidata entry of the township. Two also get their right name.
+
+| Id | Place | State | New local type | Why |
+|---|---|---|---|---|
+| 111357 | Annville | Pennsylvania | township | Annville is a township, not a city. |
+| 112106 | Belleville | New Jersey | township | Belleville is a township with its own government, not an unincorporated community. The old Wikidata entry described only the settlement. |
+| 114119 | Clark | New Jersey | township | Clark is a township, not a city. |
+| 120239 | Lawrence Park | Pennsylvania | township | Lawrence Park is a township, not a city. |
+| 153289 | Montgomery | New Jersey | township | Montgomery is a township, not a city. |
+| 123890 | Parsippany-Troy Hills | New Jersey; until now Parsippany | township | The row stands for the township, as its Wikidata entry and its number of people show. The township's name is Parsippany-Troy Hills; Parsippany is only a community in it. |
+| 124282 | Piscataway | New Jersey | township | Piscataway is a township, not a city. |
+| 128828 | West Bloomfield | Michigan; until now West Bloomfield Township | charter township | West Bloomfield is a charter township, not a city. Like our other townships, it carries the name without the word township. |
+| 129399 | Winfield | New Jersey | township | Winfield is a township, not a city. |
+
+`type` stays as it was published until version 7. Our type guide leaves American municipalities out of its settlement filter, and these nine towns have no other row, so they would disappear for everyone who uses that filter. Until then, please use `type_local` to see what they are. In the two renamed rows I replaced 7 translations and took 18 out, because they held the old name or the word township. Please fall back to `name` there. Three of the nine, Clark, Winfield and Piscataway, still have a map point outside their border, Piscataway by about 3 km and the other two by less than half a kilometre. I did not move them.
+
+**41 German towns had a map point just outside their own border.** Each new point lies inside the municipality. 34 of the 41 move by 1.5 km or less. I compared the points with maps, not building by building.
+
+| Id | Town | Moves (km) | The new point |
+|---|---|---|---|
+| 23462 | Aach | 1.12 | Wikidata Q300691 |
+| 23606 | Altenkrempe | 0.72 | GeoNames 2957557 |
+| 24138 | Birkenwerder | 0.58 | Wikidata Q587077 |
+| 24246 | Borkheide | 1.24 | Wikidata Q624241 |
+| 24459 | Bärenstein | 0.46 | GeoNames 2952703 |
+| 24478 | Bösdorf | 1.17 | GeoNames 2945911 |
+| 24948 | Ellerau | 0.15 | OpenStreetMap way 642596936: the town hall |
+| 25019 | Eppelheim | 0.49 | Wikidata Q82539 |
+| 25125 | Fachbach | 0.8 | GeoNames 2928227 |
+| 25316 | Fuldatal | 4.82 | Wikidata Q625894 |
+| 25506 | Glattbach | 0.85 | GeoNames 2920043 |
+| 25765 | Gutach im Breisgau | 0.49 | Wikidata Q538615 |
+| 25863 | Hamberge | 0.68 | GeoNames 2911325 |
+| 25942 | Hattstedt | 0.92 | GeoNames 2909222 |
+| 26068 | Herforst | 0.59 | Wikidata Q182947 |
+| 26169 | Hirzenhain | 1.1 | Wikidata Q628421 |
+| 26330 | Hüffelsheim | 0.66 | Wikidata Q561282 |
+| 154477 | Issigau | 2.98 | GeoNames 2895619 |
+| 26645 | Kirschweiler | 0.88 | Wikidata Q377642 |
+| 26664 | Klein Rönnau | 0.62 | Wikidata Q554166 |
+| 26673 | Kleinkahl | 1.3 | Wikidata Q509368 |
+| 26745 | Krebeck | 0.55 | Wikidata Q652602 |
+| 26813 | Ködnitz | 1.65 | GeoNames 2925934: Fölschnitz, where the municipality has its office |
+| 27107 | Lindenberg | 0.14 | Wikidata Q685210 |
+| 27735 | Neufraunhofen | 0.96 | Wikidata Q511656 |
+| 27882 | Niederwerth | 0.61 | Wikidata Q652134 |
+| 28149 | Ostercappeln | 0.69 | Wikidata Q566437 |
+| 28571 | Rellingen | 0.82 | GeoNames 2848340 |
+| 28646 | Rieschweiler-Mühlbach | 1.51 | Wikidata Q22985 |
+| 28651 | Rietheim-Weilheim | 2.72 | GeoNames 2846821: the village of Rietheim, where the municipal office stands |
+| 28772 | Räckelwitz | 1.03 | GeoNames 2851132 |
+| 28871 | Sankt Julian | 1.02 | Wikidata Q653875 |
+| 29114 | Schönburg | 0.66 | GeoNames 11694182: the castle above the village, about 100 m from it |
+| 29228 | Sigmarszell | 1.61 | GeoNames 2839025: Schlachters, the largest village, where the town hall stands |
+| 29550 | Teisnach | 0.51 | GeoNames 11977985: the railway station, about 220 m from the centre |
+| 29649 | Trebendorf | 0.86 | Wikidata Q544870 |
+| 29693 | Tutow | 0.42 | Wikidata Q655303 |
+| 30007 | Wanna | 1.08 | GeoNames 2814241 |
+| 30312 | Windeby | 3.65 | GeoNames 2886917: Kochendorf, the main village |
+| 30491 | Zeltingen-Rachtig | 0.91 | Wikidata Q189241 |
+| 30547 | Ölbronn-Dürrn | 1.2 | Wikidata Q80508 |
+
+**Six missing municipalities in Bulgaria are added, and 7 towns point to them.** All are in Shumen Province. With them we have all 265 municipalities of the official register. They come without a population.
+
+| Id | Municipality | Local name | Towns that point to it |
+|---|---|---|---|
+| 253102 | Kaolinovo Municipality | Община Каолиново | Kaolinovo |
+| 253103 | Kaspichan Municipality | Община Каспичан | Kaspichan; Pliska |
+| 253104 | Novi Pazar Municipality | Община Нови пазар | Novi Pazar |
+| 253105 | Smyadovo Municipality | Община Смядово | Smyadovo |
+| 253106 | Varbitsa Municipality | Община Върбица | Varbitsa |
+| 253107 | Veliki Preslav Municipality | Община Велики Преслав | Veliki Preslav |
+
+**777 places in Australia now point to their council** through `parent_id`. At most a thousandth of each place lies outside that council. 86 councils get such a link; the most go to Brisbane, Queensland (144); Central Coast, New South Wales (62); Gold Coast, Queensland (54); Newcastle, New South Wales (33); Townsville, Queensland (33). Some of our council rows, such as Brisbane, carry the Wikidata entry of the city and not of the council. I left those entries as they are. 137 older Australian links do not meet this rule yet; I did not touch them.
+
+**I also emptied the population of the town of Shibetsu in Japan (64310).** The number, 21,744, belonged to the city of Shibetsu. No new number goes in.
+
+Every existing id stays the same, and no place is removed.
+
+All rows are listed in `.github/fixes-docs/ledgers/mixed_rows_2027_01_v6x.jsonl`.
